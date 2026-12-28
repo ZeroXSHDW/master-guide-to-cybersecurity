@@ -135,3 +135,52 @@ MIT License. See [LICENSE](LICENSE).
 ## Disclaimer
 
 This repository compiles **publicly available** cybersecurity information only. It does not host copyrighted books, proprietary tools, or non-public vulnerability details. All content is attributed to its original public source where known. This guide is for educational and defensive security purposes.
+
+## Cybersecurity Domains Covered (18)
+
+| # | Domain | Description |
+|---|--------|-------------|
+| 1 | Network Security | Firewalls, IDS/IPS, VPN, network segmentation, protocol security |
+| 2 | Application Security | OWASP Top 10, secure coding, SAST/DAST, web/app vulnerabilities |
+| 3 | Cloud Security | AWS/Azure/GCP security, container security, Kubernetes, serverless |
+| 4 | Cryptography | Encryption, hashing, PKI, TLS/SSL, digital signatures, key management |
+| 5 | Incident Response | IR playbooks, forensics, containment, eradication, recovery |
+| 6 | Malware Analysis | Static/dynamic analysis, reverse engineering, sandboxing, YARA |
+| 7 | Penetration Testing | Methodology, reconnaissance, exploitation, post-exploitation |
+| 8 | Defensive Security | SOC, SIEM, threat hunting, detection engineering (Blue Team) |
+| 9 | Identity & Access Management | IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust |
+| 10 | Governance, Risk & Compliance | NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS |
+| 11 | IoT / OT Security | Embedded security, SCADA, ICS, industrial control systems |
+| 12 | Blockchain Security | Smart contracts, DeFi, wallet security, consensus attacks |
+| 13 | Mobile Security | iOS/Android app security, MDM, mobile threat defense |
+| 14 | Social Engineering | Phishing, vishing, awareness training, human-factor security |
+| 15 | Digital Forensics | Disk/memory/network forensics, chain of custody, evidence analysis |
+| 16 | Secure Software Development | SDLC, DevSecOps, supply chain, SBOM |
+| 17 | Zero Trust Architecture | Identity-centric perimeter, microsegmentation, continuous verification |
+| 18 | Threat Intelligence | IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking |
+
+## Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    OpenWork Orchestrator                      │
+│  ┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────┐       │
+│  │ Planner  │ │ Architect│ │  Coder   │ │ Reviewer │ ...   │
+│  │ (gemini) │ │(gpt-luna)│ │ (gemini) │ │(gpt-luna)│       │
+│  └────┬─────┘ └────┬─────┘ └────┬─────┘ └────┬─────┘       │
+│       │            │            │            │               │
+│       └────────────┴────────────┴────────────┘               │
+│                          │                                  │
+│                   FreeLLMAPI Gateway                         │
+│                   127.0.0.1:3001/v1                          │
+│                          │                                  │
+│              ┌───────────┼───────────┐                       │
+│              ▼           ▼           ▼                       │
+│         Gemini Flash  Qwen 3.8   GLM 5.3 Flash              │
+│         (google)     (ovh)      (unorouter)                  │
+└─────────────────────────────────────────────────────────────┘
+                          │
+                          ▼
+                   GitHub Repository
+                   ZeroXSHDW/master-guide-to-cybersecurity
+```
