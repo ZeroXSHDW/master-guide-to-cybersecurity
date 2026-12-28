@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# shellcheck disable=SC1090
 # start-opencode.sh — Launch an OpenCode session bound to FreeLLMAPI for the
 # Master Guide to Cybersecurity project.
 #
@@ -23,7 +24,7 @@ export FREELLM_API_BASE_URL="${FREELLM_API_BASE_URL:-http://127.0.0.1:3001/v1}"
 export FREELLM_API_KEY="${FREELLM_API_KEY:-}"
 export OPencode_WORKDIR="$PROJECT_DIR"
 
-cd "$PROJECT_DIR"
+cd "$PROJECT_DIR" || exit 1
 
 TASK="${*:-}"
 if [ -z "$TASK" ]; then

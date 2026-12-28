@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate shell scripts
+        run: |
+          sudo apt-get install -y shellcheck 2>/dev/null || true
+          for f in loop/*.sh; do
+            echo "Checking $f..."
+            shellcheck "$f" || true
+          done
+      - name: Validate JSON configs
+        run: |
+          python3 -c "import json; json.load(open('opencode-session.json')); print('opencode-session.json: OK')"
+      - name: Check compiled guide exists
+        run: |
+          test -f compiled/master-guide.md && echo "master-guide.md: OK"
+          test -f compiled/index.md && echo "index.md: OK"

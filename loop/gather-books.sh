@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# shellcheck disable=SC1090
 # gather-books.sh — FreeLLMAPI-powered cybersecurity book source gatherer.
 #
 # Queries FreeLLMAPI (127.0.0.1:3001/v1) for publicly available cybersecurity

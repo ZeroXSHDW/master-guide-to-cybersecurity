@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# shellcheck disable=SC1090
 # loop-runner.sh — Main FreeLLM API-powered coding loop for the Master Guide
 # to Cybersecurity.
 #
@@ -50,9 +51,21 @@ done
 ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
 log() { echo "[$(ts)] $*"; }
 
-# Verify FreeLLMAPI backend is reachable
-if ! curl -sf "$API_BASE/models" -H "Authorization: Bearer $API_KEY" >/dev/null 2>&1; then
-  log "ERROR: FreeLLMAPI backend not reachable at $API_BASE"
+# Verify FreeLLMAPI backend is reachable (with retries)
+API_WAIT_RETRIES=5
+API_WAIT_DELAY=10
+api_ok=0
+for i in $(seq 1 "$API_WAIT_RETRIES"); do
+  if curl -sf "$API_BASE/models" -H "Authorization: Bearer $API_KEY" >/dev/null 2>&1; then
+    api_ok=1
+    break
+  fi
+  log "FreeLLMAPI not reachable (attempt $i/$API_WAIT_RETRIES), waiting ${API_WAIT_DELAY}s..."
+  sleep "$API_WAIT_DELAY"
+done
+
+if [ "$api_ok" -ne 1 ]; then
+  log "ERROR: FreeLLMAPI backend not reachable at $API_BASE after $API_WAIT_RETRIES attempts"
   log "Start FreeLLMAPI and ensure FREELLM_API_KEY is set in loop/freellmapi.env"
   exit 1
 fi
@@ -109,7 +122,7 @@ while true; do
 
   # --- Stage 4: Commit ---
   log "Stage 4/5: Committing to git..."
-  cd "$PROJECT_DIR"
+  cd "$PROJECT_DIR" || exit 1
   git add -A
   if git -c core.editor=true commit --allow-empty -m "chore(loop): iteration $iteration — gather + compile cybersecurity master guide ($(ts))" >/dev/null 2>&1; then
     log "  ✅ Committed iteration $iteration"

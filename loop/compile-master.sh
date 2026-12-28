@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# shellcheck disable=SC1090
 # compile-master.sh — FreeLLMAPI-powered master guide compiler.
 #
 # Aggregates all gathered domain book sources from books/<category>/sources.md
@@ -145,7 +146,7 @@ log "Compiling master guide content..."
   echo ""
   echo "## Appendix: Source Attribution"
   echo ""
-  echo "All content in this master guide was gathered via FreeLLMAPI (`$API_BASE`)"
+  echo "All content in this master guide was gathered via FreeLLMAPI ($API_BASE)"
   echo "using the OpenWork + OpenCode autonomous coding loop. Public sources include"
   echo "NIST publications, OWASP guides, CIS benchmarks, MITRE ATT&CK, SANS reading"
   echo "room, and other openly accessible cybersecurity references."
