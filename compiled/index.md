@@ -2,7 +2,7 @@
 
 Compiled master guide of publicly available cybersecurity knowledge.
 
-Generated at: 2026-12-28T22:24:48Z
+Generated at: 2026-12-28T23:29:49Z
 Source: FreeLLMAPI-powered coding loop
 
 ## Table of Contents
@@ -10,21 +10,21 @@ Source: FreeLLMAPI-powered coding loop
 - [network-security](#network-security)
 - [application-security](#application-security)
 - [cloud-security](#cloud-security)
-- [cryptography](#cryptography) _(no sources gathered yet)_
-- [incident-response](#incident-response) _(no sources gathered yet)_
-- [malware-analysis](#malware-analysis) _(no sources gathered yet)_
-- [penetration-testing](#penetration-testing) _(no sources gathered yet)_
-- [defensive-security](#defensive-security) _(no sources gathered yet)_
-- [identity-access-management](#identity-access-management) _(no sources gathered yet)_
-- [governance-risk-compliance](#governance-risk-compliance) _(no sources gathered yet)_
-- [iot-ot-security](#iot-ot-security) _(no sources gathered yet)_
-- [blockchain-security](#blockchain-security) _(no sources gathered yet)_
-- [mobile-security](#mobile-security) _(no sources gathered yet)_
-- [social-engineering](#social-engineering) _(no sources gathered yet)_
-- [digital-forensics](#digital-forensics) _(no sources gathered yet)_
-- [secure-software-development](#secure-software-development) _(no sources gathered yet)_
-- [zero-trust](#zero-trust) _(no sources gathered yet)_
-- [threat-intelligence](#threat-intelligence) _(no sources gathered yet)_
+- [cryptography](#cryptography)
+- [incident-response](#incident-response)
+- [malware-analysis](#malware-analysis)
+- [penetration-testing](#penetration-testing)
+- [defensive-security](#defensive-security)
+- [identity-access-management](#identity-access-management)
+- [governance-risk-compliance](#governance-risk-compliance)
+- [iot-ot-security](#iot-ot-security)
+- [blockchain-security](#blockchain-security)
+- [mobile-security](#mobile-security)
+- [social-engineering](#social-engineering)
+- [digital-forensics](#digital-forensics)
+- [secure-software-development](#secure-software-development)
+- [zero-trust](#zero-trust)
+- [threat-intelligence](#threat-intelligence)
 
 ## How to Use
 
