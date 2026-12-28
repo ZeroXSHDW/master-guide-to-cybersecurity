@@ -1,0 +1,21 @@
+# Compiled output caches
+compiled/*.cache
+compiled/*.tmp
+
+# Loop state
+loop/*.pid
+loop/*.state
+loop/*.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.env.local
+
+# Logs
+*.log
+!compiled/build.log

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "name": "master-guide-to-cybersecurity",
+  "description": "OpenCode session config for the Master Guide to Cybersecurity coding loop. Bound to FreeLLMAPI.",
+  "projectPath": "/home/user/projects/master-guide-to-cybersecurity",
+  "opencodeWorkdir": "/home/user/projects/master-guide-to-cybersecurity",
+  "defaultProvider": "freellmapi",
+  "model": "kilo/kilo-auto/free",
+  "provider": "freellmapi",
+  "freellmapi": {
+    "name": "FreeLLMAPI",
+    "npm": "@ai-sdk/openai",
+    "options": {
+      "baseURL": "http://127.0.0.1:3001/v1",
+      "apiKeyEnv": "FREELLM_API_KEY"
+    },
+    "models": {
+      "auto": {},
+      "gemini-flash": {},
+      "glm-5.3-flash": {},
+      "qwen3.8-flash": {},
+      "gpt-5.6-luna": {},
+      "claude-sonnet-4-5": {}
+    }
+  },
+  "roles": {
+    "planner": { "model": "gemini-flash", "keyEnv": "FREELLM_API_KEY_1" },
+    "architect": { "model": "gpt-5.6-luna", "keyEnv": "FREELLM_API_KEY_2" },
+    "coder": { "model": "gemini-flash", "keyEnv": "FREELLM_API_KEY_3" },
+    "reviewer": { "model": "gpt-5.6-luna", "keyEnv": "FREELLM_API_KEY_4" },
+    "builder": { "model": "auto", "keyEnv": "FREELLM_API_KEY_5" }
+  },
+  "mcpServers": ["filesystem", "git", "shell", "freellmapi", "openwork"],
+  "github": {
+    "repository": "ZeroXSHDW/master-guide-to-cybersecurity",
+    "branch": "main",
+    "autoPush": true,
+    "pushIntervalSeconds": 300
+  },
+  "loop": {
+    "enabled": true,
+    "intervalSeconds": 300,
+    "stages": ["gather", "compile", "review", "commit", "push"],
+    "maxIterations": -1
+  }
+}
