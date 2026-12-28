@@ -1,5 +1,10 @@
 # Master Guide to Cybersecurity
 
+[![CI](https://github.com/ZeroXSHDW/master-guide-to-cybersecurity/actions/workflows/ci.yml/badge.svg)](https://github.com/ZeroXSHDW/master-guide-to-cybersecurity/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/ZeroXSHDW/master-guide-to-cybersecurity)](https://github.com/ZeroXSHDW/master-guide-to-cybersecurity/stargazers)
+
+
 The Master Guide to Cybersecurity — a comprehensive, compiled master repository of **all publicly available cybersecurity knowledge**, books, references, and best practices, consolidated into one master repo.
 
 ## Purpose
