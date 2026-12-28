@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  master-guide:
+    build: .
+    volumes:
+      - ./books:/app/books
+      - ./compiled:/app/compiled
+      - ./loop:/app/loop
+    environment:
+      - FREELLM_API_BASE_URL=http://freellmapi:3001/v1
+      - FREELLM_API_KEY=${FREELLM_API_KEY}
+    depends_on:
+      - freellmapi
+    restart: unless-stopped
+
+  freellmapi:
+    image: freellmapi/freellmapi:latest
+    ports:
+      - "3001:3001"
+    environment:
+      - FREELLM_API_PORT=3001
+    restart: unless-stopped
