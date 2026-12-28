@@ -1,0 +1,46 @@
+# Makefile for Master Guide to Cybersecurity
+
+.PHONY: gather compile review loop push clean help
+
+help:
+	@echo "Available targets:"
+	@echo "  gather   - Gather cybersecurity book sources via FreeLLMAPI"
+	@echo "  compile  - Compile master guide from gathered sources"
+	@echo "  review   - Compile with FreeLLMAPI review pass"
+	@echo "  loop     - Run full coding loop once (gather + compile + commit + push)"
+	@echo "  push     - Push committed changes to GitHub"
+	@echo "  clean    - Remove compiled output and source files"
+	@echo "  status   - Show project status"
+
+gather:
+	@echo "Gathering cybersecurity book sources..."
+	@bash loop/gather-books.sh
+
+compile:
+	@echo "Compiling master guide..."
+	@bash loop/compile-master.sh
+
+review:
+	@echo "Compiling with FreeLLMAPI review..."
+	@bash loop/compile-master.sh --review
+
+loop:
+	@echo "Running full coding loop once..."
+	@bash loop/loop-runner.sh --once
+
+push:
+	@echo "Pushing to GitHub..."
+	@git -c commit.gpgsign=false push origin main
+
+clean:
+	@rm -f books/*/sources.md compiled/master-guide.md compiled/index.md compiled/build.log
+	@echo "Cleaned compiled output and source files."
+
+status:
+	@echo "=== Project Status ==="
+	@echo "Source files: $$(ls books/*/sources.md 2>/dev/null | wc -l)/18 domains"
+	@echo "Compiled guide: $$(test -f compiled/master-guide.md && echo 'exists' || echo 'missing')"
+	@echo "Git status:"
+	@git status --short
+	@echo "Last commit:"
+	@git log --oneline -1
