@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T07:54:25Z
+Gathered at: 2026-12-29T08:15:47Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-53 Rev. 5**
-    *   **Type:** Government Publication / Framework
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd2/final
-    *   **Description:** Provides a catalog of security and privacy controls for federal systems, which pentesters often reference to verify the existence and effectiveness of specific compensating controls.
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary standard, guideline, and best practices that can be used by organizations of all types to understand and manage cybersecurity risk.
 
-*   **OWASP Testing Guide**
-    *   **Type:** Community Framework / Documentation
+*   **OWASP Testing Guide v4.2**
+    *   **Type:** Documentation/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive, free resource for web application security testing, detailing test procedures for various security requirements, vulnerabilities, and tools.
+    *   **Description:** A community-driven web application security testing standard, providing a comprehensive set of procedures to test for vulnerabilities in web applications.
 
-*   **CIS Controls v8**
-    *   **Type:** Industry Standard / Framework
+*   **CIS Benchmarks for Operating Systems and Networks**
+    *   **Type:** Configuration Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** An outcome-driven set of actions that provide the most effective and efficient cybersecurity protection; pentesters use it to benchmark findings against organizational priorities.
+    *   **URL:** https://www.cis.org/standards
+    *   **Description:** Provides specific, measurable, and verifiable configuration guidelines (hardening profiles) for various operating systems, network devices, and applications to reduce the attack surface.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Adversarial Tactic and Technique Knowledge Base
-    *   **Author/Org:** MITRE Corporation
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base/Tactic
+    *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on observed adversary tactics and techniques, used to map pentest findings to real-world attack patterns.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to model the adversary lifecycle from reconnaissance to exfiltration.
 
-*   **NIST SP 800-115**
-    *   **Type:** Technical Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
-    *   **Description:** Focuses on the conduct of network security assessments, providing guidance on the process, scope, and reporting for penetration tests.
-
-*   **SANS Reading Room (Penetration Testing)**
-    *   **Type:** Research Reports / Whitepapers
+*   **SANS CyberSecPKI / SANS Attack Defense Series Materials (Public Excerpts)**
+    *   **Type:** Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Description:** Offers numerous publicly available technical whitepapers and reports on offensive security techniques, cloud pentesting, and exploit development methodologies.
+    *   **URL:** https://www.sans.org/
+    *   **Description:** While much is paid, SANS publishes public whitepapers, webinars, and excerpts from their courses (like SEC504, SEC550) that offer detailed insights into offensive security methodologies and threat intelligence.
 
-*   **Microsoft Security Compliance Guide**
+*   **OWASP Top 10 Project**
+    *   **Type:** List/Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The most widely recognized and up-to-date list of critical web application security risks, serving as a baseline for what to test against during penetration tests.
+
+*   **CIS Controls (v8)**
+    *   **Type:** Standard/Best Practice
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://cisecurity.org/controls
+    *   **Description:** A prioritized set of 18 high-level objectives with 153 actions that organizations can implement to prevent the most common cyber threats, useful for verifying security controls during testing.
+
+*   **Microsoft Security Compliance Guidance**
     *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security-compliance/
-    *   **Description:** While largely compliance-focused, this documentation is critical for pentesters to understand specific cloud security configurations, logging, and potential misconfigurations in Azure/Entra ID.
+    *   **URL:** https://learn.microsoft.com/en-us/security/compliance/
+    *   **Description:** Official documentation detailing how Microsoft's services and configurations align with various security frameworks, useful for understanding cloud security configurations and potential attack vectors in Azure/AWS environments.
 
-*   **OWASP ASVS 4.0**
-    *   **Type:** Community Standard
+*   **NIST SP 800-53 (Security and Privacy Controls)**
+    *   **Type:** Standard/Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/sp
+    *   **Description:** Provides a list of security and privacy controls for federal information systems; often used by testers to assess if an organization is meeting specific compliance requirements.
+
+*   **OWASP Web Security Data Standard (WSDS) / Cheat Sheet Series**
+    *   **Type:** Cheat Sheets/References
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** Defines a set of functional security requirements that web application developers, vendors, and users can use to verify that their web applications provide adequate protection.
-
-*   **CIS Benchmarks**
-    *   **Type:** Configuration Standards
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/
-    *   **Description:** A collection of security configuration best practices (hardening guides) for thousands of technologies; pentesters reference these to identify deviations from secure defaults.
-
-*   **Cisco Security Vulnerability Advisories**
-    *   **Type:** Vendor Technical Advisories
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://security-center.cisco.com/advisories/
-    *   **Description:** Official documentation detailing specific vulnerabilities in Cisco hardware and software, including CVSS scores, affected versions, and mitigation steps, essential for targeted network pentesting.
+    *   **URL:** https://cheatsheetseries.owasp.org/
+    *   **Description:** A series of short, focused cheat sheets on specific security topics (e.g., Password Storage, Authentication, Authorization) that provide actionable guidance and testing scenarios.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T07:38:38Z
+Gathered at: 2026-12-29T08:21:18Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on **social engineering**, drawn from the organizations you specified:
+Here are 10 publicly available cybersecurity resources focused on **social engineering**, drawn from the organizations you requested:
 
-*   **NIST SP 800-63-3 – Digital Identity Guidelines**
-    *   **Type:** Special Publication / Standard
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://pages.nist.gov/800-63-3/
-    *   **Description:** Provides guidelines for identity proofing and authentication, including mitigating social engineering attacks that target identity verification processes.
+*   **Title:** Social Engineering (CAPEC-112)
+    *   **Type:** Attack Pattern Catalog Entry
+    *   **Author/Org:** MITRE
+    *   **URL:** https://capec.mitre.org/data/definitions/112.html
+    *   **Description:** Details the **Common Attack Pattern Enumeration and Classification** entry for social engineering, explaining how adversaries manipulate individuals into breaking security procedures or divulging confidential information.
 
-*   **NIST SP 800-61 Rev. 2 – Computer Security Incident Handling Guide**
-    *   **Type:** Special Publication / Guide
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
-    *   **Description:** Outlines incident response procedures, explicitly covering how to detect, handle, and recover from social engineering incidents like phishing.
-
-*   **OWASP Testing Guide – Client-Side Testing (Social Engineering)**
-    *   **Type:** Testing Methodology / Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive web security testing framework that includes specific methodologies for assessing an organization's susceptibility to social engineering tactics.
-
-*   **OWASP Phishing Cheat Sheet**
-    *   **Type:** Cheat Sheet / Best Practices
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Phishing_Cheat_Sheet.html
-    *   **Description:** Offers actionable guidance for developers and security teams on preventing and defending against phishing, a primary vector for social engineering.
-
-*   **CIS Controls v8 – Control 14 (Security Awareness and Skills Training)**
-    *   **Type:** Security Framework / Controls
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/controls/v8
-    *   **Description:** Details best practices for training employees to recognize and report social engineering attempts, serving as a foundational defense layer.
-
-*   **CIS Controls v8 – Control 17 (Phishing Protection)**
-    *   **Type:** Security Framework / Controls
-    *   **Author/Org:** CIS
-    *   **URL:** https://www.cisecurity.org/controls/v8
-    *   **Description:** Focuses specifically on technical and administrative safeguards required to block phishing emails and malicious links used in social engineering campaigns.
-
-*   **MITRE ATT&CK – Technique T1566 (Phishing)**
-    *   **Type:** Threat Intelligence Framework / Knowledge Base
+*   **Title:** ATT&CK Technique T1566: Phishing
+    *   **Type:** Threat Intelligence Framework Documentation
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/techniques/T1566/
-    *   **Description:** Documents adversary tactics involving phishing (spearphishing attachments, links, services) as a method of initial access through social engineering.
+    *   **Description:** A core component of the **MITRE ATT&CK** framework outlining phishing as a primary initial access vector, including sub-techniques like spearphishing attachments, links, and services.
 
-*   **MITRE ATT&CK – Technique T1598 (Phishing for Information)**
-    *   **Type:** Threat Intelligence Framework / Knowledge Base
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/techniques/T1598/
-    *   **Description:** Covers techniques where adversaries use social engineering not for direct access, but to elicit sensitive information from targets prior to an attack.
+*   **Title:** NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide
+    *   **Type:** Special Publication / Guideline
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
+    *   **Description:** Provides comprehensive guidelines for handling security incidents, specifically addressing detection and response strategies for **social engineering** and phishing attacks.
 
-*   **SANS Reading Room – Social Engineering Papers**
+*   **Title:** NIST SP 800-177 Rev. 1: Trustworthy Email
+    *   **Type:** Special Publication / Guideline
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-177/rev-1/final
+    *   **Description:** Focuses on email authentication standards (SPF, DKIM, DMARC) to prevent spoofing and mitigate **email-based social engineering** campaigns.
+
+*   **Title:** CIS Control 14: Security Awareness and Skills Training
+    *   **Type:** Best Practice Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/v8
+    *   **Description:** Part of the **CIS Controls v8**, this control mandates training employees to recognize and report social engineering attempts, such as phishing, baiting, and pretexting.
+
+*   **Title:** CIS Control 17: Phishing Protection (v7.1) / Integrated in v8
+    *   **Type:** Best Practice Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/v7
+    *   **Description:** In earlier versions of the **CIS Controls**, this was a dedicated control for implementing technical defenses against phishing and social engineering emails; concepts are now integrated across v8 controls.
+
+*   **Title:** OWASP Phishing Cheat Sheet
+    *   **Type:** Cheat Sheet / Developer Guide
+    *   **Author/Org:** OWASP
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Phishing_Cheat_Sheet.html
+    *   **Description:** An **OWASP** resource providing developers and security teams with actionable advice on preventing phishing, detecting spoofed domains, and protecting users from social engineering.
+
+*   **Title:** SANS Reading Room: Social Engineering Papers
     *   **Type:** Research Repository / Whitepapers
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-room/
-    *   **Description:** A vast collection of peer-reviewed whitepapers and research documents written by SANS students and professionals covering various social engineering vectors and defenses.
+    *   **URL:** https://www.sans.org/reading-room/ (Search query: "Social Engineering")
+    *   **Description:** A vast collection of peer-reviewed whitepapers and GIAC practical assignments detailing real-world **social engineering** tactics, psychological triggers, and defense mechanisms.
 
-*   **Microsoft Learn – Anti-phishing protection in Defender for Office 365**
+*   **Title:** Microsoft Defender for Office 365: Anti-phishing protection
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Microsoft
     *   **URL:** https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-protection-about
-    *   **Description:** Official documentation detailing how Microsoft's enterprise tools detect impersonation, spoofing, and social engineering payloads in email communications.
+    *   **Description:** Official documentation detailing how **Microsoft Defender** uses machine learning and impersonation protection to detect and block social engineering and phishing attempts targeting organizations.
+
+*   **Title:** CISA: Avoiding Social Engineering and Phishing Attacks
+    *   **Type:** Security Tip / Advisory
+    *   **Author/Org:** CISA (Cybersecurity and Infrastructure Security Agency)
+    *   **URL:** https://www.cisa.gov/resources-tools/resources/avoiding-social-engineering-and-phishing-attacks
+    *   **Description:** A foundational public advisory providing clear, actionable guidance for individuals and organizations on how to identify and defend against common **social engineering** techniques.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

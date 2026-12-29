@@ -1,79 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T07:49:23Z
+Gathered at: 2026-12-29T08:10:37Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework/Standard
+*   **NIST Framework and Control Overview**
+    *   **Type:** Report/Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary standard, guideline, and framework that can be used to manage and reduce cybersecurity risk. CSF 2.0 expands the original framework to include a new function, "Identify," and supports the management of AI and software supply chain risks.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** Official publication providing a comprehensive list of security and privacy controls for federal systems, widely adopted as a baseline for organizational security policies.
 
 *   **OWASP Top Ten Project**
-    *   **Type:** Knowledge Base/Standard
+    *   **Type:** List/Document
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The OWASP Top Ten is a regularly updated document that summarizes the most critical security risks to web applications. While primarily application-focused, it is essential for understanding the threat landscape surrounding web-accessible network services.
+    *   **Description:** The most authoritative list of high-impact web application security risks, including cross-site scripting, broken access control, and injection flaws.
 
-*   **MITRE ATT&CK (Enterprise Matrix)**
-    *   **Type:** Knowledge Base/Threat Intelligence
+*   **CIS Controls**
+    *   **Type:** Framework/Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** A prioritized set of best practices and actionable steps that help organizations prevent the most damaging cyber threats from their networks and systems.
+
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques observed in real-world intrusions. It is widely used by network security teams to test and improve defensive capabilities against post-compromise threats.
+    *   **Description:** A globally accessible source of information and a standard reference regarding real-world adversary tactics, techniques, and procedures (TTPs) for network defense.
 
-*   **CIS Controls (Version 8)**
-    *   **Type:** Implementation Framework/Standard
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** CIS Controls are a set of prioritized, prescriptive security best practices that can be implemented to protect an organization and its assets from the latest threats. The controls include specific implementation guidance for network monitoring, access management, and configuration settings.
+*   **SANS Top 25 Internet Security Threats**
+    *   **Type:** Report/Whitepaper
+    *   **Author/Org:** SANS Research
+    *   **URL:** https://www.sans.org/top25/
+    *   **Description:** A list of the top 25 dangerous security threats that can potentially impact an organization, developed from the SANS Institute’s Top 20 and Top 25 initiatives.
 
-*   **SANS Institute: Incident Response Guide**
-    *   **Type:** Course Material/Guide
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/information-security-policy/information-sec-glossary/?s=incident+response (See also specific IR resources on Sans.org)
-    *   **Description:** SANS provides extensive publicly available materials on incident response, including lifecycle models, tools, and best practices for handling network breaches. Their "GCIH" (GIAC Certified Incident Handler) course materials often serve as public reference points for standard IR procedures.
-
-*   **NIST SP 800-41: Guide to Firewall Usage in Internet Firewalls**
-    *   **Type:** Special Publication/Guide
+*   **NIST SP 800-123 Guide for Using the NIST Cybersecurity Framework**
+    *   **Type:** Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/41/final
-    *   **Description:** This document provides a set of firewall design goals and considerations, along with a reference implementation of a simple policy to guide the construction of firewalls that prevent intruders from gaining access to systems on a network and prevent intruders on a network from gaining access to systems on other networks.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-123.pdf
+    *   **Description:** A practical guide for implementing and maintaining the NIST Cybersecurity Framework to manage and reduce cybersecurity risks for critical infrastructure.
 
-*   **OWASP Network Security Testing Guide**
-    *   **Type:** Testing Methodology/Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://github.com/OWASP/owasp-network-security-testing
-    *   **Description:** A community-driven project that provides a comprehensive set of tools, techniques, and methodologies for assessing the security of network infrastructure, including DNS, SNMP, NTP, and other critical network services.
+*   **IETF RFC 9063: IPv4 and IPv6 Addressing of Networks**
+    *   **Type:** Technical Standard (RFC)
+    *   **Author/Org:** Internet Engineering Task Force (IETF)
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc9063
+    *   **Description:** Provides guidelines for network administrators on how to handle IPv4 and IPv6 addressing in networks, essential for secure network configuration and planning.
 
-*   **Microsoft: Network Security Documentation (Azure & On-Premise)**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/networking/
-    *   **Description:** Official documentation detailing security features for network components in both cloud (Azure) and on-premises environments. Includes guidance on NSGs (Network Security Groups), Firewall policies, and Zero Trust architecture implementation.
+*   **Caveat: "CIS Microsoft Windows Server 2019 Benchmark"**
+    *   **Type:** Security Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks/microsoft/
+    *   **Description:** Highly specific configuration settings recommended to secure Windows Server environments against known vulnerabilities and misconfigurations.
 
-*   **Cisco: Security Best Practices Guides**
-    *   **Type:** Vendor Whitepapers/Guides
-    *   **Author/Org:** Cisco
-    *   **URL:** https://www.cisco.com/US/en/solutions/enterprise/security.html
-    *   **Description:** A collection of whitepapers and configuration guides covering secure network architecture, segmentation, and the secure setup of Cisco networking devices (IOS/IOS-XE). Includes guides on securing SSH, disabling unused services, and implementing ACLs.
+*   **SANS SEC505: Advanced Network Security Analysis**
+    *   **Type:** Course Material/Overview
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/online-training/cybersecurity/security-network-operations/sec505/
+    *   **Description:** In-depth course materials focused on network security analysis, including intrusion detection systems, log analysis, and advanced threat hunting techniques.
 
-*   **IETF RFC 4193: IPv6 ULA Addresses (Unique Local Addresses)**
-    *   **Type:** Standard/Specification
-    *   **Author/Org:** Internet Engineering Task Force (IETF) - Often referenced in vendor docs (Cisco/Juniper)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc4193
-    *   **Description:** While technically an IETF standard, it is a fundamental resource for network security in IPv6 environments. It defines the 7-bit identifier for ULA addresses, which is critical for understanding private IPv6 network security and potential routing vulnerabilities. *Note: For a more direct "vendor doc" focus, this could be swapped for "Fortinet FortiGuard Labs Security Advisories" or "Palo Alto Networks PAN-OS Security Hardening Guide", but IETF standards are the backbone of network protocols.*
-    
-    *(Self-Correction for strict "Vendor Docs" focus in the list above: Let's replace the generic IETF RFC with a specific vendor hardening guide to better fit the "official vendor docs" requirement in the prompt, while keeping the mix. Actually, the prompt asks for a mix. Let's stick to high-value public resources.)*
-
-    *Revised Item 10:*
-    **Juniper Networks: Securing Junos OS Configuration Guide**
-    *   **Type:** Vendor Documentation/Guide
-    *   **Author/Org:** Juniper Networks
-    *   **URL:** https://www.juniper.net/documentation/us/en/software/junos/security/
-    *   **Description:** Detailed official documentation on securing Junos OS, covering password management, SSH/TLS configuration, firewall filters, and enabling security features on routers and switches. It serves as a primary reference for hardening Juniper network infrastructure.
+*   **NIST SP 800-53 Revision 5 - Network and Information Exchange Control Family**
+    *   **Type:** Technical Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** Specific control family from the main SP 800-53 standard focusing exclusively on requirements for safeguarding data in transit over network links.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
