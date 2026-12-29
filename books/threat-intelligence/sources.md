@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T04:30:44Z
+Gathered at: 2026-12-29T07:19:50Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base / Database
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. It is a core resource for understanding how threat actors operate to improve organizational detection and response.
+Here are 10 publicly available cybersecurity resources for **threat intelligence**, focusing on the organizations you specified:
 
-*   **CIS Controls (v8)**
-    *   **Type:** Best Practice / Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Provides a prioritized, prescriptive set of specific cybersecurity actions to address the most prevalent and damaging threats. While a defensive framework, it maps directly to threat intelligence categories to guide prioritized mitigation.
-
-*   **NIST Framework (CSF 2.0)**
-    *   **Type:** Framework / Standard
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://www.nist.gov/itl/insights/national-institute-standards-technology-cybersecurity-framework-version-20
-    *   **Description:** An outcome-informed set of recommendations for managing cyber risk. CSF 2.0 explicitly includes functions and categories for understanding the threat landscape and integrating threat intelligence into organizational risk management.
-
-*   **OWASP Top 10**
-    *   **Type:** List / Standard
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Identifies the most critical web application security risks, serving as a key reference for application-level threat intelligence and vulnerability exploitation patterns relevant to developers and security teams.
-
-*   **SANS Reading Room**
-    *   **Type:** Reports / Articles / Training
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-room/
-    *   **Description:** A collection of public research, white papers, and technical articles on cybersecurity topics. The SANS reading room often features deep-dive analyses of specific malware, attack chains, and threat intelligence methodologies.
-
-*   **CISA Alerts**
-    *   **Type:** Alerts / Advisories
-    *   **Author/Org:** CISA (Cybersecurity and Infrastructure Security Agency)
-    *   **URL:** https://www.cisa.gov/alerts
-    *   **Description:** Official, government-issued public service announcements and urgent cyber incident alerts. These resources provide immediate, actionable threat intelligence on active campaigns, vulnerabilities being exploited in the wild, and malicious actor activities.
-
-*   **CISA ICS-CERT Advisories**
-    *   **Type:** Advisories / Bulletins
-    *   **Author/Org:** CISA (Industrial Control Systems Cyber Emergency Response Team)
-    *   **URL:** https://www.cisa.gov/ics/advisories
-    *   **Description:** Specific security advisories for Industrial Control Systems (ICS) and Operational Technology (OT). This is a critical source of threat intelligence for infrastructure and supply chain security, detailing vulnerabilities and potential impacts on physical systems.
-
-*   **OWASP Cloud Native Top 10**
-    *   **Type:** List / Standard
-    *   **Author/Org:** OWASP
-    *   **URL:** https://gen10.gitlab.io/
-    *   **Description:** Highlights the top security vulnerabilities and risks specific to cloud-native and containerized applications. It provides a structured view of threats relevant to modern, dynamic infrastructure deployments.
-
-*   **NIST Special Publication 800-53**
-    *   **Type:** Standard / Guide
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53r5/final
-    *   **Description:** A comprehensive catalog of security and privacy controls for federal systems. While primarily a compliance standard, its control families and threat modeling requirements provide a structured framework for integrating threat intelligence into security program design and assessment.
-
-*   **MITRE D3FEND**
+*   **MITRE ATT&CK Framework**
     *   **Type:** Knowledge Base / Framework
     *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, widely used to model threat actor behavior.
+
+*   **NIST Cyber Threat Intelligence (CTI) Guidelines (NIST SP 800-150)**
+    *   **Type:** Special Publication / Standard
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-150/final
+    *   **Description:** Provides comprehensive guidelines for establishing and maintaining a cyber threat intelligence program, including sharing and consuming CTI.
+
+*   **SANS Internet Storm Center (ISC)**
+    *   **Type:** Threat Monitoring Platform / Diary
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://isc.sans.edu/
+    *   **Description:** A free, community-driven threat intelligence platform offering daily diaries, raw data feeds, and early warnings about emerging vulnerabilities and attacks.
+
+*   **OWASP Threat Modeling Project**
+    *   **Type:** Methodology / Documentation
+    *   **Author/Org:** OWASP
+    *   **URL:** https://owasp.org/www-community/Threat_Modeling
+    *   **Description:** Offers structured methodologies and resources for identifying potential threats and vulnerabilities during the design phase of software development.
+
+*   **CIS Controls**
+    *   **Type:** Best Practices Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/v8-1
+    *   **Description:** A prioritized set of actions to protect organizations from known cyber attack vectors, heavily informed by current threat intelligence and incident response data.
+
+*   **Microsoft Threat Intelligence Blog & Reports**
+    *   **Type:** Vendor Documentation / Research Blog
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/
+    *   **Description:** Official research and analysis from Microsoft's threat intelligence center (MSTIC), detailing nation-state actors, ransomware campaigns, and emerging threats.
+
+*   **MITRE D3FEND**
+    *   **Type:** Knowledge Graph / Ontology
+    *   **Author/Org:** MITRE
     *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A globally accessible knowledge base of defensive cyber capabilities. It complements ATT&CK by providing a structured way to catalog and understand defensive technologies and their mapping to threat countermeasures, enhancing threat intelligence analysis for detection engineering.
+    *   **Description:** A knowledge graph of cybersecurity countermeasures that maps directly to the ATT&CK framework, helping defenders align threat intelligence with defensive strategies.
+
+*   **SANS Reading Room - Threat Intelligence Papers**
+    *   **Type:** Research Repository
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/reading-room/
+    *   **Description:** An extensive collection of whitepapers, research documents, and GIAC papers written by security professionals covering deep-dive threat intelligence topics.
+
+*   **NIST National Vulnerability Database (NVD)**
+    *   **Type:** Vulnerability Database
+    *   **Author/Org:** NIST
+    *   **URL:** https://nvd.nist.gov/
+    *   **Description:** The U.S. government repository of standards-based vulnerability management data, essential for correlating threat intelligence with known CVEs.
+
+*   **AWS Threat Composer**
+    *   **Type:** Open Source Tool / Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://github.com/awslabs/threat-composer
+    *   **Description:** An open-source tool and documentation set provided by AWS to help security teams structure, capture, and manage threat models effectively.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

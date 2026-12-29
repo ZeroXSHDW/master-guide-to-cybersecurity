@@ -1,61 +1,72 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T04:29:17Z
+Gathered at: 2026-12-29T07:14:28Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-53 Rev. 5**
-    *   **Type:** Government Publication / Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** The authoritative catalog of security and privacy controls for U.S. federal information systems, widely adopted as a baseline for enterprise GRC programs.
+Here are 10 publicly available cybersecurity resources for **Governance, Risk, and Compliance (GRC)**:
+
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** A widely adopted framework providing a taxonomy of high-level cybersecurity outcomes (Govern, Identify, Protect, Detect, Respond, Recover) to help organizations manage and reduce cybersecurity risk.
+
+*   **NIST SP 800-53 Rev. 5 (Security and Privacy Controls)**
+    *   **Type:** Special Publication / Control Catalog
+    *   **Author/Org:** NIST
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** A comprehensive catalog of security and privacy controls for information systems, serving as a foundational resource for building compliance programs and risk management strategies.
+
 *   **CIS Controls v8**
-    *   **Type:** Industry Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized, prescriptive set of 18 core actions and supporting practices to defend against the most common and impactful attacks.
-*   **OWASP Application Security Verification Standard (ASVS) 4.0.3**
-    *   **Type:** Industry Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A comprehensive checklist for assessing the security functionality of web applications, used for verifying that security requirements have been met.
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A publicly available knowledge base of adversary tactics and techniques based on real-world observations, essential for mapping detection capabilities and testing GRC coverage.
-*   **SANS Top 20**
-    *   **Type:** Risk Assessment Report
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Description:** A regularly updated list of the top 20 cyber threats, providing data-driven context for prioritizing governance and risk mitigation efforts.
-*   **NIST SP 800-37 Rev. 2 (Risk Management Framework)**
-    *   **Type:** Government Publication / Methodology
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/37/r2/final
-    *   **Description:** The standard process for integrating risk management into the system development life cycle, guiding how to categorize, control, assess, authorize, and monitor systems.
+    *   **Type:** Best Practices / Control Framework
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
+    *   **Description:** A prioritized set of 18 actionable safeguards designed to mitigate the most prevalent cyberattacks, helping organizations establish a strong baseline for compliance and risk reduction.
+
+*   **CIS Benchmarks**
+    *   **Type:** Configuration Guidelines
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** Consensus-based, vendor-specific secure configuration guidelines used by auditors and IT teams to ensure systems comply with regulatory and internal security standards.
+
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Threat Model
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, heavily used in GRC to map threat risks and validate control effectiveness.
+
+*   **OWASP Application Security Verification Standard (ASVS)**
+    *   **Type:** Verification Standard
+    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
+    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+    *   **Description:** A framework of security requirements and controls used to guide the design, development, and testing of secure applications, frequently referenced for software compliance audits.
+
 *   **OWASP Top 10**
-    *   **Type:** Industry Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A standard awareness document for developers and web app security, listing the ten most critical security risks to web applications.
-*   **CIS Benchmark Project**
-    *   **Type:** Hardening Guidelines
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Security configuration guides for operating systems, network devices, and cloud platforms that provide a secure baseline for compliance and risk reduction.
-*   **NIST AI Risk Management Framework (AI RMF 1.0)**
-    *   **Type:** Government Publication / Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/itl/ai-risk-management-framework
-    *   **Description:** A voluntary framework that helps organizations identify, manage, and mitigate artificial intelligence risks, integrating AI governance into broader organizational risk management.
-*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
-    *   **Type:** Operational Dataset / Resource
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-    *   **Description:** A curated list of vulnerabilities actively exploited in the wild, providing a critical priority list for patching and compliance adherence for federal agencies and a reference for others.
+    *   **Type:** Awareness Document / Risk Guide
+    *   **Author/Org:** OWASP
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** The standard awareness document representing a broad consensus on the most critical security risks to web applications, often used as a baseline for application governance policies.
+
+*   **SANS CIS Critical Security Controls Reading Room & Resources**
+    *   **Type:** Research / Whitepapers
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/information-security-policy/](https://www.sans.org/information-security-policy/)
+    *   **Description:** A repository of free security policy templates, whitepapers, and research documents that help organizations build their governance frameworks and meet various compliance mandates.
+
+*   **Microsoft Cloud Adoption Framework (CAF) – Governance Methodology**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/govern/](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/govern/)
+    *   **Description:** Official documentation detailing methodologies, tools, and best practices for governing cloud environments, managing risk, and ensuring compliance within Microsoft Azure.
+
+*   **AWS Well-Architected Framework – Security Pillar**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** [https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html)
+    *   **Description:** Comprehensive guidance from AWS focusing on identity management, detection, infrastructure protection, and data security to help organizations govern workloads and maintain compliance in the cloud.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

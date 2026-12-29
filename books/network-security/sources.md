@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T06:46:17Z
+Gathered at: 2026-12-29T07:06:50Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Framework for Improving Critical Infrastructure Cybersecurity (NIST CSF)
-    *   **Type:** Official Framework / Standard
+*   **NIST SP 800-115: Guide to Network Security Test, Assessment and Improvement**
+    *   **Type:** NIST Special Publication (Guide)
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary framework to help organizations improve their security posture by identifying, protecting, detecting, responding to, and recovering from cyber threats. It is widely used for mapping and assessing network security controls.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf
+    *   **Description:** A comprehensive resource providing guidance on how to test and assess network security, including methodologies for active tests and passive analysis to identify vulnerabilities and misconfigurations.
 
-*   **Title:** OWASP Top 10 for API Security
-    *   **Type:** Security Project / Best Practices
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-10/
-    *   **Description:** While primarily focused on web applications, the OWASP Top 10 (including the API variant) is critical for network security teams managing API gateways and network boundaries, detailing common vulnerabilities such as broken authentication and injection.
+*   **OWASP Top 10**
+    *   **Type:** Industry Framework/Standard
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** While primarily focused on web application security, this widely recognized list of critical web application security risks is essential for network security teams protecting web services and APIs within their infrastructure.
 
-*   **Title:** CIS Network Security Controls (CIS Controls v8)
-    *   **Type:** Implementation Guidance / Baseline
+*   **CIS Benchmark: Internet Protocol Security (IPS) Configuration**
+    *   **Type:** Configuration Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of 18 specific controls that, when implemented, provide a strong baseline for network security. These controls are actionable, cost-effective, and designed to reduce the risk of cyber incidents across an organization's network.
+    *   **URL:** https://www.cis.org/benchmarks
+    *   **Description:** CIS provides detailed benchmarks for securing various technologies, including network devices. These documents offer prescriptive best practices for hardening network equipment to reduce attack surface.
 
-*   **Title:** MITRE ATT&CK Framework
-    *   **Type:** Knowledge Base / Threat Intelligence
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An openly available knowledge base of adversary tactics and techniques observed in real-world attacks. Network security professionals use it to test their defenses, map detection logic (SIEM rules), and understand how threats move through a network.
+    *   **Description:** A globally accessible matrix of adversary tactics and techniques based on real-world observations, frequently used to guide network detection and response strategies by mapping known threats to network activity.
 
-*   **Title:** SANS Top 25 Internet-Security Risks
-    *   **Type:** Research / Security Metrics
+*   **SANS Top 20 Internet Security Risks**
+    *   **Type:** Industry Report/Assessment Framework
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top25/
-    *   **Description:** An independent, peer-reviewed list of the 25 most critical security risks that threaten enterprise systems, networks, and data. It helps security teams prioritize remediation efforts based on objective data rather than fear.
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** SANS regularly publishes assessments of critical security risks. While specific top-20 lists may rotate or be part of paid services, SANS white papers and free resources provide deep dives into prevalent network security threats and mitigation strategies.
 
-*   **Title:** Cisco Designing Networks for Zero Trust Security
-    *   **Type:** Vendor Documentation / Guide
-    *   **Author/Org:** Cisco
-    *   **URL:** https://www.cisco.com/c/en/us/solutions/collateral/security/designing-networks-for-zero-trust-security.html
-    *   **Description:** Official vendor documentation outlining how to implement Zero Trust Architecture (ZTA) in network infrastructure. It covers principles such as least privilege, device trust scoring, and micro-segmentation to secure modern enterprise networks.
-
-*   **Title:** Fortinet Network Security Best Practices
-    *   **Type:** Vendor Documentation / Whitepaper
-    *   **Author/Org:** Fortinet
-    *   **URL:** https://www.fortinet.com/resources/security-center/best-practices.html
-    *   **Description:** A collection of technical guides and whitepapers from Fortinet focused on securing network edges, firewalls, and next-generation security gateways. It provides configuration benchmarks for mitigating common network-level attacks.
-
-*   **Title:** Palo Alto Networks Network Security Framework
-    *   **Type:** Vendor Documentation / Reference
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** https://docs.paloaltonetworks.com/
-    *   **Description:** Extensive official documentation for Palo Alto’s next-generation firewalls and network security platforms. It includes implementation guides, threat prevention policies, and best practices for securing network traffic at scale.
-
-*   **Title:** NIST SP 800-41 Rev. 1 - Guidelines on Firewalls and Firewall Policy
-    *   **Type:** Special Publication / Standard
+*   **NIST SP 800-48: Guide to Network Security for Federal Networks**
+    *   **Type:** NIST Special Publication (Guide)
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/41/r1/upd1/final
-    *   **Description:** A detailed technical guideline for organizations looking to implement firewall strategies. It covers the types of firewalls, architectural designs, and policy considerations essential for defining secure network perimeters.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/48/final
+    *   **Description:** This guide outlines principles and practices for securing federal government networks, offering valuable insights into network architecture, segmentation, and security policy that apply to broader enterprise environments.
 
-*   **Title:** OWASP Cheat Sheet Series: Network Security
-    *   **Type:** Best Practices / Cheat Sheet
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html
-    *   **Description:** A concise, practical resource for securing network connections. It covers best practices for TLS configuration, DNS security, and securing data in transit, providing quick references for network administrators and developers.
+*   **OWASP Web Security Testing Guide (WSTG)**
+    *   **Type:** Testing Methodology
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** An extensive resource for manually and automatically testing network-connected applications, helping security teams identify flaws in network-bound services and web interfaces.
+
+*   **CIS Security Controls**
+    *   **Type:** Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cis.org/controls
+    *   **Description:** A prioritized set of specific technical actions that organizations can take to protect their information systems. Control 13 (Network Protection) specifically focuses on network security measures.
+
+*   **MITRE D3FEND**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** A knowledge base of defense techniques and processes that can be used to counter offensive techniques in the MITRE ATT&CK matrix, specifically useful for designing network-based defensive measures.
+
+*   **Cisco Secure Network Architecture Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** https://www.cisco.com/en/US/td/dyn/doc_type/white_papers_list.html
+    *   **Description:** Cisco’s official white papers and architecture guides provide detailed overviews of secure network design, including segmentation, access control, and threat prevention, serving as practical vendor-specific references.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
