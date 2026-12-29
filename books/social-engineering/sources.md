@@ -1,68 +1,72 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T05:52:06Z
+Gathered at: 2026-12-29T06:13:21Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on social engineering, featuring NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation.
+Here are 10 publicly available cybersecurity resources focused on social engineering, drawn from NIST, CIS, SANS, and reputable security vendors.
 
-*   **NIST Special Publication 800-63B: Digital Identity Guidelines: Authentication and Lifecycle Management**
-    *   **Type:** Standard/Guideline
+*   **NIST SP 800-63-3: Digital Identity Guidelines**
+    *   **Type:** Federal Standard/Guideline
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf
-    *   **Short Description:** While broader than just social engineering, this document details identity verification processes that are critical for preventing account takeover and credential compromise often initiated by social engineering attacks.
-*   **OWASP Top 10: Application Security Verification Standard (ASVS) & Cheat Sheet**
-    *   **Type:** Framework/Cheat Sheet
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Short Description:** Although primarily focused on web application vulnerabilities, the OWASP resources often reference injection and authentication flaws that are frequently exploited after successful social engineering to gain initial access or bypass controls.
-*   **CIS Controls v8: Control 1.9 - Manage Privileged Accounts**
-    *   **Type:** Best Practice/Control
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-3.pdf
+    *   **Description:** While primarily focused on authentication, this document details the risks of social engineering in digital identity management, including how attackers impersonate users to bypass security controls. It provides a rigorous framework for understanding identity verification vulnerabilities.
+
+*   **CIS Benchmarks: Microsoft Office 365 - Configuration Checklist**
+    *   **Type:** Configuration Baseline
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://cisecurity.org/cis-controls
-    *   **Short Description:** This specific control addresses the management of administrative accounts, which are high-value targets for social engineering. It provides guidance on reducing the attack surface for privilege escalation attacks.
-*   **MITRE ATT&CK: Initial Access Techniques (T1566, T1567, T1598)**
-    *   **Type:** Adversarial Tactics and Techniques
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Short Description:** The MITRE ATT&CK matrix catalogs known adversary behaviors. Techniques such as "Phishing" (T1566), "Supply Chain Compromise" (T1598), and "Valid Accounts" (T1078) are directly linked to social engineering vectors used for initial access.
-*   **SANS White Paper: Social Engineering: The Human Element in Cybersecurity**
-    *   **Type:** White Paper/Research
+    *   **URL:** https://benchmarks.cisecurity.org/benchmark/microsoft-office-365-configuration-checklist/
+    *   **Description:** Although focused on technical configuration, CIS benchmarks often include controls for external collaboration and guest access, which are primary vectors for spear-phishing and business email compromise (BEC). This resource helps harden platforms against social engineering-driven account takeover.
+
+*   **SANS Research Paper: The Anatomy of an Attack - Phishing**
+    *   **Type:** Research Article
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Short Description:** SANS frequently publishes deep-dive white papers on the psychological aspects of hacking. These resources analyze human behavior, persuasion techniques, and organizational vulnerabilities to social engineering.
-*   **Microsoft Defender SmartScreen Documentation**
+    *   **URL:** https://www.sans.org/white-papers/anatomy-of-an-attack-phishing/
+    *   **Description:** This paper breaks down the lifecycle of a phishing campaign, focusing on the social engineering techniques used to deliver payloads. It provides practical insights into how attackers craft messages to trigger human error, suitable for training security teams.
+
+*   **MITRE ATT&CK: Initial Access (T1566)**
+    *   **Type:** Knowledge Base/Tactic
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitrepo.io/techniques/T1566
+    *   **Description:** The MITRE ATT&CK framework categorizes social engineering as a key initial access method. This specific page covers Phishing techniques, detailing sub-techniques like spear-phishing attachment, link, and voice, providing a structured reference for mapping social engineering threats.
+
+*   **Gartner: Human Firewall - Phishing Resilience Training**
+    *   **Type:** Industry Report/Best Practice
+    *   **Author/Org:** Gartner
+    *   **URL:** https://www.gartner.com/en/cybersecurity/topics/human-firewall
+    *   **Description:** Gartner’s perspective on shifting from annual "click-bait" training to continuous phishing resilience programs. It focuses on the organizational and behavioral aspects of social engineering, recommending realistic simulations to test and improve human defenses.
+
+*   **CISA: Cybersecurity and Infrastructure Security Agency - Phishing**
+    *   **Type:** Alert/Best Practice
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/topics/cyber-threats-and-advisories/threat-actor-phishing
+    *   **Description:** CISA provides actionable guidance on recognizing and reporting phishing attempts. This resource is highly public-facing and designed for end-users and IT staff, offering clear indicators of compromise and reporting procedures to mitigate social engineering risks.
+
+*   **OWASP Top 10: A01 Broken Access Control**
+    *   **Type:** Security Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/2021/A01_Broken_Access_Control/
+    *   **Description:** While a technical vulnerability, broken access control is often exploited via social engineering (e.g., convincing an admin to grant permissions). OWASP provides resources on how to prevent unauthorized access, which indirectly mitigates social engineering attempts to escalate privileges.
+
+*   **Microsoft: Security Response - Phishing and Spear Phishing**
     *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/windows/security/application-security/application-control/apparmor-allowlist
-    *   **Short Description:** Official documentation on how SmartScreen blocks malicious web content and downloads. Understanding this mechanism helps defenders recognize when social engineering lures users into disabling security features or bypassing warnings.
-*   **CrowdStrike Falcon Threat Intelligence Platform: Social Engineering Reports**
-    *   **Type:** Threat Intelligence/Report
-    *   **Author/Org:** CrowdStrike
-    *   **URL:** https://www.crowdstrike.com/threat-insights/
-    *   **Short Description:** CrowdStrike publishes detailed reports on observed threats, often highlighting how threat actors use social engineering (e.g., fake login pages, urgent executive demands) to deploy ransomware or spyware.
-*   **Okta Security Blog: Preventing Phishing and Social Engineering Attacks**
-    *   **Type:** Vendor Blog/Best Practices
-    *   **Author/Org:** Okta
-    *   **URL:** https://www.okta.com/blog/
-    *   **Short Description:** As a major identity provider, Okta publishes practical guides on implementing Multi-Factor Authentication (MFA), session management, and user awareness to mitigate credential harvesting and session hijacking via social engineering.
-*   **Shimadzu/Verizon: 2023 Data Breach Investigations Report (DBIR)**
-    *   **Type:** Annual Report
-    *   **Author/Org:** Verizon (often in partnership with others)
-    *   **URL:** https://www.verizonenterprise.com/resources/reports/DBIR.pdf
-    *   **Short Description:** This comprehensive report analyzes real-world breaches. It consistently identifies human error and social engineering (phishing, vishing, smishing) as leading causes of data breaches, providing statistical insights and case studies.
-*   **NIST Special Publication 800-53: Security and Privacy Controls (Control AU-14, SC-7)**
-    *   **Type:** Standard/Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
-    *   **Short Description:** Controls like "Security Audit Log Review, Analysis, and Reporting" and "Boundary Protection" help organizations detect anomalies that may result from social engineering successes, providing a framework for monitoring and responding to suspicious activity.
-*   **Google Workspace Security: Phishing Protection Overview**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Google
-    *   **URL:** https://support.google.com/a/answer/180055
-    *   **Short Description:** Official documentation detailing how Google Workspace filters phishing emails. It explains the specific signals used to identify social engineering attempts, helping users understand why certain emails are flagged or blocked.
+    *   **URL:** https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/security-alerts-phishing-spear-phishing
+    *   **Description:** Official Microsoft documentation detailing how to configure, monitor, and report phishing in Microsoft 365. It includes guides on using Advanced Phishing Protection and training users to recognize social engineering tactics within the Microsoft ecosystem.
+
+*   **SANS NewsBites: Weekly Security News - Social Engineering**
+    **Type:** News Digest
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/newsletters/secalert/
+    *   **Description:** SANS secAlert regularly covers emerging social engineering threats, including new pretexts, scam campaigns, and target sectors. This is a useful resource for staying current on real-world social engineering trends and case studies.
+
+*   **Adobe: Security Guidance - Phishing and Social Engineering**
+    **Type:** Vendor Documentation
+    *   **Author/Org:** Adobe
+    *   **URL:** https://helpx.adobe.com/security/
+    *   **Description:** Adobe provides customer-specific guidance on recognizing phishing emails targeting their platforms. This is a practical example of how vendors document social engineering threats specific to their services, helping users protect their Adobe accounts from credential harvesting.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

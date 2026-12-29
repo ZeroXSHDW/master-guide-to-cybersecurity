@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T05:41:39Z
+Gathered at: 2026-12-29T06:03:11Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
 *   **Title:** NIST Cybersecurity Framework (CSF)
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary set of guidelines, roadmaps, and tools to help organizations understand, manage, and reduce cybersecurity risk. While broader than just networks, it provides the foundational structure for securing network infrastructure.
+    **Type:** Framework/Standard
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** [https://www.nist.gov/topics/cybersecurity-framework](https://www.nist.gov/topics/cybersecurity-framework)
+    **Description:** A voluntary framework to manage and reduce cybersecurity risk, providing a glossary, categories of activities, and a roadmap for improving organizational security posture.
 
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A curated knowledge base of techniques and tactics observed in real-world intrusions. It is essential for mapping network security controls to adversary behaviors and identifying gaps in detection and prevention.
+*   **Title:** CIS Benchmarks
+    **Type:** Configuration Guidelines
+    **Author/Org:** Center for Internet Security (CIS)
+    **URL:** [https://www.cis.org/cis-benchmarks](https://www.cis.org/cis-benchmarks)
+    **Description:** A collection of prescriptive, consensus-based configuration settings for operating systems, networks, and applications to ensure they are secured by default and aligned with industry best practices.
 
-*   **Title:** CIS Controls (Center for Internet Security Benchmarks)
-    *   **Type:** Baseline / Best Practices
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/cis-controls/
-    *   **Description:** A prioritized set of important safeguards for cyber defense. Specifically, their network security controls (e.g., Network Configuration, Secure Network Services) provide actionable configuration guidelines for firewalls, routers, and switches.
+*   **Title:** MITRE ATT&CK Framework
+    **Type:** Knowledge Base/Framework
+    **Author/Org:** MITRE
+    **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    **Description:** A globally accessible source of information on the tactics and techniques used by observed adversaries, used by defenders to predict what an adversary might do next and to guide detection engineering.
 
 *   **Title:** OWASP Top 10
-    *   **Type:** Standard
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** While focused on application security, the OWASP Top 10 is critical for network security teams to understand how web applications interact with network services and to implement appropriate network-level protections against common web attacks.
+    **Type:** Documentation/Standard
+    **Author/Org:** Open Web Application Security Project (OWASP)
+    **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    **Description:** A regularly updated document that identifies the top ten web application security risks, such as Injection, Broken Authentication, and Sensitive Data Exposure, serving as a baseline for secure development.
 
-*   **Title:** NIST SP 800-41 Guide to Firewall Policy and Practice
-    *   **Type:** Technical Guide
-    *   **Author/Org:** NIST
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41.pdf
-    *   **Description:** A detailed guide on how to design and configure firewalls to protect networks. It covers firewall architecture, configuration, and management best practices.
+*   **Title:** NIST SP 800-155 (Key Management)
+    **Type:** Publication/Guide
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** [https://csrc.nist.gov/publications/detail/sp/800-155/final](https://csrc.nist.gov/publications/detail/sp/800-155/final)
+    **Description:** Part of the NIST Special Publication 800 series, this specific guide provides guidance on managing cryptographic keys in network and application security contexts to ensure proper lifecycle management and protection.
 
-*   **Title:** SANS Cyber Security Glossary
-    *   **Type:** Reference
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Description:** SANS offers a vast library of whitepapers and glossaries. Their resources on network defense, IDS/IPS, and secure network design provide deep technical context for security professionals.
+*   **Title:** SANS Top 20
+    **Type:** Report/List
+    **Author/Org:** SANS Institute
+    **URL:** [https://www.sans.org/top20/](https://www.sans.org/top20/)
+    **Description:** A collaborative effort identifying the top 20 critical security practices and vulnerabilities, helping organizations prioritize their security efforts based on the most common and impactful attack vectors.
 
-*   **Title:** IETF RFC 768 (User Datagram Protocol) and RFC 793 (TCP)
-    *   **Type:** Standard
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc768
-    *   **Description:** Official documentation for core transport layer protocols. Understanding the precise mechanisms of UDP and TCP is fundamental for network security analysis, flow control, and protocol exploitation prevention.
+*   **Title:** OWASP Asynchronous Javascript and XML (AJAX) Security Guide
+    **Type:** Documentation/Guide
+    **Author/Org:** Open Web Application Security Project (OWASP)
+    **URL:** [https://owasp.org/www-project-ajax-security-guide/](https://owasp.org/www-project-ajax-security-guide/)
+    **Description:** Focuses specifically on the security challenges posed by AJAX applications, which decouple the user interface from the data layer, addressing vulnerabilities related to cross-site request forgery and data leakage in asynchronous communication.
 
-*   **Title:** CIS Secure Configuration Benchmarks (e.g., CIS Microsoft Windows Firewall)
-    *   **Type:** Baseline
-    *   **Author/Org:** CIS
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
-    *   **Description:** Specific, actionable configuration baselines for operating systems and network devices. These benchmarks help ensure that network endpoints and gateways are hardened against common vulnerabilities.
+*   **Title:** NIST SP 800-53 (Security and Privacy Controls)
+    **Type:** Standard/Control Catalog
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/r5/final](https://csrc.nist.gov/publications/detail/sp/800-53/r5/final)
+    **Description:** An extensive catalog of security and privacy controls intended to protect the confidentiality, integrity, and availability of information systems, widely used in government and compliance contexts for network and system hardening.
 
-*   **Title:** NIST SP 800-204 Recommendations for DNSSEC Implementation
-    *   **Type:** Technical Guide
-    *   **Author/Org:** NIST
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204.pdf
-    *   **Description:** Guidelines for implementing Domain Name System Security Extensions (DNSSEC) to protect against DNS spoofing and other attacks, a critical aspect of network infrastructure security.
+*   **Title:** CIS Controls
+    **Type:** Best Practice Framework
+    **Author/Org:** Center for Internet Security (CIS)
+    **URL:** [https://www.cis.org/controls](https://www.cis.org/controls)
+    **Description:** A prioritized set of specific, measurable, and actionable security actions that provide a roadmap for protecting organizations, with the "Implementation Groups" helping to tailor security measures to the specific threat landscape and resources of the organization.
 
-*   **Title:** Vendor Security Advisories (e.g., Cisco Security Advisories)
-    *   **Type:** Documentation / Alerts
-    *   **Author/Org:** Cisco (and other major vendors like Juniper, Fortinet)
-    *   **URL:** https://security-center.cisco.com/psd
-    *   **Description:** Official vendor documentation detailing known vulnerabilities in specific network devices. Essential for patch management and understanding the impact of flaws in the network stack.
+*   **Title:** IETF RFC 9952 (Network Security) / IETF RFCs on Network Security
+    **Type:** Standard/Specification
+    **Author/Org:** Internet Engineering Task Force (IETF)
+    **URL:** [https://www.ietf.org/rfc/](https://www.ietf.org/rfc/)
+    **Description:** The IETF produces Request for Comments (RFCs) that define internet standards, including numerous protocols and mechanisms for network security such as IPsec, TLS, and various authentication and encryption standards that form the foundation of modern secure network architectures.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
