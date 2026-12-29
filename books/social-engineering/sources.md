@@ -1,72 +1,78 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T03:02:21Z
+Gathered at: 2026-12-29T03:11:44Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on social engineering, drawn from the requested organizations and vendor documentation:
+Here are 10 publicly available cybersecurity resources focused on social engineering, sourced from the organizations you specified:
 
-*   **NIST SP 800-63-3 Digital Identity Guidelines**
+*   **NIST Special Publication 800-63B: Digital Identity Guidelines**
     *   **Type:** Standard/Guideline
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/63/3/final](https://csrc.nist.gov/pubs/sp/800/63/3/final)
-    *   **Description:** While primarily focused on identity, this document includes sections on risk-based authentication that highlight how social engineering attempts to bypass authentication controls, providing a framework for mitigating these human-layer risks.
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B.pdf)
+    *   **Description:** While primarily an authentication framework, this document includes specific guidance on phishing resistance and user verification, outlining how systems should protect against credential-based social engineering attacks like password guessing and phishing.
 
-*   **OWASP Top 10: A01 Broken Access Control**
-    *   **Type:** Framework/Best Practice List
+*   **OWASP Testing Guide v4: Business Logic Testing**
+    *   **Type:** Technical Documentation
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/Top10/broken-access-control/](https://owasp.org/Top10/broken-access-control/)
-    *   **Description:** Discusses how social engineering can be used to manipulate users into performing actions that result in broken access control, such as leaking credentials or bypassing authentication flows.
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/4.8-Testing_for_Information_Exposure.html](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/4.8-Testing_for_Information_Exposure.html)
+    *   **Description:** Details how to test web applications for information exposure that can facilitate social engineering. It covers techniques to identify data leaks (like directory listings, source code, or verbose errors) that attackers use to craft more convincing pretexts.
 
-*   **OWASP Testing Guide: Security Testing of Business Logic**
-    *   **Type:** Testing Methodology
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/7-Testing_Business_Logic.html](https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/7-Testing_Business_Logic.html)
-    *   **Description:** Details how to test for vulnerabilities where business rules can be manipulated via social engineering techniques, such as getting a user to confirm sensitive actions or bypassing multi-factor authentication through phishing.
-
-*   **CIS Controls: Control 13 - User Education**
-    *   **Type:** Control/Best Practice
+*   **CIS Controls v8: Control 3 - Continuous Vulnerability Management**
+    *   **Type:** Best Practice/Control Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls/cis-controls-v8/](https://www.cisecurity.org/controls/cis-controls-v8/)
-    *   **Description:** Specifically addresses the need for training users to recognize social engineering attempts like phishing, pretexting, and baiting, and provides guidelines for implementing continuous security awareness programs.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** Although a general framework, CIS Controls emphasize the need to manage third-party and user risk. It provides context on how unpatched systems and poor user hygiene create vectors for social engineering attacks, such as exploiting trusted software update processes.
 
-*   **MITRE ATT&CK: T1566 - Phishing**
-    *   **Type:** Tactical Matrix
-    *   **Author/Org:** MITRE
+*   **MITRE ATT&CK: Initial Access - Phishing (T1566)**
+    *   **Type:** Knowledge Base/Tactic
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** [https://attack.mitre.org/techniques/T1566/](https://attack.mitre.org/techniques/T1566/)
-    *   **Description:** Provides a comprehensive breakdown of phishing sub-techniques (e.g., Spearphishing Attachment, Spearphishing Link) and detection methods, serving as a key reference for understanding the social engineering phase of the attack lifecycle.
+    *   **Description:** A comprehensive resource detailing the various methods of phishing (spearphishing, drive-by, valid accounts). It provides sub-techniques and detection analytics, making it a critical reference for understanding the mechanics of one of the most common social engineering vectors.
 
-*   **MITRE ATT&CK: T1598 - Phishing for Information**
-    *   **Type:** Tactical Matrix
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/techniques/T1598/](https://attack.mitre.org/techniques/T1598/)
-    *   **Description:** Focuses on the initial access technique where adversaries interact with victims to gather information through social engineering, emphasizing the reconnaissance and pre-compromise stages.
+*   **SANS Institute: Phishing and Social Engineering Course Materials (Public Samples)**
+    *   **Type:** Training/Educational Resource
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** [https://www.sans.org/cyber-security-courses/social-engineering-and-phishing/](https://www.sans.org/cyber-security-courses/social-engineering-and-phishing/)
+    *   **Description:** SANS offers specialized courses like "Defending Against Social Engineering Attacks." While full content is paid, public pages provide detailed overviews of the topics covered, including psychological manipulation techniques, vishing, tailgating, and countermeasures.
 
-*   **SANS SEC555: Social Engineering Defense**
-    *   **Type:** Training Course Overview
+*   **NIST Cybersecurity Framework (CSF) 2.0: Govern & Detect**
+    *   **Type:** Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** The CSF 2.0 highlights the need for continuous monitoring and detection of potential social engineering attempts. It guides organizations on how to identify anomalous user behavior that may indicate a successful social engineering breach.
+
+*   **OWASP Top 10 - A01:2021 Broken Access Control**
+    *   **Type:** List/Documentation
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-10/)
+    *   **Description:** Explains how social engineering attacks are often used to bypass access controls. It details how attackers use stolen credentials or manipulated sessions to gain unauthorized access, linking social engineering directly to technical access control failures.
+
+*   **CIS Benchmark: Microsoft Windows 10 (Social Engineering Related Hardening)**
+    *   **Type:** Benchmark/Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/benchmark/microsoft_windows_10](https://www.cisecurity.org/benchmark/microsoft_windows_10)
+    *   **Description:** Provides specific configuration settings to mitigate the impact of social engineering on Windows systems. This includes hardening against malware execution (often delivered via social engineering) and restricting remote desktop access to prevent unauthorized entry.
+
+*   **MITRE ATT&CK: Defense Evasion - Obfuscated Files or Information (T1027)**
+    *   **Type:** Technique
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/techniques/T1027/](https://attack.mitre.org/techniques/T1027/)
+    *   **Description:** Details how social engineering tools and payloads are obfuscated to avoid detection. This resource helps defenders understand how attackers hide malicious intents within seemingly benign files or messages, a key aspect of sophisticated social engineering campaigns.
+
+*   **SANS Top 20 Risks - 2024 (Social Engineering & Human Error)**
+    *   **Type:** Industry Report/Risk List
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-courses/social-engineering-defense/](https://www.sans.org/cyber-security-courses/social-engineering-defense/)
-    *   **Description:** A public course page that outlines methodologies for testing and defending against social engineering attacks, including psychological manipulation techniques and organizational countermeasures.
+    *   **URL:** [https://www.sans.org/white-papers/top-20-risks/](https://www.sans.org/white-papers/top-20-risks/)
+    *   **Description:** SANS regularly publishes a "Top 20 Most Dangerous Risks to your Security" list. Social engineering and human error are consistently ranked among the top risks. This public document outlines the specific threats and provides guidance on mitigating the human element in security.
 
-*   **SANS Top 25 Security Controls: Control 6 - User Awareness**
-    *   **Type:** Control List
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/top25-security-controls/](https://www.sans.org/top25-security-controls/)
-    *   **Description:** Part of the broader framework that mandates user awareness training to recognize and report social engineering attempts, linking human behavior to technical security controls.
-
-*   **Microsoft Security Response: Phishing Attacks**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/security/compliance-and-audit/](https://learn.microsoft.com/en-us/security/compliance-and-audit/)
-    *   **Description:** Official Microsoft documentation detailing how to configure and monitor for phishing emails in Exchange Online and Defender for Office 365, providing technical controls against one of the most common social engineering vectors.
-
-*   **Google Cloud Security: Identity and Access Management (IAM) Best Practices**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Google Cloud
-    *   **URL:** [https://cloud.google.com/iam/docs/best-practices](https://cloud.google.com/iam/docs/best-practices)
-    *   **Description:** Highlights the importance of least privilege and multi-factor authentication to mitigate risks from compromised credentials obtained through social engineering, specifically in cloud environments.
+*   **NIST SP 800-171: Protecting Controlled Unclassified Information**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/171/final](https://csrc.nist.gov/pubs/sp/800/171/final)
+    *   **Description:** While focused on data protection, this standard requires safeguards against social engineering attacks that could lead to the disclosure of Controlled Unclassified Information (CUI). It mandates training and awareness programs to reduce the risk of information leakage through human manipulation.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

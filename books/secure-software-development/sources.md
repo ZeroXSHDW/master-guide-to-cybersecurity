@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T03:02:38Z
+Gathered at: 2026-12-29T03:12:13Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-```markdown
-- **Title:** NIST SP 800-53 Rev. 5 (Security and Privacy Controls)  
-  **Type:** Standard/Specification  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/final](https://csrc.nist.gov/pubs/sp/800/53/r5/final)  
-  **Description:** A comprehensive catalog of security controls for federal information systems, including specific controls for secure development environments, code integrity, and vulnerability management.
+Here are 10 publicly available cybersecurity resources focused on secure software development from major organizations and vendors:
 
-- **Title:** OWASP Secure Coding Guide  
-  **Type:** Best Practices Documentation  
-  **Author/Org:** Open Web Application Security Project (OWASP)  
-  **URL:** [https://owasp.org/www-project-secure-coding-guide/](https://owasp.org/www-project-secure-coding-guide/)  
-  **Description:** An open-source coding standard that helps developers identify and mitigate common security vulnerabilities during the software development process, focusing on high-risk coding patterns.
+*   **Title:** NIST SP 800-218: Application Security Verification Standard (ASVS) Implementation
+    *   **Type:** Government Standard / Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/218/final
+    *   **Short Description:** This publication provides guidance on how to implement the ASVS, a set of requirements for application security that helps developers identify potential vulnerabilities and secure their code.
 
-- **Title:** CIS Benchmarks for Secure Development  
-  **Type:** Benchmark/Standard  
-  **Author/Org:** Center for Internet Security (CIS)  
-  **URL:** [https://www.cisecurity.org/](https://www.cisecurity.org/)  
-  **Description:** CIS provides actionable standards for securing development environments, CI/CD pipelines, and developer workstations. Their benchmarks help organizations establish a secure baseline for their software delivery lifecycle.
+*   **Title:** OWASP Secure Coding Practices Quick Reference Guide
+    *   **Type:** Best Practice Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_Practices.html
+    *   **Short Description:** A concise resource for developers that outlines common coding mistakes and how to avoid them, covering topics like injection flaws, broken access control, and cryptographic failures.
 
-- **Title:** MITRE ATT&CK Matrix for Software Development  
-  **Type:** Knowledge Base/Framework  
-  **Author/Org:** MITRE Corporation  
-  **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)  
-  **Description:** While primarily focused on adversary tactics, the MITRE ATT&CK framework is increasingly used to inform secure development by understanding how attackers exploit vulnerable code and deployment pipelines.
+*   **Title:** CIS Controls v8 (Specifically Control 14: Secure Configuration of Application)
+    *   **Type:** Industry Standard / Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Short Description:** While a broad framework, the specific controls related to application development and security configuration provide actionable steps for integrating security into the software development lifecycle (SDLC).
 
-- **Title:** SANS Secure SDLC Guide  
-  **Type:** Educational Resource/Guide  
-  **Author/Org:** SANS Institute  
-  **URL:** [https://www.sans.edu/info/securesdrc/](https://www.sans.edu/info/securesdrc/)  
-  **Description:** Offers structured guidance on integrating security into each phase of the Software Development Life Cycle (SDLC), from requirements to deployment, with emphasis on risk assessment and secure coding practices.
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base / Matrix
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Short Description:** Although primarily focused on adversary behaviors, it is an essential tool for threat modeling in secure software development, helping teams understand how attackers might exploit software vulnerabilities.
 
-- **Title:** NIST SP 800-218 (Zero Trust Architecture)  
-  **Type:** Standard/Guide  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf)  
-  **Description:** Outlines a framework for moving toward a zero trust model, which is critical for securing software development platforms and ensuring that trust is not implicitly assumed within internal networks.
+*   **Title:** SANS Secure Coding Best Practices
+    *   **Type:** Training Material / White Paper
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/secure-coding-best-practices/
+    *   **Short Description:** Offers insights into common coding errors and secure development practices, often derived from SANS courses and industry research, aimed at improving code robustness.
 
-- **Title:** OWASP Application Security Verification Standard (ASVS)  
-  **Type:** Standard  
-  **Author/Org:** Open Web Application Security Project (OWASP)  
-  **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)  
-  **Description:** Provides a structured way to verify that the security requirements for an application have been met, serving as a checklist for developers and testers to ensure secure functionality.
+*   **Title:** OWASP Testing Guide
+    *   **Type:** Technical Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing/
+    *   **Short Description:** A detailed resource for security testers and developers, covering how to conduct systematic security testing of web applications to identify vulnerabilities before release.
 
-- **Title:** CIS Controls v8 (Implementing Controls for Secure Development)  
-  **Type:** Framework/Control Set  
-  **Author/Org:** Center for Internet Security (CIS)  
-  **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)  
-  **Description:** A prioritized set of actions that help protect organizations’ networks and systems. Specific controls address secure coding, configuration management, and vulnerability management in development contexts.
+*   **Title:** Microsoft Secure Coding Practices
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/previous-versions/tn-archive/cc300540(v=msdn.10)
+    *   **Short Description:** Specific guidelines for .NET and C/C++ developers, detailing how to write code that is less prone to vulnerabilities and how to handle security-related errors effectively.
 
-- **Title:** MITRE CWE (Common Weakness Enumeration)  
-  **Type:** Knowledge Base  
-  **Author/Org:** MITRE Corporation  
-  **URL:** [https://cwe.mitre.org/](https://cwe.mitre.org/)  
-  **Description:** A catalog of common software security weaknesses, organized by type. It helps developers understand root causes of vulnerabilities and is used to guide secure coding and code review processes.
+*   **Title:** Google Security Engineering Fundamentals
+    *   **Type:** Blog Series / Engineering Guide
+    *   **Author/Org:** Google
+    *   **URL:** https://security.googleblog.com/2019/04/google-security-engineering-fundamentals.html
+    *   **Short Description:** A series of posts covering fundamental security concepts for software engineers, including secure by default design principles and risk assessment techniques.
 
-- **Title:** SANS Secure Software Development Lifecycle (Secure SDLC) Tool Kit  
-  **Type:** Tool/Resources  
-  **Author/Org:** SANS Institute  
-  **URL:** [https://www.sans.edu/information-security/guides/secure-sdlc/](https://www.sans.edu/information-security/guides/secure-sdlc/)  
-  **Description:** Provides a collection of resources, templates, and checklists to help security teams integrate secure practices into existing development workflows without disrupting productivity.
-```
+*   **Title:** NIST SP 800-161 Rev. 1: Cybersecurity Supply Chain Risk Management Practices
+    *   **Type:** Government Standard / Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1.pdf
+    *   **Short Description:** Focuses on the security of the software supply chain, critical for modern secure development where third-party components and open-source libraries are heavily used.
+
+*   **Title:** Veracode Security Development Lifecycle (SDLC)
+    *   **Type:** Methodology / Vendor Resource
+    *   **Author/Org:** Veracode
+    *   **URL:** https://www.veracode.com/reports/secure-development-lifecycle
+    *   **Short Description:** An industry-adapted version of the SDLC that integrates security activities from requirement specification through post-incident review, helping organizations operationalize secure development.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T02:59:01Z
+Gathered at: 2026-12-29T03:09:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
--   **Title:** NIST Cybersecurity Framework (CSF)
-    -   **Type:** Framework/Guide
-    -   **Author/Org:** National Institute of Standards and Technology (NIST)
-    -   **URL:** https://www.nist.gov/cyberframework
-    -   **Description:** A voluntary set of standards and guidelines to prevent, detect, and respond to cyber events. It is widely used to improve an organization's cybersecurity posture and manage risks.
+*   **NIST Cybersecurity Framework (CSF)**
+    *   **Type:** Framework / Guideline
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary set of guidelines and standards for organizations to better manage and reduce cybersecurity risk, including specific profiles for network security infrastructure.
 
--   **Title:** OWASP Top Ten
-    -   **Type:** Standard/List
-    -   **Author/Org:** Open Web Application Security Project (OWASP)
-    -   **URL:** https://owasp.org/www-project-top-ten/
-    -   **Description:** An industry-wide reference for the most critical web application security risks. While focused on web apps, the concepts (like Injection and Broken Authentication) are foundational for understanding broader network and application security threats.
+*   **OWASP Top 10**
+    *   **Type:** Document / List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** While primarily focused on web application security, it provides critical context for network-level protections against common vulnerabilities like injection and broken access control that impact network perimeters.
 
--   **Title:** CIS Controls
-    -   **Type:** Best Practices Framework
-    -   **Author/Org:** Center for Internet Security (CIS)
-    -   **URL:** https://www.cisecurity.org/controls
-    -   **Description:** A set of specific, actionable security actions that organizations can take to protect their assets and data. The current version (v8) emphasizes a "Secure by Default" posture and provides prioritized controls for network and endpoint security.
+*   **CIS Controls**
+    *   **Type:** Best Practices / Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of critical actions that, when combined, form a comprehensive security program. Includes specific controls for network monitoring, segmentation, and access management.
 
--   **Title:** MITRE ATT&CK
-    -   **Type:** Knowledge Base
-    -   **Author/Org:** MITRE Corporation
-    -   **URL:** https://attack.mitre.org/
-    -   **Description:** A globally-accessible knowledge base of observed adversary tactics and techniques based on real-world data. It helps organizations improve their detection and response capabilities for network intrusions and lateral movement.
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base / Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org
+    *   **Description:** A globally accessible source of information and patterns regarding adversary tactics and techniques. It helps in detecting and mitigating network-based attacks by mapping them to known adversary behaviors.
 
--   **Title:** NIST SP 800-41 (Implementing Computer Forensic Examinations)
-    -   **Type:** Special Publication
-    -   **Author/Org:** NIST
-    -   **URL:** https://csrc.nist.gov/publications/detail/sp/800-41/final
-    -   **Description:** Provides a detailed process for acquiring digital evidence from storage media in computer forensics. While focused on forensics, it outlines critical network logging and evidence preservation procedures essential for incident response.
+*   **SANS Top 20 Internet Security Risks**
+    *   **Type:** Report / List
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top-20-internet-security-risks/
+    *   **Description:** An annual survey identifying the most significant security risks faced by organizations, providing insights into network-related threats like DDoS, zero-day exploits, and misconfigured systems.
 
--   **Title:** SANS Cybersecurity Skills Taxonomy
-    -   **Type:** Framework/Taxonomy
-    -   **Author/Org:** SANS Institute
-    -   **URL:** https://www.sans.org/white-papers/cybersecurity-skills-taxonomy/
-    -   **Description:** A framework that categorizes cybersecurity skills and tasks. It helps organizations identify skill gaps, build training programs, and structure network security teams around specific capabilities like intrusion detection and incident handling.
+*   **Cisco Network Security Resources**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** https://www.cisco.com/site/us/en/products/security/index.html
+    *   **Description:** Comprehensive documentation, configuration guides, and threat intelligence for Cisco’s network security devices (ASA, FTD, ISE), including best practices for securing network infrastructure.
 
--   **Title:** Cisco Secure Network Architecture Design Guide
-    -   **Type:** Technical Documentation
-    -   **Author/Org:** Cisco
-    -   **URL:** https://www.cisco.com/c/en/us/products/security/nexus-design-guide/index.html
-    -   **Description:** Official vendor documentation that provides best practices for designing secure network topologies using Cisco hardware. It covers segmentation, access control, and monitoring strategies for enterprise networks.
+*   **Palo Alto Networks Cyber Range**
+    *   **Type:** Training / Lab Environment
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** https://cyberrange.paloaltonetworks.com
+    *   **Description:** An official resource providing simulated network environments for hands-on security operations training, including firewall configuration, IDS/IPS tuning, and threat investigation.
 
--   **Title:** NIST SP 800-53 (Security and Privacy Controls)
-    -   **Type:** Special Publication
-    -   **Author/Org:** NIST
-    -   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/r5
-    -   **Description:** A comprehensive catalog of security controls and families tailored for federal information systems. It includes specific network security controls (e.g., Network Boundary Protection, Access Control) that serve as a baseline for robust security implementation.
+*   **NIST SP 800-41 (Guidelines on Firewalls and Firewall Policy)**
+    *   **Type:** Special Publication / Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/41/final
+    *   **Description:** A detailed guide on the proper use of firewalls in network security, covering architectural considerations, policy management, and operational procedures.
 
--   **Title:** OWASP Web Security Testing Guide
-    -   **Type:** Methodology/Guide
-    -   **Author/Org:** OWASP
-    -   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    -   **Description:** Although focused on web, this guide provides a structured methodology for security testing that can be adapted for internal network services. It helps security teams understand how to test for vulnerabilities in exposed network endpoints.
+*   **OWASP Network Security Cheat Sheet**
+    *   **Type:** Reference / Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html
+    *   **Description:** A concise guide for developers and security professionals on implementing secure network protocols, handling TLS/SSL, and protecting against common network-level attacks.
 
--   **Title:** Palo Alto Networks Next-Generation Firewall User Guide
-    -   **Type:** Vendor Documentation
-    -   **Author/Org:** Palo Alto Networks
-    -   **URL:** https://docs.paloaltonetworks.com/firewall-ngfw/ (Specific guide sections on policy configuration)
-    -   **Description:** Official documentation detailing the configuration and management of Next-Generation Firewalls. It offers specific examples of how to implement network segmentation, application control, and threat prevention rules.
+*   **Microsoft Security Baseline**
+    *   **Type:** Configuration Guide
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security-compliance/
+    *   **Description:** Official documentation for securing Microsoft environments, including guidelines for network isolation, identity protection, and endpoint security integration within corporate networks.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

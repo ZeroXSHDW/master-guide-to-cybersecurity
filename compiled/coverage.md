@@ -1,6 +1,6 @@
 # Coverage Report
 
-Generated at: 2026-12-29T03:03:11Z
+Generated at: 2026-12-29T03:12:32Z
 
 | Domain | Sources | Status |
 |---|---|---|
@@ -14,15 +14,15 @@ Generated at: 2026-12-29T03:03:11Z
 | defensive-security | 10 | |
 | identity-access-management | 10 | |
 | governance-risk-compliance | 10 | |
-| iot-ot-security | 10 | |
+| iot-ot-security | 11 | |
 | blockchain-security | 10 | |
 | mobile-security | 10 | |
-| social-engineering | 10 | |
+| social-engineering | 11 | |
 | digital-forensics | 10 | |
 | secure-software-development | 10 | |
 | zero-trust | 10 | |
-| threat-intelligence | 10 | |
+| threat-intelligence | 11 | |
 
-**Total validated entries:** 180
+**Total validated entries:** 183
 
 **All domains meet the minimum of 5 sources.**
