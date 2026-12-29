@@ -18,6 +18,7 @@ help:
 	@echo "  shellcheck - Run ShellCheck on loop scripts"
 	@echo "  coverage       - Run domain/compiled coverage tests"
 	@echo "  coverage-check - Recompile and fail if any domain is thin"
+	@echo "  ci        - Replicate remaining CI steps (rebuilds compiled/ artifacts)"
 	@echo "  parity         - Compile with Python and verify coverage"
 	@echo "  api-check      - Verify FreeLLMAPI is reachable (no restart)"
 	@echo "  check    - Run all checks (tests, py-check, lint, shellcheck, coverage)"
@@ -66,6 +67,21 @@ coverage:
 
 coverage-check:
 	@bash loop/compile-master.sh --check
+
+# Replicate the remaining CI steps (rebuilds compiled/ artifacts).
+ci:
+	@echo "== Bash compile + coverage =="
+	@bash loop/compile-master.sh
+	@bash tests/test_coverage.sh
+	@echo "== Python parity + coverage =="
+	@python3 src/compile.py
+	@bash tests/test_coverage.sh
+	@echo "== Coverage gate =="
+	@bash loop/compile-master.sh --check
+	@echo "== Compiled artifacts =="
+	@test -f compiled/master-guide.md && test -f compiled/index.md && test -f compiled/coverage.md && test -f compiled/review-log.md
+	@if grep -q 'Gathering failed' compiled/master-guide.md compiled/coverage.md; then echo "Failure placeholder found"; exit 1; fi
+	@echo "CI parity checks passed ✅"
 
 parity:
 	@python3 src/compile.py

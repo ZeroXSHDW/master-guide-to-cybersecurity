@@ -170,6 +170,19 @@ else
   fail "ensure-api restart path did not come up"
 fi
 
+echo "=== file age / staleness ==="
+OLD_LOG="$TMP/old-build.log"
+touch -d '2 hours ago' "$OLD_LOG"
+NEW_LOG="$TMP/new-build.log"
+touch "$NEW_LOG"
+OLD_AGE="$(file_age_minutes "$OLD_LOG")"
+[ "${OLD_AGE:-0}" -ge 110 ] && pass "old build log age computed (${OLD_AGE:-empty}m)" || fail "old build log age is ${OLD_AGE:-empty}"
+NEW_AGE="$(file_age_minutes "$NEW_LOG")"
+[ "${NEW_AGE:-999}" -lt 10 ] && pass "fresh build log age computed (${NEW_AGE:-empty}m)" || fail "fresh build log age is ${NEW_AGE:-empty}"
+if is_stale "$OLD_LOG" 30; then pass "2h-old build log flagged stale"; else fail "2h-old build log not flagged"; fi
+if is_stale "$NEW_LOG" 30; then fail "fresh build log incorrectly flagged stale"; else pass "fresh build log not stale"; fi
+if is_stale "$TMP/missing-build.log" 30; then pass "missing build log treated stale"; else fail "missing build log not treated stale"; fi
+
 echo ""
 echo "=== Results ==="
 echo "Passed: $PASS"

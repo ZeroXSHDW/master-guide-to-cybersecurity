@@ -45,6 +45,23 @@ file_title_count() {
   content_entry_count "$content"
 }
 
+# Print the age of a file in whole minutes; exits 1 when missing.
+file_age_minutes() {
+  local file="${1:-}" mtime now
+  [ -f "$file" ] || return 1
+  mtime="$(stat -c %Y "$file" 2>/dev/null || date -r "$file" +%s 2>/dev/null)" || return 1
+  now="$(date +%s)"
+  echo $(( (now - mtime) / 60 ))
+}
+
+# True when a file is missing or at least MAX_MINUTES old.
+is_stale() {
+  local file="${1:-}" max="${2:-0}" age
+  [ -f "$file" ] || return 0
+  age="$(file_age_minutes "$file")" || return 0
+  [ "$age" -ge "$max" ]
+}
+
 # True when a domain's entry count is below the minimum.
 is_thin_count() {
   [ "${1:-0}" -lt "$MIN_SOURCES" ]

@@ -2,6 +2,17 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.10.0] - 2026-12-29
+
+### Added
+- `make ci` target replicating the remaining CI steps (bash/Python rebuilds + coverage, coverage gate, artifact/placeholder checks) and rebuilding `compiled/`; listed in `make help`
+- Build-freshness monitoring in `loop/health-check.sh`: `compiled/build.log` older than `BUILD_MAX_AGE_MINUTES` (default 30 minutes) is degraded and `--strict` exits 1; new `file_age_minutes`/`is_stale` helpers in `loop/lib.sh` with JSON fields (`build_age_minutes`, `build_fresh`, `build_max_age_minutes`)
+- File-age/staleness unit tests (old flagged, fresh not, missing treated stale) — bash logic suite now 32 assertions
+
+### Verified
+- New staleness tests pass (5/5); `make check` green: 21 smoke, 20 unit/integration, 32 bash, 64 coverage, ruff clean, ShellCheck clean
+- `health-check.sh --strict` exits 0 and emits `build_age_minutes`/`build_fresh` in JSON
+
 ## [1.9.0] - 2026-12-29
 
 ### Added

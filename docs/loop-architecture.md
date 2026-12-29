@@ -107,8 +107,9 @@ python3 src/compile.py --review # Compile with review
 
 ## Health Checks and CI
 
-- `loop/health-check.sh` reports API, source, compiled, review-log, and git status; `--json` emits machine-readable output and `--strict` exits 1 when degraded
+- `loop/health-check.sh` reports API, source, compiled, review-log, and git status; `--json` emits machine-readable output and `--strict` exits 1 when degraded. It also flags a stale `compiled/build.log` (older than `BUILD_MAX_AGE_MINUTES`, default 30 minutes) as degraded
 - `make check` runs smoke, Python syntax/logic (including hermetic gatherer integration tests against a fake API), bash logic, ruff lint (`E9,F`), ShellCheck, and coverage assertions
+- `make ci` replicates the remaining CI steps (bash/Python rebuilds + coverage, coverage gate, artifact/placeholder checks) and rebuilds `compiled/`
 - `make parity` compiles with `src/compile.py` and re-runs coverage assertions
 - `.github/workflows/ci.yml` runs `make check` (including the ruff lint gate), a Python parity step, a coverage gate (`compile-master.sh --check`), and failure-placeholder checks; ShellCheck runs without `|| true`
 - `tests/test_gather_integration.py` runs `gather-books.sh` against a fake FreeLLMAPI: bold-title and marker lists are accepted, thin output writes a placeholder when no file exists, and thin output keeps an existing valid file without partial writes

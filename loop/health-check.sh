@@ -12,6 +12,10 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 ENV_FILE="$PROJECT_DIR/loop/freellmapi.env"
 
+# Shared helpers (functions only)
+# shellcheck source=lib.sh
+source "$SCRIPT_DIR/lib.sh"
+
 JSON_MODE=0
 STRICT=0
 for arg in "$@"; do
@@ -79,6 +83,17 @@ if [ -f "$PROJECT_DIR/compiled/coverage.md" ] && [ -z "$weak_domains" ]; then
   fi
 fi
 
+# Build freshness: the loop rewrites compiled/build.log each iteration.
+BUILD_MAX_AGE_MINUTES="${BUILD_MAX_AGE_MINUTES:-30}"
+build_age=""
+build_fresh="no"
+if [ -f "$PROJECT_DIR/compiled/build.log" ]; then
+  build_age="$(file_age_minutes "$PROJECT_DIR/compiled/build.log" 2>/dev/null || true)"
+  if [ -n "${build_age:-}" ] && [ "$build_age" -lt "$BUILD_MAX_AGE_MINUTES" ]; then
+    build_fresh="yes"
+  fi
+fi
+
 # Check git remote
 remote_url=$(git -C "$PROJECT_DIR" remote get-url origin 2>/dev/null || echo "none")
 
@@ -97,6 +112,9 @@ print(json.dumps({
     'per_domain_reviews': $per_domain_reviews,
     'compiled_guide': '$compiled_exists',
     'git_clean': '$git_clean',
+    'build_age_minutes': ${build_age:-null},
+    'build_fresh': '$build_fresh',
+    'build_max_age_minutes': $BUILD_MAX_AGE_MINUTES,
     'remote': '$remote_url',
     'timestamp': '$(date -u +%Y-%m-%dT%H:%M:%SZ)'
 }, indent=2))
@@ -109,6 +127,7 @@ else
   echo "Coverage ok:    $coverage_ok"
   echo "Compiled guide: $compiled_exists"
   echo "Review log:     ${review_windows} windows / ${per_domain_reviews} domains"
+  echo "Build age:      ${build_age:-unknown}m (max ${BUILD_MAX_AGE_MINUTES}m, fresh: $build_fresh)"
   echo "Git clean:      $git_clean"
   echo "Remote:         $remote_url"
   echo "Timestamp:      $(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -118,6 +137,7 @@ else
   [ -n "$weak_domains" ] && degraded_reasons="${degraded_reasons}Thin/missing domains:${weak_domains};"
   [ "$coverage_ok" != "yes" ] && degraded_reasons="${degraded_reasons}Coverage report missing/stale;"
   [ "$compiled_exists" != "yes" ] && degraded_reasons="${degraded_reasons}Compiled guide missing;"
+  [ "$build_fresh" != "yes" ] && degraded_reasons="${degraded_reasons}Build log missing or stale (${build_age:-unknown}m > ${BUILD_MAX_AGE_MINUTES}m);"
   if [ -z "$degraded_reasons" ]; then
     echo "Status: HEALTHY ✅"
   else
