@@ -1,70 +1,63 @@
 # Cybersecurity Book Sources — incident-response
 
 Domain description: Incident Response — IR playbooks, forensics, containment, eradication, recovery
-Gathered at: 2026-12-29T03:49:10Z
+Gathered at: 2026-12-29T03:58:56Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Incident Response Guide (SP 800-61 Rev. 3)
-    *   **Type:** NIST Special Publication
+Here are 10 publicly available cybersecurity resources focused on incident response, featuring contributions from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
+
+*   **NIST Incident Response Plan (IRP) - SP 800-61 Rev. 2**
+    *   **Type:** Government Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/final
-    *   **Short Description:** The definitive federal guideline for developing an incident response program, covering the Prepare, Detect and Analyze, Contain, Eradicate, and Recover phases.
-
-*   **Title:** SANS Incident Response Playbook
-    *   **Type:** Cybersecurity Handbook/Playbook
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Short Description:** Practical, step-by-step playbooks for handling common security incidents (e.g., phishing, ransomware, DDoS), emphasizing immediate actions and communication strategies.
-
-*   **Title:** MITRE ATT&CK®
-    *   **Type:** Knowledge Base
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/final
+    *   **Description:** Provides comprehensive guidelines for developing an effective IRP, covering planning, preparation, detection and analysis, containment, eradication, recovery, and post-incident activity.
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Short Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used for developing and testing detection rules and response plans.
-
-*   **Title:** OWASP Testing Guide: Incident Response
-    *   **Type:** Documentation/Security Testing Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-testing-guide/
-    *   **Short Description:** While primarily focused on web app testing, OWASP resources provide frameworks for identifying vulnerabilities that often lead to incidents, bridging gap between proactive security and reactive IR.
-
-*   **Title:** CIS Incident Response Benchmarks
-    *   **Type:** Security Configuration Benchmark
+    *   **Description:** A globally accessible source of information on the tactics, techniques, and procedures (TTPs) of observed adversaries, used to map incident findings to known threat behaviors.
+*   **CIS Incident Response and Recovery Group (IRG) Controls**
+    *   **Type:** Benchmark/Control
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/
-    *   **Short Description:** CIS benchmarks help configure systems securely, which is critical for limiting the blast radius of incidents and ensuring forensics are possible through proper logging and access controls.
-
-*   **Title:** Microsoft Defender for Endpoint - Incident Response Best Practices
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/defender-endpoint/
-    *   **Short Description:** Vendor-specific guidance on using Microsoft's endpoint detection and response (EDR) tools to investigate, triage, and remediate incidents across Windows and other platforms.
-
-*   **Title:** CrowdStrike Falcon: Incident Response Guide
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** CrowdStrike
-    *   **URL:** https://docs.crowdstrike.com/falcon/
-    *   **Short Description:** Detailed technical documentation on leveraging CrowdStrike's EDR platform for threat hunting, incident triage, and automated response actions.
-
-*   **Title:** Palo Alto Networks: Security Operations Center (SOC) Incident Response
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** https://docs.paloaltonetworks.com/
-    *   **Short Description:** Guides on using Cortex XDR and other PANW platforms to correlate alerts, investigate threats, and orchestrate incident response workflows.
-
-*   **Title:** NIST Framework for Cyber Resilience (NIST CSF 2.0)
-    *   **Type:** Framework
-    *   **Author/Org:** NIST
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Short Description:** A voluntary framework to manage cyber risk, including the "Respond" and "Recover" functions, helping organizations integrate incident response into broader resilience goals.
-
-*   **Title:** SANS Incident Response Team (IRT) Toolkit
-    *   **Type:** Tool/Resource Collection
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** Offers prioritized, prescriptive cybersecurity measures specifically organized by control groups, including Incident Response and Recovery controls to help organizations prepare for and respond to threats.
+*   **OWASP Incident Response and Management Guidelines**
+    *   **Type:** Best Practices Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-security-awareness-tools/ (See "Incident Response" section or related docs)
+    *   **Description:** Provides guidance for web application security teams on managing and responding to application-specific security incidents, including data breaches and vulnerability disclosures.
+*   **SANS Incident Response Playbooks**
+    *   **Type:** Playbooks/Templates
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/incident-response/
-    *   **Short Description:** A comprehensive collection of resources including legal considerations, evidence collection guidelines, and post-incident review templates for building professional IRTs.
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** Offers downloadable, structured playbooks that help security teams standardize their response to common incident types, detailing steps from initial detection to post-incident review.
+*   **Microsoft Digital Investigations and Incident Response (DIIR) - Microsoft 365**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/purview/concept-digital-investigation
+    *   **Description:** Official documentation on how to use Microsoft 365 tools for conducting digital investigations, e-discovery, and incident response within cloud-based environments.
+*   **Palo Alto Networks Incident Response Framework**
+    *   **Type:** Framework/Whitepaper
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** https://www.paloaltonetworks.com/white-papers
+    *   **Description:** Provides a structured approach to IR, leveraging their platform's telemetry for detection and response, including specific guidance on handling network-based breaches.
+*   **CrowdStrike Incident Response Services and Tools Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** CrowdStrike
+    *   **URL:** https://docs.crowdstrike.com/
+    *   **Description:** Technical documentation on using CrowdStrike Falcon for threat detection, containment, and eradication, including step-by-step guides for incident handling.
+*   **NIST Computer Security Incident Handling Guide (CSIF)**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/guides/76
+    *   **Description:** Focuses on handling security incidents in cloud computing environments, providing guidance on identifying, managing, and mitigating risks specific to cloud infrastructure.
+*   **CISA Cybersecurity Incident Response Guide**
+    *   **Type:** Government Guide
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/topics/cyber-threats-and-advisories/incident-response
+    *   **Description:** Provides federal and organizational guidance on recognizing, reporting, and responding to cyber incidents, including contact information for reporting to U.S. authorities.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T03:48:59Z
+Gathered at: 2026-12-29T03:58:49Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on cryptography, categorized by the requested organizations:
+- **Title:** NIST FIPS 198: The Galois/Counter Mode of Operation (GCM)
+    - **Type:** Standard/Specification
+    - **Author/Org:** National Institute of Standards and Technology (NIST)
+    - **URL:** https://csrc.nist.gov/publications/detail/fips/198/final
+    - **Short Description:** Defines the Galois/Counter Mode, a standard for authenticated encryption that is widely used in modern TLS and IPsec implementations, ensuring both confidentiality and integrity.
 
-*   **Title:** NIST SP 800-57 Part 1: Recommendation for Key Establishment Methods
-    *   **Type:** Official Standard/Guidance
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final](https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final)
-    *   **Description:** A comprehensive publication detailing recommended practices for managing cryptographic keys, including key sizes, usage, and generation methods for asymmetric and symmetric keying material.
+- **Title:** OWASP Cryptographic Storage Cheat Sheet
+    - **Type:** Cheat Sheet
+    - **Author/Org:** The OWASP Foundation
+    - **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
+    - **Short Description:** Provides practical guidance on securely storing cryptographic material, including secrets, keys, and tokens, with specific recommendations for password storage and key management in application layers.
 
-*   **Title:** OWASP Cryptographic Storage Cheat Sheet
-    *   **Type:** Cheat Sheet/Guideline
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-    *   **Description:** Provides actionable advice on how to securely store sensitive data, focusing on the use of strong hashing algorithms (like Argon2 or bcrypt) and the proper management of salt values.
+- **Title:** CIS Controls - Key Management
+    - **Type:** Best Practice Framework
+    - **Author/Org:** Center for Internet Security (CIS)
+    - **URL:** https://www.cisecurity.org/controls/
+    - **Short Description:** Part of the CIS Controls v8, specifically detailing controls related to managing cryptographic keys, certificates, and secrets to ensure they are created, used, and destroyed securely within an organization.
 
-*   **Title:** CIS Benchmark: CIS Linux Benchmarks (Cryptography Section)
-    *   **Type:** Security Configuration Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/benchmarks/linux](https://www.cisecurity.org/benchmarks/linux)
-    *   **Description:** While broad, the CIS Linux benchmarks include specific controls for disabling weak cryptographic protocols (e.g., SSLv2, RC4) and enforcing strong cipher suites in system configurations.
+- **Title:** MITRE ATT&CK: T1552.001 - Unsecured Credentials: Private Keys
+    - **Type:** Adversary Technique
+    - **Author/Org:** MITRE
+    - **URL:** https://attack.mitre.org/techniques/T1552/001/
+    - **Short Description:** Documents how threat actors search for unsecured private keys and credentials on endpoints and servers, highlighting the critical need for robust key storage and access control mechanisms.
 
-*   **Title:** MITRE ATT&CK T1555: Credentials from Password Stores
-    *   **Type:** Adversary Tactics and Techniques Matrix
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/techniques/T1555/](https://attack.mitre.org/techniques/T1555/)
-    *   **Description:** Documents how adversaries steal encrypted passwords from various stores (like KeePass, Windows Credential Manager, or browser stores), highlighting the cryptographic protection mechanisms and their vulnerabilities.
+- **Title:** SANS Cryptography for CISOs
+    - **Type:** Whitepaper/Course Material
+    - **Author/Org:** SANS Institute
+    - **URL:** https://www.sans.org/cybersecurity-courses/cryptography-for-cisos/
+    - **Short Description:** An overview resource aimed at CISOs that covers the basics of encryption, key management, and modern cryptographic threats without deep mathematical jargon, suitable for executive-level understanding.
 
-*   **Title:** SANS CCE: Cryptographic Protocols & Standards
-    *   **Type:** Reference/Training Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.edu/cyber-security-programs/](https://www.sans.edu/cyber-security-programs/) *(Note: Specific deep-dive crypto courses often require enrollment, but SANS publishes public whitepapers)*
-    *   **Description:** SANS provides public-facing whitepapers and research on modern cryptographic implementations, specifically looking at the transition from RSA to post-quantum cryptography and the risks of legacy protocol support.
+- **Title:** NIST SP 800-131R2: Transitioning the Use of Cryptographic Standards and Algorithms
+    - **Type:** Special Publication
+    - **Author/Org:** National Institute of Standards and Technology (NIST)
+    - **URL:** https://csrc.nist.gov/pubs/sp/800/131/r2/upd2/final
+    - **Short Description:** Outlines a roadmap and recommendations for transitioning from weak or legacy cryptographic algorithms (like SHA-1, DES, RC4) to strong, modern standards in response to advancements in technology and threats like quantum computing.
 
-*   **Title:** RFC 7539: ChaCha20-Poly1305
-    *   **Type:** Internet Standard (IETF)
-    *   **Author/Org:** IETF (Widely referenced in vendor docs)
-    *   **URL:** [https://www.rfc-editor.org/rfc/rfc7539.html](https://www.rfc-editor.org/rfc/rfc7539.html)
-    *   **Description:** The official specification for the ChaCha20-Poly1305 AEAD construction, a critical resource for understanding modern symmetric encryption used in TLS 1.3 and VPN protocols.
+- **Title:** Cloudflare Blog: What is Cryptography?
+    - **Type:** Vendor Documentation/Blog
+    - **Author/Org:** Cloudflare
+    - **URL:** https://blog.cloudflare.com/what-is-cryptography/
+    - **Short Description:** An accessible introduction to cryptographic concepts such as asymmetric encryption, key exchange, and digital signatures, written for a general audience to understand how the internet secures data in transit.
 
-*   **Title:** Cloudflare: TLS Configuration Guidelines
-    *   **Type:** Vendor Documentation/Blog
-    *   **Author/Org:** Cloudflare
-    *   **URL:** [https://blog.cloudflare.com/tls-1-3-performance/](https://blog.cloudflare.com/tls-1-3-performance/) & [https://www.cloudflare.com/tls/](https://www.cloudflare.com/tls/)
-    *   **Description:** Cloudflare’s engineering team publishes extensive resources on implementing TLS 1.3, certificate pinning, and deprecating weak ciphers in edge computing environments.
+- **Title:** OpenSSL Documentation: Security Guide
+    - **Type:** Official Vendor Documentation
+    - **Author/Org:** The OpenSSL Project
+    - **URL:** https://www.openssl.org/docs/manmaster/man1/openssl-security.html
+    - **Short Description:** Official documentation from the OpenSSL project detailing security considerations, known vulnerabilities, and best practices for using the OpenSSL library to implement cryptography in applications.
 
-*   **Title:** HashiCorp Vault Documentation: Sealed Secrets
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** HashiCorp
-    *   **URL:** [https://developer.hashcorp.com/vault/docs/](https://developer.hashcorp.com/vault/docs/)
-    *   **Description:** Official documentation on how to use Vault to manage cryptographic keys and secrets, detailing the encryption at rest and in transit using AES-GCM and the integration with HSMs.
+- **Title:** AWS Cryptographic Best Practices
+    - **Type:** Official Vendor Documentation
+    - **Author/Org:** Amazon Web Services (AWS)
+    - **URL:** https://docs.aws.amazon.com/security-2018/
+    - **Short Description:** Guides users on how to implement cryptographic controls in the AWS environment, including using AWS KMS (Key Management Service), encrypting data at rest and in transit, and managing keys securely in the cloud.
 
-*   **Title:** Mozilla SSL Configuration Generator (Algorithmic Support)
-    *   **Type:** Online Tool/Guideline
-    *   **Author/Org:** Mozilla
-    *   **URL:** [https://ssl-config.mozilla.org/](https://ssl-config.mozilla.org/)
-    *   **Description:** A widely used reference tool that recommends specific cryptographic cipher suites, key exchange algorithms, and TLS versions based on security levels (Modern, Intermediate, Old).
-
-*   **Title:** NIST FIPS 140-2 / 140-3 Documentation
-    *   **Type:** Federal Information Processing Standard
-    *   **Author/Org:** NIST / CAVP
-    *   **URL:** [https://csrc.nist.gov/projects/cryptographic-module-validation-program](https://csrc.nist.gov/projects/cryptographic-module-validation-program)
-    *   **Description:** The authoritative source for understanding the security requirements and validation processes for cryptographic modules, essential for anyone implementing or procuring cryptographic hardware/software.
+- **Title:** NIST SP 800-57 Part 1: Recommendation for Key Management
+    - **Type:** Special Publication
+    - **Author/Org:** National Institute of Standards and Technology (NIST)
+    - **URL:** https://csrc.nist.gov/pubs/sp/800/57/part1/r4/upd1/final
+    - **Short Description:** Provides comprehensive recommendations for the generation, management, and destruction of cryptographic keys, including guidelines for key lengths, lifetimes, and protection mechanisms based on security levels.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

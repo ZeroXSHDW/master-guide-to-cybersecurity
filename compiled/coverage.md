@@ -1,6 +1,6 @@
 # Coverage Report
 
-Generated at: 2026-12-29T03:51:46Z
+Generated at: 2026-12-29T04:02:09Z
 
 | Domain | Sources | Status |
 |---|---|---|
@@ -19,10 +19,10 @@ Generated at: 2026-12-29T03:51:46Z
 | mobile-security | 10 | |
 | social-engineering | 10 | |
 | digital-forensics | 10 | |
-| secure-software-development | 10 | |
+| secure-software-development | 11 | |
 | zero-trust | 10 | |
 | threat-intelligence | 10 | |
 
-**Total validated entries:** 180
+**Total validated entries:** 181
 
 **All domains meet the minimum of 5 sources.**

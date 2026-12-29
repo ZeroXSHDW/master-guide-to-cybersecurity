@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T03:51:45Z
+Gathered at: 2026-12-29T04:02:07Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **MITRE ATT&CK®**
-    *   **Type:** Knowledge Base / Framework
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base / Adversary Tactic Database
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics, techniques, and procedures (TTPs) observed in the wild to support threat intelligence, detection, and response.
-
-*   **NIST SP 800-61 Rev. 2: Guide to Cyber Incident Response**
-    *   **Type:** Special Publication / Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
-    *   **Description:** Provides a comprehensive incident response process, including preparation, detection and analysis, containment, eradication, recovery, and post-incident activity, which feeds directly into threat intelligence loops.
+    *   **Description:** A globally accessible source of information on observed adversary tactics and techniques based on real-world incidents, structured for threat intelligence and detection engineering.
 
 *   **OWASP Top 10**
-    *   **Type:** Standard / List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/
-    *   **Description:** The authoritative resource on the most critical web application security risks. Essential for aligning threat intelligence with application-layer vulnerabilities and exploitation patterns.
+    *   **Type:** Standard / Documentation
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A widely recognized standard for identifying the most critical security risks to web applications, serving as a baseline for threat assessment and intelligence sharing in application security.
 
-*   **CIS Controls v8**
-    *   **Type:** Benchmark / Framework
+*   **NIST Cybersecurity Framework (CSF)**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cybersecurity
+    *   **Description:** A voluntary framework for understanding, managing, and reducing cyber risk, including specific profiles and guidance on threat intelligence integration and response.
+
+*   **CIS Controls (Consolidated Cybersecurity Controls)**
+    *   **Type:** Control Framework / Documentation
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** A prioritized set of defensive actions for organizations to manage cybersecurity risk. Used to map threat intelligence indicators and recommendations to specific technical and process controls.
+    *   **Description:** The top 18 most important cybersecurity controls to protect against common threats, often used alongside threat intelligence to prioritize defensive measures.
 
-*   **SANS Top 25 Security Controls**
-    *   **Type:** Publication / Standard
+*   **SANS Top 25**
+    *   **Type:** Security Controls List / Training Resource
     *   **Author/Org:** SANS Institute
     *   **URL:** https://www.sans.org/top25/
-    *   **Description:** A free, comprehensive guide to the most impactful security controls. Provides a baseline for understanding what threats exist and how to mitigate them based on threat intelligence data.
+    *   **Description:** A concise list of the 25 most dangerous software flaws that can be exploited for cyber attacks, derived from NVD data, useful for code-level threat intelligence.
 
-*   **NIST Framework for Improving Critical Infrastructure Security (NIST CSF)**
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary standard and framework for understanding and managing cybersecurity risk. It helps organizations contextualize threat intelligence across five core functions: Identify, Protect, Detect, Respond, and Recover.
+*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
+    *   **Type:** Database / List
+    *   **Author/Org:** Cybersecurity and Security and Infrastructure (CISA)
+    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    *   **Description:** A machine-readable catalog of known exploited vulnerabilities, maintained by the U.S. government to help organizations prioritize patching based on actual threat actor activity.
 
-*   **CVE (Common Vulnerabilities and Exposures)**
-    *   **Type:** Database
-    *   **Author/Org:** MITRE (managed by NIST)
-    *   **URL:** https://www.cve.org/
-    *   **Description:** The primary dictionary of publicly known cybersecurity vulnerabilities. Threat intelligence feeds heavily on CVE data to prioritize patching and assess exploitability (often cross-referenced with CISA KEV).
+*   **NVD (National Vulnerability Database)**
+    *   **Type:** Vulnerability Data Repository
+    *   **Author/Org:** NIST
+    *   **URL:** https://nvd.nist.gov/
+    *   **Description:** A comprehensive resource for data-characterizing vulnerabilities, providing CVSS scores and CVE details, which is foundational for vulnerability-based threat intelligence.
 
-*   **OWASP Application Security Verification Standard (ASVS)**
-    *   **Type:** Standard / Specification
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** Provides a baseline of what should be done to develop secure web applications. Useful for threat intelligence teams to understand developer-side risks and validate remediation status.
+*   **OWASP Threat Model Canvas**
+    *   **Type:** Methodology / Tool
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-threat-model-canvas/
+    *   **Description:** A template-based tool for threat modeling that helps teams identify and document specific threats and attack vectors, facilitating structured threat intelligence collection.
 
-*   **CIS Benchmark® for Linux / Windows / Cloud Providers**
-    *   **Type:** Configuration Standard
+*   **CIS Benchmark Project**
+    *   **Type:** Security Benchmark / Documentation
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
-    *   **Description:** Specific hardening guides for operating systems and cloud platforms. Threat intelligence often references specific misconfigurations listed in these benchmarks to identify attack vectors.
+    *   **URL:** https://www.cisecurity.org/benchmarks/
+    *   **Description:** Provides detailed, security-focused configuration benchmarks for operating systems, cloud services, and applications, helping organizations secure their environment against known misconfiguration threats.
 
-*   **VirusTotal**
-    *   **Type:** Service / Analysis Platform
-    *   **Author/Org:** Palo Alto Networks (Acquired from VirusTotal Inc.)
-    *   **URL:** https://www.virustotal.com/
-    *   **Description:** A free service that analyzes files and URLs for traces of malware, worms, and viruses. Widely used in threat intelligence workflows to hash-check artifacts and identify new malicious samples.
+*   **Microsoft Security Intelligence Reports**
+    *   **Type:** Vendor Threat Report / Blog
+    *   **Author/Org:** Microsoft Corporation
+    *   **URL:** https://www.microsoft.com/en-us/security/blog/category/defender-expert/
+    *   **Description:** Official vendor documentation and analysis from Microsoft’s Defender team, providing deep insights into active ransomware, APT groups, and global threat trends.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

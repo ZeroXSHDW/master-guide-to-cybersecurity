@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T03:49:35Z
+Gathered at: 2026-12-29T03:59:17Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-115: Technical Guide to Information Security Testing and Assessment
-    *   **Type:** Standard / Guide
+Here are 10 publicly available cybersecurity resources for penetration testing, focusing on the requested organizations and vendor documentation:
+
+*   **Title:** NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment
+    *   **Type:** Government Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/r2/final
-    *   **Description:** The definitive U.S. government framework for planning, executing, and reporting security tests, including penetration testing methodologies and risk assessment.
-
-*   **Title:** OWASP Top 10:2021
-    *   **Type:** List / Framework
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The industry-standard list of critical web application security risks, serving as a primary target reference for web penetration testers.
-
-*   **Title:** MITRE ATT&CK Framework
-    *   **Type:** Knowledge Base / Adversarial Tactic Library
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques observed in the wild, used to structure red team operations and test detection capabilities.
-
-*   **Title:** CIS Controls v8
-    *   **Type:** Best Practices / Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** 18 high-level controls and 86 implementation sub-controls that organizations can use to identify and prioritize their cyber risk; used by testers to verify configuration baselines.
-
-*   **Title:** SANS Penetration Testing Methodology (PTES)
-    *   **Type:** Methodology / Curriculum
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/pentesting/
-    *   **Description:** While the full methodology is part of SANS training, the institute publishes foundational guides and the PTES book details the standard 5-phase model (Preliminary Interactions, Intelligence Gathering, Threat Modeling, Exploitation, Reporting).
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-115/final](https://csrc.nist.gov/publications/detail/sp/800-115/final)
+    *   **Description:** The primary federal guidance for conducting security testing and assessments, outlining methods, test types, and risk management considerations for IT systems.
 
 *   **Title:** OWASP Testing Guide v4.2
-    *   **Type:** Guide / Methodology
+    *   **Type:** Community Best Practices/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A detailed, practical guide for web application security testing, mapping specific test cases to OWASP Top 10 and other risks.
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** A comprehensive, practical reference for web application security testing, detailing test cases for various vulnerability classes (e.g., injection, broken access control).
 
-*   **Title:** CIS Benchmarks
-    *   **Type:** Configuration Standard / Checklists
+*   **Title:** CIS Controls v8
+    *   **Type:** Framework/Standard
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Extensive, vendor-specific configuration settings for operating systems (Windows, Linux), cloud platforms (AWS, Azure), and network devices to ensure a secure baseline.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A prioritized set of actions (controls) that organizations can implement to protect their assets, often used as a benchmark for assessing the security posture before and after penetration tests.
 
-*   **Title:** NIST SP 800-53: Security and Privacy Controls
-    *   **Type:** Standard / Control Catalog
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base/Adversary TTPs
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible source of information on observed cybersecurity adversary tactics and techniques, essential for structuring red team exercises and mapping findings to adversary behaviors.
+
+*   **Title:** SANS Penetration Testing Process (PTES)
+    *   **Type:** Methodology
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/penetration-testing/ptees/](https://www.sans.org/penetration-testing/ptees/)
+    *   **Description:** A high-level process that describes the phases of penetration testing (planning, scoping, reconnaissance, exploitation, etc.), providing a structured approach for testers to follow.
+
+*   **Title:** Microsoft Security Compliance Score & Penetration Testing Guidelines
+    *   **Type:** Vendor Documentation/Guidance
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/security/pen-test/](https://learn.microsoft.com/en-us/security/pen-test/)
+    *   **Description:** Official documentation providing specific test cases, best practices, and guidelines for assessing Microsoft infrastructure and services, including cloud environments like Azure.
+
+*   **Title:** AWS Well-Architected Framework: Security Pillar
+    *   **Type:** Vendor Documentation/Best Practice
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** [https://docs.aws.amazon.com/well-architected/latest/security-pillar/index.html](https://docs.aws.amazon.com/well-architected/latest/security-pillar/index.html)
+    *   **Description:** Detailed guidance on security testing and assessment strategies specific to AWS architectures, covering identity, data protection, and detective controls.
+
+*   **Title:** NIST SP 800-53 Rev. 5: Security and Privacy Controls
+    *   **Type:** Government Standard/Catalog
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** A comprehensive catalog of security controls; penetration testers often reference these to determine if a system meets specific compliance or hardening requirements.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev5/final)
+    *   **Description:** While primarily a control catalog, it is used to map penetration test findings to specific security requirements (e.g., incident response, monitoring) for remediation tracking.
 
-*   **Title:** Kali Linux Documentation
-    *   **Type:** Official Documentation / Toolset
-    *   **Author/Org:** Offensive Security (Vendor)
-    *   **URL:** https://www.kali.org/docs/
-    *   **Description:** Official documentation for the Kali Linux penetration testing distribution, detailing pre-installed tools and system administration for ethical hacking.
+*   **Title:** OWASP ASVS (Application Security Verification Standard) 4.0.3
+    *   **Type:** Standard/Checklist
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+    *   **Description:** A high-level standard and checklist that can be used to build security requirements for web applications and web APIs, often used as a scope definition tool for application penetration tests.
 
-*   **Title:** Metasploit Framework Documentation
-    *   **Type:** Official Documentation / Tool
-    *   **Author/Org:** Rapid7 (Vendor)
-    *   **URL:** https://www.metasploit.com/documentation
-    *   **Description:** Authoritative reference for the Metasploit Framework, including module usage, payload development, and post-exploitation techniques.
+*   **Title:** Cloud Security Alliance (CSA) Cloud Controls Matrix (CCM)
+    *   **Type:** Framework/Control Matrix
+    *   **Author/Org:** Cloud Security Alliance
+    *   **URL:** [https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix](https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix)
+    *   **Description:** A set of security control objectives for cloud computing, useful for assessing cloud-native infrastructure and mapping penetration test results to industry-specific cloud risks.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

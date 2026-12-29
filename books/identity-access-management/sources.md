@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T03:49:55Z
+Gathered at: 2026-12-29T03:59:46Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-63B: Digital Identity Guidelines - Identification and Authentication**
-    *   **Type:** Federal Standard / Publication
+*   **NIST SP 800-63B: Digital Identity Guidelines – Entity Authentication**
+    *   **Type:** Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/b/final
-    *   **Description:** Defines how organizations should implement digital identity services, covering identity proofing, biometric matching, and continuous authentication for access management.
+    *   **Description:** Defines security requirements for identity proofing, authentication, and continuous authentication, serving as the foundational technical reference for federal and enterprise IAM implementations.
 
-*   **NIST SP 800-53 Revision 5: Security and Privacy Controls (Identity & Authentication Family - IA)**
-    *   **Type:** Federal Standard / Control Catalog
+*   **NIST SP 800-53 Rev. 5: Security and Privacy Controls**
+    *   **Type:** Control Catalog / Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** Provides a comprehensive catalog of security controls, specifically the "IA" family, which governs identification, authentication, and access control mechanisms for information systems.
+    *   **Description:** A comprehensive set of security and privacy controls, including specific Identity and Access Management (IAM) controls such as AC-1 (Access Enforcement) and AU-9 (Audit Record Generation).
 
-*   **OWASP Top 10 2021: A01:2021 - Broken Access Control**
-    *   **Type:** Industry Framework / Checklist
+*   **OWASP Top 10 (2021)**
+    *   **Type:** Framework / Best Practice
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/A01_2021-Broken_Access_Control/
-    *   **Description:** Details common causes of access control failures (e.g., IDOR, privilege escalation) and provides mitigation strategies for implementing proper permission checks in web applications.
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** Identifies the most critical web application security risks, with "A01:2021 – Broken Access Control" specifically addressing flaws in authorization, session management, and privilege escalation.
 
-*   **OWASP Cheat Sheet Series: Authentication Cheat Sheet**
-    *   **Type:** Best Practice Guide
+*   **OWASP Authentication Cheat Sheet**
+    *   **Type:** Implementation Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
-    *   **Description:** Offers prescriptive advice on designing secure authentication systems, covering session management, rate limiting, password strength, and multi-factor authentication implementation.
+    *   **Description:** Practical guidance on secure authentication design, covering session management, password storage, MFA, and protection against common brute-force and credential-stuffing attacks.
 
-*   **CIS Controls v8: Control 5 - Account Management**
-    *   **Type:** Cybersecurity Framework / Control
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Focuses on the secure creation, maintenance, and termination of user accounts and credentials, emphasizing unique IDs, access reviews, and disabling inactive accounts.
-
-*   **MITRE ATT&CK: Credential Access (TA0006)**
-    *   **Type:** Threat Intelligence Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/tactics/TA0006/
-    *   **Description:** Catalogs adversary techniques for acquiring user and system credentials (e.g., Stealing Application Access Tokens, Brute Force), helping defenders design Identity Protection controls.
-
-*   **SANS Top 25 Security Controls: Access Control Management**
+*   **CIS Controls v8**
     *   **Type:** Best Practice / Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** A prioritized set of 18 safeguards, with Control 5 ("Account Management") and Control 6 ("Access Control Management") providing actionable steps for user provisioning, de-provisioning, and permission management.
+
+*   **CIS Benchmark for SSO (Single Sign-On)**
+    *   **Type:** Configuration Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks/single-sign-on
+    *   **Description:** Vendor-agnostic and vendor-specific best practices for securely configuring SSO solutions, emphasizing protocol security, token management, and integration hardening.
+
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A curated knowledge base of adversary tactics and techniques, including specific IAM-relevant techniques such as "Valid Accounts," "Multi-Factor Authentication (MFA) Request Generation," and "Privilege Escalation."
+
+*   **MITRE CISA: Continuous Authorization (CZM) and IAM TTPs**
+    *   **Type:** Threat Intelligence / Mappings
+    *   **Author/Org:** MITRE / CISA
+    *   **URL:** https://cisa.gov/mitre-attack
+    *   **Description:** Mapping of known real-world threats to MITRE ATT&CK, with specific focus areas on identity compromise, credential theft, and lateral movement via stolen access tokens.
+
+*   **SANS IAM 201 Report / SANS Institute Security Readiness Portal**
+    *   **Type:** Research Report / Training Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top25/
-    *   **Description:** A high-level, prioritized list of 25 technical and process controls, including specific guidance on enforcing role-based access control and protecting authentication mechanisms.
+    *   **URL:** https://www.sans.org/information-security-topics/identity-and-access-management/
+    *   **Description:** Industry-leading analyses on the current state of IAM, including threat landscapes, zero-trust adoption metrics, and guidance on reducing the attack surface of identity providers.
 
-*   **RFC 6352: The SCIM Core Protocol (Identity Management)**
-    *   **Type:** Internet Standard / RFC
-    *   **Author/Org:** Internet Engineering Task Force (IETF) - *Widely adopted in IAM vendor docs*
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc6352
-    *   **Description:** The de facto standard protocol for provisioning and deprovisioning users and groups across identity systems. While an RFC, it is central to vendor documentation for modern IAM integrations.
-
-*   **Microsoft Entra ID (formerly Azure AD) - Authentication and Access Documentation**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/entra/identity/
-    *   **Description:** Official technical documentation for Microsoft's identity platform, covering conditional access policies, MFA methods, and token issuance for cloud-based access management.
-
-*   **Okta Developer Documentation - Identity Platform Security**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Okta
-    *   **URL:** https://developer.okta.com/docs/concepts/security/
-    *   **Description:** Detailed guides on configuring Okta as an Identity Provider, including session management, API security, and best practices for securing user sign-in flows.
+*   **IETF RFC 9071: OAuth 2.0 Authorization Server Metadata (and related Identity Broker Docs)**
+    *   **Type:** Technical Protocol Specification
+    *   **Author/Org:** Internet Engineering Task Force (IETF) / OAuth 2.0 Working Group
+    *   **URL:** https://www.ietf.org/rfc/rfc8414.html (See also OIDC Discovery: https://openid.net/specs/openid-connect-discovery-1_0.html)
+    *   **Description:** Official protocol specifications for secure token issuance, service discovery, and OpenID Connect (OIDC), which form the backbone of modern SaaS and cloud IAM integrations.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
