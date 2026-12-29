@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T04:26:58Z
+Gathered at: 2026-12-29T05:42:03Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
+Here are 10 publicly available cybersecurity resources focused on **application security**:
+
+*   **OWASP Top 10**
+    *   **Type:** Awareness Document / Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A standard awareness document representing the most critical security risks to web applications, widely used as a baseline for AppSec.
+
 *   **OWASP Application Security Verification Standard (ASVS)**
-    *   **Type:** Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **Type:** Verification Standard
+    *   **Author/Org:** OWASP Foundation
     *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** Defines specific, detailed security requirements for web application systems, helping developers, testers, and organizations to align security expectations across the application development lifecycle.
+    *   **Description:** A comprehensive framework of security requirements and controls for designing, developing, and testing secure web applications.
 
-*   **NIST SP 800-53 Rev. 5: Security and Privacy Controls**
-    *   **Type:** Special Publication
+*   **NIST SP 800-218: Secure Software Development Framework (SSDF)**
+    *   **Type:** Special Publication / Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1
-    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems and organizations, providing a foundation for selecting and implementing controls that protect application data.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-218/final
+    *   **Description:** A set of fundamental secure software development practices designed to help organizations reduce vulnerabilities in their software.
 
-*   **CIS Benchmark: OWASP Top 10**
-    *   **Type:** Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS) & OWASP
-    *   **URL:** https://www.cisecurity.org/benchmark/owasp-top-10
-    *   **Description:** Provides a set of configuration and hardening benchmarks specifically aligned with the OWASP Top 10, helping security teams prioritize remediation efforts based on industry-recognized risks.
+*   **CIS Controls – Control 16: Application Software Security**
+    *   **Type:** Best Practice Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/v8
+    *   **Description:** Part of the CIS Critical Security Controls, this specific control outlines actionable steps to build and deploy secure application software.
 
-*   **MITRE ATT&CK Web Application & Cloud Security**
-    *   **Type:** Knowledge Base / Adversarial Model
+*   **MITRE CWE (Common Weakness Enumeration)**
+    *   **Type:** Dictionary / Taxonomy
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://cwe.mitre.org/
+    *   **Description:** A community-developed list of common software and hardware weakness types that have security ramifications, essential for identifying application flaws.
+
+*   **MITRE ATT&CK® for Enterprise (Software Techniques)**
+    *   **Type:** Knowledge Base / Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An open-source knowledge base of adversary behaviors and tactics, including specific techniques relevant to web application attacks, cloud infrastructure exploitation, and supply chain compromises.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, including how threat actors exploit application vulnerabilities.
 
-*   **SANS Application Security Development Lifecycle (ASDLC) Course**
-    *   **Type:** Training / Course Material
+*   **SANS Reading Room – Web Application Security**
+    *   **Type:** Research Papers / Articles
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-resources/
-    *   **Description:** Educational resources and whitepapers detailing how to integrate security into the software development lifecycle (SDLC), covering secure coding, design, and testing phases.
+    *   **URL:** https://www.sans.org/reading-room/ (filter by "Web Application Security")
+    *   **Description:** A vast collection of whitepapers, essays, and research documents written by information security professionals covering various AppSec topics.
 
-*   **OWASP Top 10 – 2021**
-    *   **Type:** Reference / List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** An industry-standard list of the most critical web application security risks, serving as a baseline for identifying and mitigating common vulnerabilities like injection, broken authentication, and sensitive data exposure.
+*   **OWASP Software Assurance Maturity Model (SAMM)**
+    *   **Type:** Maturity Model / Framework
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owaspsamm.org/
+    *   **Description:** An adaptable framework to help organizations formulate and implement a strategy for software security tailored to their specific risks and maturity level.
 
-*   **NIST SP 800-96: Guidance for Federal Government Information Technology (IT) Security**
-    *   **Type:** Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/96
-    *   **Description:** Provides guidance on applying NIST security controls to information systems, offering practical advice on how to select and implement application-specific controls within a broader security framework.
+*   **OWASP Cheat Sheet Series**
+    *   **Type:** Technical Guidance / Reference
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://cheatsheetseries.owasp.org/
+    *   **Description:** A collection of concise, high-value information sheets providing actionable guidance on specific application security topics like authentication, injection prevention, and secure headers.
 
-*   **CIS Controls v8**
-    *   **Type:** Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized list of 18 foundational safeguards that collectively mitigate the most common and impactful cyber threats, including specific controls for secure application development, configuration, and patch management.
-
-*   **Mozilla HTTP Headers Generator & Security Guidance**
-    *   **Type:** Tool / Documentation
-    *   **Author/Org:** Mozilla
-    *   **URL:** https://developernetwork.mozilla.org/en-US/docs/Web/Security/HTTP_headers
-    *   **Description:** Official vendor documentation detailing how to use HTTP headers (such as Content-Security-Policy, HSTS, and X-Frame-Options) to mitigate common web application vulnerabilities and improve browser security.
-
-*   **OWASP ASV (Application Security Verification) Testing Guide**
-    *   **Type:** Guide / Best Practices
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-verification-standard/
-    *   **Description:** Offers practical guidance on how to verify that application security requirements are met, bridging the gap between security standards and actual testing or auditing procedures.
+*   **Microsoft SDL (Security Development Lifecycle)**
+    *   **Type:** Official Vendor Documentation / Process
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://www.microsoft.com/en-us/securityengineering/sdl/
+    *   **Description:** A software development process pioneered by Microsoft that helps developers build more secure software and address security compliance requirements while reducing development costs.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

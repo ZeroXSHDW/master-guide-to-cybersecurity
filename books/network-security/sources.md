@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T05:19:20Z
+Gathered at: 2026-12-29T05:41:39Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-41: Guidelines on Secure Network Design**
-    *   **Type:** Standard/Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/41/final](https://csrc.nist.gov/pubs/sp/800/41/final)
-    *   **Description:** Provides guidelines for securing networks by considering security requirements, design principles, and implementation details to protect data confidentiality, integrity, and availability.
-
-*   **OWASP Top 10**
-    *   **Type:** Industry Standard/Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A standard awareness document for the web application security field, detailing the most critical security risks to web applications. While primarily application-focused, it often includes network-level vulnerabilities like misconfigured security controls.
-
-*   **CIS Controls v8**
+*   **Title:** NIST Cybersecurity Framework (CSF)
     *   **Type:** Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of recommended actions to protect the most critical assets against the most common and successful attacks, including specific controls for network segmentation, traffic filtering, and secure configuration.
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary set of guidelines, roadmaps, and tools to help organizations understand, manage, and reduce cybersecurity risk. While broader than just networks, it provides the foundational structure for securing network infrastructure.
 
-*   **MITRE ATT&CK**
+*   **Title:** MITRE ATT&CK
     *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, providing a comprehensive framework for understanding and predicting adversary behavior in network environments.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A curated knowledge base of techniques and tactics observed in real-world intrusions. It is essential for mapping network security controls to adversary behaviors and identifying gaps in detection and prevention.
 
-*   **SANS Top 20 Critical Cyber Security Controls**
-    *   **Type:** Report/Guideline
-    *   **Author/Org:** SANS Research
-    *   **URL:** [https://www.sans.org/cyber-security-controls/](https://www.sans.org/cyber-security-controls/)
-    *   **Description:** A set of critical controls designed to prevent the most prevalent types of successful attacks, emphasizing foundational network security practices like input validation, patch management, and logging.
+*   **Title:** CIS Controls (Center for Internet Security Benchmarks)
+    *   **Type:** Baseline / Best Practices
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** https://www.cisecurity.org/cis-controls/
+    *   **Description:** A prioritized set of important safeguards for cyber defense. Specifically, their network security controls (e.g., Network Configuration, Secure Network Services) provide actionable configuration guidelines for firewalls, routers, and switches.
 
-*   **CIS Benchmark for Network Devices**
-    *   **Type:** Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/benchmarks/network](https://www.cisecurity.org/benchmarks/network)
-    *   **Description:** Provides detailed, standardized configurations for various network operating systems and devices (routers, switches, firewalls) to reduce the attack surface and ensure secure baseline operations.
-
-*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
+*   **Title:** OWASP Top 10
     *   **Type:** Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** A catalog of security and privacy controls for information systems, including a robust set of network-related controls for boundary protection, network security, and system and communications protection.
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** While focused on application security, the OWASP Top 10 is critical for network security teams to understand how web applications interact with network services and to implement appropriate network-level protections against common web attacks.
 
-*   **Cisco Secure Access Control Lists (ACLs) Configuration Guide**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/xe-16-8/se_xe-16-8/sect_acl.html](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/xe-16-8/se_xe-16-8/sect_acl.html)
-    *   **Description:** Official vendor documentation detailing how to configure Access Control Lists on Cisco IOS devices to filter network traffic based on source, destination, port, and protocol, a fundamental network security task.
+*   **Title:** NIST SP 800-41 Guide to Firewall Policy and Practice
+    *   **Type:** Technical Guide
+    *   **Author/Org:** NIST
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41.pdf
+    *   **Description:** A detailed guide on how to design and configure firewalls to protect networks. It covers firewall architecture, configuration, and management best practices.
 
-*   **Palo Alto Networks: Threat Prevention Best Practices**
-    *   **Type:** Vendor Documentation/Whitepaper
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** [https://docs.paloaltonetworks.com/threat-prevention/](https://docs.paloaltonetworks.com/threat-prevention/)
-    *   **Description:** Official documentation and best practices from a leading next-generation firewall vendor, focusing on deploying and tuning threat prevention features to mitigate network-level attacks such as DDoS, botnets, and malware.
+*   **Title:** SANS Cyber Security Glossary
+    *   **Type:** Reference
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** SANS offers a vast library of whitepapers and glossaries. Their resources on network defense, IDS/IPS, and secure network design provide deep technical context for security professionals.
 
-*   **IETF RFC 4880: OpenPGP Message Format**
-    *   **Type:** Internet Standard
+*   **Title:** IETF RFC 768 (User Datagram Protocol) and RFC 793 (TCP)
+    *   **Type:** Standard
     *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** [https://datatracker.ietf.org/doc/html/rfc4880](https://datatracker.ietf.org/doc/html/rfc4880)
-    *   **Description:** While not exclusively network-security, this standard defines the format for PGP encrypted email, which is a critical component of securing data in transit over networks, ensuring privacy and authentication.
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc768
+    *   **Description:** Official documentation for core transport layer protocols. Understanding the precise mechanisms of UDP and TCP is fundamental for network security analysis, flow control, and protocol exploitation prevention.
+
+*   **Title:** CIS Secure Configuration Benchmarks (e.g., CIS Microsoft Windows Firewall)
+    *   **Type:** Baseline
+    *   **Author/Org:** CIS
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
+    *   **Description:** Specific, actionable configuration baselines for operating systems and network devices. These benchmarks help ensure that network endpoints and gateways are hardened against common vulnerabilities.
+
+*   **Title:** NIST SP 800-204 Recommendations for DNSSEC Implementation
+    *   **Type:** Technical Guide
+    *   **Author/Org:** NIST
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204.pdf
+    *   **Description:** Guidelines for implementing Domain Name System Security Extensions (DNSSEC) to protect against DNS spoofing and other attacks, a critical aspect of network infrastructure security.
+
+*   **Title:** Vendor Security Advisories (e.g., Cisco Security Advisories)
+    *   **Type:** Documentation / Alerts
+    *   **Author/Org:** Cisco (and other major vendors like Juniper, Fortinet)
+    *   **URL:** https://security-center.cisco.com/psd
+    *   **Description:** Official vendor documentation detailing known vulnerabilities in specific network devices. Essential for patch management and understanding the impact of flaws in the network stack.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

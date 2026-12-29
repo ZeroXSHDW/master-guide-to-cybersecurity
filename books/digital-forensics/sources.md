@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T05:09:10Z
+Gathered at: 2026-12-29T05:52:45Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-86: Guide to Forensic Support for Mobile Devices**
-    *   **Type:** Official Publication / Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/final
-    *   **Description:** A comprehensive guide detailing methods for extracting, processing, and analyzing forensic data from mobile devices, including best practices for handling different operating systems and device states.
+Here are 10 publicly available cybersecurity resources for **digital forensics**, focusing on the organizations and documentation types you requested:
 
-*   **OWASP Top 10 for Mobile Applications**
-    *   **Type:** Security Framework / Documentation
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten-for-mobile-applications/
-    *   **Description:** Outlines the most critical mobile app security risks, including insecure data storage and weak client-side authentication, which are key areas for forensic analysis in mobile app incidents.
-
-*   **CIS Benchmarks for Forensic and Incident Response**
-    *   **Type:** Implementation Benchmark / Standard
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/forensics-and-incident-response/
-    *   **Description:** Provides actionable security controls and benchmark guidance to prepare systems for forensic readiness, ensuring that logs, integrity verification, and evidence collection processes are in place.
+*   **NIST SP 800-86: Guide to Integrating Forensic Techniques into Incident Response**
+    *   **Type:** Special Publication / Guideline
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/86/final](https://csrc.nist.gov/pubs/sp/800/86/final)
+    *   **Description:** Provides comprehensive guidelines on applying **digital forensics** techniques during incident response, covering data collection, examination, analysis, and reporting.
 
 *   **MITRE ATT&CK Framework**
     *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics and techniques of observed adversary behavior, serving as a crucial resource for forensic investigators to map artifacts to known attacker campaigns.
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, essential for mapping forensic artifacts to specific threat actor behaviors.
 
-*   **SANS DFIR 550: Digital Forensics and Incident Response Fundamentals**
-    *   **Type:** Training / Course Material
+*   **SANS Digital Forensics Reading Room**
+    *   **Type:** Research Papers / Whitepapers
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/courses/dfir-550/
-    *   **Description:** A foundational course description outlining core concepts of digital evidence collection, analysis, and incident response, often accompanied by freely available whitepapers and introductory reading materials on the SANS site.
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/)
+    *   **Description:** A vast repository of peer-reviewed research papers written by SANS students and practitioners covering deep technical topics in **incident response** and **computer forensics**.
 
-*   **Log4j CVE-2021-44228 Forensic Analysis Guidelines**
-    *   **Type:** Technical Advisory / Vendor Documentation
-    *   **Author/Org:** Apache Software Foundation (ASF) / NIST NVD
-    *   **URL:** https://nvd.nist.gov/vuln/detail/CVE-2021-44228
-    *   **Description:** Official vulnerability details and references to vendor advisories that help forensic analysts identify compromised logs, exploit patterns, and indicators of compromise associated with this critical vulnerability.
+*   **CIS Controls (specifically Control 17: Incident Response Management)**
+    *   **Type:** Best Practice Framework
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
+    *   **Description:** While a broader security framework, the **CIS Controls** outline critical defensive measures and forensic readiness practices organizations must implement to detect, respond to, and recover from incidents.
 
-*   **OWASP Mobile Security Testing Guide (MSTG)**
-    *   **Type:** Testing Guide / Documentation
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-mobile-security-testing-guide/
-    *   **Description:** A detailed guide for mobile security testing that includes forensic considerations, such as checking for sensitive data in unencrypted storage and memory extraction capabilities, useful for forensic engineers.
+*   **OWASP Mobile Application Security Verification Standard (MASVS)**
+    *   **Type:** Verification Standard
+    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
+    *   **URL:** [https://mas.owasp.org/MASVS/](https://mas.owasp.org/MASVS/)
+    *   **Description:** Provides requirements for mobile app security that heavily inform **mobile device forensics**, helping analysts understand what secure vs. insecure data storage looks like on iOS and Android devices.
 
-*   **CIS Incident Response Guide**
-    *   **Type:** Best Practice Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/white-papers/incident-response-guide/
-    *   **Description:** A whitepaper providing a structured approach to handling security incidents, emphasizing evidence preservation, chain of custody, and integration with forensic workflows.
+*   **Microsoft Sysinternals Documentation**
+    *   **Type:** Official Vendor Documentation / Tool Suite
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/sysinternals/](https://learn.microsoft.com/en-us/sysinternals/)
+    *   **Description:** The official documentation for advanced Windows troubleshooting and forensic utilities, including **Process Explorer**, **Autoruns**, and **Sysmon**, which are standard tools for live system forensics.
 
-*   **MITRE D3FEND Framework**
-    *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A curated knowledge base of defensive security techniques that helps forensic professionals understand how systems can be protected and monitored, contextualizing the artifacts found during an investigation.
+*   **NIST SP 800-101 Rev. 1: Guidelines on Mobile Device Forensics**
+    *   **Type:** Special Publication / Guideline
+    *   **Author/Org:** NIST
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/101/r1/final](https://csrc.nist.gov/pubs/sp/800/101/r1/final)
+    *   **Description:** Offers detailed guidance on the preservation, acquisition, extraction, and analysis of digital evidence from **mobile devices** (smartphones, tablets).
 
-*   **NIST Incident Response Plan (IRP) Template**
-    *   **Type:** Template / Guidance
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/topics/cybersecurity/incident-response
-    *   **Description:** Official NIST guidance and templates for developing incident response plans, which include specific sections on forensic readiness and evidence handling to ensure legal and procedural compliance.
+*   **Velociraptor Official Documentation**
+    *   **Type:** Official Vendor/Open Source Documentation
+    *   **Author/Org:** Rapid7 (maintained via Velocidex)
+    *   **URL:** [https://docs.velociraptor.app/](https://docs.velociraptor.app/)
+    *   **Description:** Comprehensive documentation for **Velociraptor**, an advanced open-source endpoint visibility and digital forensics tool used for threat hunting and incident response at scale.
+
+*   **SANS DFIR Posters and Cheat Sheets**
+    *   **Type:** Reference Material / Cheat Sheets
+    *   **Author/Org:** SANS Institute (Digital Forensics and Incident Response)
+    *   **URL:** [https://www.sans.org/posters/](https://www.sans.org/posters/)
+    *   **Description:** Freely downloadable visual references and cheat sheets covering **Windows forensics**, network traffic analysis, memory forensics, and log analysis timelines.
+
+*   **MITRE D3FEND**
+    *   **Type:** Knowledge Graph / Ontology
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://d3fend.mitre.org/](https://d3fend.mitre.org/)
+    *   **Description:** A knowledge graph of cybersecurity countermeasures that complements ATT&CK. It categorizes defensive techniques, including those related to **forensic analysis**, isolation, and detection.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

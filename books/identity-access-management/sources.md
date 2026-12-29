@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T04:18:55Z
+Gathered at: 2026-12-29T05:48:11Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on Identity and Access Management (IAM), drawn from the requested sources:
+Here are 10 publicly available cybersecurity resources focused on **Identity and Access Management (IAM)**:
 
-*   **NIST Special Publication 800-63-4, Digital Identity Guidelines**
-    *   **Type:** Standard/Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf
-    *   **Description:** The foundational framework for identity management, covering digital identity lifecycle, authentication, and registration processes. It defines levels of assurance (AAL, IAL) for digital identity transactions.
+*   **NIST Special Publication 800-63: Digital Identity Guidelines**
+    *   **Type:** Standard / Guideline
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+    *   **URL:** [https://pages.nist.gov/800-63-4/](https://pages.nist.gov/800-63-4/)
+    *   **Description:** The foundational framework for digital identity, covering identity proofing, authentication, and federation lifecycle management.
 
-*   **CIS Controls v8, Control 4: Account Management**
-    *   **Type:** Control Set
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** Details specific implementation actions for managing user, admin, and service accounts, including provisioning, de-provisioning, and credential management to prevent unauthorized access.
+*   **OWASP IAM Project**
+    *   **Type:** Documentation / Cheat Sheets
+    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
+    *   **URL:** [https://owasp.org/www-project-identity-and-access-management/](https://owasp.org/www-project-identity-and-access-management/)
+    *   **Description:** Provides practical guidance, threat models, and security best practices for implementing secure identity and access controls in applications.
 
-*   **OWASP Authorization Guidance**
-    *   **Type:** Guidance/Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/
-    *   **Description:** Focuses on authorization flaws in web applications, providing testing and implementation guidelines to ensure users can only access data and functions permitted to them, preventing privilege escalation and horizontal/vertical misauthorization.
+*   **CIS Controls v8 – Control 5 & 6 (Account & Access Management)**
+    *   **Type:** Security Framework
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
+    *   **Description:** Outlines critical safeguards for **Account Management** (Control 5) and **Access Management** (Control 6), including least privilege and inventory tracking.
 
-*   **MITRE ATT&CK - T1078: Valid Accounts**
-    *   **Type:** Adversary Tactic/Technique
+*   **MITRE ATT&CK: Credential Access & Defense Evasion Tactics**
+    *   **Type:** Threat Intelligence Framework
     *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/techniques/T1078/
-    *   **Description:** Describes how adversaries obtain and use valid accounts (cloud, domain, or local) to establish access and move laterally in an environment. It highlights the IAM risks associated with credential theft and excessive privileges.
+    *   **URL:** [https://attack.mitre.org/tactics/TA0006/](https://attack.mitre.org/tactics/TA0006/)
+    *   **Description:** Maps adversary techniques used to steal credentials or bypass IAM controls (e.g., OS Credential Dumping, Token Manipulation), helping defenders build better IAM detection rules.
 
-*   **NIST SP 800-125 Rev. 3, Key Management Guidelines**
-    *   **Type:** Standard/Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-125r3.pdf
-    *   **Description:** Provides principles and practices for managing public-key certificates and secret keys, which is critical for cryptographic aspects of identity verification and secure access controls in public key infrastructure (PKI).
-
-*   **SANS Top 25 Security Controls - Account Management**
-    *   **Type:** Security Control
+*   **SANS Reading Room: Identity and Access Management**
+    *   **Type:** Research Papers / Articles
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://builds.sans.org/security-standards/sans-top-25-security-controls/
-    *   **Description:** Outlines best practices for creating, managing, and deleting accounts, emphasizing the separation of duties and the removal of unnecessary accounts to reduce the attack surface.
+    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/) *(Search "Identity and Access Management")*
+    *   **Description:** A collection of peer-reviewed whitepapers and GIAC papers covering practical IAM implementations, Zero Trust architectures, and auditing strategies.
 
-*   **OAuth 2.0 for the Intergalactic Act of Conquest (and modern IAM implementation)**
-    *   **Type:** Protocol/Specification
-    *   **Author/Org:** IETF (often referenced in OWASP/OAuth.net contexts)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc6749
-    *   **Description:** The foundational standard for token-based access control, widely used in API security and third-party logins. It defines how clients can obtain limited access to resources via authorization servers.
+*   **Microsoft Entra ID (formerly Azure AD) Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/entra/identity/](https://learn.microsoft.com/en-us/entra/identity/)
+    *   **Description:** Comprehensive guides on configuring Conditional Access, Multi-Factor Authentication (MFA), Privileged Identity Management (PIM), and hybrid identity.
 
-*   **NIST SP 800-53 Rev. 5, AC-3 Access Enforcement**
-    *   **Type:** Control
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
-    *   **Description:** A specific control within the larger security and privacy controls catalog requiring organizations to enforce system-defined access permissions, ensuring that only authenticated and authorized entities can access resources.
+*   **AWS IAM User Guide**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** [https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
+    *   **Description:** Detailed documentation on managing users, groups, roles, and policies using the principle of least privilege within AWS cloud environments.
 
-*   **CIS Benchmarks for Active Directory Domain Service**
-    *   **Type:** Hardening Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/active-directory/
-    *   **Description:** Provides recommended configurations for Active Directory to secure the identity infrastructure, including settings for password policies, account lockout, and administrative group memberships, which are central to on-premise IAM.
+*   **NIST SP 800-207: Zero Trust Architecture**
+    *   **Type:** Standard / Guideline
+    *   **Author/Org:** NIST
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-207/final](https://csrc.nist.gov/publications/detail/sp/800-207/final)
+    *   **Description:** Defines the **Zero Trust** model where identity is the new perimeter, detailing how continuous authentication and dynamic access control should be implemented.
 
-*   **OWASP Cheat Sheet Series: Authentication Cheatsheet**
-    *   **Type:** Guidance/Cheat Sheet
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
-    *   **Description:** A practical, concise guide for developers on implementing secure authentication, covering password storage, session management, multi-factor authentication (MFA), and secure cookie settings.
+*   **OWASP Authentication Cheat Sheet**
+    *   **Type:** Developer Guide
+    *   **Author/Org:** OWASP
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+    *   **Description:** Actionable technical recommendations for developers to implement secure password storage, session management, MFA, and login throttling.
+
+*   **Okta Identity Cloud Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Okta
+    *   **URL:** [https://help.okta.com/en/prod/index.html](https://help.okta.com/en/prod/index.html)
+    *   **Description:** Reference materials for enterprise IAM deployment, covering Single Sign-On (SSO), lifecycle management, API access management, and directory integration.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
