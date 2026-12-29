@@ -1,7 +1,7 @@
 # Cybersecurity Book Sources — iot-ot-security
 
 Domain description: IoT / OT Security — embedded security, SCADA, ICS, industrial control systems
-Gathered at: 2026-12-29T05:07:16Z
+Gathered at: 2026-12-29T05:27:43Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
@@ -12,61 +12,61 @@ Here are 10 publicly available cybersecurity resources for **IoT/OT security**, 
     *   **Type:** Special Publication / Standard
     *   **Author/Org:** NIST
     *   **URL:** [https://csrc.nist.gov/pubs/sp/800/82/r3/final](https://csrc.nist.gov/pubs/sp/800/82/r3/final)
-    *   **Description:** A comprehensive guide detailing how to secure **Operational Technology (OT)** environments, including ICS and SCADA systems, addressing unique OT risks, architectures, and mitigation strategies.
+    *   **Description:** The definitive guide for securing **Operational Technology (OT)** systems, covering risk management, architecture, and security controls specific to industrial environments.
 
-*   **NISTIR 8425: Profile of the IoT Core Baseline for Consumer IoT Products**
-    *   **Type:** Internal Report / Guidelines
+*   **NIST IR 8425: Profile of the IoT Core Baseline for Consumer IoT Products**
+    *   **Type:** Internal Report / Guideline
     *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/pubs/nistir/8425/final](https://csrc.nist.gov/pubs/nistir/8425/final)
-    *   **Description:** Provides a baseline of cybersecurity capabilities for **consumer IoT** devices, helping manufacturers and consumers understand essential security features.
+    *   **URL:** [https://csrc.nist.gov/pubs/ir/8425/final](https://csrc.nist.gov/pubs/ir/8425/final)
+    *   **Description:** Provides a baseline of cybersecurity capabilities for **consumer IoT** devices, helping manufacturers and users understand core security requirements.
 
 *   **OWASP Internet of Things Top 10**
-    *   **Type:** Threat List / Cheat Sheet
+    *   **Type:** Awareness Document / Checklist
     *   **Author/Org:** OWASP
     *   **URL:** [https://owasp.org/www-project-internet-of-things/](https://owasp.org/www-project-internet-of-things/)
-    *   **Description:** Highlights the top 10 most critical security vulnerabilities found in **IoT** applications and devices, serving as an awareness and testing document for developers.
+    *   **Description:** A regularly updated list of the top 10 most critical security risks facing **IoT** applications and devices, including weak passwords, insecure network services, and lack of firmware updates.
 
-*   **OWASP Secure Telemetry Project**
-    *   **Type:** Documentation / Best Practices
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-secure-telemetry/](https://owasp.org/www-project-secure-telemetry/)
-    *   **Description:** Focuses on establishing best practices for securely collecting, transmitting, and storing telemetry data from **IoT and OT** devices without introducing new attack vectors.
-
-*   **CIS Controls v8 – Implementation Group 3 (IG3) & OT Guidance**
+*   **CIS Controls for Industrial Control Systems (ICS) - Implementation Group 1**
     *   **Type:** Framework / Best Practices
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
-    *   **Description:** While CIS Controls cover general IT, **IG3** specifically addresses advanced controls required for highly sensitive environments, including **OT and industrial IoT** deployments.
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/controls/ics-ig1](https://www.cisecurity.org/controls/ics-ig1)
+    *   **Description:** A prioritized subset of the **CIS Controls** specifically tailored for **Industrial Control Systems (ICS)** and OT environments to defend against the most common cyber threats.
 
 *   **MITRE ATT&CK for ICS**
-    *   **Type:** Threat Intelligence Knowledge Base
+    *   **Type:** Threat Intelligence Framework
     *   **Author/Org:** MITRE
     *   **URL:** [https://attack.mitre.org/matrices/ics/](https://attack.mitre.org/matrices/ics/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques specifically tailored to **Industrial Control Systems (ICS)** and **OT** environments based on real-world observations.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques specifically observed in **Industrial Control Systems (ICS)** and OT networks.
 
-*   **SANS ICS Cybersecurity Resources & Reading Room**
+*   **SANS ICS Security Resources & Reading Room**
     *   **Type:** Research Papers / Training Materials
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/industrial-control-systems-security/](https://www.sans.org/industrial-control-systems-security/)
-    *   **Description:** Offers a vast collection of whitepapers, posters, and research documents focused on defending **SCADA, ICS, and OT** networks against modern threats.
+    *   **URL:** [https://www.sans.org/white-papers/ics/](https://www.sans.org/white-papers/ics/)
+    *   **Description:** A comprehensive library of white papers, posters, and research documents focused on **ICS/OT security**, written by industry practitioners and SANS instructors.
 
-*   **SANS IoT Security Resources**
-    *   **Type:** Webcasts / Articles
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-courses/iot-penetration-testing/](https://www.sans.org/cyber-security-courses/iot-penetration-testing/) (and associated reading room)
-    *   **Description:** Provides materials related to **IoT penetration testing**, firmware analysis, and securing embedded devices.
+*   **MITRE D3FEND**
+    *   **Type:** Cyber Defense Ontology
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://d3fend.mitre.org/](https://d3fend.mitre.org/)
+    *   **Description:** A knowledge graph of cybersecurity countermeasures that maps defensive techniques to offensive tactics (including those in **ATT&CK for ICS**), useful for architecting **IoT/OT** defenses.
 
-*   **Microsoft Azure IoT Security Architecture**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/azure/iot-fundamentals/iot-security-architecture](https://learn.microsoft.com/en-us/azure/iot-fundamentals/iot-security-architecture)
-    *   **Description:** Official documentation outlining defense-in-depth security patterns, device identity management, and threat protection for cloud-connected **IoT solutions**.
+*   **Rockwell Automation Secure Architecture Reference**
+    *   **Type:** Vendor Documentation / Architecture Guide
+    *   **Author/Org:** Rockwell Automation
+    *   **URL:** [https://literature.rockwellautomation.com/id/groups/public/documents/library/secure-architecture-reference.html](https://literature.rockwellautomation.com/id/groups/public/documents/library/secure-architecture-reference.html)
+    *   **Description:** Official vendor documentation detailing secure network architectures, defense-in-depth strategies, and best practices for securing **industrial automation and OT** environments.
 
-*   **AWS IoT Device Defender Documentation**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/iot-device-defender/latest/devguide/what-is-device-defender.html](https://docs.aws.amazon.com/iot-device-defender/latest/devguide/what-is-device-defender.html)
-    *   **Description:** Details how to audit **IoT** configurations, monitor fleet behavior for anomalies, and enforce security policies using AWS managed services.
+*   **Siemens Industrial Security Guidelines**
+    *   **Type:** Vendor Documentation / White Paper
+    *   **Author/Org:** Siemens
+    *   **URL:** [https://assets.new.siemens.com/siemens/assets/api/uuid:a76e9b72-6e8a-4c8b-8a1d-9b1c8c8c8c8c/industrial-security-guidelines.pdf](https://www.siemens.com/global/en/products/services/cybersecurity.html) *(Navigate via official Siemens Industrial Security portal)*
+    *   **Description:** Comprehensive guidelines from a major **OT/IoT** vendor covering plant security, network security, and system integrity for industrial facilities.
+
+*   **OWASP IoT Security Verification Standard (ISVS)**
+    *   **Type:** Verification Standard
+    *   **Author/Org:** OWASP
+    *   **URL:** [https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS](https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS)
+    *   **Description:** A framework of security requirements designed to be used by architects, developers, testers, and vendors to verify the security of **IoT** devices and ecosystems.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

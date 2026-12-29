@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T04:58:50Z
+Gathered at: 2026-12-29T05:19:20Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on network security, spanning the requested organizations and official documentation.
-
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework / Guideline
+*   **NIST SP 800-41: Guidelines on Secure Network Design**
+    *   **Type:** Standard/Guideline
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/publications/cybersecurity-framework-csf-20](https://www.nist.gov/publications/cybersecurity-framework-csf-20)
-    *   **Description:** A voluntary set of guidelines for managing cybersecurity risk. Version 2.0 updates the functions and provides a structured approach to identify, protect, detect, respond, and recover, which is highly relevant for aligning network security strategies with business objectives.
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/41/final](https://csrc.nist.gov/pubs/sp/800/41/final)
+    *   **Description:** Provides guidelines for securing networks by considering security requirements, design principles, and implementation details to protect data confidentiality, integrity, and availability.
 
-*   **OWASP Top 10 Project (Web Application Security)**
-    *   **Type:** Standard / List
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/Top10/](https://owasp.org/Top10/)
-    *   **Description:** While primarily focused on web applications, the OWASP Top 10 is a critical resource for network security teams protecting web-facing infrastructure. It details the ten most critical security risks to web applications, helping engineers secure the network endpoints where most breaches originate.
+*   **OWASP Top 10**
+    *   **Type:** Industry Standard/Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A standard awareness document for the web application security field, detailing the most critical security risks to web applications. While primarily application-focused, it often includes network-level vulnerabilities like misconfigured security controls.
 
-*   **CIS Controls v8 (Critical Security Controls)**
-    *   **Type:** Best Practices / Framework
+*   **CIS Controls v8**
+    *   **Type:** Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of actions to address the most common attack vectors and vulnerabilities. Controls 1-18 are particularly vital for network security, covering device controls, network monitoring, and access management to harden the perimeter and internal segments.
+    *   **Description:** A prioritized set of recommended actions to protect the most critical assets against the most common and successful attacks, including specific controls for network segmentation, traffic filtering, and secure configuration.
 
-*   **MITRE ATT&CK: Enterprise Matrix**
-    *   **Type:** Knowledge Base / Framework
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A curated list of adversary tactics and techniques based on real-world observations. The network-centric techniques (e.g., "Ingress Tool Transfer," "Exploitation of Public-Facing Application," "Brute Force") help security teams map their network detection capabilities to known threat behaviors.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, providing a comprehensive framework for understanding and predicting adversary behavior in network environments.
 
-*   **SANS Readiness & Recovery Planning Guide**
-    *   **Type:** Report / Guide
+*   **SANS Top 20 Critical Cyber Security Controls**
+    *   **Type:** Report/Guideline
     *   **Author/Org:** SANS Research
-    *   **URL:** [https://www.sans.org/white-papers/readiness-recovery-planning-guide/](https://www.sans.org/white-papers/readiness-recovery-planning-guide/)
-    *   **Description:** SANS publishes various white papers and guides; this example focuses on business continuity. Network security teams use such resources to define recovery time objectives (RTO) and recovery point objectives (RPO) for critical network infrastructure and data.
+    *   **URL:** [https://www.sans.org/cyber-security-controls/](https://www.sans.org/cyber-security-controls/)
+    *   **Description:** A set of critical controls designed to prevent the most prevalent types of successful attacks, emphasizing foundational network security practices like input validation, patch management, and logging.
 
-*   **Cisco Secure Network Design Guidelines**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Cisco
-    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/security/ise/1-1/1-1/design/guides/ise-design.html](https://www.cisco.com/c/en/us/td/docs/security/ise/1-1/1-1/design/guides/ise-design.html)
-    *   **Description:** Official architectural guidelines for implementing Identity Services Engine (ISE) and network segmentation. It provides best practices for designing secure network access control, which is foundational for zero-trust network architectures.
-
-*   **Palo Alto Networks Zero Trust Architecture Guide**
-    *   **Type:** White Paper / Technical Guide
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** [https://www.paloaltonetworks.com/resources/security-resources/zero-trust-architecture-guide](https://www.paloaltonetworks.com/resources/security-resources/zero-trust-architecture-guide)
-    *   **Description:** A comprehensive resource detailing how to implement a zero-trust model across network, identity, and application layers. It covers micro-segmentation, east-west traffic monitoring, and policy enforcement, key components of modern network defense.
-
-*   **Microsoft Network Security Best Practices (Azure)**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/azure/architecture/security-guide/networking/](https://learn.microsoft.com/en-us/azure/architecture/security-guide/networking/)
-    *   **Description:** Part of the Microsoft Cloud Adoption Framework, this section provides specific recommendations for securing networking resources in Azure, including NSGs, firewall configurations, private connectivity, and monitoring, serving as a template for hybrid/cloud network security.
-
-*   **NIST SP 800-41r2: Guide to Enterprise Telecommunications Security**
-    *   **Type:** Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/41/r2/final](https://csrc.nist.gov/pubs/sp/800/41/r2/final)
-    *   **Description:** An updated guide for securing telecommunications systems. It provides guidance on physical, administrative, and technical controls to protect communication networks, directly addressing infrastructure and service provider trust.
-
-*   **CIS Benchmark for Cisco IOS**
-    *   **Type:** Benchmark / Configuration Standard
+*   **CIS Benchmark for Network Devices**
+    *   **Type:** Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls/cis-benchmarks/](https://www.cisecurity.org/controls/cis-benchmarks/) *(Note: Search for "Cisco IOS" in the benchmark library)*
-    *   **Description:** A detailed list of configuration settings recommended for hardening Cisco network devices (routers/switches). It addresses default passwords, unused services, and logging, providing a concrete checklist for network device security compliance.
+    *   **URL:** [https://www.cisecurity.org/benchmarks/network](https://www.cisecurity.org/benchmarks/network)
+    *   **Description:** Provides detailed, standardized configurations for various network operating systems and devices (routers, switches, firewalls) to reduce the attack surface and ensure secure baseline operations.
+
+*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+    *   **Description:** A catalog of security and privacy controls for information systems, including a robust set of network-related controls for boundary protection, network security, and system and communications protection.
+
+*   **Cisco Secure Access Control Lists (ACLs) Configuration Guide**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/xe-16-8/se_xe-16-8/sect_acl.html](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/xe-16-8/se_xe-16-8/sect_acl.html)
+    *   **Description:** Official vendor documentation detailing how to configure Access Control Lists on Cisco IOS devices to filter network traffic based on source, destination, port, and protocol, a fundamental network security task.
+
+*   **Palo Alto Networks: Threat Prevention Best Practices**
+    *   **Type:** Vendor Documentation/Whitepaper
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** [https://docs.paloaltonetworks.com/threat-prevention/](https://docs.paloaltonetworks.com/threat-prevention/)
+    *   **Description:** Official documentation and best practices from a leading next-generation firewall vendor, focusing on deploying and tuning threat prevention features to mitigate network-level attacks such as DDoS, botnets, and malware.
+
+*   **IETF RFC 4880: OpenPGP Message Format**
+    *   **Type:** Internet Standard
+    *   **Author/Org:** Internet Engineering Task Force (IETF)
+    *   **URL:** [https://datatracker.ietf.org/doc/html/rfc4880](https://datatracker.ietf.org/doc/html/rfc4880)
+    *   **Description:** While not exclusively network-security, this standard defines the format for PGP encrypted email, which is a critical component of securing data in transit over networks, ensuring privacy and authentication.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

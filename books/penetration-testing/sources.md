@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T05:03:55Z
+Gathered at: 2026-12-29T05:24:36Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for penetration testing, focusing on the requested organizations and sources.
-
-*   **Title:** NIST SP 800-115: Technical Guide to Information Security Testing and Assessment
-    *   **Type:** Government Standard/Guide
+*   **NIST SP 800-115: Technical Guide to Information Security Testing and Assessment**
+    *   **Type:** Federal Standard / Technical Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-115/final
-    *   **Short Description:** This guide provides a structured approach to planning and executing information security tests, including penetration testing. It outlines best practices for defining test scope, managing rules of engagement, and reporting results, serving as a foundational framework for ethical hacking engagements.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/r2/final
+    *   **Description:** The foundational document for government security testing in the US. It defines testing concepts, strategies, and roles (penetration testers vs. vulnerability assessors), establishing the scope and rules of engagement for authorized security assessments.
 
-*   **Title:** OWASP Top 10: The Ten Most Critical Web Application Security Risks
-    *   **Type:** Industry Framework
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Short Description:** While not a testing methodology itself, this is the de facto standard for identifying critical web application vulnerabilities. Penetration testers use this list to prioritize findings and ensure coverage of high-impact issues like injection, broken access control, and cryptographic failures during web app assessments.
-
-*   **Title:** MITRE ATT&CK® Framework
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Short Description:** A globally accessible source of information on the tactics and techniques used by observed adversaries in the wild. Penetration testers use the ATT&CK matrix to map test activities to real-world adversary behavior, ensuring that tests simulate credible threat scenarios rather than just checking boxes.
-
-*   **Title:** SANS Penetration Testing Framework (PTF)
-    *   **Type:** Methodology/Best Practice
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/penetration-testing-framework-2/
-    *   **Short Description:** Although the full PTF is often part of paid training, SANS publishes extensive materials and summaries of their framework. It details the phases of a penetration test (pre-engagement, intelligence gathering, threat modeling, exploitation, post-exploitation, reporting) and emphasizes the importance of defining clear objectives and rules of engagement.
-
-*   **Title:** CIS Benchmarks: Penetration Testing Controls
-    *   **Type:** Security Control Guidelines
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/controls
-    *   **Short Description:** The CIS Controls provide a prioritized set of actions that help reduce the most critical threats to an organization. For penetration testers, these controls are useful for validating that identified vulnerabilities have been remediated according to industry best practices, and for understanding the expected security posture of different asset types.
-
-*   **Title:** NIST SP 800-115 Appendix B: Example Test Planning
-    *   **Type:** Reference Material
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf
-    *   **Short Description:** This specific section of the NIST guide provides concrete examples of test plans, including objectives, scope, and potential impacts. It is highly practical for testers who need to draft professional rules of engagement and risk assessment documents before initiating a penetration test.
-
-*   **Title:** OWASP Testing Guide v4.2
-    *   **Type:** Technical Guide
+*   **OWASP Web Security Testing Guide (WSTG)**
+    *   **Type:** Community Standard / Testing Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Short Description:** This detailed guide outlines specific test procedures for various web application components (e.g., authentication, authorization, data validation). It serves as a checklist of test cases for penetration testers to ensure comprehensive coverage of functional and security aspects of web applications.
+    *   **Description:** A comprehensive, up-to-date guide on how to test web applications for security vulnerabilities. It is structured around the OWASP Testing Guide v4.2 and provides detailed procedures for identifying common web app flaws like injection, XSS, and broken access control.
 
-*   **Title:** MITRE D3FEND
-    *   **Type:** Knowledge Base
+*   **CIS Controls (Consolidated ISA 2023 Edition)**
+    *   **Type:** Framework / Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** While not a penetration testing methodology itself, CIS Controls are a tiered framework of 18 critical safeguards that serve as a baseline for testing. Pentesters often use these to prioritize findings and verify if client systems meet industry-standard security postures.
+
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Taxonomy
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Short Description:** D3FEND is a comprehensive source of information on defensive and proactive cyber operations. For penetration testers, this resource helps in understanding how defenders detect and respond to attacks, allowing testers to adjust their techniques to simulate sophisticated evasion tactics or to validate detection capabilities.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on the tactics, techniques, and procedures (TTPs) used by observed adversaries. It is the de facto standard for mapping attack paths, writing test plans, and reporting results in a standardized, enterprise-recognized format.
 
-*   **Title:** Microsoft Security Development Lifecycle (SDL) Guidance for Testing
-    *   **Type:** Vendor Documentation
+*   **SANS Web Application Security (WAS) and Penetration Testing (PEN-200) Course Syllabus**
+    *   **Type:** Educational Curriculum / Methodology
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-courses/penetration-testing-pen-200/
+    *   **Description:** SANS is the industry leader in advanced security training. This public syllabus outlines their rigorous approach to penetration testing, including planning, execution, and reporting, often cited as a gold standard for professional testing workflows and lab setups.
+
+*   **OWASP Top 10 (2021 Release)**
+    *   **Type:** Document / Checklist
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** An industry-wide recognition of the most critical security risks to web applications. It acts as a mandatory starting point for any web pentest, ensuring testers systematically check for the top ten most prevalent vulnerabilities (e.g., Broken Access Control, Cryptographic Failures).
+
+*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
+    *   **Type:** Federal Standard / Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A catalog of security controls used by the US government and private sector. Pentesters use this to map vulnerabilities found during testing to specific control failures (e.g., if a tester finds unpatched software, it maps to a control weakness in SA-11, Patching).
+
+*   **OWASP Mobile Security Testing Guide (MASTG)**
+    *   **Type:** Testing Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://github.com/OWASP/owasp-mastg
+    *   **Description:** Specifically focused on mobile application security testing. It covers Android and iOS platforms, providing techniques for reverse engineering, dynamic instrumentation, and testing for mobile-specific threats like data storage and certificate pinning.
+
+*   **SANS Attack & Defense Research (ADAR) / Blue Team Resources**
+    *   **Type:** Research / Blue Teaming
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** While SANS is famous for Red Team (attacker) training, their whitepapers and resources on Blue Team (defender) operations are crucial. Pentesters use these to understand how their attacks will be detected by modern SIEMs and EDRs, helping them develop better evasion techniques and report on detection gaps.
+
+*   **Microsoft Threat and Vulnerability Intelligence (TVI) Portal**
+    *   **Type:** Vendor Documentation / Intelligence
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/engineering/
-    *   **Short Description:** While primarily for developers, Microsoft's SDL documentation includes sections on security testing, code review, and dynamic analysis. Penetration testers targeting .NET applications or Windows environments can reference these documents to understand Microsoft's security expectations and common vulnerability patterns in their ecosystem.
-
-*   **Title:** CVE Details / NVD (National Vulnerability Database)
-    *   **Type:** Vulnerability Database
-    *   **Author/Org:** NIST / MITRE
-    *   **URL:** https://nvd.nist.gov/
-    *   **Short Description:** The NVD is the primary source for Common Vulnerabilities and Exposures (CVEs) and Common Vulnerability Scoring System (CVSS) scores. Penetration testers use it to research specific vulnerabilities they have identified during testing, understand their severity, and gather references for exploitation methods and patches.
+    *   **URL:** https://www.microsoft.com/en-us/security/developer
+    *   **Description:** Official vendor documentation and intelligence from Microsoft, the dominant OS in enterprise environments. It provides detailed guidance on vulnerability detection, patch management, and specific security features (like Defender for Endpoint) that pentesters must configure, bypass, or test in controlled lab environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
