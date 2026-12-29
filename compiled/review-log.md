@@ -1,6 +1,6 @@
 # Master Guide Review Log
 
-Generated at: 2026-12-29T10:35:38Z
+Generated at: 2026-12-29T10:50:06Z
 Guide size: 85463 characters (multi-window + per-domain report mode)
 Windows: 3 x 2500 chars (beginning/middle/end)
 Coverage: 182 entries; all domains meet the minimum of 5 sources
