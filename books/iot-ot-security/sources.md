@@ -1,7 +1,7 @@
 # Cybersecurity Book Sources — iot-ot-security
 
 Domain description: IoT / OT Security — embedded security, SCADA, ICS, industrial control systems
-Gathered at: 2026-12-29T06:11:48Z
+Gathered at: 2026-12-29T06:33:06Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
@@ -9,64 +9,64 @@ Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 Here are 10 publicly available cybersecurity resources for **IoT/OT security**, focusing on the organizations you requested:
 
 *   **NIST SP 800-82 Rev. 3: Guide to Operational Technology (OT) Security**
-    *   **Type:** Special Publication / Guideline
+    *   **Type:** Special Publication / Standard
     *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/82/r3/final
-    *   **Description:** A comprehensive guide detailing how to secure **Operational Technology (OT)** systems, including ICS and SCADA, addressing unique OT performance and reliability requirements.
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/82/r3/final](https://csrc.nist.gov/pubs/sp/800/82/r3/final)
+    *   **Description:** A comprehensive guide providing recommendations for securing **Operational Technology (OT)** systems, addressing their unique performance and reliability requirements compared to traditional IT environments.
 
 *   **NIST IR 8425: Profile of the IoT Core Baseline for Consumer IoT Products**
-    *   **Type:** Internal Report / Baseline
+    *   **Type:** Internal Report / Guideline
     *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/pubs/ir/8425/final
-    *   **Description:** Provides a baseline of cybersecurity capabilities for **consumer IoT** products, helping manufacturers and consumers understand essential security features.
+    *   **URL:** [https://csrc.nist.gov/pubs/ir/8425/final](https://csrc.nist.gov/pubs/ir/8425/final)
+    *   **Description:** Outlines a baseline of recommended cybersecurity capabilities for **consumer IoT** products to help manufacturers secure devices before they reach the market.
 
 *   **OWASP Internet of Things Top 10**
     *   **Type:** Awareness Document / Checklist
     *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-internet-of-things/
-    *   **Description:** Highlights the top 10 most critical security vulnerabilities in **IoT devices** and ecosystems, serving as a starting point for developers and security testers.
+    *   **URL:** [https://owasp.org/www-project-internet-of-things/](https://owasp.org/www-project-internet-of-things/)
+    *   **Description:** Highlights the top 10 most critical security vulnerabilities in **IoT ecosystems**, including weak passwords, insecure network services, and lack of physical hardening.
 
-*   **OWASP Industrial Control Systems (ICS) Security**
-    *   **Type:** Project / Wiki
+*   **OWASP Firmware Security Testing Methodology (FSTM)**
+    *   **Type:** Testing Guide / Methodology
     *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-industrial-control-systems-security/
-    *   **Description:** Focuses on securing **ICS/OT environments**, providing guidance on threat modeling, testing, and mitigating risks specific to industrial control protocols.
+    *   **URL:** [https://github.com/scriptingxss/owasp-fstm](https://github.com/scriptingxss/owasp-fstm)
+    *   **Description:** An open-source methodology dedicated to assessing the security of embedded device firmware, a core component of **IoT and OT hardware**.
 
-*   **CIS Controls v8 – IG1 for IoT & Small Organizations**
-    *   **Type:** Framework / Best Practices
+*   **CIS Controls for ICS (Industrial Control Systems)**
+    *   **Type:** Best Practice Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/v8
-    *   **Description:** The **CIS Controls** framework includes specific Implementation Groups (IGs) that apply foundational cyber hygiene practices to resource-constrained environments like **IoT networks**.
+    *   **URL:** [https://www.cisecurity.org/controls/ics](https://www.cisecurity.org/controls/ics)
+    *   **Description:** A tailored adaptation of the **CIS Controls** specifically designed to address the unique operational constraints and security needs of Industrial Control Systems.
 
 *   **MITRE ATT&CK for ICS**
-    *   **Type:** Threat Intelligence Framework / Matrix
+    *   **Type:** Threat Intelligence Knowledge Base
     *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/matrices/ics/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques specifically observed in **Industrial Control Systems (ICS)** and OT environments.
+    *   **URL:** [https://attack.mitre.org/matrices/ics/](https://attack.mitre.org/matrices/ics/)
+    *   **Description:** A globally accessible knowledge base detailing adversary tactics and techniques observed in real-world attacks against **Industrial Control Systems (ICS)**.
 
 *   **SANS ICS Security Resources & Reading Room**
-    *   **Type:** Research Papers / Training Materials
+    *   **Type:** Research Papers / Educational Hub
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/?msc=ics
-    *   **Description:** A collection of whitepapers, research documents, and practical guides focused on defending **SCADA, ICS, and OT** infrastructure against modern threats.
+    *   **URL:** [https://www.sans.org/industrial-control-system-security/](https://www.sans.org/industrial-control-system-security/)
+    *   **Description:** A central hub offering whitepapers, webcasts, and research focused on defending **SCADA, DCS, and OT networks** from cyber threats.
 
-*   **SANS IoT Security Curriculum & Research**
-    *   **Type:** Course Syllabus / Research
+*   **SANS ICS Cybersecurity Training (Course Syllabi)**
+    *   **Type:** Training Documentation
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/iot-penetration-testing/
-    *   **Description:** Publicly available syllabi and associated research from SANS courses (like SEC567) detailing methodologies for **IoT penetration testing** and hardware hacking.
+    *   **URL:** [https://www.sans.org/cyber-security-courses/ics-scada-cyber-security/](https://www.sans.org/cyber-security-courses/ics-scada-cyber-security/)
+    *   **Description:** Publicly available course syllabi (such as **ICS410**) that outline foundational and advanced concepts for protecting industrial environments and IoT infrastructure.
 
-*   **Rockwell Automation Secure Architecture Design Guidelines**
-    *   **Type:** Vendor Documentation / Whitepaper
-    *   **Author/Org:** Rockwell Automation
-    *   **URL:** https://literature.rockwellautomation.com/idc/groups/literature/documents/wp/secure-wp001_-en-p.pdf
-    *   **Description:** Official vendor documentation outlining best practices for designing secure **OT network architectures**, implementing defense-in-depth for industrial automation.
+*   **Claroty xDome Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Claroty
+    *   **URL:** [https://claroty.com/resources/](https://claroty.com/resources/)
+    *   **Description:** Whitepapers and technical documentation from a leading vendor specializing in **Extended IoT (XIoT)** and OT visibility, threat detection, and vulnerability management.
 
-*   **Siemens Industrial Security Concepts & Guidelines**
-    *   **Type:** Vendor Documentation / Manual
-    *   **Author/Org:** Siemens
-    *   **URL:** https://support.industry.siemens.com/cs/document/109773999/industrial-security-concept-for-plants?dti=0&lc=en-WW
-    *   **Description:** Comprehensive official guidelines from Siemens on securing **plant networks and OT systems**, covering cell protection, access control, and secure communication protocols.
+*   **Nozomi Networks Resource Library**
+    *   **Type:** Official Vendor Documentation / Threat Reports
+    *   **Author/Org:** Nozomi Networks
+    *   **URL:** [https://www.nozominetworks.com/resources/](https://www.nozominetworks.com/resources/)
+    *   **Description:** Provides technical guides, threat intelligence reports, and best practices for securing **OT, IoT, and ICS networks** using passive monitoring and anomaly detection.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

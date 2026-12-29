@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T06:08:16Z
+Gathered at: 2026-12-29T06:30:13Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-115: Technical Guide to Information Security Testing and Assessment**
-    *   **Type:** NIST Special Publication
+*   **NIST Special Publication 800-115**
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf
-    *   **Description:** A foundational guide outlining the principles, scope, and methodology for planning and conducting information security testing, including risk assessment and vulnerability analysis.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf
+    *   **Description:** A comprehensive guide for conducting security assessments, including scoping, methodology, and risk identification, which is essential for structuring professional penetration tests.
 
-*   **NIST SP 800-118: Guide to Testing, Security, and Monitoring of Mobile Code**
-    *   **Type:** NIST Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/118/final
-    *   **Description:** Provides specific guidance on the risks and security testing procedures associated with mobile code, such as Java applets and ActiveX controls.
+*   **OWASP Top 10**
+    *   **Type:** Industry Standard/Reference
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** Identifies the ten most critical web application security risks (e.g., Injection, Broken Access Control), serving as a primary checklist for web penetration testing.
 
-*   **OWASP Testing Guide v4**
-    *   **Type:** Open-source Documentation
+*   **OWASP Testing Guide v4.2**
+    *   **Type:** Technical Handbook
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive, free resource that provides a step-by-step process for web application security testing, covering reconnaissance, configuration review, and specific vulnerability identification.
+    *   **Description:** A detailed, step-by-step manual for testing web applications, covering functional, configuration, and input data testing phases.
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Threat Intelligence Matrix
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, essential for understanding attacker behaviors during penetration tests.
+    *   **Description:** A curated list of adversary tactics and techniques based on real-world observations, used to organize and plan offensive security engagements and red team exercises.
 
-*   **CIS Benchmarks (v1/v2 Series)**
-    *   **Type:** Configuration Guidelines
+*   **CIS Controls v8**
+    *   **Type:** Baseline/Security Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/standards
-    *   **Description:** Free, community-driven security configuration benchmarks for operating systems, cloud platforms, and applications, used to identify misconfigurations during hardening assessments.
+    *   **URL:** https://www.cis.org/controls
+    *   **Description:** Provides a prioritized list of actionable security safeguards to prevent the most common cyber attacks, useful for benchmarking infrastructure resilience during tests.
 
-*   **SANS Pentester's Toolkit**
-    *   **Type:** Online Resource/Newsletter
+*   **CIS Benchmark for Active Directory**
+    *   **Type:** Configuration Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cis.org/benchmarks
+    *   **Description:** Specific hardening guidelines for Active Directory, helping testers identify misconfigurations that can lead to privilege escalation or lateral movement.
+
+*   **SANS Institute Security Standards**
+    *   **Type:** Educational/Certification Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/pentester-toolkit/
-    *   **Description:** A curated list of the most useful tools and resources for penetration testers, maintained by SANS instructors and industry experts, featuring a wide variety of offensive and defensive utilities.
+    *   **URL:** https://www.sans.org/resources/
+    *   **Description:** Offers deep technical content, white papers, and course materials (e.g., SEC504) that define industry best practices for penetration testing methodologies and ethics.
 
-*   **Microsoft Security Testing Guide**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/concepts/security-testing
-    *   **Description:** Official documentation detailing Microsoft's approach to security testing, including application security testing, red teaming, and vulnerability assessment for their platforms.
+*   **NIST SP 800-53 (Security and Privacy Controls)**
+    *   **Type:** Standard/Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A catalog of security and privacy controls used to develop security plans; testers use it to map vulnerabilities to specific control failures.
 
-*   **AWS Well-Architected Security Pillar**
-    *   **Type:** Cloud Security Guide
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/security-pillar.html
-    *   **Description:** Vendor documentation outlining best practices for designing and operating secure cloud workloads, useful for identifying configuration flaws in AWS environments.
+*   **Burp Suite Professional Documentation**
+    *   **Type:** Tool Documentation
+    *   **Author/Org:** PortSwigger
+    *   **URL:** https://docs.portswigger.net/
+    *   **Description:** Official documentation for one of the most popular web application security tools, including tutorials on manual testing, automation, and interpreting scanner results.
 
-*   **Google Cloud Security Testing Guide**
-    *   **Type:** Cloud Security Guide
-    *   **Author/Org:** Google
-    *   **URL:** https://cloud.google.com/architecture/security
-    *   **Description:** Official vendor resources and architectural patterns for implementing security controls in Google Cloud, including guidance on identifying and mitigating vulnerabilities.
-
-*   **CVE Dictionary**
-    *   **Type:** Vulnerability Database
-    *   **Author/Org:** CNA (MITRE Corporation)
-    *   **URL:** https://cve.mitre.org/
-    *   **Description:** A public catalog of common vulnerabilities and exposures, providing unique identifiers for publicly known information security vulnerabilities, which is critical for exploit research.
+*   **Metasploit Framework Documentation**
+    *   **Type:** Tool Documentation
+    *   **Author/Org:** Rapid7
+    *   **URL:** https://docs.rapid7.com/metasploit/
+    *   **Description:** Comprehensive guide for using the Metasploit penetration testing framework, covering module development, exploit chains, and post-exploitation techniques.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

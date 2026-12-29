@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T04:42:40Z
+Gathered at: 2026-12-29T06:30:54Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on **defensive security**:
+Here are 10 publicly available cybersecurity resources focused on **defensive security** (Blue Team):
 
 *   **NIST Cybersecurity Framework (CSF) 2.0**
     *   **Type:** Framework / Standard
     *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A widely adopted framework providing a taxonomy of high-level cybersecurity outcomes to help organizations manage and reduce cybersecurity risks through core functions like Identify, Protect, Detect, Respond, and Recover.
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** A comprehensive framework providing guidelines, best practices, and standards to help organizations manage and reduce **cybersecurity risks** through core functions like Identify, Protect, Detect, Respond, and Recover.
 
-*   **NIST SP 800-53 Rev. 5**
-    *   **Type:** Special Publication / Guidelines
+*   **NIST Special Publication 800-53 Rev. 5**
+    *   **Type:** Security Control Catalog
     *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** Provides a comprehensive catalog of security and privacy controls for information systems to protect organizational operations, assets, and individuals from diverse threats.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** A detailed catalog of **security and privacy controls** for information systems, widely used by defenders to build robust security architectures and ensure compliance.
 
 *   **OWASP Top 10**
     *   **Type:** Awareness Document / Standard
     *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A standard awareness document representing the most critical security risks to web applications, serving as a foundational guide for developers and defenders to secure their code.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** The standard awareness document for web application security, representing a broad consensus about the most critical **web application security risks** and how to defend against them.
 
-*   **OWASP Testing Guide (WSTG)**
-    *   **Type:** Guide / Methodology
+*   **OWASP Web Security Testing Guide (WSTG)**
+    *   **Type:** Testing Guide
     *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive guide detailing how to test web applications for security vulnerabilities, heavily used by defensive teams to validate application security posture and implement better protections.
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** A comprehensive guide detailing methodologies and techniques for testing the security of web applications, essential for **defensive validation** and secure development lifecycles.
 
 *   **CIS Controls v8**
-    *   **Type:** Best Practices / Framework
+    *   **Type:** Best Practices / Prioritized Controls
     *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/controls/v8
-    *   **Description:** A prioritized set of actions to protect organizations from known cyber attack vectors. It helps defenders focus on the most effective safeguards to prevent the most pervasive attacks.
+    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
+    *   **Description:** A prioritized set of **safeguards** to mitigate the most prevalent cyber attacks against systems and networks, designed for practical implementation by defenders.
 
 *   **CIS Benchmarks**
     *   **Type:** Configuration Guidelines
-    *   **Author/Org:** CIS
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks
-    *   **Description:** Vendor-agnostic, consensus-based configuration guidelines for securely setting up operating systems, middleware, software, and cloud environments to minimize attack surfaces.
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** Consensus-based, vendor-specific **secure configuration guidelines** for hardening operating systems, middleware, software, and cloud infrastructure against unauthorized access.
 
 *   **MITRE ATT&CK Framework**
     *   **Type:** Knowledge Base / Threat Model
     *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Defensive teams use it to map out threat behaviors, build detection rules, and assess security gaps.
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary **tactics and techniques** based on real-world observations, heavily used by defensive teams for threat hunting, detection engineering, and gap analysis.
 
 *   **MITRE D3FEND**
-    *   **Type:** Knowledge Graph / Ontology
+    *   **Type:** Defensive Ontology / Knowledge Graph
     *   **Author/Org:** MITRE
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A knowledge graph specifically designed for defensive cybersecurity countermeasures. It provides a standardized vocabulary to model, describe, and analyze defensive techniques mapped against offensive tactics.
+    *   **URL:** [https://d3fend.mitre.org/](https://d3fend.mitre.org/)
+    *   **Description:** A knowledge graph of **cybersecurity countermeasures** that maps directly to MITRE ATT&CK techniques, helping defenders standardize and articulate their defensive strategies.
 
 *   **SANS Reading Room**
     *   **Type:** Research Papers / Whitepapers
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-room/
-    *   **Description:** A vast, free repository of technical whitepapers and research documents written by security practitioners covering incident response, digital forensics, network defense, and vulnerability management.
+    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
+    *   **Description:** A vast collection of free, peer-reviewed whitepapers and research documents covering various **defensive security topics**, incident response, and digital forensics written by industry practitioners.
 
 *   **Microsoft Security Documentation**
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/
-    *   **Description:** Comprehensive official documentation covering zero trust architecture, Microsoft Defender configurations, Azure security best practices, and identity protection strategies for enterprise defenders.
+    *   **URL:** [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
+    *   **Description:** Comprehensive official guides, best practices, and architectural documentation for securing **cloud, hybrid, and on-premises environments** using Microsoft technologies like Azure, Defender, and Entra ID.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

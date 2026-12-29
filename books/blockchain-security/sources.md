@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T06:12:15Z
+Gathered at: 2026-12-29T06:33:32Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on **blockchain security**, drawn from the organizations you specified and official vendor documentation:
+Here are 10 publicly available cybersecurity resources focused on **blockchain security**, drawn from the organizations and sources you specified:
 
-*   **NIST IR 8301: Blockchain Networks**
-    *   **Type:** Internal Report / Guidance
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8301.pdf
-    *   **Description:** Provides a comprehensive overview of blockchain network architectures, consensus mechanisms, and associated **security considerations** for enterprise implementations.
+- **Title:** NISTIR 8301 – Blockchain Networks: Token Considerations
+  - **Type:** Internal Report (NISTIR)
+  - **Author/Org:** NIST (National Institute of Standards and Technology)
+  - **URL:** https://csrc.nist.gov/publications/detail/nistir/8301/final
+  - **Description:** Explores tokenization within blockchain networks, detailing security considerations, lifecycle management, and potential vulnerabilities associated with digital tokens.
 
-*   **NISTIR 8202: Blockchain Technology Overview**
-    *   **Type:** Internal Report
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/publications/detail/nistir/8202/final
-    *   **Description:** A foundational document explaining core blockchain concepts, cryptography used, and potential **vulnerabilities** inherent to distributed ledger technologies.
+- **Title:** NISTIR 8202 – Blockchain Technology Overview
+  - **Type:** Internal Report (NISTIR)
+  - **Author/Org:** NIST
+  - **URL:** https://csrc.nist.gov/publications/detail/nistir/8202/final
+  - **Description:** Provides a foundational technical overview of blockchain technology, including its core components, consensus mechanisms, and inherent security properties.
 
-*   **OWASP Smart Contract Top 10**
-    *   **Type:** Security Standard / Cheat Sheet
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** https://owasp.org/www-project-smart-contract-top-10/
-    *   **Description:** Lists the most critical **security risks** in smart contract development (e.g., reentrancy, access control flaws) along with mitigation strategies.
+- **Title:** OWASP Smart Contract Top 10
+  - **Type:** Security Standard / Cheat Sheet
+  - **Author/Org:** OWASP (Open Worldwide Application Security Project)
+  - **URL:** https://owasp.org/www-project-smart-contract-top-10/
+  - **Description:** A regularly updated awareness document for developers and security professionals outlining the most critical security risks found in smart contracts.
 
-*   **OWASP Web3 Security Testing Guide (WSTG)**
-    *   **Type:** Testing Framework / Guide
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-web3-security-testing-guide/
-    *   **Description:** A community-driven framework providing methodologies and tools for **penetration testing** and securing decentralized applications (dApps) and Web3 ecosystems.
+- **Title:** OWASP Web3 Security Testing Guide (WSTG-Web3)
+  - **Type:** Testing Guide
+  - **Author/Org:** OWASP
+  - **URL:** https://owasp.org/www-project-web3-security-testing-guide/
+  - **Description:** A comprehensive framework and guide for penetration testers and developers to assess the security of decentralized applications (dApps) and Web3 ecosystems.
 
-*   **CIS Controls for Web3 / Blockchain Ecosystems**
-    *   **Type:** Best Practices / Controls
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/controls/ (Search "Web3" or "Blockchain" within CIS Communities)
-    *   **Description:** While CIS is known for traditional IT benchmarks, their working groups have developed guidance mapping the **CIS Critical Security Controls** to decentralized infrastructure and digital asset protection.
+- **Title:** CIS Controls for Web3 and Blockchain
+  - **Type:** Best Practices / Guidance
+  - **Author/Org:** CIS (Center for Internet Security)
+  - **URL:** https://www.cisecurity.org/ (Search "CIS Web3" or "Blockchain" in their resources library)
+  - **Description:** Adaptations and community guidance extending the **CIS Critical Security Controls** to address unique threat vectors in Web3, DeFi, and blockchain infrastructure.
 
-*   **MITRE ATT&CK® for ICS / Emerging Threats (Blockchain Context)**
-    *   **Type:** Threat Intelligence Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** MITRE’s framework is increasingly used by researchers to map adversary **tactics, techniques, and procedures (TTPs)** targeting cryptocurrency exchanges, bridge protocols, and blockchain nodes.
+- **Title:** MITRE ATT&CK® Framework (Cryptocurrency & Financial Threats)
+  - **Type:** Threat Intelligence Knowledge Base
+  - **Author/Org:** MITRE
+  - **URL:** https://attack.mitre.org/
+  - **Description:** While not exclusively blockchain-focused, the ATT&CK matrix documents adversary tactics, techniques, and procedures (TTPs) used in cryptocurrency theft, wallet compromise, and smart contract exploitation.
 
-*   **SANS SEC554: Blockchain and Smart Contract Security**
-    *   **Type:** Course Syllabus / Research Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/blockchain-smart-contract-security/
-    *   **Description:** The publicly available syllabus and reading list for this course serve as an excellent curated resource for understanding **offensive and defensive** blockchain security practices.
+- **Title:** SANS Reading Room – Blockchain Security Research
+  - **Type:** Research Papers / Whitepapers
+  - **Author/Org:** SANS Institute
+  - **URL:** https://www.sans.org/reading-room/ (Search "blockchain security")
+  - **Description:** A repository of peer-reviewed GIAC certification papers and articles written by SANS students and researchers covering practical blockchain security, forensics, and auditing.
 
-*   **SANS Reading Room: Blockchain Security Papers**
-    *   **Type:** Whitepapers / Academic Research
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/ (Search "Blockchain")
-    *   **Description:** A repository of peer-reviewed GIAC certification papers written by practitioners covering topics like **smart contract auditing**, DeFi vulnerabilities, and node hardening.
+- **Title:** Ethereum Security Documentation
+  - **Type:** Official Vendor Documentation
+  - **Author/Org:** Ethereum Foundation
+  - **URL:** https://ethereum.org/en/developers/docs/smart-contracts/security/
+  - **Description:** The official developer documentation outlining best practices, known attack vectors (like reentrancy), and security principles for building secure smart contracts on Ethereum.
 
-*   **Ethereum Foundation: Smart Contract Security Guidelines**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Ethereum Foundation / ethereum.org
-    *   **URL:** https://ethereum.org/en/developers/docs/smart-contracts/security/
-    *   **Description:** The official developer documentation outlining best practices, known attack vectors, and recommended **security tooling** for building on the Ethereum blockchain.
+- **Title:** Hyperledger Fabric Security Model
+  - **Type:** Official Vendor Documentation
+  - **Author/Org:** Linux Foundation / Hyperledger
+  - **URL:** https://hyperledger-fabric.readthedocs.io/en/latest/security_model.html
+  - **Description:** Detailed architectural documentation explaining the permissioned security model, identity management, and cryptographic controls used in enterprise **Hyperledger Fabric** blockchains.
 
-*   **Hyperledger Fabric: Security Model & Operations Guide**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Linux Foundation / Hyperledger
-    *   **URL:** https://hyperledger-fabric.readthedocs.io/en/latest/security_model.html
-    *   **Description:** Detailed architectural documentation covering identity management (MSP), channel isolation, and **cryptographic security** models for permissioned enterprise blockchains.
+- **Title:** NISTIR 8425 – Profile of the Core Network Architecture for the Internet of Things (IoT) using Blockchain
+  - **Type:** Internal Report (NISTIR)
+  - **Author/Org:** NIST
+  - **URL:** https://csrc.nist.gov/publications/detail/nistir/8425/final
+  - **Description:** Examines the intersection of IoT and blockchain, providing security profiles and architectural guidelines for securing decentralized IoT networks using ledger technology.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
