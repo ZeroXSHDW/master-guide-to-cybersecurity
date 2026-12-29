@@ -22,6 +22,18 @@ source_list() {
   printf '%s' "$out"
 }
 
+alt_source_list() {
+  local n="$1" i out=""
+  for ((i = 0; i < n; i++)); do
+    out+="*   **Resource $i**"$'\n'
+    out+="    *   **Type:** Guide"$'\n'
+    out+="    *   **Author/Org:** Example Org"$'\n'
+    out+="    *   **URL:** https://example.com/$i"$'\n'
+    out+="    *   **Description:** Test resource $i"$'\n'
+  done
+  printf '%s' "$out"
+}
+
 echo "=== content_title_count / content_is_usable ==="
 [ "$(content_title_count '')" = "0" ] && pass "empty string counts 0" || fail "empty string count != 0"
 [ "$(content_title_count "$(source_list 4)")" = "4" ] && pass "4 titles counted" || fail "4 titles not counted"
@@ -30,6 +42,12 @@ echo "=== content_title_count / content_is_usable ==="
 content_is_usable "$(source_list 4)" && fail "4 titles incorrectly accepted" || pass "4 titles rejected"
 content_is_usable "$(source_list 5)" && pass "5 titles accepted" || fail "5 titles rejected"
 content_is_usable "" && fail "empty string accepted" || pass "empty string rejected"
+
+echo "=== bold-title (no **Title:** marker) format ==="
+[ "$(content_title_count "$(alt_source_list 10)")" = "10" ] && pass "10 bold-title entries counted" || fail "10 bold-title entries not counted"
+content_is_usable "$(alt_source_list 10)" && pass "bold-title 10 accepted" || fail "bold-title 10 rejected"
+content_is_usable "$(alt_source_list 4)" && fail "bold-title 4 incorrectly accepted" || pass "bold-title 4 rejected"
+[ "$(content_title_count "$(alt_source_list 2)")" = "2" ] && pass "2 bold-title entries counted (no inflation)" || fail "bold-title count inflated by sub-bullets"
 
 echo "=== file_title_count ==="
 BOLT_STYLE="$TMP/bolts.md"
@@ -52,6 +70,10 @@ count="$(file_title_count "$BOLT_STYLE")"
 MARKER_STYLE="$TMP/markers.md"
 source_list 7 > "$MARKER_STYLE"
 [ "$(file_title_count "$MARKER_STYLE")" = "7" ] && pass "**Title:** file counted (7)" || fail "**Title:** file count != 7"
+
+ALT_FILE="$TMP/alt.md"
+alt_source_list 8 > "$ALT_FILE"
+[ "$(file_title_count "$ALT_FILE")" = "8" ] && pass "bold-title file counted (8)" || fail "bold-title file count != 8"
 
 [ "$(file_title_count "$TMP/missing.md")" = "0" ] && pass "missing file counts 0" || fail "missing file count != 0"
 

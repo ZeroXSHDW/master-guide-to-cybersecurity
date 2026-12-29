@@ -8,9 +8,25 @@
 
 MIN_SOURCES="${MIN_SOURCES:-5}"
 
-# Count "**Title:**" markers in a string. Prints an integer (0 when absent).
+# Count entries in a string: "**Title:**" markers, or top-level bold-titled
+# bullets when markers are sparse (some models emit "*   **Title**" with nested
+# metadata bullets instead of the **Title:** marker). Prints an integer
+# (0 when absent). Mirrors src/compile.py::file_title_count.
+content_entry_count() {
+  local content="${1:-}" count alt
+  count="$(printf '%s' "$content" | grep -c '\*\*Title:\*\*' 2>/dev/null || true)"
+  if [ "${count:-0}" -lt "$MIN_SOURCES" ]; then
+    alt="$(printf '%s' "$content" | grep -cE '^\*+\s+\*\*' 2>/dev/null || true)"
+    if [ "${alt:-0}" -gt "${count:-0}" ]; then
+      count="$alt"
+    fi
+  fi
+  echo "${count:-0}"
+}
+
+# Count entries in a string. Prints an integer (0 when absent).
 content_title_count() {
-  printf '%s' "${1:-}" | grep -c '\*\*Title:\*\*' 2>/dev/null || true
+  content_entry_count "${1:-}"
 }
 
 # True when a string looks like a real source list (>= MIN_SOURCES entries).
@@ -20,17 +36,13 @@ content_is_usable() {
   [ -n "${count:-0}" ] && [ "$count" -ge "$MIN_SOURCES" ]
 }
 
-# Count entries in a source file. Falls back to bold-title bullets for formats
-# that don't use the **Title:** marker (e.g. cryptography). Prints an integer.
+# Count entries in a source file. Uses the same marker/bold-title logic as
+# content_entry_count (e.g. cryptography). Prints an integer.
 file_title_count() {
-  local file="${1:-}" count=0 alt=0
+  local file="${1:-}" content
   [ -f "$file" ] || { echo 0; return 0; }
-  count="$(grep -c '\*\*Title:\*\*' "$file" 2>/dev/null || true)"
-  if [ "${count:-0}" -lt "$MIN_SOURCES" ]; then
-    alt="$(grep -cE '^\*+\s+\*\*' "$file" 2>/dev/null || true)"
-    if [ "${alt:-0}" -gt "${count:-0}" ]; then count=$alt; fi
-  fi
-  echo "${count:-0}"
+  content="$(cat "$file" 2>/dev/null || true)"
+  content_entry_count "$content"
 }
 
 # True when a domain's entry count is below the minimum.

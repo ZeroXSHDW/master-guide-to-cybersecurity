@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T01:50:59Z
+Gathered at: 2026-12-29T02:05:21Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
--   **Title:** OWASP Application Security Verification Standard (ASVS)
-    **Type:** Standard
-    **Author/Org:** OWASP Foundation
-    **URL:** https://github.com/OWASP/ASVS
-    **Description:** A rigorous standard for evaluating the security posture of web applications and APIs, used to define and verify application security requirements.
+*   **Title:** OWASP Top 10
+    *   **Type:** Framework/Standard
+    *   **Author/Org:** OWASP (Open Web Application Security Project)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** A widely recognized standard for classifying the most critical web application security risks, including injection, broken authentication, and security misconfiguration.
 
--   **Title:** NIST SP 800-53 Revision 5
-    **Type:** Security Control Catalog
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    **Description:** Provides a catalog of security and privacy controls for federal systems, including specific guidance for software development and secure application architecture.
+*   **Title:** NIST Special Publication 800-53 Revision 5
+    *   **Type:** Security Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-53r5.pdf
+    *   **Description:** A comprehensive catalog of security and privacy controls that apply to all U.S. federal information systems, applicable to any organization seeking a structured security control framework.
 
--   **Title:** CIS Critical Security Controls (CSC) v8
-    **Type:** Best Practices Framework
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://www.cisecurity.org/controls/
-    **Description:** A set of actionable security measures that help organizations prevent, detect, and respond to cyber threats, including controls for application configuration and patching.
+*   **Title:** CIS Benchmarks for Application Security
+    *   **Type:** Implementation Guidance
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** Provides actionable, technical implementation guides and best practices for securing applications and infrastructure, covering foundational security controls like secure configurations and access management.
 
--   **Title:** SANS Application Security Checklist
-    **Type:** Checklist/Resource
-    **Author/Org:** SANS Institute
-    **URL:** https://www.sans.org/white-papers/application-security-checklist/
-    **Description:** A practical guide for developers and security professionals to assess the security of web applications, focusing on common vulnerabilities like injection and authentication flaws.
+*   **Title:** MITRE ATT&CK Framework (Web Application Attack Patterns)
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on observed cyber adversary tactics, techniques, and procedures, useful for understanding attacker behavior and mapping defenses.
 
--   **Title:** MITRE ATT&CK® Framework
-    **Type:** Knowledge Base
-    **Author/Org:** MITRE
-    **URL:** https://attack.mitre.org/
-    **Description:** While primarily focused on adversarial tactics and techniques, it provides critical context for understanding how attackers interact with applications and web servers to inform defensive strategies.
+*   **Title:** SANS SEC540: Securing Web Applications - Curriculum Overview
+    *   **Type:** Educational Resource
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-courses/sec540-securing-web-applications/
+    *   **Description:** An in-depth resource on the curriculum for securing web applications, covering secure development lifecycle (SDLC), testing methodologies, and code review practices.
 
--   **Title:** OWASP Top 10 (2021)
-    **Type:** Awareness Document
-    **Author/Org:** OWASP Foundation
-    **URL:** https://owasp.org/www-project-top-ten/
-    **Description:** An awareness document for the most critical web application security risks, including Broken Access Control, Cryptographic Failures, and Injection.
+*   **Title:** OWASP Testing Guide
+    *   **Type:** Methodology
+    *   **Author/Org:** OWASP (Open Web Application Security Project)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A step-by-step methodology for performing security testing of web applications, including functional testing, configuration checks, and vulnerability identification.
 
--   **Title:** Microsoft Secure Coding Guide
-    **Type:** Official Vendor Documentation
-    **Author/Org:** Microsoft
-    **URL:** https://learn.microsoft.com/en-us/previous-versions/msa/cc304434(v=msdn.10)?tabs=cmdline
-    **Description:** Comprehensive guidelines for writing secure code in Microsoft technologies, covering memory safety, data validation, and input sanitization.
+*   **Title:** OWASP ASVS (Application Security Verification Standard)
+    *   **Type:** Standard
+    *   **Author/Org:** OWASP (Open Web Application Security Project)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** A multi-level standard that describes a wide range of specific technical requirements that can be met to achieve a secure application, useful for benchmarking security efforts.
 
--   **Title:** NIST Secure Software Development Framework (SSDF)
-    **Type:** Guide
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://www.nist.gov/itl/it-security-resources/internet-security-customer-guide/secure-software-development
-    **Description:** Provides a comprehensive list of security practices for producing secure software, which organizations can tailor to their development lifecycle.
+*   **Title:** Microsoft Secure Application Development Lifecycle (SDL) Documentation
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/previous-versions/msal/microsoft-security-development-lifecycle
+    *   **Description:** Official vendor documentation detailing Microsoft's internal process for building secure software, which serves as a public model for integrating security into the development lifecycle.
 
--   **Title:** OWASP Testing Guide
-    **Type:** Standard/Guide
-    **Author/Org:** OWASP Foundation
-    **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    **Description:** The definitive resource for security testing web applications, covering both automated and manual testing strategies for identifying vulnerabilities.
+*   **Title:** NIST SP 800-121: Guideline on Security and Privacy in Public Cloud Computing
+    *   **Type:** Guideline
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SPI/NIST.SPI.800121.pdf
+    *   **Description:** Although focused on cloud, this guide provides crucial context for application security in cloud environments, including responsibilities shared between providers and customers for securing application layers.
 
--   **Title:** Cisco Application Security White Paper
-    **Type:** White Paper
-    **Author/Org:** Cisco Systems
-    **URL:** https://www.cisco.com/c/en/us/products/security/index.html
-    **Description:** Offers vendor-specific insights and best practices for securing application layers, including integration with network security technologies and zero-trust principles.
+*   **Title:** OWASP Secure Coding Practices Abstract (S1M3)
+    *   **Type:** Best Practices
+    *   **Author/Org:** OWASP (Open Web Application Security Project)
+    *   **URL:** https://owasp.org/www-project-sam/
+    *   **Description:** Part of the OWASP Secure Software Self-Assessment (S-AMP) project, offering a set of secure coding practices and abstracts to help developers avoid common vulnerabilities at the code level.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

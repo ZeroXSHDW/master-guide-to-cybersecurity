@@ -2,6 +2,20 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.8.1] - 2026-12-29
+
+### Fixed
+- Accept bold-titled source lists from FreeLLMAPI format drift: `content_entry_count` in `loop/lib.sh` counts `**Title:**` markers and falls back to top-level bold-titled bullets when markers are sparse, so gather accepts responses that use `*   **Title**` with nested metadata bullets instead of rejecting them after 5 retries and keeping stale sources
+- Refactor `file_title_count` to share the same counting logic (parity with `src/compile.py::file_title_count`)
+
+### Added
+- Regression tests for the bold-title format (bash logic suite 27 assertions; Python suite 16 tests)
+
+### Verified
+- Fake-API gather with bold-title responses succeeds: 10 sources saved atomically, mode 644, no temp leftovers or placeholders
+- `make parity` and the canonical bash compile on a temp copy with an alt-format network-security file: coverage 180 entries, network-security 10, no thin domains, 64/64 coverage assertions
+- `make check` green: 27 bash assertions, 64 coverage assertions, 16 unit tests, 21 smoke assertions, ShellCheck clean
+
 ## [1.8.0] - 2026-12-29
 
 ### Added

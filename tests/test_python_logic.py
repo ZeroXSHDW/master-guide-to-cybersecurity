@@ -82,6 +82,34 @@ class CompileCoverageTests(unittest.TestCase):
                 )
             self.assertEqual(compile_mod.file_title_count(path), 5)
 
+    def test_file_title_count_bold_fallback_ten(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "sources.md")
+            lines = []
+            for i in range(10):
+                lines.append(f"*   **Resource {i}**\n")
+                lines.append(f"    *   **Type:** Guide\n")
+                lines.append(f"    *   **Author/Org:** Example Org\n")
+                lines.append(f"    *   **URL:** https://example.com/{i}\n")
+                lines.append(f"    *   **Description:** Test resource {i}\n")
+            with open(path, "w") as f:
+                f.write("".join(lines))
+            self.assertEqual(compile_mod.file_title_count(path), 10)
+
+    def test_file_title_count_ignores_indented_metadata(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "sources.md")
+            with open(path, "w") as f:
+                f.write(
+                    "*   **Resource 0**\n"
+                    "    *   **Type:** Guide\n"
+                    "    *   **Author/Org:** Example Org\n"
+                    "*   **Resource 1**\n"
+                    "    *   **Type:** Guide\n"
+                    "    *   **Author/Org:** Example Org\n"
+                )
+            self.assertEqual(compile_mod.file_title_count(path), 2)
+
     def test_file_title_count_missing_file(self):
         self.assertEqual(compile_mod.file_title_count(os.path.join(tempfile.gettempdir(), "missing.md")), 0)
 
