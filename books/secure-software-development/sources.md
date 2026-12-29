@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T02:19:43Z
+Gathered at: 2026-12-29T02:28:50Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for secure software development, focusing on the requested organizations:
+Here are 10 publicly available cybersecurity resources for secure software development, focusing on the requested organizations and sources:
+
+*   **NIST SP 800-53**
+    *   **Type:** Standard / Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** The federal standard for Minimum Security Requirements for Federal Information Systems and Organizations. It provides a catalog of security and privacy controls used to secure systems, widely adopted as a baseline for secure development and deployment practices in many organizations.
+
+*   **OWASP Application Security Verification Standard (ASVS)**
+    *   **Type:** Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+    *   **Description:** A best-practices checklist and criteria for validating application security controls. It defines specific functional and quality requirements for applications to ensure they are developed with security in mind, serving as a benchmark for security verification and testing.
+
+*   **CIS Secure Software Development Lifecycle (SDLC) Benchmark**
+    *   **Type:** Benchmark / Control Set
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls/cis-sdlc-benchmark/](https://www.cisecurity.org/controls/cis-sdlc-benchmark/)
+    *   **Description:** A set of actionable and objective controls specifically designed to help organizations build security into their software development lifecycle. It covers areas such as threat modeling, secure coding, and code review to mitigate vulnerabilities early in the process.
+
+*   **MITRE CURE / CWE (Common Weakness Enumerations)**
+    *   **Type:** Knowledge Base / Enumeration
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://cwe.mitre.org/](https://cwe.mitre.org/)
+    *   **Description:** A structured, hierarchical catalog of software weakness concepts that are common in software development. It provides a standard language for expressing the different causes of security vulnerabilities, helping developers and auditors understand and classify flaws like buffer overflows or SQL injection.
+
+*   **SANS Secure Coding Training / Code Auditing Standards**
+    *   **Type:** Training / Guidance
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/cyber-security-courses/secure-coding/](https://www.sans.org/cyber-security-courses/secure-coding/)
+    *   **Description:** While SANS is known for its training, their public guidance and course materials often reference specific secure coding standards for languages like C, C++, Java, and C#. They provide practical guidance on identifying and fixing common coding errors that lead to security vulnerabilities.
+
+*   **Microsoft Security Development Lifecycle (SDL)**
+    *   **Type:** Framework / Official Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/security/assurance/framework/](https://learn.microsoft.com/en-us/security/assurance/framework/)
+    *   **Description:** Microsoft’s official approach to integrating security into the software development process. It outlines principles, activities, and deliverables for secure development, including threat modeling, static analysis, and security testing, which has been influential in defining modern SDLC practices.
 
 *   **OWASP Top 10**
-    *   **Type:** Framework / Standard
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A critical awareness document for web application security risks; represents a consensus about the most critical security issues for web application security, serving as a baseline for secure development practices.
+    *   **Type:** Educational Tool / List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/Top10/](https://owasp.org/Top10/)
+    *   **Description:** An initiative to educate developers on the critical security risks facing web applications. It lists the ten most critical application security weaknesses (e.g., Broken Access Control, Cryptographic Failures) and provides guidance on how to identify and mitigate them, serving as a primary reference for secure coding priorities.
 
-*   **NIST SP 800-53 (Security and Privacy Controls for Federal Information Systems and Organizations)**
-    *   **Type:** Guide / Standard
+*   **NIST SP 800-63**
+    *   **Type:** Standard / Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** An extensive catalog of security and privacy controls for use in developing and maintaining information system security programs; the "AU," "SC," and "DE" families are particularly relevant for software security.
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/63](https://csrc.nist.gov/pubs/sp/800/63)
+    *   **Description:** Digital Identity Guidelines that focus on the security of authentication and identity proofing processes. For developers building identity management systems or login features, this resource provides the technical requirements for secure credential storage, multi-factor authentication, and session management.
 
-*   **CIS Controls v8**
+*   **CIS Controls (Version 8)**
     *   **Type:** Framework / Best Practices
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of cyberdefense actions and best practices; specifically, Control 10 ("Securely Configure Internet-Facing Systems") and Control 13 ("Securely Configure Standard Software") directly impact software development and deployment.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** Although often associated with infrastructure, the CIS Controls include specific items related to secure configuration and development, such as implementing automated host-based vulnerability management and ensuring secure coding practices. It provides a prioritized set of actions to mitigate the most prevalent cyber risks, including those introduced during software development.
 
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base / Matrix
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible matrix of adversary tactics and techniques based on real-world observations; helps developers understand how their software might be exploited and where security controls should be implemented.
-
-*   **SANS Secure Coding Standards (C/C++ and Java)**
-    *   **Type:** Standard / Best Practices
-    *   **Author/Org:** SANS Institute / CERT
-    *   **URL:** https://www.sans.edu/cyber-security-resources/cert-secure-coding-rules.php
-    *   **Description:** Rule-based security standards derived from the CERT C and Java coding standards; provides detailed, prescriptive rules for eliminating specific vulnerabilities in source code.
-
-*   **NIST SP 800-63 (Digital Identity Guidelines)**
-    *   **Type:** Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63
-    *   **Description:** Guidelines for digital identity, including authentication and lifecycle management; essential for developers implementing login systems, multi-factor authentication (MFA), and identity verification.
-
-*   **OWASP Testing Guide v4**
-    *   **Type:** Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A collection of web application security testing tools, techniques, and knowledge; helps developers and testers systematically identify vulnerabilities in their applications.
-
-*   **CIS Benchmarks (e.g., Microsoft IIS, Apache, Nginx)**
-    *   **Type:** Configuration Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Highly detailed recommendations for hardening specific software and infrastructure components; ensures that servers, databases, and middleware are configured securely during the deployment phase of software development.
-
-*   **MITRE CWE (Common Weakness Enumerations)**
-    *   **Type:** Reference / Taxonomy
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://cwe.mitre.org/
-    *   **Description:** A structured list of common software weaknesses (e.g., buffer overflows, SQL injection) that cause security vulnerabilities; useful for developers to understand root causes and for static analysis tools to classify issues.
-
-*   **Microsoft Secure Software Development Framework (SSDF)**
-    *   **Type:** Framework / Guidance
-    *   **Author/Org:** Microsoft (NIST-based)
-    *   **URL:** https://www.nist.gov/itl/checklist
-    *   **Description:** While NIST publishes the core SSDF (SP 800-218), Microsoft provides extensive vendor-specific documentation on implementing it; offers practical guidance on integrating security into the software development lifecycle (SDLC).
+*   **CISA Secure Software Development Practices**
+    *   **Type:** Guidance / Recommendations
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** [https://www.cisa.gov/secure-software-development](https://www.cisa.gov/secure-software-development)
+    *   **Description:** Official guidance from CISA promoting secure software development practices. It includes recommendations aligned with the Cybersecurity Act, detailing specific practices like conducting source code analysis, securing development environments, and managing third-party components to reduce vulnerabilities in the software supply chain.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

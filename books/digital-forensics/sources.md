@@ -1,80 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T02:19:31Z
+Gathered at: 2026-12-29T02:28:41Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
--   **NIST Computer Forensics and Incident Response (CFIR)**
-    -   **Title:** NIST Computer Forensics and Incident Response (CFIR)
-    -   **Type:** Standards & Framework
-    -   **Author/Org:** National Institute of Standards and Technology (NIST)
-    -   **URL:** [https://csrc.nist.gov/CFIR](https://csrc.nist.gov/CFIR)
-    -   **Description:** The primary federal framework for digital forensics in the US, providing guidelines for incident response, forensic acquisition, and analysis to ensure admissibility in legal proceedings.
+*   **NIST Special Publication 800-86 Guide to Forensic Support for Voice over Internet Protocol (VoIP)**
+    *   **Type:** Government Publication / Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/final
+    *   **Description:** This publication provides guidance on the forensic support of VoIP communications, covering packet capture, log analysis, and evidentiary considerations for digital investigators.
 
--   **NIST SP 800-86 (Forensic Examination of Digital Evidence)**
-    -   **Title:** NIST SP 800-86: Guide to Forensic Examinations of Digital Evidence
-    -   **Type:** Technical Special Publication
-    -   **Author/Org:** National Institute of Standards and Technology (NIST)
-    -   **URL:** [https://csrc.nist.gov/pubs/sp/800/86/r1/final](https://csrc.nist.gov/pubs/sp/800/86/r1/final)
-    -   **Description:** A comprehensive, practical guide for forensic examiners, detailing best practices for the preservation, examination, and documentation of digital evidence.
+*   **OWASP WebGoat – Forensic Module**
+    *   **Type:** Training Platform / Tool
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-webgoat/
+    *   **Description:** While primarily a security training platform, WebGoat includes modules that help users understand client-side data leakage and log analysis, providing a foundational skill set for web application digital forensics.
 
--   **OWASP Digital Forensics**
-    -   **Title:** OWASP Digital Forensics
-    -   **Type:** Community Resource / Whitepaper
-    -   **Author/Org:** Open Web Application Security Project (OWASP)
-    -   **URL:** [https://owasp.org/www-community/Digital_Forensics](https://owasp.org/www-community/Digital_Forensics)
-    -   **Description:** Focuses on web application and server forensics, providing resources on log analysis, source code forensics, and handling web-based attacks.
+*   **CIS Benchmarks for Endpoint Forensics**
+    *   **Type:** Security Benchmark / Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** CIS Controls and Benchmarks help organizations identify critical artifacts (logs, registry keys, file systems) that should be preserved and analyzed during forensic investigations to detect intrusions.
 
--   **CIS Forensic and Incident Response**
-    -   **Title:** CIS Forensic and Incident Response
-    -   **Type:** Benchmark / Initiative
-    -   **Author/Org:** Center for Internet Security (CIS)
-    -   **URL:** [https://www.cisecurity.org/forensics-and-incident-response](https://www.cisecurity.org/forensics-and-incident-response)
-    -   **Description:** A suite of resources including benchmarks and guides that help organizations prepare for, detect, and respond to incidents, often serving as the "first responder" phase of forensics.
+*   **MITRE ATT&CK Framework – Discovery Tactic**
+    *   **Type:** Knowledge Base / Adversarial Tactic Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/tactics/TA0007/
+    *   **Description:** MITRE ATT&CK maps adversary behavior to technical indicators. The "Discovery" tactic specifically lists techniques (e.g., File and Directory Discovery, Query Registry) that forensic analysts look for in logs and disk images.
 
--   **MITRE ATT&CK**
-    -   **Title:** The MITRE ATT&CK Framework
-    -   **Type:** Knowledge Base
-    -   **Author/Org:** MITRE
-    -   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    -   **Description:** While not exclusively forensics, it is a critical resource for mapping observed IOCs and TTPs to known adversary techniques, guiding the scope and hypothesis of forensic investigations.
+*   **SANS Institute DFIR Certification (GCFA/GCFE)**
+    *   **Type:** Professional Certification / Educational Material
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** https://www.sans.org/cyber-security-training/cyber-security-certifications/gcfa-gforensics/
+    *   **Description:** The GCFE (GIAC Certified Forensic Examiner) and GCFA (GIAC Certified Forensic Analyst) courses provide deep-dive training into operating system forensics, memory analysis, and malware reverse engineering.
 
--   **SANS DF101 (Digital Forensics)**
-    -   **Title:** SANS DF101: Digital Forensics
-    -   **Type:** Training / Course
-    -   **Author/Org:** SANS Institute
-    -   **URL:** [https://www.sans.org/cyber-security-academy/courses/digital-forensics-df-101/](https://www.sans.org/cyber-security-academy/courses/digital-forensics-df-101/)
-    -   **Description:** A foundational, publicly documented course covering core concepts of memory forensics, disk forensics, and mobile forensics, serving as a standard curriculum.
+*   **Velociraptor (by Aaron Spencer)**
+    *   **Type:** Open-Source Tool / Documentation
+    *   **Author/Org:** Aaron Spencer / Velocidrome Security
+    *   **URL:** https://github.com/vmihailenco/velociraptor
+    *   **Description:** A rapid endpoint forensics and IR tool that allows investigators to collect artifacts (processes, file hashes, registry keys) in real-time across a fleet of Windows and Linux endpoints.
 
--   **Veracrypt (Cryptography Forensics)**
-    -   **Title:** VeraCrypt - Advanced Encryption
-    -   **Type:** Tool / Software
-    -   **Author/Org:** VeraCrypt Team
-    -   **URL:** [https://www.veracrypt.fr/en/VeraCrypt.html](https://www.veracrypt.fr/en/VeraCrypt.html)
-    -   **Description:** The de facto tool for handling encrypted volumes. Forensic professionals use it to understand and test encryption standards to confirm data is encrypted or to attempt recovery if credentials are known.
+*   **Autopsy – Digital Forensics Framework**
+    *   **Type:** Open-Source Software
+    *   **Author/Org:** Foundation for Digital Evidence and Water Forensics (Sleuth Kit Project)
+    *   **URL:** https://www.autopsy.org/
+    *   **Description:** Autopsy is an open-source GUI for the Sleuth Kit (libforensics) that allows digital forensic examiners to manage and analyze case files, recover deleted files, and perform timeline analysis.
 
--   **Autopsy Forensic Browser**
-    -   **Title:** Autopsy Forensic Browser
-    -   **Type:** Tool / Software
-    -   **Author/Org:** Sleuth Kit / Digital Forensics & Fraud
-    -   **URL:** [https://www.sleuthkit.org/autopsy/](https://www.sleuthkit.org/autopsy/)
-    -   **Description:** A free, open-source GUI that allows users to conduct a complete forensic examination on local media or remote devices, used extensively in basic triage and case work.
+*   **Microsoft Windows Forensics Blog (Security Research)**
+    *   **Type:** Vendor Documentation / Blog
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://blogs.microsoft.com/on-the-path-to-zero-trust/
+    *   **Description:** Microsoft's security blogs often publish detailed forensic analysis of recent attacks, providing specific file paths, registry keys, and event log IDs that investigators can use to identify compromise indicators.
 
--   **Galleta (Android Forensics)**
-    -   **Title:** Galleta - Android Forensics Tool
-    -   **Type:** Tool / Software
-    -   **Author/Org:** Digital Forensics (Magnetic One / Galleta)
-    -   **URL:** [https://github.com/magneticone/galleta](https://github.com/magneticone/galleta)
-    -   **Description:** An open-source tool designed to parse Android databases (SQLite) to extract call logs, SMS, contacts, and application logs, crucial for mobile forensics.
+*   **Elastic Security Forensics Documentation**
+    *   **Type:** Vendor Documentation / Platform Guide
+    *   **Author/Org:** Elastic
+    *   **URL:** https://www.elastic.co/guide/en/security/current/index.html
+    *   **Description:** This resource details how to use Elastic's Kibana and Security solution to perform threat hunting and forensics using data ingested from SIEMs, covering process tree analysis and network connection mapping.
 
--   **WinHex / X-Ways**
-    -   **Title:** X-Ways Forensics
-    -   **Type:** Tool / Software
-    -   **Author/Org:** X-Ways Software
-    -   **URL:** [https://www.x-ways.net/](https://www.x-ways.net/)
-    -   **Description:** A professional-grade hex editor and forensic analysis tool used for low-level analysis of disk images, MFT analysis, and recovery of deleted files at the raw level.
+*   **Volatility – Memory Forensics Framework**
+    *   **Type:** Open-Source Tool / Documentation
+    *   **Author/Org:** Volatility Foundation
+    *   **URL:** https://www.volatilityfoundation.org/
+    *   **Description:** Volatility is the industry-standard framework for analyzing RAM images. It allows forensic analysts to extract network connections, running processes, and injected code from memory dumps to understand active compromise.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

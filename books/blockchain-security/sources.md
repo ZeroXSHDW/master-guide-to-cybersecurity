@@ -1,78 +1,72 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T02:19:05Z
+Gathered at: 2026-12-29T02:28:15Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on blockchain security, drawn from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
+Here are 10 publicly available cybersecurity resources focused on blockchain security, featuring guidance from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation.
 
-*   **Title:** OWASP Blockchain Security Cheat Sheet
-    *   **Type:** Cheat Sheet / Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Blockchain_Security_Cheat_Sheet.html
-    *   **Description:** A concise guide covering common security issues in blockchain applications, including smart contract vulnerabilities, key management, and oracle manipulation, with mitigation strategies.
+*   **Title:** OWASP Smart Contract Top 10
+    *   **Type:** Industry Framework / Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-smart-contract-security/
+    *   **Description:** Provides a curated list of the top ten security risks for smart contracts, including access control flaws, reentrancy, and oracle manipulation, along with mitigation strategies.
 
-*   **Title:** NIST Post-Quantum Cryptography Standards for Blockchain
-    *   **Type:** Federal Standard / Report
+*   **Title:** NIST Cryptographic Key Management (SP 800-57 Part 1)
+    *   **Type:** Federal Standard / Whitepaper
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/projects/post-quantum-cryptography
-    *   **Description:** Details NIST’s finalized post-quantum cryptographic algorithms (e.g., CRYSTALS-Kyber, CRYSTALS-Dilithium, Falcon, SPHINCS+) which are critical for securing blockchain networks against future quantum computing threats.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/part-1/r5/upd1/final
+    *   **Description:** While not blockchain-specific, this document is critical for blockchain security as it defines the requirements for cryptographic key management, which is the foundation for securing wallets, private keys, and node operations in distributed ledgers.
 
-*   **Title:** CIS Controls for Blockchain Networks
+*   **Title:** CIS Controls for Blockchain
     *   **Type:** Security Control Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** While CIS Controls are general-purpose, their framework is widely adapted for blockchain infrastructure to manage node security, key custody, and supply chain integrity. This link provides the core framework applicable to decentralized infrastructure.
+    *   **Description:** CIS provides general security controls that are adaptable to blockchain environments. Specific community-driven adaptations and case studies on applying CIS Benchmarks to manage blockchain nodes and APIs are available through CIS partner resources.
 
-*   **Title:** MITRE ATT&CK for Blockchain
-    *   **Type:** Threat Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** MITRE’s threat intelligence platform, which includes tactics, techniques, and procedures (TTPs) relevant to crypto-asset theft, smart contract exploits, and network layer attacks (e.g., 51% attacks, sybil attacks).
+*   **Title:** MITRE ATT&CK® Crypto
+    *   **Type:** Adversary Technique Matrix
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/matrix/
+    *   **Description:** An open-source knowledge base of adversary tactics and techniques based on observed real-world intrusions. It is increasingly used to map attack vectors against cryptocurrency exchanges and wallets.
 
-*   **Title:** SANS Institute: Blockchain Security Fundamentals
-    *   **Type:** Course / Training Material
-    *   **Author/Org:** SANS Technology Institute
-    *   **URL:** https://www.sans.edu/cyber-security-training/
-    *   **Description:** SANS offers specialized courses (such as SEC430 and newer blockchain-specific modules) that cover technical aspects of securing distributed ledgers, consensus mechanisms, and private key management.
+*   **Title:** SANS Institute: Blockchain Security 101
+    *   **Type:** Training / Educational Module
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/blockchain-security/
+    *   **Description:** SANS offers white papers and training modules that outline the unique security challenges of blockchain technology, including consensus mechanism vulnerabilities and the importance of off-chain data security.
 
-*   **Title:** Ethereum Smart Contract Security Best Practices
-    *   **Type:** Official Documentation
-    *   **Author/Org:** Ethereum Foundation / Ethereum Developer Docs
-    *   **URL:** https://ethereum.org/en/developers/docs/
-    *   **Description:** Official vendor documentation that includes sections on smart contract security, common pitfalls (reentrancy, overflow), and recommended coding standards for Ethereum-based applications.
+*   **Title:** Ethereum Security Guidelines
+    *   **Type:** Official Vendor/Developer Documentation
+    *   **Author/Org:** Ethereum Foundation
+    *   **URL:** https://ethereum.org/en/developers/docs/security/
+    *   **Description:** Official documentation providing best practices for Ethereum developers, covering smart contract security, key management, and avoiding common pitfalls like integer overflow or underflow (pre-EIP-1014).
 
-*   **Title:** Bitcoin Whitepaper: "Decentralized Payment Networks"
-    *   **Type:** Foundational Document
-    *   **Author/Org:** Satoshi Nakamoto / Bitcoin Core Developer Documentation
-    *   **URL:** https://bitcoin.org/bitcoin.pdf
-    *   **Description:** The original whitepaper that defines the foundational security properties of blockchain, including proof-of-work, hash chains, and Byzantine fault tolerance, which are essential for understanding base-layer security.
+*   **Title:** Bitcoin Core Security Model
+    *   **Type:** Official Protocol Documentation
+    *   **Author/Org:** Bitcoin Core Development Team
+    *   **URL:** https://bitcoincore.org/
+    *   **Description:** Documentation detailing the trust assumptions and security model of the Bitcoin protocol, including how nodes verify transactions and the implications of running full nodes versus SPV clients for security.
 
-*   **Title:** Web3 Security Cheat Sheet
-    *   **Type:** Cheat Sheet / Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Web3_Security_Cheat_Sheet.html
-    *   **Description:** Focuses specifically on decentralized applications (dApps), covering risks related to multi-sig wallets, DeFi protocols, token standards, and front-running attacks.
+*   **Title:** Web3 Security Best Practices (Chainalysis)
+    *   **Type:** Threat Intelligence / Research Report
+    *   **Author/Org:** Chainalysis
+    *   **URL:** https://www.chainalysis.com/reports/
+    *   **Description:** Provides in-depth analysis of blockchain exploits, smart contract vulnerabilities, and wallet security breaches, offering data-driven insights into current threat landscapes.
 
-*   **Title:** NIST SP 800-57 Part 1: Recommendation for Key Management
-    *   **Type:** Standard
+*   **Title:** Solana Security Documentation
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Solana Labs
+    *   **URL:** https://docs.solana.com/
+    *   **Description:** Developer-oriented security documentation specific to the Solana blockchain, addressing risks related to its proof-of-history consensus mechanism and program (smart contract) development.
+
+*   **Title:** NIST Post-Quantum Cryptography for Blockchain
+    *   **Type:** Research / Whitepaper
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/part1/r4/upd2/final
-    *   **Description:** Although not blockchain-specific, this NIST standard is critical for blockchain security as it outlines best practices for generating, distributing, and storing cryptographic keys, which are the root of security in most blockchain systems.
-
-*   **Title:** Chainalysis: Crypto Threat Report
-    *   **Type:** Vendor Report / Research
-    *   **Author/Org:** Chainalysis (Official Vendor)
-    *   **URL:** https://www.chainalysis.com/resources/reports/
-    *   **Description:** Provides data-driven insights into cryptocurrency security threats, including exploit patterns, ransomware payment flows, and DeFi hacks, helping security teams understand current real-world attack vectors.
-
-*   **Title:** OpenZeppelin: Smart Contract Security Best Practices
-    *   **Type:** Official Documentation / Library
-    *   **Author/Org:** OpenZeppelin
-    *   **URL:** https://docs.openzeppelin.com/contracts
-    *   **Description:** Documentation for the most widely used smart contract library in the Ethereum ecosystem, including security guidelines for writing safe, audited, and upgradeable smart contracts.
+    *   **URL:** https://csrc.nist.gov/pqcs
+    *   **Description:** Addresses the long-term security of blockchain systems by standardizing post-quantum cryptographic algorithms that can protect against future quantum computing threats to elliptic curve cryptography used in most blockchains.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

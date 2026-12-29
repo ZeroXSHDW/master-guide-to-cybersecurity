@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — cloud-security
 
 Domain description: Cloud Security — AWS/Azure/GCP security, container security, Kubernetes, serverless
-Gathered at: 2026-12-29T02:17:36Z
+Gathered at: 2026-12-29T02:26:53Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-- **Title:** NIST Special Publication 800-207: Zero Trust Architecture  
-  **Type:** NIST Publication  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://csrc.nist.gov/publications/detail/sp/800-207/final  
-  **Description:** Provides a comprehensive framework for zero trust principles, emphasizing "never trust, always verify" across cloud environments to enhance security posture.
+*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A high-level framework for managing and reducing cyber risk. Version 2.0 provides an updated structure with six functions (Govern, Identify, Protect, Detect, Respond, Recover) that is widely applicable to cloud security risk management.
 
-- **Title:** NIST Cybersecurity Function Framework (CSF) 2.0  
-  **Type:** NIST Framework  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://www.nist.gov/cyberframework  
-  **Description:** A voluntary framework for identifying, protecting, detecting, responding to, and recovering from cyber risks, widely adopted for cloud security governance.
+*   **Title:** NIST SP 800-145: Guidelines on Security and Privacy in Public Cloud Computing
+    *   **Type:** Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-145.pdf
+    *   **Description:** Offers a set of security and privacy guidelines for public cloud services, including a risk assessment framework and a catalog of security controls specific to cloud environments.
 
-- **Title:** CIS Benchmarks: Cloud Security Best Practices  
-  **Type:** CIS Benchmark  
-  **Author/Org:** Center for Internet Security (CIS)  
-  **URL:** https://benchmarks.cisecurity.org/  
-  **Description:** Offers a collection of hardened configuration guides and best practices for various cloud providers (e.g., AWS, Azure, GCP) to reduce attack surfaces.
+*   **Title:** NIST SP 800-207: Security and Privacy Controls for Cloud Computing
+    *   **Type:** Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf
+    *   **Description:** Provides a set of cloud-specific security and privacy controls, including an additional category of controls for cloud service providers, supplementing the controls found in NIST SP 800-53.
 
-- **Title:** OWASP Cloud Security Guide  
-  **Type:** OWASP Resource  
-  **Author/Org:** Open Web Application Security Project (OWASP)  
-  **URL:** https://owasp.org/www-project-cloud-security/  
-  **Description:** Provides guidelines on securing cloud applications, focusing on common threats such as misconfiguration, insecure APIs, and shared technology vulnerabilities.
+*   **Title:** CIS Cloud Controls Benchmark (AWS, Azure, GCP)
+    *   **Type:** Benchmark / Checklist
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks/
+    *   **Description:** Comprehensive, prescriptive lists of specific configuration checks and best practices for major cloud platforms (AWS, Azure, Google Cloud). These benchmarks help organizations harden their cloud infrastructure against common misconfigurations.
 
-- **Title:** MITRE ATT&CK Cloud Navigator  
-  **Type:** MITRE Adversarial Tactics  
-  **Author/Org:** MITRE Corporation  
-  **URL:** https://attack.mitre.org/navigator/  
-  **Description:** An interactive tool and knowledge base that maps adversary tactics and techniques specifically relevant to cloud environments, aiding in threat modeling and detection.
+*   **Title:** OWASP Cloud Security Project
+    *   **Type:** Project / Guidance
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-cloud-security/
+    *   **Description:** An OWASP project focused on cloud security, offering resources such as the Cloud Top 10 (cloud-specific top threats), threat models, and guidelines for secure cloud application development and deployment.
 
-- **Title:** SANS Cyber Security Cloud Security Resources  
-  **Type:** SANS Institute Report/Resource  
-  **Author/Org:** SANS Institute  
-  **URL:** https://www.sans.org/cloud-security/  
-  **Description:** Curated articles, reports, and training materials from SANS experts focusing on practical cloud security challenges, zero trust, and secure architecture.
+*   **Title:** MITRE ATT&CK Cloud Framework
+    *   **Type:** Knowledge Base / Adversarial Tactics
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/matrices/enterprise/
+    *   **Description:** While primarily an enterprise matrix, the MITRE ATT&CK framework includes specific tactics and techniques relevant to cloud environments (e.g., cloud infrastructure, data stores). It maps attacker behaviors to help blue teams improve threat detection and response in cloud settings.
 
-- **Title:** AWS Well-Architected Framework: Security Pillar  
-  **Type:** Vendor Documentation  
-  **Author/Org:** Amazon Web Services (AWS)  
-  **URL:** https://docs.aws.amazon.com/wellarchitected/latest/security-pillar.html  
-  **Description:** Detailed guidance on securing workloads on AWS, covering data protection, identity and access management, and continuous monitoring.
+*   **Title:** SANS Cloud Security Handbook
+    *   **Type:** Guide / Handbook
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** SANS provides various white papers and guides on cloud security, including the "SANS Cloud Security Handbook" and related resources that cover cloud infrastructure security, identity management, and data protection strategies.
 
-- **Title:** Microsoft Azure Security Benchmark  
-  **Type:** Vendor Documentation  
-  **Author/Org:** Microsoft Azure  
-  **URL:** https://docs.microsoft.com/en-us/azure/security/benchmark/  
-  **Description:** A set of security best practices and recommendations for deploying workloads on Microsoft Azure, aligned with various compliance standards.
+*   **Title:** AWS Well-Architected Framework
+    *   **Type:** Framework / Guidance
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/framework/
+    *   **Description:** A set of architectural guidance, best practices, and tools to help customers design and operate scalable, high-performing, resilient, and secure workloads in AWS. The Security pillar is particularly relevant for cloud security.
 
-- **Title:** Google Cloud Security Best Practices  
-  **Type:** Vendor Documentation  
-  **Author/Org:** Google Cloud  
-  **URL:** https://cloud.google.com/security/best-practices  
-  **Description:** Guidance on implementing secure architectures on Google Cloud Platform, including identity, data, and network security principles.
+*   **Title:** Microsoft Azure Security Benchmark
+    *   **Type:** Documentation / Best Practices
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/benchmark/azure/
+    *   **Description:** A comprehensive set of security best practices for Microsoft Azure, covering identity and access management, data protection, network security, and more, helping users secure their Azure environments.
 
-- **Title:** CIS Controls (v8) - Secure Cloud Data  
-  **Type:** CIS Control  
-  **Author/Org:** Center for Internet Security (CIS)  
-  **URL:** https://www.cisecurity.org/controls/  
-  **Description:** Specifically references Control 11 (Secure Data) and others relevant to protecting data at rest and in transit within cloud environments.
+*   **Title:** Google Cloud Security Best Practices
+    *   **Type:** Documentation / Guidance
+    *   **Author/Org:** Google
+    *   **URL:** https://cloud.google.com/docs/overview/security-best-practices
+    *   **Description:** Official Google Cloud documentation providing best practices for securing workloads on Google Cloud, including guidance on identity, access, data, and network security.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

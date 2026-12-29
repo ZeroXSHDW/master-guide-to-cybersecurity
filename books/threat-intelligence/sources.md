@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T02:20:14Z
+Gathered at: 2026-12-29T02:29:10Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally curated repository of real-world adversary tactics, techniques, and procedures (TTPs), primarily focused on enterprise environments. It is a foundational resource for mapping threat intelligence to defensive controls.
-
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Standards & Framework
+*   **NIST Cybersecurity Framework (CSF)**
+    *   **Type:** Framework/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary set of standards, guidelines, and best practices that help organizations manage and reduce cybersecurity risk, including threat intelligence integration into the "Identify" and "Detect" functions.
+    *   **Short Description:** A voluntary, comprehensive risk management standard for identifying, protecting, detecting, responding to, and recovering from cybersecurity incidents.
+
+*   **MITRE ATT&CK®**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Short Description:** A globally accessible source of information on observed cyber adversary behavior, providing a framework for understanding tactics, techniques, and procedures (TTPs).
+
+*   **OWASP Threat Intelligence Guide**
+    *   **Type:** Documentation/White Paper
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-threat-intelligence/
+    *   **Short Description:** Community-driven resources and guidelines focused on applying threat intelligence specifically to web application security and related infrastructure.
+
+*   **CIS Controls**
+    *   **Type:** Control Set
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Short Description:** Actionable cyber defense best practices that protect the people, processes, and assets of an organization from common and emerging threats.
+
+*   **SANS ICS Threat Intelligence Report**
+    *   **Type:** Report/Publication
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Short Description:** Periodic publications detailing emerging threats to Operational Technology (OT) and Industrial Control Systems (ICS), often free to download for registered users.
+
+*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
+    *   **Type:** Database/List
+    *   **Author/Org:** Cybersecurity and Security Infrastructure Agency (CISA)
+    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    *   **Short Description:** A list of CVEs that have been actively exploited in the wild, used by federal agencies and the public to prioritize patching efforts.
+
+*   **Shodan Internet Search Engine**
+    *   **Type:** Platform/Database
+    *   **Author/Org:** Shodan
+    *   **URL:** https://www.shodan.io/
+    *   **Short Description:** A search engine that indexes Internet-connected devices, allowing threat hunters to discover exposed services, hosts, and potential attack surfaces.
+
+*   **VirusTotal**
+    *   **Type:** Platform
+    *   **Author/Org:** Palo Alto Networks (Vendor Docs)
+    *   **URL:** https://www.virustotal.com/
+    *   **Short Description:** A free service that analyzes files, URLs, IP addresses, and domains using anti-malware engines, OS sandboxing, and machine learning techniques.
+
+*   **NIST SP 800-151 Guide to Industrial Control Systems (ICS) Security**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-151.pdf
+    *   **Short Description:** Provides recommendations for securing ICS environments against specific threats, including supply chain attacks and remote exploitation.
 
 *   **OWASP Top 10**
-    *   **Type:** Standard / Best Practice
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **Type:** Standard
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** An influential document that serves as an industry-awareness standard for web application security risks. It provides a baseline for identifying and addressing the most critical web application security flaws.
-
-*   **CIS Controls v8 (Specifically Control 3 & 5)**
-    *   **Type:** Best Practices / Control Baselines
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/scontrols
-    *   **Description:** A prioritized set of the most important actions that organizations should take to defend against the most prevalent and exploited threats. Control 3 (Data Configuration) and Control 5 (Security Assessments) are directly relevant to threat intel ingestion and validation.
-
-*   **SANS Threat Intelligence 101 (White Paper)**
-    *   **Type:** Educational White Paper
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/threat-intelligence-101/
-    *   **Description:** A publicly available introductory resource that defines threat intelligence, outlines the difference between raw data and actionable intel, and discusses the intelligence lifecycle.
-
-*   **NIST SP 800-114: A Guide to the Use of Cryptographic Techniques and Applications for the Internet Protocol (IP)**
-    *   **Type:** Special Publication / Guide
-    *   **Author/Org:** NIST
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-114.pdf
-    *   **Description:** While focused on IP security, this document underpins secure data exchange, which is critical for safely sharing and consuming threat intelligence feeds via encrypted channels.
-
-*   **OWASP Threat Intelligence Maturity Model**
-    *   **Type:** Framework / Model
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-threat-intelligence/
-    *   **Description:** A community-driven project providing a maturity model to assess an organization’s threat intelligence capability, along with toolkits and best practices for operationalizing intel.
-
-*   **CIS Security Controls Benchmark - Windows 11/10**
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** CIS
-    *   **URL:** https://www.cis.org/benchmarks/windows-controls
-    *   **Description:** Provides specific, verifiable settings for operating systems to reduce attack surface. In threat intelligence, this helps prioritize alerts based on known exploited vulnerabilities (CISA KEV) mapped to these control gaps.
-
-*   **SANS Incident Handling Playbook**
-    *   **Type:** Operational Guide / Template
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/playbooks/
-    *   **Description:** Publicly accessible templates for incident response that integrate threat intelligence findings into triage, containment, and eradication workflows.
-
-*   **MITRE ATT&CK Navigator**
-    *   **Type:** Interactive Tool
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/tools/navigator/
-    *   **Description:** An open-source tool that allows users to visualize, layer, and share ATT&CK tactics and techniques. It is commonly used by threat intel teams to map indicators to known adversary behaviors and generate shareable visual reports.
+    *   **Short Description:** An industry-wide initiative to improve the security of web applications by identifying the ten most critical application security risks.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

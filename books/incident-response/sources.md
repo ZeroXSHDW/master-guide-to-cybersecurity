@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — incident-response
 
 Domain description: Incident Response — IR playbooks, forensics, containment, eradication, recovery
-Gathered at: 2026-12-29T02:18:07Z
+Gathered at: 2026-12-29T02:27:22Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide**
-    *   **Type:** Federal Standard / Guide
+*   **NIST SP 800-61 Revision 2: Computer Security Incident Handling Guide**
+    *   **Type:** Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/upd2/final
-    *   **Description:** The foundational U.S. federal guide for handling computer security incidents, providing a lifecycle approach including preparation, detection and analysis, containment, and post-incident activity.
+    *   **Description:** The primary federal standard for incident handling, providing a comprehensive framework for developing and maintaining an incident response program, including preparation, detection/analysis, containment, and recovery.
 
-*   **OWASP Incident Response Cheat Sheet**
-    *   **Type:** Cheat Sheet / Quick Reference
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Incident_Response_Cheat_Sheet.html
-    *   **Description:** A concise, step-by-step guide focused on web application security incidents, covering immediate actions, communication, and evidence preservation for development and security teams.
-
-*   **CIS Incident Response Guide**
-    *   **Type:** Technical Guide
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/insights/technical-guides/cis-guide-for-incident-response
-    *   **Description:** A practical resource that outlines the incident response lifecycle, including recommended processes for detection, containment, eradication, recovery, and lessons learned.
-
-*   **MITRE ATT&CK: Incident Response Framework**
-    *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** While primarily an adversary emulation knowledge base, MITRE ATT&CK is essential for IR to map observed behaviors to known TTPs (Tactics, Techniques, and Procedures) to identify the scope and sophistication of an incident.
-
-*   **SANS Institute: Incident Response Training and Resources**
-    *   **Type:** Training / Educational Resource
+*   **SANS Institute: Incident Response (IR) Framework**
+    *   **Type:** White Paper / Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/incident-response/
-    *   **Description:** Provides overview of IR concepts, links to SANS courses (like FOR508), and resources on building IR plans, including the classic "IR 101" steps (Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned).
+    *   **URL:** https://www.sans.org/white-papers/incident-response
+    *   **Description:** Offers structured guides and white papers on IR planning, team composition, and tabletop exercises, often including the SANS "Six-Phase" model for effective response workflows.
 
-*   **CISA: Incident Response Plan (IRP) Template**
-    *   **Type:** Template / Tool
-    *   **Author/Org:** CISA (Cybersecurity and Infrastructure Security Agency)
-    *   **URL:** https://www.cisa.gov/resources-tools/resources/incident-response-plan-template
-    *   **Description:** A government-issued template to help organizations create a comprehensive, executable Incident Response Plan, including sections for roles, responsibilities, and specific incident types.
+*   **CIS Incident Response Guidelines**
+    *   **Type:** Implementation Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/guidelines
+    *   **Description:** Provides actionable, prioritized controls and procedures specifically tailored for breach and incident response, including containment strategies and post-incident review checklists.
 
-*   **CrowdStrike: Incident Response Playbook**
-    *   **Type:** Vendor Documentation / Playbook
-    *   **Author/Org:** CrowdStrike
-    *   **URL:** https://www.crowdstrike.com/resources/incident-response-playbook/
-    *   **Description:** A vendor-specific but broadly applicable playbook that details technical steps for investigating and responding to various threat scenarios using EDR data and threat intelligence.
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base / Model
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** While primarily a threat model, ATT&CK is essential for IR to map adversary behaviors (tactics, techniques, and procedures) observed during incidents, helping responders understand the scope and impact of attacks.
 
-*   **Microsoft: Security Incident Response Guidance**
-    *   **Type:** Vendor Documentation / Guide
+*   **OWASP Incident Response Checklist**
+    *   **Type:** Checklist / Guide
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-incidents/
+    *   **Description:** Focuses specifically on web application and API incidents, providing checklists for data exposure assessment, communication strategies, and securing application layers post-incident.
+
+*   **CISA Cyber Incident Response Plan Template**
+    *   **Type:** Template / Guide
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/resources-tools/resources/cyber-incident-response-plan-template
+    *   **Description:** A practical, fill-in-the-blank template designed to help organizations rapidly develop their own tailored incident response plans, including roles, communication plans, and recovery steps.
+
+*   **Microsoft Secure Score & Incident Response Docs**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/windows/security/operating-system-security/incident-response-guidance
-    *   **Description:** Official Microsoft guidance focused on Windows environments, covering how to investigate, contain, and recover from security incidents using Microsoft security tools and best practices.
+    *   **URL:** https://learn.microsoft.com/en-us/security/
+    *   **Description:** Official documentation detailing how to use Microsoft Sentinel, Defender for Endpoint, and Azure Monitor for automated detection, triage, and response workflows within the Microsoft 365 security ecosystem.
 
-*   **Google: Incident Response Best Practices**
-    *   **Type:** Vendor Documentation / Blog/Article
-    *   **Author/Org:** Google (Threat Analysis Group)
-    *   **URL:** https://cloud.google.com/blog/products/identity-security/google-cloud-security-incident-response-best-practices
-    *   **Description:** High-level best practices for cloud-native incident response, emphasizing automation, visibility, and structured processes, particularly relevant for organizations using GCP or similar cloud architectures.
-
-*   **AWS: Incident Response and Forensics**
-    *   **Type:** Vendor Documentation / Whitepaper
+*   **AWS Incident Response Playbooks**
+    *   **Type:** Technical Documentation
     *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://aws.amazon.com/blogs/mt/when-an-incident-occurs-incident-response-and-forensics/
-    *   **Description:** Detailed guidance on conducting IR and forensics in an AWS environment, covering specific services like CloudTrail, GuardDuty, and the use of AMI snapshots for evidence preservation.
+    *   **URL:** https://docs.aws.amazon.com/whitepapers.html
+    *   **Description:** Cloud-specific guides from AWS on responding to security incidents in cloud environments, covering isolation of resources, log preservation in S3, and leveraging AWS Security Hub for findings triage.
+
+*   **Google Security Operations (SecOps) Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Google Cloud
+    *   **URL:** https://cloud.google.com/assured-workloads
+    *   **Description:** Technical resources for integrating Google Cloud's security services (like Chronicle and Assured Workloads) into IR processes, including API references for automated response actions and alert management.
+
+*   **NIST IR 8341: Implementing a Zero Trust Architecture (ZTA)**
+    *   **Type:** Report
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/ir/8341/final
+    *   **Description:** Although focused on ZTA, this resource is critical for IR because it outlines how to verify and limit user access during an incident, providing a structured approach to containment and recovery in modern cloud environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
