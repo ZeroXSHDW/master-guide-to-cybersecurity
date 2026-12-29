@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T06:25:11Z
+Gathered at: 2026-12-29T06:46:17Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-53: Security and Privacy Controls**
-    *   **Type:** Government Standard / Publication
+*   **Title:** NIST Framework for Improving Critical Infrastructure Cybersecurity (NIST CSF)
+    *   **Type:** Official Framework / Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final
-    *   **Description:** A comprehensive list of baseline security and privacy requirements and controls to protect the confidentiality, integrity, and availability of organizational information systems.
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary framework to help organizations improve their security posture by identifying, protecting, detecting, responding to, and recovering from cyber threats. It is widely used for mapping and assessing network security controls.
 
-*   **OWASP Top 10**
-    *   **Type:** Industry Standard / Checklist
+*   **Title:** OWASP Top 10 for API Security
+    *   **Type:** Security Project / Best Practices
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A standard awareness document for developers and web application security representing the most critical security risks to web applications, which helps guide network and application security hardening.
+    *   **URL:** https://owasp.org/www-project-top-10/
+    *   **Description:** While primarily focused on web applications, the OWASP Top 10 (including the API variant) is critical for network security teams managing API gateways and network boundaries, detailing common vulnerabilities such as broken authentication and injection.
 
-*   **CIS Controls v8**
-    *   **Type:** Industry Standard / Framework
+*   **Title:** CIS Network Security Controls (CIS Controls v8)
+    *   **Type:** Implementation Guidance / Baseline
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Prioritized actions that can be taken to build a resilient security posture against current and emerging threats, covering network configuration, incident response, and vulnerability management.
+    *   **Description:** A prioritized set of 18 specific controls that, when implemented, provide a strong baseline for network security. These controls are actionable, cost-effective, and designed to reduce the risk of cyber incidents across an organization's network.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base / Tactic & Technique Library
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base / Threat Intelligence
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information and modeling based on real-world observations of adversarial networks, used to model adversary behavior and measure detection capabilities in network security.
+    *   **Description:** An openly available knowledge base of adversary tactics and techniques observed in real-world attacks. Network security professionals use it to test their defenses, map detection logic (SIEM rules), and understand how threats move through a network.
 
-*   **SANS Top 20 Open Vulnerabilities**
-    *   **Type:** Educational Resource / List
+*   **Title:** SANS Top 25 Internet-Security Risks
+    *   **Type:** Research / Security Metrics
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/blog/top-20-open-vulnerabilities/ (Note: Specific lists rotate; SANS Training also provides static resources)
-    *   **Description:** While specific lists rotate, SANS provides extensive publicly available training materials and articles detailing common network vulnerabilities, misconfigurations, and exploitation techniques for defense-in-depth strategies.
+    *   **URL:** https://www.sans.org/top25/
+    *   **Description:** An independent, peer-reviewed list of the 25 most critical security risks that threaten enterprise systems, networks, and data. It helps security teams prioritize remediation efforts based on objective data rather than fear.
 
-*   **Cisco IOS Command Reference**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/software/
-    *   **Description:** Official technical documentation detailing the configuration and management of Cisco network operating systems, essential for securing routers, switches, and firewalls in enterprise networks.
+*   **Title:** Cisco Designing Networks for Zero Trust Security
+    *   **Type:** Vendor Documentation / Guide
+    *   **Author/Org:** Cisco
+    *   **URL:** https://www.cisco.com/c/en/us/solutions/collateral/security/designing-networks-for-zero-trust-security.html
+    *   **Description:** Official vendor documentation outlining how to implement Zero Trust Architecture (ZTA) in network infrastructure. It covers principles such as least privilege, device trust scoring, and micro-segmentation to secure modern enterprise networks.
 
-*   **Microsoft Network Security Reference Architecture**
+*   **Title:** Fortinet Network Security Best Practices
     *   **Type:** Vendor Documentation / Whitepaper
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/
-    *   **Description:** Guides for designing, deploying, and managing network security for Windows-based environments, including Active Directory, firewall rules, and secure tunneling configurations.
-
-*   **IETF RFC 9001 (IPsec Security Policy Specification)**
-    *   **Type:** Internet Standard
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc9001
-    *   **Description:** Defines the security policy specification for IPsec, which is fundamental for understanding how to configure and manage secure IP communications over networks.
-
-*   **Check Point Security Gateway Configuration Guide**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Check Point Software Technologies
-    *   **URL:** https://support.checkpoint.com/index.html?content=CPSC
-    *   **Description:** Official documentation for configuring Check Point firewalls, focusing on policy management, traffic inspection, and threat prevention features for corporate network perimeters.
-
-*   **Fortinet FortiOS Administration Guide**
-    *   **Type:** Vendor Documentation
     *   **Author/Org:** Fortinet
-    *   **URL:** https://docs.fortinet.com/
-    *   **Description:** Comprehensive guides for managing Fortinet security gateways, covering firewall policies, SSL inspection, and integrated threat prevention features critical for network security.
+    *   **URL:** https://www.fortinet.com/resources/security-center/best-practices.html
+    *   **Description:** A collection of technical guides and whitepapers from Fortinet focused on securing network edges, firewalls, and next-generation security gateways. It provides configuration benchmarks for mitigating common network-level attacks.
+
+*   **Title:** Palo Alto Networks Network Security Framework
+    *   **Type:** Vendor Documentation / Reference
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** https://docs.paloaltonetworks.com/
+    *   **Description:** Extensive official documentation for Palo Alto’s next-generation firewalls and network security platforms. It includes implementation guides, threat prevention policies, and best practices for securing network traffic at scale.
+
+*   **Title:** NIST SP 800-41 Rev. 1 - Guidelines on Firewalls and Firewall Policy
+    *   **Type:** Special Publication / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/41/r1/upd1/final
+    *   **Description:** A detailed technical guideline for organizations looking to implement firewall strategies. It covers the types of firewalls, architectural designs, and policy considerations essential for defining secure network perimeters.
+
+*   **Title:** OWASP Cheat Sheet Series: Network Security
+    *   **Type:** Best Practices / Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html
+    *   **Description:** A concise, practical resource for securing network connections. It covers best practices for TLS configuration, DNS security, and securing data in transit, providing quick references for network administrators and developers.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

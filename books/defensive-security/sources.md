@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T06:30:54Z
+Gathered at: 2026-12-29T06:51:15Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on **defensive security** (Blue Team):
+Here are 10 publicly available cybersecurity resources focused on defensive security, formatted as a Markdown bullet list:
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework / Standard
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+*   **Title:** NIST Cybersecurity Framework (CSF)
+    *   **Type:** Framework/Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** A comprehensive framework providing guidelines, best practices, and standards to help organizations manage and reduce **cybersecurity risks** through core functions like Identify, Protect, Detect, Respond, and Recover.
+    *   **Short Description:** A voluntary framework that provides a policy-centric approach to understanding, managing, and reducing cyber risk. It is widely adopted for baseline defensive posture and risk management.
 
-*   **NIST Special Publication 800-53 Rev. 5**
-    *   **Type:** Security Control Catalog
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-    *   **Description:** A detailed catalog of **security and privacy controls** for information systems, widely used by defenders to build robust security architectures and ensure compliance.
+*   **Title:** CIS Controls (v8)
+    *   **Type:** Control Set
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Short Description:** A prioritized set of actions for the most critical cyber defense needs. The CIS Controls offer a clear and unambiguous starting point to address the most common cyber risks.
 
-*   **OWASP Top 10**
-    *   **Type:** Awareness Document / Standard
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** The standard awareness document for web application security, representing a broad consensus about the most critical **web application security risks** and how to defend against them.
-
-*   **OWASP Web Security Testing Guide (WSTG)**
-    *   **Type:** Testing Guide
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
-    *   **Description:** A comprehensive guide detailing methodologies and techniques for testing the security of web applications, essential for **defensive validation** and secure development lifecycles.
-
-*   **CIS Controls v8**
-    *   **Type:** Best Practices / Prioritized Controls
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
-    *   **Description:** A prioritized set of **safeguards** to mitigate the most prevalent cyber attacks against systems and networks, designed for practical implementation by defenders.
-
-*   **CIS Benchmarks**
-    *   **Type:** Configuration Guidelines
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** Consensus-based, vendor-specific **secure configuration guidelines** for hardening operating systems, middleware, software, and cloud infrastructure against unauthorized access.
-
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base / Threat Model
+*   **Title:** MITRE ATT&CK
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary **tactics and techniques** based on real-world observations, heavily used by defensive teams for threat hunting, detection engineering, and gap analysis.
+    *   **URL:** [https://attack.mitre.org](https://attack.mitre.org)
+    *   **Short Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations. It is essential for defensive security teams to map detections and understand threat actor behavior.
 
-*   **MITRE D3FEND**
-    *   **Type:** Defensive Ontology / Knowledge Graph
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://d3fend.mitre.org/](https://d3fend.mitre.org/)
-    *   **Description:** A knowledge graph of **cybersecurity countermeasures** that maps directly to MITRE ATT&CK techniques, helping defenders standardize and articulate their defensive strategies.
+*   **Title:** OWASP Testing Guide
+    *   **Type:** Standard/Documentation
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-testing/](https://owasp.org/www-project-testing/)
+    *   **Short Description:** Provides a comprehensive methodology and checklist for web application security testing, helping defenders identify and remediate vulnerabilities in web applications.
 
-*   **SANS Reading Room**
-    *   **Type:** Research Papers / Whitepapers
+*   **Title:** SANS CyberSecurity Summit Materials
+    *   **Type:** Training/Education Resources
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
-    *   **Description:** A vast collection of free, peer-reviewed whitepapers and research documents covering various **defensive security topics**, incident response, and digital forensics written by industry practitioners.
+    *   **URL:** [https://www.sans.org/cyber-security-summit/](https://www.sans.org/cyber-security-summit/)
+    *   **Short Description:** SANS offers various free webinars, slide decks, and training resources that cover defensive techniques, incident response, and threat intelligence for security professionals.
 
-*   **Microsoft Security Documentation**
-    *   **Type:** Official Vendor Documentation
+*   **Title:** NIST SP 800-53 (Security and Privacy Controls)
+    *   **Type:** Standard/Document
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Short Description:** A catalog of security and privacy controls for federal systems, which serves as a robust reference for implementing defensive controls in any organization's security program.
+
+*   **Title:** OWASP Top 10
+    *   **Type:** Document/Listing
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Short Description:** A regular update to represent the state of web application security issues. It helps defenders prioritize remediation efforts for the most critical and common web vulnerabilities.
+
+*   **Title:** Microsoft Defender for Endpoint Documentation
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
-    *   **Description:** Comprehensive official guides, best practices, and architectural documentation for securing **cloud, hybrid, and on-premises environments** using Microsoft technologies like Azure, Defender, and Entra ID.
+    *   **URL:** [https://learn.microsoft.com/en-us/defender-xplatform/](https://learn.microsoft.com/en-us/defender-xplatform/)
+    *   **Short Description:** Official technical documentation for Microsoft’s endpoint protection platform, detailing configuration, threat hunting, and incident response capabilities for defensive security teams.
+
+*   **Title:** CIS Benchmark (e.g., Linux or Windows)
+    *   **Type:** Configuration Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/benchmarks](https://www.cisecurity.org/benchmarks)
+    *   **Short Description:** Detailed best practice guidance for the security-based configuration of dozens of common technology products, including operating systems, applications, and infrastructure.
+
+*   **Title:** NIST Incident Response Resources
+    *   **Type:** Guidance Document
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://www.nist.gov/publications/developing-incident-response-plan](https://www.nist.gov/publications/developing-incident-response-plan)
+    *   **Short Description:** Provides a practical approach to developing an incident response plan, focusing on preparation, analysis, containment, eradication, and recovery phases.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

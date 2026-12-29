@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T04:30:27Z
+Gathered at: 2026-12-29T06:56:17Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-53 Rev. 5
-    *   **Type:** Standard/Guideline
+*   **NIST Special Publication 800-53, Revision 5**
+    *   **Type:** Government Standard / Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** A comprehensive set of security and privacy controls for federal systems, providing a robust framework for implementing security measures throughout the software development lifecycle.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/r5/final
+    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems and organizations, providing the baseline for secure software development and verification in U.S. public sector projects.
 
-*   **Title:** OWASP Application Security Verification Standard (ASVS) v4.0.3
-    *   **Type:** Standard/Checklist
+*   **OWASP Application Security Verification Standard (ASVS) 4.0.3**
+    *   **Type:** Best Practices / Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A comprehensive list of requirements that define the minimum criteria for building a web application, serving as a baseline for secure coding and verification.
+    *   **Description:** A comprehensive baseline of technical application security guidance that helps developers, testers, and organizations verify that their web applications are secure against common threats and vulnerabilities.
 
-*   **Title:** CIS Benchmarks for Secure Software Development
-    *   **Type:** Benchmark/Guide
+*   **CIS Controls v8**
+    *   **Type:** Mitigation Strategy / Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** While primarily focused on infrastructure, CIS controls and benchmarks offer practical, actionable security measures that can be integrated into development environments and CI/CD pipelines.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of best-practice safeguards for organizations of any size to address the most dangerous and prevalent cyber threats, including specific measures for securing software and configurations.
 
-*   **Title:** MITRE ATT&CK®
-    *   **Type:** Knowledge Base
+*   **MITRE CWE (Common Weakness Enumeration)**
+    *   **Type:** Knowledge Base / Taxonomy
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics and techniques observed in the wild, helping developers understand how their software might be targeted and what defensive measures to implement.
+    *   **URL:** https://cwe.mitre.org/
+    *   **Description:** A categorized list of software weaknesses and errors that can lead to security vulnerabilities, serving as a standardized taxonomy for identifying and describing root causes in secure code development.
 
-*   **Title:** SANS Secure Coding Do’s & Don’ts
-    *   **Type:** Educational Resource/Article
+*   **SANS Top 25 Dangerous Errors in Programming**
+    *   **Type:** Checklist / Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/blog/secure-coding-dos-donts/
-    *   **Description:** A concise guide providing practical examples of common coding errors and best practices to avoid vulnerabilities like injection, broken authentication, and insecure deserialization.
+    *   **URL:** https://www.sans.org/top-25-software-errors/
+    *   **Description:** A curated list of the most common software vulnerabilities (such as buffer overflows and SQL injection) designed to help developers and code reviewers identify and fix critical security flaws.
 
-*   **Title:** OWASP Top 10:2021
-    *   **Type:** Guide/Reference
+*   **OWASP Secure Code Review Guide 1.2**
+    *   **Type:** Methodology / Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Identifies the most critical security risks for web applications, serving as an essential starting point for developers to understand and mitigate prevalent threats.
+    *   **URL:** https://github.com/OWASP/secure-coding/blob/master/docs/code-review-guide.pdf
+    *   **Description:** A detailed reference document that provides step-by-step instructions for conducting secure code reviews, covering various languages and common vulnerability patterns to ensure code is audited effectively.
 
-*   **Title:** NIST Secure Software Development Framework (SSDF)
-    *   **Type:** Framework/Guide
+*   **OWASP Testing Guide v4.2**
+    *   **Type:** Methodology / Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A free and open-source standard for web application security testing, detailing the methods and best practices for finding security vulnerabilities in web applications during development.
+
+*   **NIST SP 800-171 (Protecting Controlled Unclassified Information)**
+    *   **Type:** Regulatory / Compliance Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/publications/secure-software-development-framework-ssdf-version-11-revised-final-draft
-    *   **Description:** Provides a set of secure software development practices that organizations can adopt to protect their software and improve security outcomes.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/171/r2/upd2/final
+    *   **Description:** Focuses on the security controls necessary to protect Controlled Unclassified Information (CUI) within non-federal systems, including the "Development and Acquisition" control family relevant to software supply chain security.
 
-*   **Title:** Microsoft Secure Coding Guidelines
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/developer-guide/
-    *   **Description:** Official guidance from Microsoft offering detailed secure coding practices, threat modeling, and security verification techniques specifically tailored for their development ecosystems but applicable broadly.
+*   **CIS Secure Software Development (Secure SDLC) Benchmark**
+    *   **Type:** Benchmark / Checklist
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmark/cis-secure-software-development-benchmark/
+    *   **Description:** A specific benchmark derived from CIS Controls that outlines essential requirements for securing the software development lifecycle, focusing on threat modeling, secure coding, and review processes.
 
-*   **Title:** OWASP Code Review Guide
-    *   **Type:** Guide/Checklist
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Code_Review_Checklist_Cheat_Sheet.html
-    *   **Description:** A comprehensive checklist to help developers and reviewers identify security issues during the code review process, ensuring vulnerabilities are caught early in the development cycle.
-
-*   **Title:** Apple Secure Coding in C, C++, and Objective-C
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Apple Inc.
-    *   **URL:** https://developer.apple.com/library/archive/archive/documentation/SecurityConcepts/Certificates_Design_Patterns/Creating_an_X509v3_Certificate/index.html (Note: Search "Apple Secure Coding Guide" for the primary PDF; specific URL may vary by version)
-    *   **Description:** Official Apple documentation providing guidelines for writing secure code in their supported languages, focusing on memory safety, error handling, and input validation.
+*   **CISA Secure Software Development Framework (SSDF) 1.1**
+    *   **Type:** Framework / Guidance
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/topics/software-security/cisa-secure-software-development-framework
+    *   **Description:** A practical, flexible, and goal-oriented framework for building and maintaining secure software, detailing 16 practices organized into four core categories to promote a secure development culture.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
