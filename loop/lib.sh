@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# lib.sh — Shared helpers for gathering/validating cybersecurity source lists.
+#
+# Sourced by loop/gather-books.sh and tests/test_bash_logic.sh. Defines
+# functions only; sourcing this file has no side effects.
+#
+# Env: MIN_SOURCES (default 5) — minimum entries required to accept a list.
+
+MIN_SOURCES="${MIN_SOURCES:-5}"
+
+# Count "**Title:**" markers in a string. Prints an integer (0 when absent).
+content_title_count() {
+  printf '%s' "${1:-}" | grep -c '\*\*Title:\*\*' 2>/dev/null || true
+}
+
+# True when a string looks like a real source list (>= MIN_SOURCES entries).
+content_is_usable() {
+  local count
+  count="$(content_title_count "${1:-}")"
+  [ -n "${count:-0}" ] && [ "$count" -ge "$MIN_SOURCES" ]
+}
+
+# Count entries in a source file. Falls back to bold-title bullets for formats
+# that don't use the **Title:** marker (e.g. cryptography). Prints an integer.
+file_title_count() {
+  local file="${1:-}" count=0 alt=0
+  [ -f "$file" ] || { echo 0; return 0; }
+  count="$(grep -c '\*\*Title:\*\*' "$file" 2>/dev/null || true)"
+  if [ "${count:-0}" -lt "$MIN_SOURCES" ]; then
+    alt="$(grep -cE '^\*+\s+\*\*' "$file" 2>/dev/null || true)"
+    if [ "${alt:-0}" -gt "${count:-0}" ]; then count=$alt; fi
+  fi
+  echo "${count:-0}"
+}
+
+# True when a file exists and does not contain a failure placeholder.
+existing_is_valid() {
+  local file="${1:-}"
+  [ -f "$file" ] || return 1
+  if grep -q 'Gathering failed' "$file" 2>/dev/null; then
+    return 1
+  fi
+  return 0
+}
+
+# Write a failure placeholder for a domain.
+write_gather_placeholder() {
+  local out_file="$1" domain="$2" description="$3" api_base="$4"
+  {
+    echo "# Cybersecurity Book Sources — $domain"
+    echo ""
+    echo "Domain description: $description"
+    echo "Gathered at: $(date -u +"%Y-%m-%dT%H:%M:%SZ")"
+    echo "Source: FreeLLMAPI ($api_base)"
+    echo ""
+    echo "## Sources"
+    echo ""
+    echo "_Gathering failed — FreeLLMAPI temporarily unavailable for this domain._"
+    echo "_Re-run ./loop/gather-books.sh --domain $domain to retry._"
+    echo ""
+    echo "---"
+  } > "$out_file"
+}

@@ -2,6 +2,16 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.0.0] - 2026-12-29
+
+### Added
+- `loop/lib.sh` with shared gathering helpers (`content_title_count`, `content_is_usable`, `file_title_count`, `existing_is_valid`, `write_gather_placeholder`)
+- `tests/test_bash_logic.sh` — 14 unit tests for the bash helpers (no API required)
+- Makefile `test-bash` target; `check` now includes bash logic tests; CI runs them
+
+### Changed
+- `loop/gather-books.sh` refactored to source `loop/lib.sh` and use the shared validators/placeholder writer (behavior preserved: 5 retries, >=5-title validation, non-destructive keep-existing)
+
 ## [0.9.0] - 2026-12-29
 
 ### Added

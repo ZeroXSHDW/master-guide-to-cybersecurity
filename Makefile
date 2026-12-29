@@ -13,6 +13,7 @@ help:
 	@echo "  test     - Run smoke tests (21 checks)"
 	@echo "  py-check - Verify Python script syntax"
 	@echo "  test-logic - Run Python unit tests for gather/compile logic"
+	@echo "  test-bash  - Run bash unit tests for loop/lib.sh helpers"
 	@echo "  shellcheck - Run ShellCheck on loop scripts"
 	@echo "  coverage - Run domain/compiled coverage tests"
 	@echo "  check    - Run all checks (tests, py-check, shellcheck, coverage)"
@@ -50,10 +51,13 @@ py-check:
 test-logic:
 	@python3 -m unittest discover -s tests -p 'test_*.py' -v
 
+test-bash:
+	@bash tests/test_bash_logic.sh
+
 coverage:
 	@bash tests/test_coverage.sh
 
-check: test py-check test-logic shellcheck coverage
+check: test py-check test-logic test-bash shellcheck coverage
 	@echo "All checks passed ✅"
 
 clean:

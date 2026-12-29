@@ -32,6 +32,8 @@ jobs:
       - name: Validate JSON configs
         run: |
           python3 -c "import json; json.load(open('opencode-session.json')); print('opencode-session.json: OK')"
+      - name: Bash logic tests
+        run: bash tests/test_bash_logic.sh
       - name: Smoke tests
         run: bash tests/test_scripts.sh
       - name: Coverage tests
