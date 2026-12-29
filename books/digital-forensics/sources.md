@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T08:21:53Z
+Gathered at: 2026-12-29T08:43:51Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are **10 publicly available cybersecurity resources** focused on digital forensics, drawn from the organizations you specified:
+```markdown
+*   **Title:** NIST Computer Forensics Resources
+    *   **Type:** Official Documentation/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/topics/computer-forensics
+    *   **Description:** A central hub providing NIST publications, guidelines, and standards related to digital evidence preservation and forensic analysis, including SP 800-86 (Guide to Forensic Examination of Digital Evidence).
 
-*   **NIST SP 800-86 – Guide to Integrating Forensic Techniques into Incident Response**
-    *   **Type:** Special Publication / Guideline
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/86/final](https://csrc.nist.gov/pubs/sp/800/86/final)
-    *   **Description:** Provides comprehensive guidelines for applying **digital forensics** techniques during incident response, covering data collection, examination, analysis, and reporting.
-
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base / Framework
+*   **Title:** MITRE ATT&CK® Framework (Digital Forensics & Incident Response)
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques. Forensic analysts use it to map observed artifacts and system behaviors to known threat actor methodologies.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Crucial for mapping forensic findings to known threat actor behaviors and techniques.
 
-*   **SANS Digital Forensics Reading Room**
-    *   **Type:** Research Repository / Whitepapers
+*   **Title:** CIS Forensic Readiness Benchmarks
+    *   **Type:** Benchmark/Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks/forensic-readiness
+    *   **Description:** Configuration guidelines for operating systems, cloud platforms, and applications to ensure they are configured to maximize logging and audit capabilities, enabling effective forensic analysis during incidents.
+
+*   **Title:** OWASP Digital Forensic Guidelines (DFIR)
+    *   **Type:** Guide/Resource
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-dfir/
+    *   **Description:** While OWASP focuses on application security, this project provides resources, tools, and best practices specifically tailored for web application security incident response and forensics.
+
+*   **Title:** SANS Forensics & Incident Response Blog/Research
+    *   **Type:** Research/Article Series
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
-    *   **Description:** A vast, free library of research papers, case studies, and technical guides authored by SANS students and instructors covering nearly every aspect of **digital forensics** and incident response (DFIR).
+    *   **URL:** https://www.sans.org/blog/
+    *   **Description:** In-depth articles, whitepapers, and research papers from SANS experts covering advanced forensic techniques, malware analysis, memory forensics, and cloud investigation. (Note: Many resources are gated, but the blog and free downloads are publicly available).
 
-*   **CIS Controls (specifically Control 17: Incident Response Management)**
-    *   **Type:** Best Practice Framework
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
-    *   **Description:** Outlines prioritized actions to protect organizations. The incident response controls provide a baseline framework for how forensic readiness and evidence handling should be integrated into security operations.
+*   **Title:** The SANS DFIR Summit Proceedings & Whitepapers
+    *   **Type:** Conference Proceedings
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://summit.sans.org/
+    *   **Description:** Access to recorded sessions and published whitepapers from the SANS DFIR Summit, featuring real-world case studies, new forensic tools, and lessons learned from major incident responses.
 
-*   **OWASP Automated Threats to Web Applications**
-    *   **Type:** Project / Documentation
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** [https://owasp.org/www-project-automated-threats-to-web-applications/](https://owasp.org/www-project-automated-threats-to-web-applications/)
-    *   **Description:** Details specific automated threats (like scraping, credential stuffing, and carding) and provides guidance on detection and **forensic log analysis** for web applications.
-
-*   **Microsoft Windows Event Forwarding and Log Analysis Documentation**
+*   **Title:** Microsoft Defender for Identity – Forensic Data Access
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/windows/security/threat-protection/use-windows-event-forwarding-to-assist-in-intrusion-detection](https://learn.microsoft.com/en-us/windows/security/threat-protection/use-windows-event-forwarding-to-assist-in-intrusion-detection)
-    *   **Description:** Essential official documentation for configuring and analyzing Windows event logs, which is a foundational skill for host-based **digital forensics** in enterprise environments.
+    *   **URL:** https://learn.microsoft.com/en-us/defender-xdr/defender-for-identity/
+    *   **Description:** Documentation on how to access and use forensic data, audit logs, and graph data within Microsoft 365 environments to investigate credential theft, lateral movement, and data exfiltration.
 
-*   **AWS CloudTrail User Guide (Forensic Logging)**
+*   **Title:** Amazon Web Services (AWS) Forensics and Incident Response
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
-    *   **Description:** Documents how to enable, manage, and analyze AWS CloudTrail logs, which is critical for conducting cloud-based digital forensics and tracking API calls within AWS infrastructure.
+    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/incident-response.html
+    *   **Description:** AWS Well-Architected Framework section detailing how to prepare for and perform forensic analysis in the cloud, including logging, CloudTrail, and VPC flow logs for network forensics.
 
-*   **NIST SP 800-101 Rev. 1 – Guidelines on Mobile Device Forensics**
-    *   **Type:** Special Publication / Guideline
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/101/r1/final](https://csrc.nist.gov/pubs/sp/800/101/r1/final)
-    *   **Description:** Offers detailed recommendations for the preservation, acquisition, examination, and analysis of data on **mobile devices**, addressing the unique challenges of smartphone forensics.
+*   **Title:** Google Cloud Security and Forensics Best Practices
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Google Cloud
+    *   **URL:** https://cloud.google.com/docs/disaster-recovery/security
+    *   **Description:** Guides on enabling and analyzing logs (Audit Logs, VPC Flow Logs) and using Security Command Center (SOC 2/PCI-DSS controls) to support forensic investigations in GCP environments.
 
-*   **MITRE D3FEND**
-    *   **Type:** Knowledge Graph / Ontology
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://d3fend.mitre.org/](https://d3fend.mitre.org/)
-    *   **Description:** A knowledge graph of cybersecurity countermeasures. It complements ATT&CK by helping forensic teams understand defensive techniques used to detect, isolate, and analyze artifacts left by adversaries.
-
-*   **SANS DFIR Posters and Cheat Sheets**
-    *   **Type:** Reference Materials / Cheat Sheets
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/posters/](https://www.sans.org/posters/)
-    *   **Description:** Free, highly visual reference posters covering topics like Windows registry forensics, memory analysis, network packet capture, and timeline creation, widely used by practitioners during active investigations.
+*   **Title:** The DFIR (Digital Forensics and Incident Response) Tool List
+    *   **Type:** Community-Maintained List
+    *   **Author/Org:** The DFIR Tool List (GitHub)
+    *   **URL:** https://github.com/DFIR-IR/tool-list
+    *   **Description:** A comprehensive, community-mainted list of open-source and commercial tools for digital forensics, categorized by use case (disk, memory, network, log analysis, etc.), providing direct links to tool repositories and vendor sites.
+```
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T08:10:37Z
+Gathered at: 2026-12-29T08:33:12Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Framework and Control Overview**
-    *   **Type:** Report/Framework
+*   **NIST SP 800-53 Revision 5**
+    *   **Type:** Official Standard/Guidance
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** Official publication providing a comprehensive list of security and privacy controls for federal systems, widely adopted as a baseline for organizational security policies.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
+    *   **Description:** Provides a comprehensive catalog of security and privacy controls and control enhancements designed to protect information and organizational systems.
 
-*   **OWASP Top Ten Project**
-    *   **Type:** List/Document
+*   **OWASP Top 10**
+    *   **Type:** Industry Standard/Framework
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The most authoritative list of high-impact web application security risks, including cross-site scripting, broken access control, and injection flaws.
+    *   **Description:** An influential document that serves as a baseline minimum for web application developers and security practitioners to address the most critical web security risks.
 
-*   **CIS Controls**
-    *   **Type:** Framework/Best Practices
+*   **CIS Controls v8**
+    *   **Type:** Best Practices/Implementation Guidance
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** A prioritized set of best practices and actionable steps that help organizations prevent the most damaging cyber threats from their networks and systems.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A set of 18 prioritized safeguards intended to protect an organization from the most common and impactful cyber threats.
 
 *   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base
+    *   **Type:** Knowledge Base/Adversarial Tactics
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information and a standard reference regarding real-world adversary tactics, techniques, and procedures (TTPs) for network defense.
+    *   **Description:** A globally recognized knowledge base of observed adversary tactics and techniques derived from real-world incidents, used to improve detection and defense.
 
-*   **SANS Top 25 Internet Security Threats**
-    *   **Type:** Report/Whitepaper
-    *   **Author/Org:** SANS Research
-    *   **URL:** https://www.sans.org/top25/
-    *   **Description:** A list of the top 25 dangerous security threats that can potentially impact an organization, developed from the SANS Institute’s Top 20 and Top 25 initiatives.
+*   **SANS Internet Storm Center (ISC)**
+    *   **Type:** Threat Intelligence/Daily Analysis
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** https://isc.sans.edu/
+    *   **Description:** A community-driven site that provides daily threat analyses, firewall logs, and incident reporting to help security professionals stay current with emerging attacks.
 
-*   **NIST SP 800-123 Guide for Using the NIST Cybersecurity Framework**
-    *   **Type:** Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-123.pdf
-    *   **Description:** A practical guide for implementing and maintaining the NIST Cybersecurity Framework to manage and reduce cybersecurity risks for critical infrastructure.
-
-*   **IETF RFC 9063: IPv4 and IPv6 Addressing of Networks**
-    *   **Type:** Technical Standard (RFC)
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc9063
-    *   **Description:** Provides guidelines for network administrators on how to handle IPv4 and IPv6 addressing in networks, essential for secure network configuration and planning.
-
-*   **Caveat: "CIS Microsoft Windows Server 2019 Benchmark"**
-    *   **Type:** Security Benchmark
+*   **CIS Benchmark for Linux**
+    *   **Type:** Configuration Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/microsoft/
-    *   **Description:** Highly specific configuration settings recommended to secure Windows Server environments against known vulnerabilities and misconfigurations.
+    *   **URL:** https://www.cisecurity.org/benchmark/linux
+    *   **Description:** Provides a detailed configuration baseline for Linux operating systems to secure and harden the environment against known vulnerabilities.
 
-*   **SANS SEC505: Advanced Network Security Analysis**
-    *   **Type:** Course Material/Overview
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/online-training/cybersecurity/security-network-operations/sec505/
-    *   **Description:** In-depth course materials focused on network security analysis, including intrusion detection systems, log analysis, and advanced threat hunting techniques.
-
-*   **NIST SP 800-53 Revision 5 - Network and Information Exchange Control Family**
-    *   **Type:** Technical Standard
+*   **NIST SP 800-63**
+    *   **Type:** Digital Identity Guidance
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** Specific control family from the main SP 800-53 standard focusing exclusively on requirements for safeguarding data in transit over network links.
+    *   **URL:** https://pages.nist.gov/800-63-3/
+    *   **Description:** Defines the requirements for digital identity assurance and authentication, covering identity proofing, account management, and credential establishment.
+
+*   **OWASP ASVS (Application Security Verification Standard)**
+    *   **Type:** Verification Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** A detailed, categorized list of security requirements for web applications and APIs, intended to provide a baseline for verification and testing.
+
+*   **MITRE D3FEND™ Framework**
+    *   **Type:** Defensive Capabilities Model
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** Focuses on defensive capabilities rather than adversary attacks, describing techniques and tactics available to defenders to disrupt, deny, detect, deceive, and defend.
+
+*   **SANS SEC520: Practical Network Defense & Evasion**
+    *   **Type:** Technical Training Course
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** https://www.sans.org/courses/sec520/
+    *   **Description:** An intensive course that covers the techniques, tools, and methodologies used by network defenders to detect and respond to intrusions and advanced evasion tactics.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

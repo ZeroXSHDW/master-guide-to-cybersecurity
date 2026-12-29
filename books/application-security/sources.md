@@ -1,7 +1,7 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T06:03:51Z
+Gathered at: 2026-12-29T08:33:43Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
@@ -12,61 +12,61 @@ Here are 10 publicly available cybersecurity resources focused on **application 
     *   **Type:** Awareness Document / Standard
     *   **Author/Org:** OWASP Foundation
     *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** The gold standard awareness document for developers and web application security, representing a broad consensus about the most critical security risks to web applications.
+    *   **Description:** The definitive standard awareness document for **web application security**, representing a broad consensus on the most critical security risks to web applications.
 
 *   **OWASP Application Security Verification Standard (ASVS)**
-    *   **Type:** Framework / Standard
+    *   **Type:** Verification Standard
     *   **Author/Org:** OWASP Foundation
     *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
-    *   **Description:** A comprehensive framework of security requirements and controls designed to guide the testing, design, and verification of secure web applications.
+    *   **Description:** A comprehensive framework of security requirements and controls used to design, build, and test secure **web applications**.
 
 *   **NIST SP 800-218: Secure Software Development Framework (SSDF)**
     *   **Type:** Special Publication / Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-218/final](https://csrc.nist.gov/publications/detail/sp/800-218/final)
-    *   **Description:** A set of fundamental secure software development practices organized into four core areas, aimed at reducing vulnerabilities in software throughout its lifecycle.
+    *   **Description:** A set of fundamental secure software development practices designed to help organizations reduce vulnerabilities in their software and minimize the impact of those that do occur.
+
+*   **NIST SP 800-53 Rev. 5 (Application Security Controls)**
+    *   **Type:** Security Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** Provides a catalog of security and privacy controls for information systems, including specific control families (like SA - System and Services Acquisition) directly applicable to **application security**.
 
 *   **MITRE CWE (Common Weakness Enumeration)**
     *   **Type:** Taxonomy / Dictionary
     *   **Author/Org:** MITRE Corporation
     *   **URL:** [https://cwe.mitre.org/](https://cwe.mitre.org/)
-    *   **Description:** A community-developed list of common software and hardware weakness types that have security ramifications, serving as a foundational language for identifying application flaws.
+    *   **Description:** A community-developed list of common software and hardware weakness types, serving as a foundational language for identifying and mitigating **application vulnerabilities**.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base / Framework
+*   **MITRE ATT&CK® for Enterprise (Software Techniques)**
+    *   **Type:** Knowledge Base / Threat Model
     *   **Author/Org:** MITRE Corporation
     *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, frequently used to model how attackers exploit application vulnerabilities.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, heavily utilized for modeling how attackers exploit **application-layer vulnerabilities**.
 
 *   **CIS Software Supply Chain Security Guide**
-    *   **Type:** Best Practices Guide
+    *   **Type:** Best Practice Guide
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** [https://www.cisecurity.org/insights/white-papers/cis-software-supply-chain-security-guide](https://www.cisecurity.org/insights/white-papers/cis-software-supply-chain-security-guide)
-    *   **Description:** Provides actionable recommendations for securing the software supply chain, ensuring that third-party dependencies and build processes do not introduce application security risks.
+    *   **Description:** Offers actionable recommendations for securing the software supply chain, helping developers and organizations mitigate risks introduced during the **application build and deployment** process.
 
-*   **SANS Top 25 Most Dangerous Software Errors**
-    *   **Type:** Research / List
-    *   **Author/Org:** SANS Institute (in coordination with MITRE)
-    *   **URL:** [https://www.sans.org/top25-software-errors/](https://www.sans.org/top25-software-errors/)
-    *   **Description:** A curated list of the most widespread and critical programming errors that can lead to serious application vulnerabilities, designed to help developers prioritize remediation.
+*   **SANS SWAT Checklist (Securing Web Application Technologies)**
+    *   **Type:** Security Checklist
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/white-papers/sans-swat-checklist/](https://www.sans.org/white-papers/sans-swat-checklist/)
+    *   **Description:** A practical, prioritized checklist developed by SANS to help developers and security teams quickly assess and improve the security posture of their **web applications**.
 
-*   **SANS SEC542: Web App Penetration Testing and Ethical Hacking**
-    *   **Type:** Course Syllabus / Public Training Material
+*   **SANS SEC542: Web App Penetration Testing and Ethical Hacking (Course Syllabus & Resources)**
+    *   **Type:** Training Syllabus / Public Course Outline
     *   **Author/Org:** SANS Institute
     *   **URL:** [https://www.sans.org/cyber-security-courses/web-app-penetration-testing-ethical-hacking/](https://www.sans.org/cyber-security-courses/web-app-penetration-testing-ethical-hacking/)
-    *   **Description:** While the full course is paid, the public syllabus provides an excellent, detailed roadmap of modern web application penetration testing methodologies and tools.
+    *   **Description:** While the full course is paid, SANS publicly shares extensive syllabi, reading lists, and tool references that serve as an excellent roadmap for learning **application penetration testing**.
 
 *   **Microsoft Secure Development Lifecycle (SDL)**
     *   **Type:** Official Vendor Documentation / Methodology
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://www.microsoft.com/en-us/securityengineering/sdl](https://www.microsoft.com/en-us/securityengineering/sdl)
-    *   **Description:** A comprehensive software development process that helps developers build more secure software by integrating security practices into every phase of the application lifecycle.
-
-*   **AWS Well-Architected Framework – Security Pillar**
-    *   **Type:** Official Vendor Documentation / Architecture Guide
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html)
-    *   **Description:** Cloud vendor documentation detailing best practices for securing cloud-native applications, covering identity management, data protection, and incident response within AWS environments.
+    *   **URL:** [https://www.microsoft.com/en-us/securityengineering/sdl/](https://www.microsoft.com/en-us/securityengineering/sdl/)
+    *   **Description:** An official vendor software development process that helps developers build more secure software and address **application security** compliance requirements while reducing development costs.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

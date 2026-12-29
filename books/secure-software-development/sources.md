@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T06:56:17Z
+Gathered at: 2026-12-29T08:44:19Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-53, Revision 5**
-    *   **Type:** Government Standard / Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/r5/final
-    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems and organizations, providing the baseline for secure software development and verification in U.S. public sector projects.
+Here are 10 publicly available cybersecurity resources for **secure software development**, focusing on the organizations you requested:
 
-*   **OWASP Application Security Verification Standard (ASVS) 4.0.3**
-    *   **Type:** Best Practices / Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A comprehensive baseline of technical application security guidance that helps developers, testers, and organizations verify that their web applications are secure against common threats and vulnerabilities.
+*   **NIST SP 800-218: Secure Software Development Framework (SSDF)**
+    *   **Type:** Framework / Special Publication
+    *   **Author/Org:** NIST
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-218/final](https://csrc.nist.gov/publications/detail/sp/800-218/final)
+    *   **Description:** A comprehensive set of fundamental secure software development practices designed to help organizations reduce vulnerabilities in their software and minimize the impact of potential exploits.
 
-*   **CIS Controls v8**
-    *   **Type:** Mitigation Strategy / Framework
+*   **OWASP Software Assurance Maturity Model (SAMM)**
+    *   **Type:** Maturity Model / Framework
+    *   **Author/Org:** OWASP
+    *   **URL:** [https://owaspsamm.org/](https://owaspsamm.org/)
+    *   **Description:** An open framework that helps organizations formulate, implement, and measure a tailored secure software development strategy across the entire SDLC.
+
+*   **OWASP Top Ten**
+    *   **Type:** Awareness Document / Standard
+    *   **Author/Org:** OWASP
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** The industry-standard awareness document representing the most critical security risks to web applications, serving as a foundational checklist for developers.
+
+*   **CIS Secure Software Development Guidelines**
+    *   **Type:** Best Practices Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of best-practice safeguards for organizations of any size to address the most dangerous and prevalent cyber threats, including specific measures for securing software and configurations.
+    *   **URL:** [https://www.cisecurity.org/insights/resources/secure-software-development](https://www.cisecurity.org/insights/resources/secure-software-development)
+    *   **Description:** Actionable guidelines and best practices provided by CIS to help developers build more resilient software and integrate security into the development lifecycle.
 
-*   **MITRE CWE (Common Weakness Enumeration)**
-    *   **Type:** Knowledge Base / Taxonomy
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://cwe.mitre.org/
-    *   **Description:** A categorized list of software weaknesses and errors that can lead to security vulnerabilities, serving as a standardized taxonomy for identifying and describing root causes in secure code development.
+*   **MITRE CWE™ (Common Weakness Enumeration)**
+    *   **Type:** Taxonomy / Dictionary
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://cwe.mitre.org/](https://cwe.mitre.org/)
+    *   **Description:** A community-developed list of common software and hardware weakness types, providing a standard language for identifying and mitigating flaws during code development and review.
 
-*   **SANS Top 25 Dangerous Errors in Programming**
-    *   **Type:** Checklist / Educational Resource
+*   **MITRE ATT&CK® for Software**
+    *   **Type:** Knowledge Base / Threat Modeling Matrix
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used by developers and architects to threat-model and build defensive software.
+
+*   **SANS Institute: Secure Coding Resources & Curriculum**
+    *   **Type:** Training Materials / Research
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-25-software-errors/
-    *   **Description:** A curated list of the most common software vulnerabilities (such as buffer overflows and SQL injection) designed to help developers and code reviewers identify and fix critical security flaws.
+    *   **URL:** [https://www.sans.org/cyber-security-courses/secure-coding/](https://www.sans.org/cyber-security-courses/secure-coding/)
+    *   **Description:** Publicly available reading rooms, whitepapers, and course syllabi from SANS focusing on practical secure coding techniques across various programming languages.
 
-*   **OWASP Secure Code Review Guide 1.2**
-    *   **Type:** Methodology / Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://github.com/OWASP/secure-coding/blob/master/docs/code-review-guide.pdf
-    *   **Description:** A detailed reference document that provides step-by-step instructions for conducting secure code reviews, covering various languages and common vulnerability patterns to ensure code is audited effectively.
+*   **Microsoft Security Development Lifecycle (SDL)**
+    *   **Type:** Methodology / Official Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://www.microsoft.com/en-us/securityengineering/sdl](https://www.microsoft.com/en-us/securityengineering/sdl)
+    *   **Description:** A pioneering software development process that helps developers build more secure software by integrating security and privacy considerations throughout all phases of development.
 
-*   **OWASP Testing Guide v4.2**
-    *   **Type:** Methodology / Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A free and open-source standard for web application security testing, detailing the methods and best practices for finding security vulnerabilities in web applications during development.
+*   **AWS Well-Architected Framework – Security Pillar**
+    *   **Type:** Cloud Architecture Guide / Official Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** [https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html)
+    *   **Description:** Official vendor documentation providing best practices for designing and operating secure workloads in the cloud, including identity management, data protection, and incident response.
 
-*   **NIST SP 800-171 (Protecting Controlled Unclassified Information)**
-    *   **Type:** Regulatory / Compliance Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/171/r2/upd2/final
-    *   **Description:** Focuses on the security controls necessary to protect Controlled Unclassified Information (CUI) within non-federal systems, including the "Development and Acquisition" control family relevant to software supply chain security.
-
-*   **CIS Secure Software Development (Secure SDLC) Benchmark**
-    *   **Type:** Benchmark / Checklist
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmark/cis-secure-software-development-benchmark/
-    *   **Description:** A specific benchmark derived from CIS Controls that outlines essential requirements for securing the software development lifecycle, focusing on threat modeling, secure coding, and review processes.
-
-*   **CISA Secure Software Development Framework (SSDF) 1.1**
-    *   **Type:** Framework / Guidance
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/topics/software-security/cisa-secure-software-development-framework
-    *   **Description:** A practical, flexible, and goal-oriented framework for building and maintaining secure software, detailing 16 practices organized into four core categories to promote a secure development culture.
+*   **NIST SP 800-53: Security and Privacy Controls for Information Systems**
+    *   **Type:** Control Catalog / Special Publication
+    *   **Author/Org:** NIST
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** While broader than just software, this catalog includes specific control families (like System and Information Integrity) that dictate the security requirements developers must build into enterprise software systems.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

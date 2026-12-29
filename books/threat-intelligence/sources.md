@@ -1,72 +1,23 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T07:19:50Z
+Gathered at: 2026-12-29T08:45:42Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for **threat intelligence**, focusing on the organizations you specified:
+Here are 10 publicly available cybersecurity resources for threat intelligence:
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, widely used to model threat actor behavior.
-
-*   **NIST Cyber Threat Intelligence (CTI) Guidelines (NIST SP 800-150)**
-    *   **Type:** Special Publication / Standard
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-150/final
-    *   **Description:** Provides comprehensive guidelines for establishing and maintaining a cyber threat intelligence program, including sharing and consuming CTI.
-
-*   **SANS Internet Storm Center (ISC)**
-    *   **Type:** Threat Monitoring Platform / Diary
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://isc.sans.edu/
-    *   **Description:** A free, community-driven threat intelligence platform offering daily diaries, raw data feeds, and early warnings about emerging vulnerabilities and attacks.
-
-*   **OWASP Threat Modeling Project**
-    *   **Type:** Methodology / Documentation
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-community/Threat_Modeling
-    *   **Description:** Offers structured methodologies and resources for identifying potential threats and vulnerabilities during the design phase of software development.
-
-*   **CIS Controls**
-    *   **Type:** Best Practices Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/v8-1
-    *   **Description:** A prioritized set of actions to protect organizations from known cyber attack vectors, heavily informed by current threat intelligence and incident response data.
-
-*   **Microsoft Threat Intelligence Blog & Reports**
-    *   **Type:** Vendor Documentation / Research Blog
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/
-    *   **Description:** Official research and analysis from Microsoft's threat intelligence center (MSTIC), detailing nation-state actors, ransomware campaigns, and emerging threats.
-
-*   **MITRE D3FEND**
-    *   **Type:** Knowledge Graph / Ontology
-    *   **Author/Org:** MITRE
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A knowledge graph of cybersecurity countermeasures that maps directly to the ATT&CK framework, helping defenders align threat intelligence with defensive strategies.
-
-*   **SANS Reading Room - Threat Intelligence Papers**
-    *   **Type:** Research Repository
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-room/
-    *   **Description:** An extensive collection of whitepapers, research documents, and GIAC papers written by security professionals covering deep-dive threat intelligence topics.
-
-*   **NIST National Vulnerability Database (NVD)**
-    *   **Type:** Vulnerability Database
-    *   **Author/Org:** NIST
-    *   **URL:** https://nvd.nist.gov/
-    *   **Description:** The U.S. government repository of standards-based vulnerability management data, essential for correlating threat intelligence with known CVEs.
-
-*   **AWS Threat Composer**
-    *   **Type:** Open Source Tool / Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://github.com/awslabs/threat-composer
-    *   **Description:** An open-source tool and documentation set provided by AWS to help security teams structure, capture, and manage threat models effectively.
+* **MITRE ATT&CK** | Framework | MITRE | [https://attack.mitre.org/](https://attack.mitre.org/) | A globally accessible knowledge base of adversary tactics and techniques based on real-world observations.
+* **National Vulnerability Database (NVD)** | Vulnerability Database | NIST | [https://nvd.nist.gov/](https://nvd.nist.gov/) | The U.S. government repository of standards-based vulnerability management data, synchronized with the CVE list.
+* **OWASP Top 10** | Web Security Standards | OWASP | [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/) | A consensus-based list of the most critical security risks to web applications.
+* **SANS Internet Storm Center (ISC)** | Real-time Threat Feed | SANS Institute | [https://isc.sans.org/](https://isc.sans.org/) | Provides real-time monitoring of internet security trends and daily "Multi-Source Intelligence" summaries.
+* **CIS Benchmarks** | Configuration Hardening Guides | CIS | [https://www.cisecurity.org/benchmarks](https://www.cisecurity.org/benchmarks) | Best practices for secure configuration of IT systems, software, and networks to mitigate known threats.
+* **CISA Known Exploited Vulnerabilities (KEV) Catalog** | Vulnerability Intelligence | CISA | [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | A catalog of vulnerabilities that are currently being exploited in the wild, helping organizations prioritize patching.
+* **Mandiant Threat Intelligence** | Intelligence Reports | Mandiant (Google Cloud) | [https://www.mandiant.com/resources/reports](https://www.mandiant.com/resources/reports) | High-level deep dives into advanced persistent threat (APT) groups and nation-state actor behaviors.
+* **Microsoft Security Blog** | Industry Analysis | Microsoft | [https://www.microsoft.com/en-us/security/blog/](https://www.microsoft.com/en-us/security/blog/) | Detailed technical analysis of emerging threats, zero-day vulnerabilities, and defense strategies observed in the wild.
+* **FBI Internet Crime Complaint Center (IC3) Reports** | Cybercrime Statistics | FBI | [https://www.ic3.gov/](https://www.ic3.gov/) | Annual reports detailing trends in cybercrime, fraud, and large-scale digital attacks targeting organizations and individuals.
+* **VirusTotal** | Threat Intelligence Aggregator | Google/Chronicle | [https://www.virustotal.com/](https://www.virustotal.com/) | An aggregator of antivirus engines and domain blacklists that allows for the analysis of files and URLs against multiple threat signatures.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
