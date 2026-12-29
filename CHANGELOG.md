@@ -2,6 +2,16 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [0.9.0] - 2026-12-29
+
+### Added
+- `tests/test_python_logic.py` — unit tests for gather/compile helpers (`is_usable`, `existing_is_valid`, `rewrite_accepted`)
+- Refactored `src/gather.py` to use `existing_is_valid()` and `src/compile.py` to use `rewrite_accepted()`, making the logic testable without API calls
+- Makefile `test-logic` target; CI now runs Python unit tests and Ruff (E9/F: errors/undefined names)
+
+### Changed
+- `make check` now includes Python logic tests
+
 ## [0.8.0] - 2026-12-29
 
 ### Added

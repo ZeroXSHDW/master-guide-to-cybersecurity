@@ -61,6 +61,11 @@ def chat_completion(api_base, api_key, prompt, timeout=120):
         return None
 
 
+def rewrite_accepted(review, original):
+    """A full rewrite is accepted only if it looks like a complete guide."""
+    return bool(review) and "## " in review and len(review) >= len(original) // 2
+
+
 def read_body(src_path):
     """Return the body of a sources file, starting at the '## Sources' heading."""
     with open(src_path) as f:
@@ -206,7 +211,7 @@ def main():
                 write_review_log(review_log, ts, chars, mode, review)
                 review_note = "report saved"
                 print("  ✅ Review report saved to compiled/review-log.md")
-            elif "## " in review and len(review) >= chars // 2:
+            elif rewrite_accepted(review, master):
                 with open(master_path, "w") as f:
                     f.write(review + "\n")
                 review_note = "guide reorganized"

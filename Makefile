@@ -12,6 +12,7 @@ help:
 	@echo "  clean    - Remove compiled output and source files"
 	@echo "  test     - Run smoke tests (21 checks)"
 	@echo "  py-check - Verify Python script syntax"
+	@echo "  test-logic - Run Python unit tests for gather/compile logic"
 	@echo "  shellcheck - Run ShellCheck on loop scripts"
 	@echo "  coverage - Run domain/compiled coverage tests"
 	@echo "  check    - Run all checks (tests, py-check, shellcheck, coverage)"
@@ -46,10 +47,13 @@ shellcheck:
 py-check:
 	@python3 -m py_compile src/gather.py src/compile.py && echo "Python syntax OK"
 
+test-logic:
+	@python3 -m unittest discover -s tests -p 'test_*.py' -v
+
 coverage:
 	@bash tests/test_coverage.sh
 
-check: test py-check shellcheck coverage
+check: test py-check test-logic shellcheck coverage
 	@echo "All checks passed ✅"
 
 clean:

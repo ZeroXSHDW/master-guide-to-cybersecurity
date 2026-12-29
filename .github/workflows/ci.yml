@@ -23,6 +23,12 @@ jobs:
         run: |
           python3 -m py_compile src/gather.py src/compile.py
           echo "Python syntax: OK"
+      - name: Python logic tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Lint Python (errors/undefined names)
+        run: |
+          pip install ruff
+          ruff check --select E9,F src tests
       - name: Validate JSON configs
         run: |
           python3 -c "import json; json.load(open('opencode-session.json')); print('opencode-session.json: OK')"

@@ -99,6 +99,17 @@ def write_placeholder(out_path, domain, description, api_base):
         f.write("---\n")
 
 
+def existing_is_valid(out_path):
+    """True when the file exists and does not contain a failure placeholder."""
+    if not os.path.exists(out_path):
+        return False
+    try:
+        with open(out_path) as f:
+            return "Gathering failed" not in f.read()
+    except OSError:
+        return False
+
+
 def gather_domain(api_base, api_key, domain, description, books_dir, timeout=60):
     """Gather book sources for a single domain. Returns True on success."""
     prompt = (
@@ -130,12 +141,9 @@ def gather_domain(api_base, api_key, domain, description, books_dir, timeout=60)
 
     print(f"  ❌ All {MAX_RETRIES} attempts failed for domain {domain}")
     # Do not clobber a previously good source file with a failure placeholder.
-    if os.path.exists(out_path):
-        with open(out_path) as f:
-            existing = f.read()
-        if "Gathering failed" not in existing:
-            print("  ℹ️  Keeping existing valid sources (not overwriting with failure placeholder).")
-            return False
+    if existing_is_valid(out_path):
+        print("  ℹ️  Keeping existing valid sources (not overwriting with failure placeholder).")
+        return False
     write_placeholder(out_path, domain, description, api_base)
     return False
 
