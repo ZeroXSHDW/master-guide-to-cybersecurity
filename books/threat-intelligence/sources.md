@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T02:29:10Z
+Gathered at: 2026-12-29T02:40:58Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Framework/Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Short Description:** A voluntary, comprehensive risk management standard for identifying, protecting, detecting, responding to, and recovering from cybersecurity incidents.
-
-*   **MITRE ATT&CK®**
-    *   **Type:** Knowledge Base
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Framework
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/
-    *   **Short Description:** A globally accessible source of information on observed cyber adversary behavior, providing a framework for understanding tactics, techniques, and procedures (TTPs).
+    *   **Description:** A curated knowledge base of adversary tactics and techniques based on real-world observations; the global standard for cyber threat intelligence.
 
-*   **OWASP Threat Intelligence Guide**
-    *   **Type:** Documentation/White Paper
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-threat-intelligence/
-    *   **Short Description:** Community-driven resources and guidelines focused on applying threat intelligence specifically to web application security and related infrastructure.
-
-*   **CIS Controls**
-    *   **Type:** Control Set
+*   **CIS Controls v8**
+    *   **Type:** Best Practices / Control Set
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls/
-    *   **Short Description:** Actionable cyber defense best practices that protect the people, processes, and assets of an organization from common and emerging threats.
+    *   **Description:** A prioritized set of specific technical and process controls designed to address the most common attacks and data breaches.
 
-*   **SANS ICS Threat Intelligence Report**
-    *   **Type:** Report/Publication
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Short Description:** Periodic publications detailing emerging threats to Operational Technology (OT) and Industrial Control Systems (ICS), often free to download for registered users.
-
-*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
-    *   **Type:** Database/List
-    *   **Author/Org:** Cybersecurity and Security Infrastructure Agency (CISA)
-    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-    *   **Short Description:** A list of CVEs that have been actively exploited in the wild, used by federal agencies and the public to prioritize patching efforts.
-
-*   **Shodan Internet Search Engine**
-    *   **Type:** Platform/Database
-    *   **Author/Org:** Shodan
-    *   **URL:** https://www.shodan.io/
-    *   **Short Description:** A search engine that indexes Internet-connected devices, allowing threat hunters to discover exposed services, hosts, and potential attack surfaces.
-
-*   **VirusTotal**
-    *   **Type:** Platform
-    *   **Author/Org:** Palo Alto Networks (Vendor Docs)
-    *   **URL:** https://www.virustotal.com/
-    *   **Short Description:** A free service that analyzes files, URLs, IP addresses, and domains using anti-malware engines, OS sandboxing, and machine learning techniques.
-
-*   **NIST SP 800-151 Guide to Industrial Control Systems (ICS) Security**
-    *   **Type:** Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-151.pdf
-    *   **Short Description:** Provides recommendations for securing ICS environments against specific threats, including supply chain attacks and remote exploitation.
-
-*   **OWASP Top 10**
-    *   **Type:** Standard
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+*   **OWASP Top 10 (2021)**
+    *   **Type:** Security Guidance / Web App Risks
+    *   **Author/Org:** OWASP Foundation
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Short Description:** An industry-wide initiative to improve the security of web applications by identifying the ten most critical application security risks.
+    *   **Description:** An authoritative document detailing the ten most critical security risks to web applications, frequently used as a baseline for threat modeling.
+
+*   **SANS Top 20 Internet Security Threats**
+    *   **Type:** Threat Ranking / Report
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top20-internet-security-threats/
+    *   **Description:** A community-driven annual ranking of the most dangerous threats facing enterprises, derived from real-world incidents and malware analysis.
+
+*   **NIST SP 800-61 Rev. 3 (Incident Response)**
+    *   **Type:** Standard / Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/final
+    *   **Description:** A foundational guide for developing, maintaining, and executing an effective incident response capability to manage cyber threats.
+
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework
+    *   **Author/Org:** NIST
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A risk management framework that helps organizations better understand and manage cybersecurity risk, including threat intelligence integration.
+
+*   **CIS Benchmark Tool (Documentation)**
+    *   **Type:** Documentation / Compliance
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks/
+    *   **Description:** Official documentation for CIS Benchmarks, which provide hardening guidance for specific operating systems, applications, and infrastructure.
+
+*   **OWASP Cheat Sheet Series**
+    *   **Type:** Quick Reference / Guidance
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://cheatsheetseries.owasp.org/
+    *   **Description:** A collection of concise guidance on various security topics, including threat intelligence gathering, incident response, and secure coding.
+
+*   **MITRE D3FEND**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** A global knowledge base on defensive countermeasures for advanced persistent threats, complementary to ATT&CK for defense-in-depth strategies.
+
+*   **NIST SP 800-53 Rev. 5 (Security and Privacy Controls)**
+    *   **Type:** Standard / Catalog
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** The catalog of security and privacy controls used to protect information systems, including specific controls related to threat intelligence and monitoring.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

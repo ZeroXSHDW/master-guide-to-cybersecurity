@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T02:27:00Z
+Gathered at: 2026-12-29T02:38:41Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication (SP) 800-57 Part 1: Recommendation for Key Management**
-    *   **Type:** Technical Standard / Recommendation
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/r1/upd2/final
-    *   **Description:** A comprehensive framework for the generation, distribution, storage, and retirement of cryptographic keys, serving as the foundational standard for key management in federal systems and widely adopted in industry.
-
-*   **OWASP Cryptographic Practices Cheat Sheet**
-    *   **Type:** Cheat Sheet / Best Practices Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetproject.org/listings/Cryptographic-Storage
-    *   **Description:** Provides concise, actionable guidance on securely storing and managing cryptographic data, including advice on hashing, encryption algorithms, and key handling specifically for web applications.
-
-*   **CIS Controls: Implementation of Cryptography**
-    *   **Type:** Security Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Part of the CIS Benchmarks and Controls, this section details requirements for protecting data at rest and in transit, specifying approved algorithms and protocols for enterprise environments.
-
-*   **MITRE ATT&CK: Cryptographic Techniques**
-    *   **Type:** Threat Intelligence / Adversary Matrix
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/techniques/T1028
-    *   **Description:** Catalogs how adversaries leverage cryptographic techniques, such as encrypting command and control channels or stealing private keys, to evade detection and protect their infrastructure.
-
-*   **SANS Institute: Cryptographic Standards and Best Practices**
-    *   **Type:** Training / Reference Material
-    *   **Author/Org:** SANS Technology Institute
-    *   **URL:** https://www.sans.edu/cyber-security-programs/
-    *   **Description:** Offers extensive educational resources and deep-dive articles on modern cryptographic implementations, focusing on practical application, common pitfalls, and the transition to post-quantum cryptography.
-
-*   **Apple Documentation: CryptoKit Framework**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Apple Inc.
-    *   **URL:** https://developer.apple.com/documentation/cryptokit
-    *   **Description:** Details Apple's framework for cryptographic services on iOS and macOS, providing APIs for encryption, signing, hashing, and key management integrated into the Apple ecosystem.
-
-*   **Microsoft Learn: Cryptography in .NET**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/dotnet/standard/security/cryptography
-    *   **Description:** Official guidance for .NET developers on using the built-in cryptographic APIs, covering symmetric and asymmetric encryption, digital signatures, and secure key storage on Windows and cross-platform environments.
-
-*   **Cloudflare: Crypto Suite & Documentation**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Cloudflare
-    *   **URL:** https://developers.cloudflare.com/encryption/
-    *   **Description:** Explains how Cloudflare handles encryption and cryptographic operations within its network, including details on TLS implementation, encrypted storage, and their use of managed hardware security modules (HSMs).
-
-*   **AWS Documentation: Cryptographic Best Practices**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://docs.aws.amazon.com/security/
-    *   **Description:** Provides guidelines on using AWS Key Management Service (KMS), secure enclaves, and cryptographic services to protect data in the cloud, emphasizing key rotation and access control.
-
-*   **OpenSSL Documentation: Cryptographic Functions**
-    *   **Type:** Official Vendor / Library Documentation
-    *   **Author/Org:** OpenSSL Project
-    *   **URL:** https://www.openssl.org/docs/
-    *   **Description:** The reference manual for the OpenSSL library, a de facto standard for implementing cryptographic protocols. It details API usage for symmetric/asymmetric encryption, hashing, and certificate handling in C.
+*   **NIST SP 800-175E: Using Post-Quantum Cryptography with Existing Information Technology Security Protocols**
+    *   **Type**: NIST Special Publication
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/publications/detail/sp/800/175e/final
+    *   **Description**: Provides guidance on the use of post-quantum cryptographic (PQC) algorithms, including how to transition from NIST P-256 to NIST P-384 and how to use NIST P-521, as well as how to transition from NIST P-521 to NIST P-384.
+*   **OWASP Cryptographic Storage Cheat Sheet**
+    *   **Type**: Cheat Sheet / Guide
+    *   **Author/Org**: Open Web Application Security Project (OWASP)
+    *   **URL**: https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
+    *   **Description**: Offers practical recommendations for storing cryptographic information securely, including key storage, hash storage, and the use of secure enclaves.
+*   **CIS Benchmark Suite: NIST SP 800-53 / CIS Controls 8.0**
+    *   **Type**: Benchmark / Control Framework
+    *   **Author/Org**: Center for Internet Security (CIS)
+    *   **URL**: https://www.cisecurity.org/controls
+    *   **Description**: Provides prescriptive guidance for implementing security controls, including specific controls related to key management, data encryption, and the use of cryptography to protect sensitive data.
+*   **MITRE ATT&CK: Cryptography & Obfuscation**
+    *   **Type**: Adversary Behavior Matrix
+    *   **Author/Org**: MITRE
+    *   **URL**: https://attack.mitre.org/mitigations/M1050/
+    *   **Description**: Details adversary techniques and tactics related to cryptography, including the use of encryption to hide data, and provides mitigation strategies for organizations to detect and prevent these techniques.
+*   **SANS Institute: Cryptography Basics**
+    *   **Type**: Course / Training
+    *   **Author/Org**: SANS Institute
+    *   **URL**: https://www.sans.org/cyber-security-programs/cryptography/
+    *   **Description**: Offers in-depth training and resources on fundamental cryptographic concepts, including symmetric and asymmetric encryption, hash functions, and public key infrastructure (PKI).
+*   **AWS Cryptography Documentation**
+    *   **Type**: Official Vendor Documentation
+    *   **Author/Org**: Amazon Web Services (AWS)
+    *   **URL**: https://docs.aws.amazon.com/cryptography/index.html
+    *   **Description**: Provides comprehensive guides on using AWS-native cryptographic services, including AWS Key Management Service (KMS) and AWS CloudHSM, along with best practices for data encryption in the cloud.
+*   **Microsoft Security: Data Protection and Encryption**
+    *   **Type**: Official Vendor Documentation
+    *   **Author/Org**: Microsoft
+    *   **URL**: https://learn.microsoft.com/en-us/security/
+    *   **Description**: Offers detailed guidance on data protection, including encryption at rest and in transit, key management, and the use of cryptographic protocols in Microsoft 365 and Azure services.
+*   **NIST SP 800-57 Part 1: Recommendation for Key Management**
+    *   **Type**: NIST Special Publication
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/pubs/sp/800/57/pt1/r4/upd2/final
+    *   **Description**: Outlines the recommended processes and policies for key management, including key generation, distribution, storage, use, and retirement for various types of cryptographic keys.
+*   **OWASP Cryptography Cheat Sheet**
+    *   **Type**: Cheat Sheet / Guide
+    *   **Author/Org**: Open Web Application Security Project (OWASP)
+    *   **URL**: https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
+    *   **Description**: Provides a concise overview of cryptographic best practices, including recommendations for secure hash functions, encryption algorithms, and key management strategies.
+*   **CIS Benchmark: Cloud Cryptography**
+    *   **Type**: Benchmark / Guide
+    *   **Author/Org**: Center for Internet Security (CIS)
+    *   **URL**: https://benchmarks.cisecurity.org/
+    *   **Description**: Offers specific configuration benchmarks for major cloud platforms (AWS, Azure, GCP) focused on cryptographic controls, such as enabling encryption for storage and ensuring proper key rotation policies.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

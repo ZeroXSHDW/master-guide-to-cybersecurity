@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — zero-trust
 
 Domain description: Zero Trust Architecture — identity-centric perimeter, microsegmentation, continuous verification
-Gathered at: 2026-12-29T02:28:58Z
+Gathered at: 2026-12-29T02:40:47Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on Zero Trust Architecture, featuring authoritative sources from NIST, CISA, SANS, and industry leaders:
+*   **Title:** NIST Special Publication 800-207: Zero Trust Architecture
+    *   **Type:** Technical Standard / White Paper
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf
+    *   **Description:** The foundational document defining the core principles, objectives, and design elements of zero-trust architecture, including the Zero Trust Model and the associated trust assessment components.
 
-*   **Title:** SP 800-207: Zero Trust Architecture
-    **Type:** Technical Standard / Special Publication
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://csrc.nist.gov/pubs/sp/800/207/final
-    **Description:** The foundational U.S. government document that formally defines Zero Trust Architecture (ZTA), outlining its principles, requirements, and a reference model for its application in modern IT systems.
+*   **Title:** OWASP Zero Trust Maturity Model
+    *   **Type:** Framework / Maturity Model
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-zero-trust-maturity-model/
+    *   **Description:** A maturity model designed to help organizations identify and assess their current zero-trust implementation, covering areas such as data access, application security, network infrastructure, and user identity.
 
-*   **Title:** Zero Trust Maturity Model
-    **Type:** Guide / Framework
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://cissecurity.com/zero-trust-maturity-model/
-    **Description:** A practical, phased roadmap that helps organizations assess their current security posture and mature their Zero Trust implementation through specific milestones in network, application, and device security.
+*   **Title:** CIS Zero Trust Benchmark
+    *   **Type:** Security Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/zero-trust
+    *   **Description:** Provides actionable, prescriptive guidance and control baselines for implementing zero-trust strategies across various technologies, including network, user, device, and application data.
 
-*   **Title:** Zero Trust: A Technical Roadmap (Part 1 & 2)
-    **Type:** Whitepaper
-    **Author/Org:** NIST / CISA
-    **URL:** https://www.cisa.gov/resources-events/publications/zero-trust-technical-roadmap-part-1
-    **Description:** Provides a strategic overview of how to transition from traditional perimeter-based security to a Zero Trust model, focusing on the "Assume Breach" philosophy and initial implementation steps for federal and commercial entities.
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base / Adversarial Tactic Library
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** While not exclusively a zero-trust document, this open knowledge base of adversary tactics and techniques is critical for zero-trust implementations to design detection, prevention, and response capabilities against known threats.
 
-*   **Title:** The NIST Zero Trust Architecture (ZTA) Reference Model
-    **Type:** Technical Documentation
-    **Author/Org:** NIST
-    **URL:** https://csrc.nist.gov/glossary/term/zero-trust-architecture
-    **Description:** A detailed glossary and reference guide that breaks down the specific components of ZTA, such as the Policy Decision Point (PDP) and Policy Enforcement Point (PEP), to clarify implementation standards.
+*   **Title:** SANS Zero Trust Networking Overview
+    *   **Type:** Technical Article / Training Resource
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/zero-trust-networking/
+    *   **Description:** An introductory resource explaining the network-centric aspects of zero trust, including microsegmentation, identity-based access, and the transition from perimeter-based security to device/user-centric security.
 
-*   **Title:** Zero Trust Principles
-    **Type:** Whitepaper
-    **Author/Org:** SANS Institute
-    **URL:** https://www.sans.org/white-papers/zero-trust-principles/
-    **Description:** An accessible summary of the core "Five Tenets" of Zero Trust (least privilege, assume breach, etc.), helping security teams align their technical deployments with business risk management.
+*   **Title:** Cisco Zero Trust Architecture Documentation
+    *   **Type:** Vendor Technical Documentation
+    *   **Author/Org:** Cisco
+    *   **URL:** https://www.cisco.com/c/en/us/products/security/zero-trust-architecture.html
+    *   **Description:** Detailed vendor-specific guides on implementing Cisco’s zero-trust ecosystem, covering components like SDA (Software-Defined Access), ISE (Identity Services Engine), and network microsegmentation.
 
-*   **Title:** Zero Trust Network Architecture
-    **Type:** Product Documentation / Technical Guide
-    **Author/Org:** Cisco
-    **URL:** https://www.cisco.com/go/zero-trust
-    **Description:** Official vendor documentation detailing Cisco's approach to ZTA, including how to integrate their SD-WAN and identity platforms to implement micro-segmentation and continuous verification in enterprise networks.
+*   **Title:** Microsoft Zero Trust Architecture Guide
+    *   **Type:** Vendor Technical Documentation / White Paper
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://www.microsoft.com/en-us/security/zero-trust
+    *   **Description:** A comprehensive guide outlining Microsoft’s approach to zero trust, focusing on identity (Azure AD/Entra ID), devices (Intune), and workload (Microsoft 365) trust, with practical implementation checklists.
 
-*   **Title:** Implementing Zero Trust
-    **Type:** Solution Guide / Technical Documentation
-    **Author/Org:** Microsoft
-    **URL:** https://learn.microsoft.com/en-us/security/zero-trust/
-    **Description:** Comprehensive Microsoft official documentation on building a Zero Trust strategy, focusing heavily on their "People, Devices, and Network" pillars and integrating Azure-based identity and endpoint security.
+*   **Title:** Palo Alto Networks Zero Trust Security
+    *   **Type:** Vendor White Paper / Solution Overview
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** https://www.paloaltonetworks.com/network-security/zero-trust
+    *   **Description:** Explains the "Pan-DFX" (Principled, Deployable, Extensible, and XaaS) approach to zero trust, detailing how to secure data with dynamic policies, identity-aware firewalls, and continuous verification.
 
-*   **Title:** Zero Trust Architecture (ZTA) and Security
-    **Type:** Guide / Reference
-    **Author/Org:** OWASP
-    **URL:** https://owasp.org/www-project-zero-trust-architecture/
-    **Description:** While OWASP focuses primarily on web application security, their ZTA resources provide a developer-centric view on how to secure microservices, APIs, and cloud applications through strict identity and access controls.
+*   **Title:** NIST SP 800-205: Guidance on Zero Trust Architecture (ZTA)
+    *   **Type:** Technical Guidance / Implementation Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/205/final
+    *   **Description:** Companion guidance to SP 800-207, providing a framework for implementing zero-trust principles in the Federal Government, including trust policies, decision points, and trust assessors.
 
-*   **Title:** MITRE ATT&CK® (Context for ZTA)
-    **Type:** Knowledge Base / Framework
-    **Author/Org:** MITRE
-    **URL:** https://attack.mitre.org/
-    **Description:** While not exclusively a Zero Trust document, MITRE ATT&CK is the standard reference for understanding how threats operate in an "Assume Breach" (Zero Trust) environment, mapping adversary techniques against ZTA controls.
-
-*   **Title:** CISA Zero Trust Resource Page
-    **Type:** Resource Hub / Portal
-    **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    **URL:** https://www.cisa.gov/topics/secure-development/zero-trust
-    **Description:** An official U.S. government hub aggregating all federal mandates, executive orders, and implementation guides related to the transition to Zero Trust, including a specific checklist for federal agencies.
+*   **Title:** CISA Zero Trust Maturity Model
+    *   **Type:** Government Guidance / Maturity Framework
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/zero-trust-maturity-model
+    *   **Description:** A framework based on NIST SP 800-207 that helps organizations measure their progress toward achieving zero trust maturity across five capabilities: Identity, Devices, Networks, Applications, and Visibility, Analytics, and Logging.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
