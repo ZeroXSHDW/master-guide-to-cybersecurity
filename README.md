@@ -190,3 +190,10 @@ This repository compiles **publicly available** cybersecurity information only. 
                    GitHub Repository
                    ZeroXSHDW/master-guide-to-cybersecurity
 ```
+
+## Testing and CI
+
+- `make check` runs smoke tests, Python syntax/logic tests, bash logic tests, ShellCheck, and coverage assertions.
+- `make coverage-check` recompiles the master guide and fails if any domain has fewer than 5 validated entries.
+- `bash tests/test_coverage.sh` validates source content, absence of failure placeholders, compiled sections, coverage reports, and review windows.
+- GitHub Actions runs ShellCheck, Python syntax/logic tests (plus Ruff E9/F), bash/Python logic tests, a recompile, coverage assertions, and artifact checks on every push/PR.

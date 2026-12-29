@@ -33,6 +33,12 @@ file_title_count() {
   echo "${count:-0}"
 }
 
+# True when a domain's entry count is below the minimum.
+is_thin_count() {
+  [ "${1:-0}" -lt "$MIN_SOURCES" ]
+}
+
+
 # True when a file exists and does not contain a failure placeholder.
 existing_is_valid() {
   local file="${1:-}"

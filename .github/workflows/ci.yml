@@ -36,8 +36,10 @@ jobs:
         run: bash tests/test_bash_logic.sh
       - name: Smoke tests
         run: bash tests/test_scripts.sh
-      - name: Coverage tests
-        run: bash tests/test_coverage.sh
+      - name: Recompile and verify coverage
+        run: |
+          bash loop/compile-master.sh
+          bash tests/test_coverage.sh
       - name: Check compiled artifacts
         run: |
           test -f compiled/master-guide.md && echo "master-guide.md: OK"

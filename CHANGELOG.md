@@ -2,6 +2,19 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.1.0] - 2026-12-29
+
+### Added
+- `loop/compile-master.sh --check` mode: recompiles and exits nonzero if any domain has fewer than 5 validated entries
+- `is_thin_count()` and `file_title_count()` in `loop/lib.sh`; compile-master now sources the shared lib instead of duplicating logic
+- Makefile `coverage-check` target; README "Testing and CI" section
+- CI now recompiles before running coverage assertions (catches stale committed reports)
+
+### Fixed
+- `compile-master.sh` was calling coverage helpers without sourcing `lib.sh`; this has been corrected (previously it could silently treat undefined functions as non-thin)
+- Inverted `is_thin_count` assertions in `tests/test_bash_logic.sh`
+- Verified the negative path: truncating a domain makes `--check` exit 1 with a clear `CHECK FAILED` message
+
 ## [1.0.0] - 2026-12-29
 
 ### Added

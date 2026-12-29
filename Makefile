@@ -15,7 +15,8 @@ help:
 	@echo "  test-logic - Run Python unit tests for gather/compile logic"
 	@echo "  test-bash  - Run bash unit tests for loop/lib.sh helpers"
 	@echo "  shellcheck - Run ShellCheck on loop scripts"
-	@echo "  coverage - Run domain/compiled coverage tests"
+	@echo "  coverage       - Run domain/compiled coverage tests"
+	@echo "  coverage-check - Recompile and fail if any domain is thin"
 	@echo "  check    - Run all checks (tests, py-check, shellcheck, coverage)"
 	@echo "  status   - Show project status"
 
@@ -56,6 +57,9 @@ test-bash:
 
 coverage:
 	@bash tests/test_coverage.sh
+
+coverage-check:
+	@bash loop/compile-master.sh --check
 
 check: test py-check test-logic test-bash shellcheck coverage
 	@echo "All checks passed ✅"

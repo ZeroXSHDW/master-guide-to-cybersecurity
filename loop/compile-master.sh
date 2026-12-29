@@ -28,7 +28,19 @@ fi
 API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 REVIEW_TIMEOUT="${REVIEW_TIMEOUT:-180}"
-DO_REVIEW="${1:-}"
+# Shared coverage/validation helpers (functions only)
+# shellcheck disable=SC1091
+# shellcheck source=lib.sh
+source "$SCRIPT_DIR/lib.sh"
+
+DO_REVIEW=""
+CHECK_MODE=0
+for arg in "$@"; do
+  case "$arg" in
+    --review) DO_REVIEW="--review" ;;
+    --check) CHECK_MODE=1 ;;
+  esac
+done
 
 ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
 log() { echo "[$(ts)] $*"; }
@@ -187,18 +199,15 @@ for domain in "${DOMAIN_ORDER[@]}"; do
   src="$PROJECT_DIR/books/$domain/sources.md"
   titles=0
   if [ -f "$src" ]; then
-    titles=$(grep -c '\*\*Title:\*\*' "$src" 2>/dev/null || true)
-    # Some domains (e.g. cryptography) use bold titles without the **Title:** marker.
-    if [ "${titles:-0}" -lt 5 ]; then
-      alt=$(grep -cE '^\*+\s+\*\*' "$src" 2>/dev/null || true)
-      if [ "${alt:-0}" -gt "${titles:-0}" ]; then titles=$alt; fi
-    fi
+    titles="$(file_title_count "$src")"
   fi
   total_titles=$((total_titles + titles))
-  if [ "${titles:-0}" -lt 5 ]; then
+  status=""
+  if is_thin_count "$titles"; then
     weak_domains="${weak_domains}${domain} (${titles}) "
+    status=" ⚠️ thin"
   fi
-  coverage_rows="${coverage_rows}| $domain | ${titles} |$( [ "${titles:-0}" -lt 5 ] && echo ' ⚠️ thin' || echo '' ) |
+  coverage_rows="${coverage_rows}| $domain | ${titles} |${status} |
 "
 done
 
@@ -307,6 +316,11 @@ $master_content"
       } > "$REVIEW_LOG"
     fi
   fi
+fi
+
+if [ "$CHECK_MODE" = "1" ] && [ -n "$weak_domains" ]; then
+  log "CHECK FAILED: thin/missing domains: ${weak_domains% }"
+  exit 1
 fi
 
 echo "=== Compile Master Guide Finished: $(ts) ===" >> "$BUILD_LOG"

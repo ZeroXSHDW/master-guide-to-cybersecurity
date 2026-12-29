@@ -55,6 +55,11 @@ source_list 7 > "$MARKER_STYLE"
 
 [ "$(file_title_count "$TMP/missing.md")" = "0" ] && pass "missing file counts 0" || fail "missing file count != 0"
 
+echo "=== is_thin_count ==="
+if is_thin_count 4; then pass "4 counted as thin"; else fail "4 not counted as thin"; fi
+if is_thin_count 5; then fail "5 incorrectly counted as thin"; else pass "5 not thin"; fi
+if is_thin_count 0; then pass "0 counted as thin"; else fail "0 not counted as thin"; fi
+
 echo "=== existing_is_valid ==="
 VALID="$TMP/valid.md"
 printf '# Sources\n\n**Title:** A\n' > "$VALID"
