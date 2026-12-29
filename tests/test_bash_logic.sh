@@ -114,12 +114,13 @@ HTTPServer(("127.0.0.1", port), Handler).serve_forever()
 FAKEEOF
 chmod +x "$TMP/fake_server.py"
 
+ensure_status=0
 APP_PORT="$FAKE_PORT" APP_PIDFILE="$FAKE_PIDFILE" \
   bash "$PROJECT_DIR/loop/ensure-api.sh" \
   --base "http://127.0.0.1:$FAKE_PORT/v1" \
   --app "$TMP/fake_server.py" \
-  --skip-kill --no-xvfb --timeout 20 >/dev/null 2>&1
-if [ $? -eq 0 ] && [ -s "$FAKE_PIDFILE" ]; then
+  --skip-kill --no-xvfb --timeout 20 >/dev/null 2>&1 || ensure_status=$?
+if [ "$ensure_status" -eq 0 ] && [ -s "$FAKE_PIDFILE" ]; then
   pass "ensure-api starts an app and waits for readiness"
   kill "$(cat "$FAKE_PIDFILE")" 2>/dev/null || true
 else
