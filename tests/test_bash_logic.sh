@@ -84,6 +84,48 @@ else
   pass "ensure-api check exits 1 for a dead port"
 fi
 
+echo "=== ensure-api.sh (restart path with fake app) ==="
+FAKE_PORT=$((45000 + RANDOM % 10000))
+FAKE_PIDFILE="$TMP/fake.pid"
+cat > "$TMP/fake_server.py" <<'FAKEEOF'
+#!/usr/bin/env python3
+import os
+from http.server import BaseHTTPRequestHandler, HTTPServer
+
+port = int(os.environ.get("APP_PORT", "45999"))
+pidfile = os.environ.get("APP_PIDFILE", "")
+if pidfile:
+    with open(pidfile, "w") as f:
+        f.write(str(os.getpid()))
+
+class Handler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        body = b'{"object":"list","data":[]}'
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def log_message(self, *args):
+        pass
+
+HTTPServer(("127.0.0.1", port), Handler).serve_forever()
+FAKEEOF
+chmod +x "$TMP/fake_server.py"
+
+APP_PORT="$FAKE_PORT" APP_PIDFILE="$FAKE_PIDFILE" \
+  bash "$PROJECT_DIR/loop/ensure-api.sh" \
+  --base "http://127.0.0.1:$FAKE_PORT/v1" \
+  --app "$TMP/fake_server.py" \
+  --skip-kill --no-xvfb --timeout 20 >/dev/null 2>&1
+if [ $? -eq 0 ] && [ -s "$FAKE_PIDFILE" ]; then
+  pass "ensure-api starts an app and waits for readiness"
+  kill "$(cat "$FAKE_PIDFILE")" 2>/dev/null || true
+else
+  fail "ensure-api restart path did not come up"
+fi
+
 echo ""
 echo "=== Results ==="
 echo "Passed: $PASS"

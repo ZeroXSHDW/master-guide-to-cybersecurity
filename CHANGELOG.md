@@ -2,6 +2,16 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.4.0] - 2026-12-29
+
+### Added
+- `ensure-api.sh --skip-kill` and `--no-xvfb` flags for isolated/testing use
+- `tests/test_bash_logic.sh` restart-path test using a fake HTTP app on a dynamic port (no real API or Xvfb required), validating that `ensure-api` starts a process and waits for readiness
+- Bash logic suite now has 19 assertions
+
+### Fixed
+- Test fixture now includes a Python shebang so the fake app executes correctly under `--no-xvfb`
+
 ## [1.3.0] - 2026-12-29
 
 ### Verified

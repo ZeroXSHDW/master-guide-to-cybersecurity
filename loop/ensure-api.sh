@@ -30,12 +30,16 @@ API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 TIMEOUT=60
 CHECK_ONLY=0
+SKIP_KILL=0
+NO_XVFB=0
 APPIMAGE="${FREELLM_APPIMAGE:-/home/user/Applications/FreeLLMAPI.AppImage}"
 LOG_FILE="${FREELLM_RESTART_LOG:-/tmp/freellmapi-restart.log}"
 
 while [ $# -gt 0 ]; do
   case "$1" in
     --check) CHECK_ONLY=1; shift ;;
+    --skip-kill) SKIP_KILL=1; shift ;;
+    --no-xvfb) NO_XVFB=1; shift ;;
     --timeout) TIMEOUT="${2:-60}"; shift 2 ;;
     --base) API_BASE="${2:-}"; shift 2 ;;
     --app) APPIMAGE="${2:-}"; shift 2 ;;
@@ -68,14 +72,20 @@ if [ ! -f "$APPIMAGE" ]; then
 fi
 
 # Stop any stale desktop instances before starting a fresh one.
-# Bracketed pattern avoids matching the caller's command line.
-pkill -f 'freellmapi[-]desktop' 2>/dev/null || true
-sleep 2
+if [ "$SKIP_KILL" != "1" ]; then
+  # Bracketed pattern avoids matching the caller's command line.
+  pkill -f 'freellmapi[-]desktop' 2>/dev/null || true
+  sleep 2
+fi
 
-nohup setsid xvfb-run -a "$APPIMAGE" \
-  --disable-gpu --no-sandbox \
-  --disable-software-rasterizer --disable-dev-shm-usage \
-  >>"$LOG_FILE" 2>&1 &
+if [ "$NO_XVFB" = "1" ]; then
+  nohup setsid "$APPIMAGE" >>"$LOG_FILE" 2>&1 &
+else
+  nohup setsid xvfb-run -a "$APPIMAGE" \
+    --disable-gpu --no-sandbox \
+    --disable-software-rasterizer --disable-dev-shm-usage \
+    >>"$LOG_FILE" 2>&1 &
+fi
 log "Started FreeLLMAPI AppImage (log: $LOG_FILE); waiting up to ${TIMEOUT}s..."
 
 deadline=$((SECONDS + TIMEOUT))
