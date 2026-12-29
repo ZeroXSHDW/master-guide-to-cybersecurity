@@ -12,7 +12,7 @@
 # Env (sourced from loop/freellmapi.env if present):
 #   FREELLM_API_KEY       FreeLLMAPI API key
 #   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3001/v1)
-#   FREELLM_TIMEOUT       curl timeout seconds (default 60)
+#   REVIEW_TIMEOUT        curl timeout seconds for review (default 180)
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -27,7 +27,7 @@ fi
 
 API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3001/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
-TIMEOUT="${FREELLM_TIMEOUT:-60}"
+REVIEW_TIMEOUT="${REVIEW_TIMEOUT:-180}"
 DO_REVIEW="${1:-}"
 
 ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
@@ -187,7 +187,7 @@ import json, sys
 print(json.dumps({"model": "auto", "messages": [{"role": "user", "content": sys.argv[1]}]}))
 ' "$review_prompt")"
 
-  review_resp="$(curl -sS --max-time "${REVIEW_TIMEOUT:-180}" \
+  review_resp="$(curl -sS --max-time "$REVIEW_TIMEOUT" \
       -H "Authorization: Bearer $API_KEY" \
       -H "Content-Type: application/json" \
       -d "$review_body" \
