@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T02:40:39Z
+Gathered at: 2026-12-29T02:52:17Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for secure software development, focused on the requested organizations:
-
-*   **NIST SP 800-53 (Revision 5)**
-    *   **Type:** Security and Privacy Controls
+*   **NIST SP 800-63 Digital Identity Guidelines**
+    *   **Type:** Federal Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems and organizations, essential for defining secure development environments and secure software supply chain controls.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63
+    *   **Description:** Provides guidelines for identity proofing, identity issuance, and identity management, which are critical components of secure software development and authentication design.
 
-*   **OWASP Top 10 (2021)**
-    *   **Type:** Threat List / Best Practice Guide
+*   **OWASP Top 10**
+    *   **Type:** Industry Standard / Document
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A widely recognized initiative to improve the security of web application software by identifying the most critical web application security risks, such as Injection and Broken Authentication.
+    *   **Description:** A widely recognized standard for top application security risks that can be used to raise awareness to make application developers and web application security more secure.
 
-*   **CIS Secure Configuration Benchmarks: Common Criteria**
-    *   **Type:** Benchmark / Configuration Guide
+*   **CIS Controls**
+    *   **Type:** Security Control Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/
-    *   **Description:** CIS provides free, best-practice guidance for securing critical infrastructure and operating systems, which forms the foundation for securing the development and testing environments used in software engineering.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of the specific technical actions required to achieve a strong security state. It is a foundational framework for securing software and IT environments.
 
-*   **MITRE ATT&CK®**
+*   **MITRE ATT&CK**
     *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations, useful for red-teaming and assessing software security against real-world attack patterns.
+    *   **Description:** A globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. It helps software developers understand threat landscapes for secure design and code review.
 
-*   **SANS Secure Software Development Life Cycle (SDLC)**
-    *   **Type:** Methodology / Course Material
+*   **SANS Institute: Secure Coding Standards**
+    *   **Type:** Professional Development / Documentation
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.edu/cyber-security-courses/secure-software-development/
-    *   **Description:** SANS provides structured training and methodology on integrating security requirements into every phase of the SDLC, moving beyond traditional "test and fix" approaches to build security in from the start.
+    *   **URL:** https://www.sans.org/white-papers/secure-coding-standards/
+    *   **Description:** Offers resources and white papers detailing secure coding standards for various languages, helping developers write safer code from the start.
 
-*   **NIST SP 800-218 (Zero Trust Architecture)**
-    *   **Type:** Standard / Architecture Framework
+*   **NIST SP 800-53 Security and Privacy Controls**
+    *   **Type:** Federal Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf
-    *   **Description:** This document details the principles and building blocks for a Zero Trust Architecture, emphasizing the "assume breach" mindset that modern secure software development must adopt for cloud and distributed environments.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53
+    *   **Description:** A catalog of security and privacy controls used to protect the confidentiality, integrity, and availability of information. It is essential for compliance and secure architecture.
 
-*   **OWASP API Security Project**
-    *   **Type:** Standard / Best Practice Guide
+*   **OWASP ASVS (Application Security Verification Standard)**
+    *   **Type:** Industry Standard / Document
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-api-security/
-    *   **Description:** Focuses on the most critical security risks and weaknesses in REST and GraphQL APIs, providing a standard Top 10 list and guidance for secure API design and development.
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** An international consensus standard for secure application development that can be used as a basis to test and verify applications. It provides a clear path to secure software.
 
-*   **CIS Controls (v8)**
-    *   **Type:** Implementation Guidelines / Standard
+*   **CIS Benchmarks**
+    *   **Type:** Configuration Guidelines
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** A prioritized set of 18 logical groups of activities (with 156 implementation actions) to ensure the security of systems, serving as a baseline for securing the development infrastructure and assets.
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks
+    *   **Description:** A collection of best practices and configuration guidelines for securing operating systems, cloud platforms, and network devices, which directly impacts the security of the environment where software runs.
 
-*   **SANS Secure Coding (C/C++ and Java) Guidelines**
-    *   **Type:** Coding Standard / Reference
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.edu/blog/the-sans-secure-coding-guidelines/
-    *   **Description:** Specific guidelines on how to write memory-safe and secure code, detailing common vulnerabilities like buffer overflows and how to prevent them at the source code level.
+*   **MITRE CWE (Common Weakness Enumeration)**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://cwe.mitre.org/
+    *   **Description:** A standard list of software weaknesses, which is an extremely valuable resource for developers and researchers in the security community to classify and understand common vulnerabilities.
 
-*   **Microsoft Secure Coding and Development Guidelines**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/developer-security/guidelines
-    *   **Description:** Official documentation providing best practices for security in all phases of the software development life cycle, including secure coding standards for popular languages and secure deployment practices.
+*   **OWASP Secure Coding Practices Abstract Framework**
+    *   **Type:** Documentation / Guideline
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-secure-coding-practices-abstract-framework/
+    *   **Description:** A language-neutral and implementation-neutral set of secure coding practices that can be used to guide secure software development across any technology stack.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

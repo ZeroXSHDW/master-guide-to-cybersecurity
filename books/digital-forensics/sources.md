@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T02:40:31Z
+Gathered at: 2026-12-29T02:52:01Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-115 Guide to Digital Forensics and Investigations**
-    *   **Type:** NIST Special Publication (SP)
+*   **NIST SP 800-86 Guide to Forensics and Incident Processing**
+    *   **Type:** Guide/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf)
-    *   **Description:** Provides a comprehensive overview of the digital forensics process, including data acquisition, analysis, and reporting, along with guidelines for preserving evidence and maintaining the chain of custody.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/final
+    *   **Description:** The foundational document for digital forensics, providing an overview of the field, recommended procedures for evidence collection and preservation, and guidance on building a forensics program.
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org](https://attack.mitre.org)
-    *   **Description:** A globally accessible source of information on observed cybersecurity adversary tactics and techniques, widely used to model real-world attack scenarios and inform forensic investigation procedures.
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A knowledge base of adversary tactics and techniques observed in the wild, used by defenders to measure, understand, and improve their detection and response capabilities.
 
-*   **CIS Controls v8 (Control 10: Inventory of Endpoint Devices)**
-    *   **Type:** Security Control / Best Practice
+*   **CIS Controls v8**
+    *   **Type:** Best Practices Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** While a general framework, CIS Controls provide structured guidelines for securing devices. In the context of digital forensics, these controls help establish the baseline configurations and device inventories necessary for proper evidence handling and investigation.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized, prescriptive set of safeguards to address common attacks. It includes specific controls for managing forensics and incident response, such as monitoring and responding to events.
 
-*   **SANS Digital Forensics Institute / Training Resources**
-    *   **Type:** Professional Training / Educational Material
+*   **OWASP Top 10**
+    *   **Type:** Documentation/Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** While primarily focused on application security, the "Insufficient Logging & Monitoring" entry is critical for forensics, providing guidance on how to detect, log, and investigate security incidents effectively.
+
+*   **SANS Top 20 Cybersecurity Threats**
+    *   **Type:** Report/Resource
+    *   **Author/Org:** SANS Research
+    *   **URL:** https://www.sans.org/white-papers/top-20-cybersecurity-threats/
+    *   **Description:** Analyzes the most common attack vectors (like phishing and malware), offering insights into attacker methodologies that are essential for reconstructing incidents during a forensic investigation.
+
+*   **SANS DFIR Fundamentals**
+    *   **Type:** Course/Materials
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-resources/digital-forensics/](https://www.sans.org/cyber-security-resources/digital-forensics/)
-    *   **Description:** Offers a hub for digital forensics resources, including white papers, webinars, and training course descriptions that cover advanced forensic analysis, memory forensics, and disk imaging.
+    *   **URL:** https://www.sans.org/cyber-security-courses/dfir-fundamentals/
+    *   **Description:** Though a commercial course, SANS publishes many white papers, blog posts, and free resources related to Digital Forensics and Incident Response (DFIR) that outline advanced techniques and real-world case studies.
 
-*   **OWASP Mobile Application Security Verification Standard (MASVS)**
-    *   **Type:** Standard / Framework
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-mobile-security-verification-standard/](https://owasp.org/www-project-mobile-security-verification-standard/)
-    *   **Description:** Although primarily for security testing, MASVS provides detailed checklists that forensic investigators can use to assess the security posture of mobile applications and understand potential data exfiltration or vulnerability points relevant to a case.
+*   **NIST IR 8030 - Guide to Integrating Forensic Tools into Digital Forensic Examinations**
+    *   **Type:** Interagency Report
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8259.pdf
+    *   **Description:** Provides guidance on the verification, validation, and selection of forensic tools, helping investigators ensure their tools produce admissible and accurate results.
 
-*   **NIST SP 800-171: Protecting Controlled Unclassified Information (CUI)**
-    *   **Type:** NIST Special Publication
-    *   **Author/Org:** NIST
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r2.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r2.pdf)
-    *   **Description:** Establishes minimum security requirements for CUI. Forensic investigators dealing with government contracts or sensitive data use this to understand the handling and protection protocols that may have been violated or relied upon during an incident.
+*   **Microsoft Digital Forensics and Incident Response (DFIR) Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/windows-server/identity/securing-identities
+    *   **Description:** (Specifically under "Windows Server" or "Security" sections) Offers in-depth guides on utilizing built-in Windows logging (Event Logs, ETW), analyzing disk artifacts, and performing system state recovery, which is a huge part of endpoint forensics.
 
-*   **SANS DFIR (Digital Forensics and Incident Response) Resources**
-    *   **Type:** Blog / News / Technical Articles
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-news/tag/digital-forensics/](https://www.sans.org/cyber-security-news/tag/digital-forensics/)
-    *   **Description:** A continuous feed of the latest articles, threat reports, and expert analysis regarding new forensic tools, emerging malware analysis techniques, and real-world incident response case studies.
+*   **Gibson Research Corporation (GRC) Sleuth Kit & Autopsy**
+    *   **Type:** Open Source Tools
+    *   **Author/Org:** GRC
+    *   **URL:** https://www.gibsonresearch.com/products.html
+    *   **Description:** GRC provides the open-source backend for the Autopsy forensic analysis platform (TCTE - The Coroner's Toolkit). Their documentation and tool descriptions are essential for understanding how file system analysis is performed.
 
-*   **CIS Benchmarks: Windows 10/11**
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** CIS
-    *   **URL:** [https://www.cisecurity.org/benchmarks/windows-10](https://www.cisecurity.org/benchmarks/windows-10)
-    *   **Description:** Detailed configuration standards for Microsoft operating systems. Digital forensics analysts use these benchmarks to identify deviations in system configurations that may indicate unauthorized administrative access or malware persistence.
-
-*   **MITRE ATT&CK Navigator**
-    *   **Type:** Web-Based Tool
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://github.com/mitre/attacker-navigator](https://github.com/mitre/attacker-navigator)
-    *   **Description:** An interactive web application that allows users to visualize, layer, and annotate attack patterns. Forensic teams use it to map out specific adversary behaviors observed in a case against known TTPs to identify gaps in detection and response.
-
-*   **SANS Forensic Tools List / DFIR Blog Posts**
-    *   **Type:** Resource Compilation
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/blog/](https://www.sans.org/blog/) (Filter by "Forensics")
-    *   **Description:** SANS regularly publishes reviews and comparisons of open-source and commercial forensic tools (such as Xplico, Volatility, and Wireshark) within their blog and security resources, helping investigators select appropriate software for specific investigative tasks.
+*   **Digital Forensics for Incident Responders (DFIR) - NIST SP 800-61 Rev. 2**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/final
+    *   **Description:** While titled "Computer Security Incident Handling," this guide is a critical resource for DFIR professionals, detailing the lifecycle of incident response and how forensic procedures integrate with it.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

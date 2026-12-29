@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T02:39:14Z
+Gathered at: 2026-12-29T02:50:47Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-53 Rev. 5 Security and Privacy Controls
-    *   **Type:** Standard/Guideline
+*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+    *   **Type:** Framework/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1
-    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems and organizations, essential for establishing a strong security baseline.
+    *   **URL:** https://www.nist.gov/itl/cssl/frameworks
+    *   **Description:** A voluntary, risk-based standard that provides a comprehensive set of actions to help organizations manage and reduce cybersecurity risks.
 
 *   **Title:** OWASP Top 10 (2021)
-    *   **Type:** Framework/Standard
+    *   **Type:** List/Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Defines the most critical security risks to web applications, providing a standard awareness document that helps developers and security professionals prioritize defensive measures.
+    *   **Description:** An initiative sponsored by OWASP that serves as an industry-standard baseline for web application security awareness, outlining the most critical security risks.
 
 *   **Title:** CIS Benchmarks
-    *   **Type:** Benchmark/Standard
+    *   **Type:** Configuration Guides/Standards
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A set of recommended security settings for many operating systems, database systems, and network devices, designed to reduce the attack surface and ensure secure configuration.
+    *   **URL:** https://www.cis.org/cis-benchmarks
+    *   **Description:** A series of technical hardening standards for operating systems, databases, and cloud infrastructure that help organizations reduce their attack surface and protect critical data.
 
 *   **Title:** MITRE ATT&CK
     *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An open knowledge base of adversary tactics and techniques observed in real-world intrusions, widely used by defenders to test detection capabilities and improve incident response.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to develop and assess cybersecurity defensive strategies.
 
-*   **Title:** SANS Cybersecurity 101
-    *   **Type:** Educational Course/Material
+*   **Title:** SANS Top 20 Application Holes
+    *   **Type:** List/Guide
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cybersecurity-101/
-    *   **Description:** An introductory resource that provides foundational knowledge about cybersecurity concepts, threats, and defenses, suitable for beginners in the field.
+    *   **URL:** https://www.sans.org/top-20-sec-weaknesses/
+    *   **Description:** A collaborative effort between the SANS Institute and the Cloud Native Computing Foundation (CNCF) to identify and rank the most critical application security weaknesses.
 
-*   **Title:** NIST SP 800-61 Rev. 2 Guide for Responding to Information System Incidents
-    *   **Type:** Guideline
+*   **Title:** NIST Special Publication 800-53 (Rev 5)
+    *   **Type:** Security Control Catalog
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/final
-    *   **Description:** Outlines a framework for information security incident response, including preparation, detection and analysis, containment, and post-incident activity.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev/5/final
+    *   **Description:** A comprehensive set of security and privacy controls for federal systems and information that can be adopted to protect an organization's information systems.
 
-*   **Title:** OWASP Testing Guide v4.2
-    *   **Type:** Technical Guide
+*   **Title:** OWASP Web Application Security Verification Standard (WAS V4.0)
+    *   **Type:** Standard/Checklist
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** Provides a comprehensive set of functional, static, and dynamic testing guidelines for web applications, supporting secure software development and assessment.
+    *   **URL:** https://owasp.org/www-project-web-application-security-verification-standard/
+    *   **Description:** An information security standard that helps security professionals verify the security of web applications using defined requirements and verification techniques.
 
-*   **Title:** CIS Critical Security Controls (v8)
-    *   **Type:** Framework/Control Set
+*   **Title:** CIS Controls v8
+    *   **Type:** Cybersecurity Control Set
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized list of actions that help protect an organization against the most serious cyber threats, serving as a baseline for security programs.
+    *   **URL:** https://www.cis.org/cis-controls
+    *   **Description:** The most widely used cybersecurity control set in the world, organized into 18 groups of 269 actions to protect against common threats.
 
-*   **Title:** Microsoft Security Docs (Defender for Endpoint)
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/defender-for-endpoint/
-    *   **Description:** Official documentation detailing the deployment, configuration, and management of Microsoft Defender for Endpoint, a leading endpoint detection and response (EDR) solution.
+*   **Title:** MITRE D3FEND
+    *   **Type:** Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** A structured list of defensive cyber capabilities and functions, providing a framework for developing and describing defensive security products and services.
 
-*   **Title:** AWS Well-Architected Framework: Security Pillar
-    *   **Type:** Best Practice Guide
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/security-lens.html
-    *   **Description:** Provides detailed guidance on security best practices for building and operating applications and infrastructure on AWS, focusing on data protection, access management, and incident response.
+*   **Title:** Microsoft Security Documentation
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Microsoft Corporation
+    *   **URL:** https://learn.microsoft.com/en-us/security/
+    *   **Description:** Comprehensive official documentation covering security features, best practices, and guidance for securing Windows, Azure, and Microsoft 365 environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
