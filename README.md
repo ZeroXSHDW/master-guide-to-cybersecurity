@@ -27,6 +27,12 @@ The project runs an **OpenWork + OpenCode coding loop** powered by **FreeLLMAPI*
 | **GitHub** | Source of truth — compiled master guide is pushed here every loop |
 
 The loop runs continuously: gather → compile → review → commit → push → repeat.
+Gather requests retry up to 5 times, validate that the response contains a real
+source list, and never overwrite good content with a failure placeholder. The
+review pass uses `auto` model routing with a bounded excerpt (full-guide rewrites
+are rejected if they do not preserve content), and writes findings to
+`compiled/review-log.md`. Commits are created without GPG signing so the loop
+works in headless environments.
 
 ## Repository Structure
 

@@ -2,6 +2,18 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [0.5.0] - 2026-12-29
+
+### Added
+- `compiled/review-log.md` — structured FreeLLMAPI review report (size-aware report mode)
+- Loop hardening: 5 gather retries, source-list validation, non-destructive failure placeholders
+- `loop-runner.sh` commits with `--no-gpg-sign --no-verify` for headless environments
+
+### Fixed
+- Review pass previously failed on large prompts (OVH 1000-char limit / pinned model); now uses `auto` routing with an 8,000-char excerpt
+- Full-guide rewrites are rejected when too short or missing `##` sections, preserving valid content
+- Failed gathers no longer clobber previously valid domain sources
+
 ## [0.4.0] - 2026-12-28
 
 ### Added
