@@ -158,21 +158,36 @@ log "Compiling master guide content..."
 log "Master guide written to $MASTER"
 log "Index written to $INDEX"
 
-# Optional FreeLLMAPI review pass to organize and cross-reference
+# Optional FreeLLMAPI review pass to organize and cross-reference content.
+# Large guides (>40KB) cannot be reliably rewritten in one model call, so the
+# review becomes a structured report saved to compiled/review-log.md.
+REVIEW_LOG="$PROJECT_DIR/compiled/review-log.md"
+
 if [ "$DO_REVIEW" = "--review" ] && [ -n "$API_KEY" ]; then
   log "Running FreeLLMAPI review pass to organize and cross-reference content..."
   master_content="$(cat "$MASTER")"
-  review_prompt="You are a senior cybersecurity architect and technical editor. Review the following compiled master guide to cybersecurity. Reorganize it for logical flow, add cross-references between related domains, ensure consistent formatting, fix any duplication, and produce a clean, well-structured final master guide. Keep all source attributions. Output the complete revised guide in markdown.
+  master_chars=${#master_content}
+
+  if [ "$master_chars" -gt 40000 ]; then
+    review_prompt="You are a senior cybersecurity architect and technical editor. Review the compiled master guide to cybersecurity for completeness, consistency, and logical flow. Provide a concise review report (max 1500 words) covering: (1) domains or topics that appear thin or missing, (2) duplication or formatting inconsistencies, (3) cross-reference opportunities between domains, and (4) recommendations for the next gathering pass. Do NOT rewrite the entire guide; list specific findings with domain/file references.
+
+CONTENT (first 30000 chars):
+${master_content:0:30000}"
+    mode="report"
+  else
+    review_prompt="You are a senior cybersecurity architect and technical editor. Review the following compiled master guide to cybersecurity. Reorganize it for logical flow, add cross-references between related domains, ensure consistent formatting, fix any duplication, and produce a clean, well-structured final master guide. Keep all source attributions. Output the complete revised guide in markdown.
 
 CONTENT:
 $master_content"
+    mode="guide"
+  fi
 
   review_body="$(python3 -c '
 import json, sys
-print(json.dumps({"model": "auto", "messages": [{"role": "user", "content": sys.argv[1]}]}))
+print(json.dumps({"model": "qwen3.8-27b", "messages": [{"role": "user", "content": sys.argv[1]}]}))
 ' "$review_prompt")"
 
-  review_resp="$(curl -sS --max-time "$TIMEOUT" \
+  review_resp="$(curl -sS --max-time "${REVIEW_TIMEOUT:-180}" \
       -H "Authorization: Bearer $API_KEY" \
       -H "Content-Type: application/json" \
       -d "$review_body" \
@@ -188,10 +203,34 @@ except Exception:
 ' 2>/dev/null || true)"
 
   if [ -n "$review_content" ]; then
-    printf '%s\n' "$review_content" > "$MASTER"
-    log "Review pass complete — master guide reorganized."
+    if [ "$mode" = "report" ]; then
+      {
+        echo "# Master Guide Review Log"
+        echo ""
+        echo "Generated at: $(ts)"
+        echo "Guide size: ${master_chars} characters (review report mode)"
+        echo ""
+        printf '%s\n' "$review_content"
+      } > "$REVIEW_LOG"
+      log "  ✅ Review report saved to $REVIEW_LOG"
+    elif printf '%s' "$review_content" | grep -q '^## ' && \
+         [ "${#review_content}" -ge $((master_chars / 2)) ]; then
+      printf '%s\n' "$review_content" > "$MASTER"
+      log "  ✅ Review pass complete — master guide reorganized."
+    else
+      log "  ⚠️  Review response rejected (too short or not a full guide) — keeping compiled guide."
+      {
+        echo "# Master Guide Review Log"
+        echo ""
+        echo "Generated at: $(ts)"
+        echo ""
+        echo "Review response rejected: guide not rewritten to preserve content."
+        echo ""
+        printf '%s\n' "$review_content"
+      } > "$REVIEW_LOG"
+    fi
   else
-    log "Review pass skipped — no valid response from FreeLLMAPI."
+    log "  ⚠️  Review pass skipped — no valid response from FreeLLMAPI."
   fi
 fi
 
