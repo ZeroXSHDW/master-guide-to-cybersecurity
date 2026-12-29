@@ -77,6 +77,13 @@ write_gather_placeholder "$PLACEHOLDER_OUT" "test-domain" "Test description" "ht
 grep -q 'Gathering failed' "$PLACEHOLDER_OUT" && pass "placeholder written with failure marker" || fail "placeholder missing failure marker"
 grep -q 'test-domain' "$PLACEHOLDER_OUT" && pass "placeholder includes domain" || fail "placeholder missing domain"
 
+echo "=== ensure-api.sh (check mode) ==="
+if bash "$PROJECT_DIR/loop/ensure-api.sh" --check --base http://127.0.0.1:9/v1 --timeout 2 >/dev/null 2>&1; then
+  fail "ensure-api check returned 0 for a dead port"
+else
+  pass "ensure-api check exits 1 for a dead port"
+fi
+
 echo ""
 echo "=== Results ==="
 echo "Passed: $PASS"

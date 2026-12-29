@@ -51,6 +51,13 @@ done
 ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
 log() { echo "[$(ts)] $*"; }
 
+# Ensure FreeLLMAPI is reachable (supervised restart if needed).
+if bash "$SCRIPT_DIR/ensure-api.sh" --timeout "${API_RESTART_TIMEOUT:-60}"; then
+  log "FreeLLMAPI ensured available"
+else
+  log "⚠️  FreeLLMAPI unavailable after restart attempt; continuing with retries"
+fi
+
 # Verify FreeLLMAPI backend is reachable (with retries)
 API_WAIT_RETRIES=5
 API_WAIT_DELAY=10

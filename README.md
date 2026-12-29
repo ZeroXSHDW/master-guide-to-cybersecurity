@@ -197,3 +197,11 @@ This repository compiles **publicly available** cybersecurity information only. 
 - `make coverage-check` recompiles the master guide and fails if any domain has fewer than 5 validated entries.
 - `bash tests/test_coverage.sh` validates source content, absence of failure placeholders, compiled sections, coverage reports, and review windows.
 - GitHub Actions runs ShellCheck, Python syntax/logic tests (plus Ruff E9/F), bash/Python logic tests, a recompile, coverage assertions, and artifact checks on every push/PR.
+
+### FreeLLMAPI availability
+
+`loop/ensure-api.sh` checks the gateway and, when it is down, restarts the
+FreeLLMAPI desktop app under Xvfb (`xvfb-run -a ... --disable-gpu --no-sandbox`)
+and waits for it to respond. Use `make api-check` for a read-only check, or let
+`loop/loop-runner.sh` call it automatically at the start of each iteration.
+Flags: `--check`, `--timeout SEC`, `--base URL`, `--app PATH`, `--log PATH`.

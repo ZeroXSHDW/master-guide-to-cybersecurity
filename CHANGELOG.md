@@ -2,6 +2,18 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.2.0] - 2026-12-29
+
+### Added
+- `loop/ensure-api.sh` — checks FreeLLMAPI and, when down, restarts the desktop app under Xvfb (`xvfb-run -a`, `--disable-gpu --no-sandbox`) with `nohup setsid`, then waits for readiness; supports `--check`, `--timeout`, `--base`, `--app`, `--log`
+- `loop-runner.sh` calls `ensure-api.sh` at the start of every iteration (`API_RESTART_TIMEOUT`, default 60s) before the retry wait
+- Makefile `api-check` target (read-only) and help entry
+- `tests/test_bash_logic.sh` asserts `ensure-api.sh --check` exits 1 for a dead port
+- README "FreeLLMAPI availability" section documenting the watchdog/restart behavior
+
+### Fixed
+- ShellCheck SC1091 in `ensure-api.sh` for the relative env-file source
+
 ## [1.1.0] - 2026-12-29
 
 ### Added
