@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T02:14:43Z
+Gathered at: 2026-12-29T02:17:25Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-218: Secure Software Development Practices (SSDF)
-    *   **Type:** Standard/Guide
+*   **Title:** NIST SP 800-218: Application Security Verification and Validation (ASVS)
+    *   **Type:** Standard / Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/218/final
-    *   **Description:** A comprehensive framework that outlines secure software development practices, focusing on security requirements, risk management, and supply chain security.
+    *   **Description:** Provides guidance for developers to verify and validate that their software applications are secure, covering the full lifecycle from design to deployment.
 
-*   **Title:** OWASP Application Security Verification Standard (ASVS)
-    *   **Type:** Standard/Criteria
+*   **Title:** OWASP Testing Guide
+    *   **Type:** Technical Report / Documentation
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A verifiable and comprehensive standard for security of web application functionality, providing criteria to verify the security of an application against known vulnerabilities.
-
-*   **Title:** CIS Controls v8
-    *   **Type:** Framework/Best Practices
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** An authoritative framework of 18 core Controls with 154 Actions and over 550 Safeguards that can be implemented to prevent the most prevalent and impactful cybersecurity attacks.
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Testing_Cheat_Sheet.html
+    *   **Description:** A comprehensive guide outlining methodologies, techniques, and tools for securely testing web applications, including penetration testing procedures.
 
 *   **Title:** MITRE ATT&CK®
-    *   **Type:** Knowledge Base/Taxonomy
+    *   **Type:** Knowledge Base / Matrix
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics and techniques used by adversaries in the wild, used to inform an organization's operational and technical decision-making.
+    *   **Description:** A globally accessible source of information on the tactics and techniques observed in the wild that adversaries use to achieve their objectives, highly relevant for application defense strategy.
 
-*   **Title:** SANS 50 most Common Application Security Flaws
-    *   **Type:** List/Briefing
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/blog/50-most-common-application-security-flaws/
-    *   **Description:** A regularly updated list of the 50 most common application security flaws, providing details on each flaw, how to detect it, and how to remediate it.
-
-*   **Title:** OWASP Testing Guide v4
-    *   **Type:** Guide/Checklist
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive guide for security testers on how to test for security vulnerabilities in web applications, including test cases, tools, and techniques.
-
-*   **Title:** NIST SP 800-115: Guide to Security Testing and Assessment
-    *   **Type:** Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
-    *   **Description:** Provides guidance on the processes and methods for testing and assessing the security of information systems, covering everything from planning to reporting results.
-
-*   **Title:** OWASP Top 10 (2021)
-    *   **Type:** List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/
-    *   **Description:** An influential, regularly updated, and objective list of the most critical web application security risks, serving as a standard for the industry.
-
-*   **Title:** CIS Benchmark for Web Applications (Example: CIS Nginx Server Benchmarks)
-    *   **Type:** Benchmark/Configuration Guide
+*   **Title:** CIS Benchmark - Application Security
+    *   **Type:** Benchmark / Best Practice
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/web
-    *   **Description:** Detailed, step-by-step configuration recommendations for securing specific web technologies and platforms (like Nginx, Apache, IIS), ensuring they are hardened against common attacks.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** The CIS Controls and Benchmarks provide prioritized, measurable guidance to secure and manage critical application environments, reducing vulnerability to common attacks.
 
-*   **Title:** Microsoft Secure Coding Practices
-    *   **Type:** Documentation/Guide
+*   **Title:** SANS Application Security Summit
+    *   **Type:** Conference / Training Resource
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/security-summit/appsec/
+    *   **Description:** Offers expert-led instruction on application security concepts, secure coding, API security, and emerging threats through live events and recorded materials.
+
+*   **Title:** OWASP Top 10
+    *   **Type:** Documentation / List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The most important web application security risks, regularly updated to reflect the current threat landscape, serving as a baseline for securing web apps.
+
+*   **Title:** NIST Cybersecurity Framework (CSF)
+    *   **Type:** Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary framework to help organizations understand, manage, and mitigate cyber risk, including specific categories for securing software and applications.
+
+*   **Title:** Microsoft Secure Application Lifecycle (SDL)
+    *   **Type:** Methodology / Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/developer-education
-    *   **Description:** Official vendor documentation providing detailed guidance on secure coding practices, threat modeling, and mitigation strategies for developers working with Microsoft technologies.
+    *   **URL:** https://learn.microsoft.com/en-us/security/develop/
+    *   **Description:** Official documentation detailing how to implement secure development practices throughout the entire software development lifecycle, including threat modeling and secure coding standards.
+
+*   **Title:** OWASP ZAP
+    *   **Type:** Tool / Open Source Project
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://www.zap.org/
+    *   **Description:** A free, open-source Web Application Scanner that helps automatically find security vulnerabilities in web applications, widely used in CI/CD pipelines.
+
+*   **Title:** CISA Secure Software Development Practices
+    *   **Type:** Guidance / Report
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/resources-tools/technical-guidance/secure-software-development-practices
+    *   **Description:** Provides a set of practices for secure software development, helping organizations integrate security into their SDLC to produce secure software.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

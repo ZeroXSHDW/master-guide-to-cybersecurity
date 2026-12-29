@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T01:01:55Z
-Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
+Gathered at: 2026-12-29T02:20:14Z
+Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-94: Guide to Integrating Information Security and the Enterprise Architecture
-    *   **Type:** Standard/Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-94/final
-    *   **Description:** While primarily focused on enterprise architecture, NIST SP 800-94 provides foundational frameworks for integrating security controls. For threat intelligence, it is useful for understanding how to structure data flow and security monitoring within an organization's broader IT infrastructure.
-
-*   **Title:** OWASP Top 10:2021
-    *   **Type:** Web Application Security Standards
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Lists the most critical web application security risks (e.g., Broken Access Control, Cryptographic Failures). Essential for threat intelligence analysts to understand the attack vectors and vulnerabilities that adversaries commonly exploit against web applications.
-
-*   **Title:** CIS Controls v8
-    *   **Type:** Security Controls Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of actions to protect the most important assets from the most common attacks. Threat intelligence can be mapped to CIS Controls to identify gaps in an organization’s defensive posture based on current threat landscapes.
-
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base / Adversary TTPs
-    *   **Author/Org:** MITRE
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** The gold standard for threat intelligence. It catalogs the tactics, techniques, and procedures (TTPs) used by real-world adversaries. Used globally to measure, improve, and validate cyber defenses and to track threat group activity.
+    *   **Description:** A globally curated repository of real-world adversary tactics, techniques, and procedures (TTPs), primarily focused on enterprise environments. It is a foundational resource for mapping threat intelligence to defensive controls.
 
-*   **Title:** SANS Cyber Threat Intelligence Report
-    *   **Type:** Industry Report
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Standards & Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary set of standards, guidelines, and best practices that help organizations manage and reduce cybersecurity risk, including threat intelligence integration into the "Identify" and "Detect" functions.
+
+*   **OWASP Top 10**
+    *   **Type:** Standard / Best Practice
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** An influential document that serves as an industry-awareness standard for web application security risks. It provides a baseline for identifying and addressing the most critical web application security flaws.
+
+*   **CIS Controls v8 (Specifically Control 3 & 5)**
+    *   **Type:** Best Practices / Control Baselines
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cis.org/scontrols
+    *   **Description:** A prioritized set of the most important actions that organizations should take to defend against the most prevalent and exploited threats. Control 3 (Data Configuration) and Control 5 (Security Assessments) are directly relevant to threat intel ingestion and validation.
+
+*   **SANS Threat Intelligence 101 (White Paper)**
+    *   **Type:** Educational White Paper
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-threat-intelligence-reports/
-    *   **Description:** SANS publishes regular threat intelligence reports and resources that analyze the current threat landscape, including ransomware trends, APT activity, and emerging malware families, often based on their SOC simulations and research.
+    *   **URL:** https://www.sans.org/white-papers/threat-intelligence-101/
+    *   **Description:** A publicly available introductory resource that defines threat intelligence, outlines the difference between raw data and actionable intel, and discusses the intelligence lifecycle.
 
-*   **Title:** CrowdStrike Falcon Threat Intelligence
-    *   **Type:** Vendor Threat Intelligence Platform
-    *   **Author/Org:** CrowdStrike
-    *   **URL:** https://www.crowdstrike.com/products/falcon-visibility/ (Note: Specific intel resources may be behind a login, but public blog/intel pages are available)
-    *   **Description:** CrowdStrike provides endpoint detection and response (EDR) data-driven threat intelligence. Their public resources often include detailed analyses of active campaigns, such as ransomware groups and nation-state APTs, leveraging global endpoint telemetry.
+*   **NIST SP 800-114: A Guide to the Use of Cryptographic Techniques and Applications for the Internet Protocol (IP)**
+    *   **Type:** Special Publication / Guide
+    *   **Author/Org:** NIST
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-114.pdf
+    *   **Description:** While focused on IP security, this document underpins secure data exchange, which is critical for safely sharing and consuming threat intelligence feeds via encrypted channels.
 
-*   **Title:** Palo Alto Networks Unit 42 Threat Intelligence
-    *   **Type:** Vendor Threat Intelligence / Research Blog
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** https://unit42.paloaltonetworks.com/
-    *   **Description:** Unit 42 is Palo Alto’s security research team. They publish high-quality technical reports on malware, phishing, and advanced persistent threat (APT) groups, often including sample analysis and IOCs (Indicators of Compromise).
-
-*   **Title:** Microsoft Security Blog & Threat Intelligence
-    *   **Type:** Vendor Threat Intelligence / Blog
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://www.microsoft.com/en-us/security/blog/
-    *   **Description:** Microsoft provides extensive public threat intelligence, including analyses of malware families (e.g., SolarWinds supply chain attack), zero-day vulnerabilities, and social engineering campaigns, drawing from their global endpoint and cloud telemetry.
-
-*   **Title:** CISA Known Exploited Vulnerabilities Catalog
-    *   **Type:** Vulnerability Database / Advisory
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-    *   **Description:** A continuously updated catalog of vulnerabilities known to be exploited by cyber actors. This is a critical threat intelligence source for defenders to prioritize patching efforts based on real-world exploitation data.
-
-*   **Title:** OWASP Threat Intelligence Project
-    *   **Type:** Framework/Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
+*   **OWASP Threat Intelligence Maturity Model**
+    *   **Type:** Framework / Model
+    *   **Author/Org:** OWASP
     *   **URL:** https://owasp.org/www-project-threat-intelligence/
-    *   **Description:** This project provides a framework for threat intelligence, including definitions, processes, and best practices for collecting, analyzing, and disseminating threat information. It also offers resources for understanding threat modeling and intelligence management.
+    *   **Description:** A community-driven project providing a maturity model to assess an organization’s threat intelligence capability, along with toolkits and best practices for operationalizing intel.
+
+*   **CIS Security Controls Benchmark - Windows 11/10**
+    *   **Type:** Configuration Benchmark
+    *   **Author/Org:** CIS
+    *   **URL:** https://www.cis.org/benchmarks/windows-controls
+    *   **Description:** Provides specific, verifiable settings for operating systems to reduce attack surface. In threat intelligence, this helps prioritize alerts based on known exploited vulnerabilities (CISA KEV) mapped to these control gaps.
+
+*   **SANS Incident Handling Playbook**
+    *   **Type:** Operational Guide / Template
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/playbooks/
+    *   **Description:** Publicly accessible templates for incident response that integrate threat intelligence findings into triage, containment, and eradication workflows.
+
+*   **MITRE ATT&CK Navigator**
+    *   **Type:** Interactive Tool
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/tools/navigator/
+    *   **Description:** An open-source tool that allows users to visualize, layer, and share ATT&CK tactics and techniques. It is commonly used by threat intel teams to map indicators to known adversary behaviors and generate shareable visual reports.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

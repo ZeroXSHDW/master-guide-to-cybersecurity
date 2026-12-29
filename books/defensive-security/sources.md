@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T02:15:37Z
+Gathered at: 2026-12-29T02:18:31Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-53: Security and Privacy Controls for Federal Information Systems and Organizations
-    *   **Type:** Government Standard / Control Catalog
+*   **Title:** NIST Cybersecurity Framework (CSF) Version 2.0
+    *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** The primary reference for federal security controls, widely used in the private sector as a baseline for building defensive security programs, including access control, audit, and incident response controls.
-
-*   **Title:** OWASP Top Ten: A Risk Classification
-    *   **Type:** Industry White Paper / Risk Framework
+    *   **URL:** https://www.nist.gov/itl/first-line-defense/cybersecurity-framework
+    *   **Short Description:** A voluntary framework to help organizations of all sizes manage and reduce cyber risk, organizing security activities into Govern, Identify, Protect, Detect, Respond, and Recover functions.
+*   **Title:** OWASP Top 10
+    *   **Type:** List/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Outlines the ten most critical web application security risks (such as Injection and Broken Authentication), providing a foundational guide for developers and security teams to identify and remediate common vulnerabilities.
-
-*   **Title:** CIS Controls 8.1
+    *   **Short Description:** A widely recognized standard listing the most critical security risks to web applications, such as broken authentication, injection flaws, and misconfiguration, serving as a baseline for secure development.
+*   **Title:** CIS Controls v8
     *   **Type:** Implementation Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** A prioritized set of actions to address the most significant cybersecurity risks. It provides a practical roadmap for implementing defensive measures across an organization's IT environment.
-
-*   **Title:** MITRE ATT&CK® Framework
-    *   **Type:** Knowledge Base / TTP Database
-    *   **Author/Org:** MITRE
+    *   **Short Description:** A prioritized set of 18 specific actions that address the most common and dangerous cyber threats, providing a baseline of measurable and auditable steps for securing digital environments.
+*   **Title:** MITRE ATT&CK
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An empirical knowledge base of adversary tactics and techniques observed in the wild. It is used extensively by blue teams to map defenses, create detection engineering rules, and assess security gaps.
-
-*   **Title:** SANS 505: Security Awareness Training
-    *   **Type:** Training Program / Certification
+    *   **Short Description:** A globally accessible source of information on observed adversary tactics and techniques in real-world attacks, used to measure an organization's cyber resilience and map defensive capabilities.
+*   **Title:** SANS Top 25 Most Dangerous Software Errors
+    *   **Type:** List/Best Practice
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/505-security-awareness-training/
-    *   **Description:** A foundational course focused on teaching organizations how to conduct security awareness training. It covers phishing simulation, reporting mechanisms, and cultivating a security-first culture among employees.
-
-*   **Title:** NIST SP 800-53r5 Revision 5
-    *   **Type:** Government Standard
+    *   **URL:** https://www.sans.org/top-25-software-errors/
+    *   **Short Description:** A curated list of the most common software vulnerabilities and errors, providing concrete examples and mitigation strategies to help developers and security teams prevent common coding flaws.
+*   **Title:** NIST Special Publication 800-53 Rev. 5
+    *   **Type:** Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
-    *   **Description:** The full text of the security controls document. It offers detailed implementation guidance, control dependencies, and tailoring guidance for securing information systems against specific threats.
-
-*   **Title:** OWASP Testing Guide v4.2
-    *   **Type:** Technical Guide / Methodology
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Short Description:** The official catalog of security and privacy controls for U.S. federal information systems, widely adopted by the private sector as a foundational benchmark for security compliance and risk management.
+*   **Title:** OWASP Web Security Testing Guide (WSTG)
+    *   **Type:** Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive resource for application security testers, detailing how to identify vulnerabilities through manual and automated techniques. Essential for defensive security teams conducting vulnerability assessments.
-
-*   **Title:** CIS Benchmark for Windows 11
-    *   **Type:** Configuration Benchmark
+    *   **Short Description:** A comprehensive collection of web security testing resources that provides detailed instructions on how to test web application security, covering areas from reconnaissance to client-side issues.
+*   **Title:** CIS Benchmarks
+    *   **Type:** Configuration Standard
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/microsoft_windows_11
-    *   **Description:** Provides detailed steps to configure operating systems securely, reducing the attack surface. It covers hardening settings for local policies, registry keys, and services to prevent exploitation.
-
-*   **Title:** MITRE D3FEND® Project
-    *   **Type:** Defensive Framework
-    *   **Author/Org:** MITRE
+    *   **URL:** https://www.cis.org/benchmarks
+    *   **Short Description:** A library of security configuration guidelines for specific technologies (such as Linux, Windows, AWS, and Kubernetes), designed to secure systems against common attacks and improve resilience.
+*   **Title:** MITRE D3FEND
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** Complements the ATT&CK framework by mapping defensive controls and mitigation strategies to adversary techniques. It helps security teams select appropriate defenses and test their effectiveness against specific threats.
-
-*   **Title:** Microsoft Security Documentation
-    *   **Type:** Vendor Documentation
+    *   **Short Description:** A framework that models defensive security actions and techniques, allowing organizations to map their security controls to specific defensive techniques and assess gaps in their security posture.
+*   **Title:** Microsoft Threat Intelligence
+    *   **Type:** Reporting/Resource
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/
-    *   **Description:** Official vendor documentation covering threat protection, identity security, and device security for Microsoft 365 and Azure. Includes guidance on configuring Defender, managing alerts, and hardening enterprise environments.
+    *   **URL:** https://www.microsoft.com/en-us/security/blog/microsoft-threat-intelligence/
+    *   **Short Description:** Official reporting on emerging threats, vulnerability analysis, and adversary activity, providing data-driven insights into the current threat landscape and specific attack vectors affecting enterprise environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

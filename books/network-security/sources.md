@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T02:14:31Z
+Gathered at: 2026-12-29T02:17:18Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Framework (CSF)
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/itl/executive-order-13636-improving-cybersecurity/nist-cybersecurity-framework
-    *   **Description:** A voluntary framework that provides a high-level policy view of cybersecurity risk management and is widely used as a baseline for assessing and improving network security posture.
+Here are 10 publicly available cybersecurity resources focusing on network security from trusted organizations like NIST, OWASP, CIS, MITRE, and SANS.
 
-*   **Title:** OWASP Web Security Testing Guide (WSTG)
-    *   **Type:** Guideline
+*   **NIST Special Publication 800-123 (Rev. 1): Guide to General Security of Internet of Things (IoT) and Associated Industrial Control Systems**
+    *   **Type:** Technical Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/123/r1/upd1/final
+    *   **Description:** While primarily focused on IoT, this guide provides extensive frameworks for securing network infrastructure, communication protocols, and device interactions within industrial and consumer network environments.
+
+*   **CIS Controls Version 8: Cyber Resilience in the Real World**
+    *   **Type:** Best Practices Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A risk-prioritized set of 18 specific actions to defend the most important information systems. Controls such as "Managed Security Settings for Hardware and Software on Enterprise Assets and Networks" and "Managed Network Infrastructure" are critical for foundational network security.
+
+*   **MITRE ATT&CK™: Initial Access (Network-Based)**
+    *   **Type:** Adversary Tactics and Techniques
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/tactics/TA0001/
+    *   **Description:** Documents how threat actors gain initial access to networks, including techniques like Valid Accounts, Phishing, and Exploitation for Public-Facing Applications. Essential for understanding how network perimeters are breached.
+
+*   **OWASP Testing Guide (Web Security Testing, including Network Layers)**
+    *   **Type:** Testing Methodology
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive resource for performing security tests on web applications and APIs, detailing methodologies and tools to identify vulnerabilities that can impact network integrity.
+    *   **Description:** While focused on web apps, the guide includes sections on testing for network-level issues such as SSL/TLS misconfigurations, session management flaws, and transport layer security, which are vital for securing network communication.
 
-*   **Title:** CIS Network Security Controls (NCC)
-    *   **Type:** Control Set
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/benchmarks
-    *   **Description:** A prioritized set of 218 security measures (controls) to help organizations build a robust cybersecurity program, focusing specifically on network infrastructure and device configuration.
-
-*   **Title:** MITRE ATT&CK Framework
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** An organized knowledge base of adversary tactics and techniques based on real-world observations, useful for understanding how attackers move through networks to target and exploit systems.
-
-*   **Title:** SANS Cybersecurity Curriculum & Tools
-    *   **Type:** Education/Tooling
+*   **SANS Top 20: The Top Threats to Secure Your Network**
+    *   **Type:** Threat Analysis / Whitepaper
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.edu/
-    *   **Description:** Offers structured learning paths, hands-on labs, and access to specialized software for network monitoring and incident response, serving as a hub for advanced security professional development.
+    *   **URL:** https://www.sans.org/top-20/
+    *   **Description:** SANS regularly updates lists of the most prevalent network threats. This resource helps security teams prioritize mitigations for common network attack vectors like DDoS, ransomware, and unpatched network devices.
 
-*   **Title:** NIST SP 800-53: Security and Privacy Controls
-    *   **Type:** Specification
+*   **NIST SP 800-53: Security and Privacy Controls**
+    *   **Type:** Control Catalog
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** A catalog of security and privacy controls for federal systems, providing detailed guidelines on implementing specific network access controls, auditing, and boundary protection measures.
+    *   **Description:** A comprehensive set of security and privacy controls. The "System and Communications Protection" family (SC) and "Boundary Protection" family (AC) provide detailed requirements for securing network boundaries and data in transit.
 
-*   **Title:** OWASP Top 10
-    *   **Type:** List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/
-    *   **Description:** A regularly updated, highly regarded document detailing the ten most critical web application security risks, helping developers and security teams prioritize network and application-level defenses.
-
-*   **Title:** CIS Hardening Guides for Routers and Switches
-    *   **Type:** Benchmark
+*   **CIS Benchmark for Cisco IOS Software**
+    *   **Type:** Configuration Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/resources/cis-benchmarks
-    *   **Description:** Specific configuration templates and best practices for hardening network devices from major vendors, ensuring that the underlying infrastructure maintains secure default settings.
+    *   **URL:** https://www.cisecurity.org/controls (Search for specific Cisco benchmarks)
+    *   **Description:** Provides standardized, secure configuration guidelines for specific network operating systems like Cisco IOS. It details how to harden routers and switches against common exploits and misconfigurations.
 
-*   **Title:** Cisco Security Documentation
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/c/dam/en/us/td/docs/security.html
-    *   **Description:** Official technical manuals, configuration guides, and threat reports for Cisco’s network security appliances and platforms, essential for deploying enterprise-grade network segmentation and monitoring.
+*   **MITRE ATT&CK™: Lateral Movement**
+    *   **Type:** Adversary Tactics and Techniques
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/tactics/TA0008/
+    *   **Description:** Outlines methods attackers use to move through a network after initial compromise, such as Remote Desktop Protocol (RDP), SMB/Windows Admin Shares, and SSH. Critical for designing network segmentation and monitoring strategies.
 
-*   **Title:** NIST Special Publication 800-204: Threat and Vulnerability Management for Network Security
-    *   **Type:** Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-204/2023-04-21
-    *   **Description:** A specialized NIST document focusing on the systematic identification and mitigation of threats and vulnerabilities within network environments, complementing the broader NIST framework.
+*   **OWASP Top 10 (2021) - Related Network Issues**
+    *   **Type:** Risk List
+    *   **Author/Org:** Open Web Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** While focused on application layer, issues like "Broken Authentication" and "Cryptographic Failures" often stem from or impact network security. Understanding these helps in securing the application network stack.
+
+*   **SANS Cyber Kill Chain**
+    *   **Type:** Threat Model / Framework
+    *   **Author/Org:** SANS Institute (Lockheed Martin original, popularized by SANS)
+    *   **URL:** https://www.sans.org/cyber-security-prediction/cyber-kill-chain/
+    *   **Description:** A conceptual model for defense in depth and cyber threat reduction that defines six stages of a cyberattack, from reconnaissance to actions on objectives. It helps visualize where network security controls (like IDS/IPS) can disrupt an attack.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

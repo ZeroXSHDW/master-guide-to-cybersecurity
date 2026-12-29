@@ -1,61 +1,70 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T02:14:59Z
+Gathered at: 2026-12-29T02:17:44Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** SP 800-131A Revision 2: Transitioning the Use of Cryptographic Algorithms and Key Sizes
-    *   **Type:** Standard/Guide
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/131/a/r2/final
-    *   **Description:** This comprehensive guide outlines the deprecation and migration paths for cryptographic algorithms and key sizes to ensure long-term security, serving as a critical reference for compliance and system design.
-*   **Title:** Cryptographic Key Generation
-    *   **Type:** Application Security Guide
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Key_Generation_Cheat_Sheet.html
-    *   **Description:** A cheat sheet providing best practices for securely generating, storing, and managing cryptographic keys, emphasizing the use of dedicated hardware security modules (HSMs) or secure key stores.
-*   **Title:** CIS Crypto Controls
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/controls/crypto-controls/
-    *   **Description:** This resource defines a specific set of controls to manage cryptographic functions, including key management, algorithm selection, and secure communication, ensuring that cryptographic implementations are hardened against known vulnerabilities.
-*   **Title:** CRYPTOGRAPHY ATTACHMENT TO THE MITRE ATT&CK FRAMEWORK
-    *   **Type:** Framework/Threat Intelligence
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/docs/cryptography-attachment/
-    *   **Description:** An addition to the MITRE ATT&CK framework that details tactics and techniques specifically related to the abuse, modification, and protection against cryptographic systems in threat scenarios.
-*   **Title:** SANS Cryptography Basics
-    *   **Type:** Training/Overview
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.edu/about/instructor/curriculum.php
-    *   **Description:** While specific course content is behind paywalls, the SANS Institute’s public curriculum pages provide overviews of foundational cryptography courses, detailing topics such as symmetric vs. asymmetric algorithms, hashing, and certificate management.
-*   **Title:** OpenSSL Security FAQ
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** OpenSSL Project
-    *   **URL:** https://www.openssl.org/docs/man1.1.1/man5/security.html
-    *   **Description:** An essential document for developers using the OpenSSL library, covering security considerations, key generation, certificate verification, and known pitfalls to avoid when implementing cryptographic operations in software.
-*   **Title:** GOST R 34.11-94 (CrypTO)
-    *   **Type:** Standard
-    *   **Author/Org:** GOST (All-Russian Scientific and Technical Center for Information Security)
-    *   **URL:** https://www.tc26.ru/en/standards/gost-34-11-94/
-    *   **Description:** Documentation for the Russian national cryptographic hash function, providing details on its algorithmic structure and implementation guidelines, relevant for international systems requiring interoperability with Russian infrastructure.
-*   **Title:** NIST SP 800-57 Part 1: Recommendation for Key Management
-    *   **Type:** Standard
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/part1/r3/upd2/final
-    *   **Description:** A detailed standard focusing on the security management of cryptographic keys throughout their lifecycle, including generation, storage, distribution, and destruction, to mitigate risks associated with key compromise.
+*   **Title:** NIST Special Publication 800-57 Part 1: Recommended Key Lengths and Related Parameters
+    **Type:** Technical Standard / Guideline
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** [https://csrc.nist.gov/pubs/sp/800/57/part1/final](https://csrc.nist.gov/pubs/sp/800/57/part1/final)
+    **Description:** Provides guidance on selecting cryptographic key sizes to achieve specific security levels (e.g., 112-bit, 128-bit, 192-bit, and 256-bit) over defined time frames.
+
+*   **Title:** NIST Special Publication 800-131A: Transitioning the Use of Cryptographic Algorithms and Key Lengths
+    **Type:** Technical Standard
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** [https://csrc.nist.gov/pubs/sp/800/131a/r2/final](https://csrc.nist.gov/pubs/sp/800/131a/r2/final)
+    **Description:** Identifies cryptographic algorithms and key sizes that are approved, prohibited, or limited by NIST, helping organizations determine which legacy algorithms must be retired.
+
+*   **Title:** NIST Post-Quantum Cryptography (PQC) Standardization Projects
+    **Type:** Project Documentation / Standard
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** [https://csrc.nist.gov/Projects/post-quantum-cryptography](https://csrc.nist.gov/Projects/post-quantum-cryptography)
+    **Description:** Details the selection process and final standards for post-quantum cryptographic algorithms (such as CRYSTALS-Kyber, CRYSTALS-Dilithium, and SPHINCS+) to secure systems against quantum computer attacks.
+
 *   **Title:** OWASP Cryptographic Storage Cheat Sheet
-    *   **Type:** Application Security Guide
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
-    *   **Description:** Guidance on securely storing cryptographic data, including secrets, keys, and tokens, recommending the use of environment variables, configuration files with proper permissions, or specialized secret management tools.
-*   **Title:** Cloud Security Architecture & Encryption
-    *   **Type:** Best Practice Guide
-    *   **Author/Org:** Microsoft (Azure)
-    *   **URL:** https://learn.microsoft.com/en-us/azure/security/concepts/encryption
-    *   **Description:** An official vendor documentation resource that explains how Microsoft Azure implements encryption for data at rest and in transit, covering key management services and compliance requirements for cloud-native applications.
+    **Type:** Cheat Sheet / Guidance
+    **Author/Org:** Open Web Application Security Project (OWASP)
+    **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+    **Description:** Provides best practices for storing cryptographic data, including key generation, storage, and handling of sensitive information in databases and memory.
+
+*   **Title:** OWASP Cryptographic Mechanisms Cheat Sheet
+    **Type:** Cheat Sheet / Guidance
+    **Author/Org:** Open Web Application Security Project (OWASP)
+    **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Mechanisms_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Mechanisms_Cheat_Sheet.html)
+    **Description:** Outlines recommended algorithms and configurations for various cryptographic use cases, such as encryption, hashing, and authentication, avoiding deprecated mechanisms.
+
+*   **Title:** CIS Controls: Secure Configuration
+    **Type:** Framework / Control
+    **Author/Org:** Center for Internet Security (CIS)
+    **URL:** [https://www.cisecurity.org/controls/secure-configuration](https://www.cisecurity.org/controls/secure-configuration)
+    **Description:** Contains controls related to cryptographic configuration, such as using approved algorithms, proper key management, and disabling weak encryption protocols in software and infrastructure.
+
+*   **Title:** MITRE ATT&CK: Crypto Mining (T1496) and Data Encryption (T1543)
+    **Type:** Threat Matrix
+    **Author/Org:** MITRE
+    **URL:** [https://attack.mitre.org/techniques/enterprise/1496/](https://attack.mitre.org/techniques/enterprise/1496/)
+    **Description:** While not purely cryptographic design docs, MITRE ATT&CK lists adversary tactics and techniques involving cryptographic abuse, such as using cryptominers to hide traffic or encrypting data during exfiltration, useful for defenders.
+
+*   **Title:** SANS Cryptography and Cryptographic Protocol Design Course
+    **Type:** Training / Educational Resource
+    **Author/Org:** SANS Institute
+    **URL:** [https://www.sans.org/cyber-security-courses/cryptography-and-cryptographic-protocol-design/](https://www.sans.org/cyber-security-courses/cryptography-and-cryptographic-protocol-design/)
+    **Description:** A publicly available course overview and resource hub that introduces the fundamentals of cryptographic protocol design, common pitfalls, and security principles for developers.
+
+*   **Title:** OpenSSL Cryptographic API Documentation
+    **Type:** Vendor Documentation
+    **Author/Org:** OpenSSL Project
+    **URL:** [https://www.openssl.org/docs/man1.1.1/crypto/EVP_EncryptInit.html](https://www.openssl.org/docs/man1.1.1/crypto/EVP_EncryptInit.html)
+    **Description:** Official documentation for the OpenSSL library, detailing functions for symmetric encryption, asymmetric encryption, and message authentication, serving as a reference for implementing cryptography in C.
+
+*   **Title:** AWS Key Management Service (KMS) Documentation
+    **Type:** Vendor Documentation
+    **Author/Org:** Amazon Web Services (AWS)
+    **URL:** [https://docs.aws.amazon.com/kms/](https://docs.aws.amazon.com/kms/)
+    **Description:** Official documentation describing how to manage cryptographic keys, use managed keys for encryption/decryption, and integrate KMS with other AWS services for data protection at rest and in transit.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

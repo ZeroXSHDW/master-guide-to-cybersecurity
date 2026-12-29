@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T02:15:53Z
+Gathered at: 2026-12-29T02:18:48Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework
+*   **NIST SP 800-53 Rev. 5**
+    *   **Type:** Security and Privacy Controls
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary framework of cybersecurity best practices designed to improve security, reduce cybersecurity risk, and provide a common approach for managing and mitigating cyber risks.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** A comprehensive catalog of security and privacy controls and control families for the development, documentation, operation, and maintenance of systems. It is a primary framework for federal GRC programs and widely adopted in the private sector.
 
 *   **OWASP Top 10**
-    *   **Type:** Document/Standard
+    *   **Type:** Industry Document / Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** An authoritative, consensus-driven listing of the most critical web application security risks, serving as a baseline for security assessments and development standards.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** The definitive baseline standard of web application security that focuses on the most critical application security risks, including injection, broken authentication, and security misconfiguration.
 
-*   **CIS Controls Version 8**
-    *   **Type:** Framework/Controls
+*   **CIS Controls v8**
+    *   **Type:** Cyber Defense Priorities
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A set of specific, prioritized information security actions that help organizations reduce their risk exposure and improve their overall security posture through practical implementation guidance.
+    *   **URL:** [https://www.cisecurity.org/controls/](https://www.cisecurity.org/controls/)
+    *   **Description:** A prioritized set of defensive actions for organizations to take to reduce the risk of cyber attacks. It is designed to be a common baseline for GRC teams to manage technical risk effectively.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to describe and operationalize the threat landscape for detection and response.
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible source of information on the tactics and techniques used by observed adversaries in the wild. It serves as a framework for documenting and analyzing cyber-attacks to improve detection and response strategies.
 
-*   **SANS Cyber Kill Chain**
-    *   **Type:** Model/Methodology
+*   **SANS 2025 Top 25**
+    *   **Type:** Cyber Security Top 25 / Framework
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-kill-chain/
-    *   **Description:** A conceptual framework that describes the stages of cyber operations from initial reconnaissance through to goal accomplishment, allowing defenders to identify and disrupt attacks at various stages.
+    *   **URL:** [https://www.sans.org/cyber-security-predictions/](https://www.sans.org/cyber-security-predictions/)
+    *   **Description:** A consensus top 25 list of the most important technical vulnerabilities that should be closed to reduce cyber risk, developed through a structured process involving subject matter experts.
 
-*   **NIST SP 800-53 (Security and Privacy Controls)**
-    *   **Type:** Guide/Standard
+*   **NIST CSF 2.0**
+    *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
-    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems, providing a foundation for developing and implementing security programs across diverse environments.
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** The Cybersecurity Framework (CSF) provides a voluntary basis for organizations to understand and manage their cybersecurity risk. It is organized around six Functions: Govern, Identify, Protect, Detect, Respond, and Recover.
+
+*   **OWASP Cloud Security Guidelines**
+    *   **Type:** Best Practices / Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://gen.owasp.org/projects/cloud-security-guidelines/](https://gen.owasp.org/projects/cloud-security-guidelines/)
+    *   **Description:** A list of the most critical cloud security threats and guidelines to help mitigate them. It addresses common pitfalls such as improper infrastructure configuration and lack of data protection.
 
 *   **CIS Benchmarks**
-    *   **Type:** Configuration Guidelines
+    *   **Type:** Hardening Guides
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Security configuration guidelines for common technologies, platforms, and operating systems that help reduce the attack surface and improve the security posture of deployed systems.
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks/](https://www.cisecurity.org/cis-benchmarks/)
+    *   **Description:** A series of technical, in-depth security hardening configurations for operating systems, cloud platforms, and applications. These are frequently used in GRC compliance to demonstrate adherence to secure configuration standards.
 
-*   **OWASP ASVS (Application Security Verification Standard)**
-    *   **Type:** Standard/Verification
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://github.com/OWASP/ASVS
-    *   **Description:** A comprehensive and prescriptive security standard and checklist for building and verifying the security of web applications, designed to help developers, architects, and auditors verify application security.
+*   **MITRE ATLAS**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://atlas.mitre.org/](https://atlas.mitre.org/)
+    *   **Description:** A framework and catalog of adversary tactics and techniques used in attacks on machine learning systems. It is essential for organizations integrating AI into their security and compliance posture.
 
-*   **MITRE D3FEND**
-    *   **Type:** Knowledge Base/Matrix
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A matrix of techniques used to defend against adversary behavior, helping defenders design and implement security controls by mapping defenses to specific offensive tactics and techniques.
-
-*   **Microsoft Secure Baseline Documentation**
-    *   **Type:** Vendor Documentation/Configuration
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/defender-cloud/secure-baseline
-    *   **Description:** Official guidance from Microsoft that defines a specific set of security settings intended to secure Windows environments by default, aligning with industry best practices for threat protection and data integrity.
+*   **SANS Attack Resistance Maturity Model (A2RMM)**
+    *   **Type:** Maturity Model / Assessment
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/white-papers/attack-resistance-maturity-model/](https://www.sans.org/white-papers/attack-resistance-maturity-model/)
+    *   **Description:** A methodology for assessing an organization's technical and operational capabilities against the threat landscape. It helps GRC teams identify gaps in their ability to resist attacks and prioritize improvements.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

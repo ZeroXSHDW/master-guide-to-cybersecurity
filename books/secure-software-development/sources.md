@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T01:56:51Z
+Gathered at: 2026-12-29T02:19:43Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on secure software development, curated from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation.
+Here are 10 publicly available cybersecurity resources for secure software development, focusing on the requested organizations:
 
-*   **Title:** NIST SP 800-53 Revision 5: Security and Privacy Controls
-    *   **Type:** Government Standard / Framework
+*   **OWASP Top 10**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A critical awareness document for web application security risks; represents a consensus about the most critical security issues for web application security, serving as a baseline for secure development practices.
+
+*   **NIST SP 800-53 (Security and Privacy Controls for Federal Information Systems and Organizations)**
+    *   **Type:** Guide / Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/final](https://csrc.nist.gov/pubs/sp/800/53/r5/final)
-    *   **Short Description:** A comprehensive set of security and privacy controls designed to protect the confidentiality, integrity, and availability of federal information systems. It provides the foundational control selection process (Risk Management) that organizations often adapt for their own SDLCs.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** An extensive catalog of security and privacy controls for use in developing and maintaining information system security programs; the "AU," "SC," and "DE" families are particularly relevant for software security.
 
-*   **Title:** OWASP Top 10
-    *   **Type:** Industry Benchmark / Project
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Short Description:** An influential document that represents a consensus of the most critical web application security risks. It is widely used by developers and security teams as a baseline for identifying and remediating the most common vulnerabilities in software.
-
-*   **Title:** OWASP Application Security Verification Standard (ASVS)
-    *   **Type:** Standard / Framework
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
-    *   **Short Description:** A detailed specification of security requirements for web applications and APIs. It provides a standard against which applications can be measured, verified, and benchmarked, moving beyond "Top 10" to a more granular set of security checks.
-
-*   **Title:** NIST Secure Software Development Framework (SSDF) 1.1
-    *   **Type:** Guidance Document / Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/gs/0169/final](https://csrc.nist.gov/pubs/gs/0169/final)
-    *   **Short Description:** A set of best practices for building secure software. It outlines four key functions: Prepare, Identify, Protect, and Respond, helping organizations integrate security into every phase of the Software Development Life Cycle (SDLC).
-
-*   **Title:** Common Attack Pattern Enumeration and Classification (CAPEC)
-    *   **Type:** Knowledge Base / Catalog
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://capec.mitre.org/](https://capec.mitre.org/)
-    *   **Short Description:** A catalog of common attack patterns, including descriptions of attack methodologies, potential impacts, and mitigations. It helps developers understand *how* attacks work to better design defenses and integrate threat modeling into the development process.
-
-*   **Title:** CIS Controls v8
-    *   **Type:** Cybersecurity Controls / Best Practices
+*   **CIS Controls v8**
+    *   **Type:** Framework / Best Practices
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Short Description:** A prioritized set of specific actions to protect organizations and personal information against known threats. Controls such as "Protect Data in Use and in Motion" and "Securely Manage Application Accounts" are directly applicable to software development and deployment environments.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of cyberdefense actions and best practices; specifically, Control 10 ("Securely Configure Internet-Facing Systems") and Control 13 ("Securely Configure Standard Software") directly impact software development and deployment.
 
-*   **Title:** SANS Secure Code Review (Insecure Code)
-    *   **Type:** Training / Curriculum
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-programs/courses/secure-code-reviewing/](https://www.sans.org/cyber-security-programs/courses/secure-code-reviewing/)
-    *   **Short Description:** While primarily a paid course, SANS provides public resources, papers, and insights on secure code review methodologies. It focuses on finding vulnerabilities in source code and integrating security testing into the SDLC using static and dynamic analysis.
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base / Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible matrix of adversary tactics and techniques based on real-world observations; helps developers understand how their software might be exploited and where security controls should be implemented.
 
-*   **Title:** Microsoft Security Development Lifecycle (SDL)
-    *   **Type:** Internal Process / Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/security/sdl/](https://learn.microsoft.com/en-us/security/sdl/)
-    *   **Short Description:** Microsoft’s internal process for building secure software, now largely open-sourced in terms of guidance. It details phases from planning and training to design and verification, serving as a practical example of how a major tech vendor integrates security into daily development workflows.
+*   **SANS Secure Coding Standards (C/C++ and Java)**
+    *   **Type:** Standard / Best Practices
+    *   **Author/Org:** SANS Institute / CERT
+    *   **URL:** https://www.sans.edu/cyber-security-resources/cert-secure-coding-rules.php
+    *   **Description:** Rule-based security standards derived from the CERT C and Java coding standards; provides detailed, prescriptive rules for eliminating specific vulnerabilities in source code.
 
-*   **Title:** OWASP Testing Guide v4.2
-    *   **Type:** Technical Guide / Reference
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://github.com/OWASP/owasp-testing-guide-v4](https://github.com/OWASP/owasp-testing-guide-v4)
-    *   **Short Description:** A practical, web application security testing guide. It provides detailed instructions on how to perform security tests for various application components, helping developers and QA teams validate that security controls are correctly implemented before deployment.
-
-*   **Title:** NIST SP 800-52 Rev. 2: Guidelines for Securing Web Services
-    *   **Type:** Publication / Guideline
+*   **NIST SP 800-63 (Digital Identity Guidelines)**
+    *   **Type:** Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/52/r2/final](https://csrc.nist.gov/pubs/sp/800/52/r2/final)
-    *   **Short Description:** Provides recommendations for securing web services, including those based on WSDL, SOAP, and REST. It is critical for developers building APIs and microservices, outlining specific security requirements for authentication, authorization, and data confidentiality in service-oriented architectures.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63
+    *   **Description:** Guidelines for digital identity, including authentication and lifecycle management; essential for developers implementing login systems, multi-factor authentication (MFA), and identity verification.
+
+*   **OWASP Testing Guide v4**
+    *   **Type:** Guide
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A collection of web application security testing tools, techniques, and knowledge; helps developers and testers systematically identify vulnerabilities in their applications.
+
+*   **CIS Benchmarks (e.g., Microsoft IIS, Apache, Nginx)**
+    *   **Type:** Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks
+    *   **Description:** Highly detailed recommendations for hardening specific software and infrastructure components; ensures that servers, databases, and middleware are configured securely during the deployment phase of software development.
+
+*   **MITRE CWE (Common Weakness Enumerations)**
+    *   **Type:** Reference / Taxonomy
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://cwe.mitre.org/
+    *   **Description:** A structured list of common software weaknesses (e.g., buffer overflows, SQL injection) that cause security vulnerabilities; useful for developers to understand root causes and for static analysis tools to classify issues.
+
+*   **Microsoft Secure Software Development Framework (SSDF)**
+    *   **Type:** Framework / Guidance
+    *   **Author/Org:** Microsoft (NIST-based)
+    *   **URL:** https://www.nist.gov/itl/checklist
+    *   **Description:** While NIST publishes the core SSDF (SP 800-218), Microsoft provides extensive vendor-specific documentation on implementing it; offers practical guidance on integrating security into the software development lifecycle (SDLC).
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
