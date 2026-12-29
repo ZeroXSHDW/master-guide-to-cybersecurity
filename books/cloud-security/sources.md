@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — cloud-security
 
 Domain description: Cloud Security — AWS/Azure/GCP security, container security, Kubernetes, serverless
-Gathered at: 2026-12-29T01:26:27Z
-Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
+Gathered at: 2026-12-29T01:51:07Z
+Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** SP 800-44r2: Guidelines on Security and Privacy in Public Cloud Computing
-    *   **Type:** White Paper / Special Publication
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-44/revision-2/final
-    *   **Description:** A comprehensive guide providing security and privacy considerations for public cloud environments, including risk assessment, shared responsibility models, and data protection strategies.
+*   **Title:** NIST SP 800-207: Zero Trust Architecture
+    *   **Type:** Special Publication (Guidance)
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/207/final](https://csrc.nist.gov/pubs/sp/800/207/final)
+    *   **Description:** Provides a framework for Zero Trust Architecture, emphasizing continuous verification of identity, device, and network status regardless of location, which is critical for securing cloud environments.
 
-*   **Title:** OWASP Cloud Security Verification Standard (CSV) v1.2
-    *   **Type:** Security Standard
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** https://gen2.owasp.org/www-community/projects/OWASP%20CSV%20v1.2
-    *   **Description:** A rigorous, 300+ requirement standard designed to verify the security posture of cloud infrastructure and services, focusing on compliance and measurable security controls.
+*   **Title:** OWASP Cloud Security Cheatsheet
+    *   **Type:** Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cloud_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cloud_Security_Cheat_Sheet.html)
+    *   **Description:** A concise, practical guide outlining security best practices for cloud implementations, covering shared responsibility models, encryption, and access control.
 
-*   **Title:** CIS Benchmark: AWS, Azure, GCP, and Kubernetes Foundations
-    *   **Type:** Benchmark / Configuration Guide
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cis.org/cis-security-benchmarks
-    *   **Description:** A set of actionable, industry-standard security configurations for major cloud providers and orchestration platforms to harden systems against default insecure settings.
+*   **Title:** CIS Controls v8
+    *   **Type:** Implementation Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A prioritized set of actions to address cybersecurity risks. The controls are organized into 18 groups and are widely used to establish a baseline for cloud security governance and compliance.
 
-*   **Title:** MITRE ATT&CK™ for Cloud Framework
+*   **Title:** MITRE ATT&CK Framework
     *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE (Cambridge, MA)
-    *   **URL:** https://attack.mitre.org/domains/cloud/
-    *   **Description:** A model of adversary tactics and techniques based on observed real-world attacks, specifically tailored to the cloud environment to help defenders understand and mitigate threats.
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible source of information on the observed techniques of adversary behaviors across network, system, and cloud domains, helping defenders anticipate and detect threats in cloud environments.
 
-*   **Title:** SANS Cloud Security 101: Cloud Architecture and Security
-    *   **Type:** Training Course / Educational Material
+*   **Title:** SANS Cloud Security Summit (Recorded Content & Papers)
+    *   **Type:** Conference Materials / Papers
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/infosec-clinics/
-    *   **Description:** An entry-level educational resource that explains fundamental cloud concepts, service models (IaaS, PaaS, SaaS), and associated security challenges for beginners.
+    *   **URL:** [https://www.sans.org/cloud-security/](https://www.sans.org/cloud-security/)
+    *   **Description:** Offers expert-led insights, whitepapers, and recorded sessions addressing the latest trends in cloud security, including container security, multi-cloud strategies, and threat intelligence.
 
-*   **Title:** AWS Security & Compliance Documentation
-    *   **Type:** Official Vendor Documentation
+*   **Title:** AWS Well-Architected Framework: Security Perspective
+    *   **Type:** Vendor Documentation / Framework
     *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://docs.aws.amazon.com/security-iam/
-    *   **Description:** Official technical guides detailing identity and access management (IAM), encryption, and compliance features native to the AWS ecosystem.
+    *   **URL:** [https://docs.aws.amazon.com/wellarchitected/latest/security-perspective.html](https://docs.aws.amazon.com/wellarchitected/latest/security-perspective.html)
+    *   **Description:** Details how to apply the Security Pillar of the AWS Well-Architected Framework, providing specific guidance on protecting data, systems, and infrastructure in AWS.
 
-*   **Title:** Microsoft Azure Security Baseline
-    *   **Type:** Official Vendor Documentation / Policy Framework
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/azure/security/baseline/
-    *   **Description:** A prescriptive set of security policies and configurations that define the minimum security requirements for Azure subscriptions and resources.
+*   **Title:** Azure Security Benchmark
+    *   **Type:** Vendor Documentation / Compliance Framework
+    *   **Author/Org:** Microsoft Azure
+    *   **URL:** [https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-azure-security-benchmark](https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-azure-security-benchmark)
+    *   **Description:** A free, customizable baseline that incorporates a large number of security recommendations and best practices, mapped to the CIS Benchmarks for Microsoft Azure.
 
-*   **Title:** Google Cloud Security Documentation
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Google
-    *   **URL:** https://cloud.google.com/security/docs
-    *   **Description:** Comprehensive official guides covering VPC networking, identity management (Cloud Identity), and data security best practices specific to the Google Cloud Platform.
+*   **Title:** GCP Security Best Practices
+    *   **Type:** Vendor Documentation / Guide
+    *   **Author/Org:** Google Cloud Platform
+    *   **URL:** [https://cloud.google.com/architecture/framework/security](https://cloud.google.com/architecture/framework/security)
+    *   **Description:** Outlines Google's approach to secure architecture, including recommended practices for IAM, VPC design, encryption, and threat detection within GCP.
 
-*   **Title:** NIST SP 800-53 Rev. 5: Security and Privacy Controls
-    *   **Type:** Standard / Control Catalog
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** While not exclusively "cloud," this foundational catalog is used to map cloud security controls to federal and enterprise requirements, including specific families relevant to shared information.
+*   **Title:** NIST SP 800-144: Security of Cloud Computing
+    *   **Type:** Special Publication (Guide)
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/144/final](https://csrc.nist.gov/pubs/sp/800/144/final)
+    *   **Description:** Identifies and characterizes specific and emerging security and privacy issues in cloud computing, providing a high-level description of the security and privacy issues associated with cloud services.
 
-*   **Title:** OWASP Cloud Cheat Sheet
-    *   **Type:** Cheat Sheet / Quick Reference
-    *   **Author/Org:** OWASP
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cloud_Cheat_Sheet.html
-    *   **Description:** A concise, actionable summary of best practices for securing cloud-native applications, covering topics like secrets management, container security, and API security.
+*   **Title:** OWASP Cloud Native Top 10
+    *   **Type:** Top 10 List / Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-cloud-native-top-10/](https://owasp.org/www-project-cloud-native-top-10/)
+    *   **Description:** A project to identify and provide detailed guidance on the top security vulnerabilities and risks associated with cloud-native technologies such as containers, serverless, and Kubernetes.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

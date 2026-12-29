@@ -1,72 +1,82 @@
 # Cybersecurity Book Sources — iot-ot-security
 
 Domain description: IoT / OT Security — embedded security, SCADA, ICS, industrial control systems
-Gathered at: 2026-12-29T00:58:17Z
-Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
+Gathered at: 2026-12-29T01:55:44Z
+Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on IoT and OT security, featuring major standards bodies and organizations:
+Here are 10 publicly available cybersecurity resources focused on IoT and OT security, drawn from the requested organizations:
 
-*   **Title:** NIST Internet of Things (IoT) Cybersecurity Initiative
-    *   **Type:** Government Report/White Paper Series
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/programs-projects/iot-cybersecurity-initiative](https://www.nist.gov/programs-projects/iot-cybersecurity-initiative)
-    *   **Description:** A comprehensive framework outlining key themes for IoT security, including secure design and development, data and communication security, and supply chain security. It provides guidance for manufacturers, integrators, and end-users.
-
-*   **Title:** NIST SP 800-82 Guide to Operational Technology (OT) Security
-    *   **Type:** Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/82/r2/final](https://csrc.nist.gov/pubs/sp/800/82/r2/final)
-    *   **Description:** The definitive guide for securing industrial control systems (ICS) and other OT environments. It offers specific security implementation and risk management recommendations for OT assets that often lack standard IT security features.
-
-*   **Title:** OWASP Internet of Things (IoT) Security Checklist
-    *   **Type:** Security Checklist
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-iot-security-checklist/](https://owasp.org/www-project-iot-security-checklist/)
-    *   **Description:** A free, open-source checklist specifically designed for IoT developers and security teams to ensure that critical security considerations are addressed throughout the product lifecycle, from design to deployment.
-
-*   **Title:** OWASP Foundation of IoT Security
+*   **NIST SP 800-82 Rev. 2**
+    *   **Title:** Guide to Industrial Control Systems (ICS) Security
     *   **Type:** Standard/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-82r2.pdf
+    *   **Description:** Provides security guidelines and best practices for ICS, including industrial control systems (ICS) and supervisory control and data acquisition (SCADA) environments, addressing risks specific to OT networks.
+
+*   **OWASP Internet of Things (IoT) Top 10 Risks**
+    *   **Title:** OWASP Internet of Things (IoT) Top 10 Risks
+    *   **Type:** List/Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-foundation-of-iot-security/](https://owasp.org/www-project-foundation-of-iot-security/)
-    *   **Description:** This resource provides a structured approach to evaluating IoT security, covering hardware, software, network, and physical security aspects. It is useful for establishing a baseline for secure IoT development.
+    *   **URL:** https://owasp.org/www-project-iot-security/
+    *   **Description:** Identifies the ten most critical security risks associated with IoT devices and applications, helping developers and security teams prioritize mitigation strategies for connected devices.
 
-*   **Title:** CIS Controls: Operational Technology (OT) Version
-    *   **Type:** Security Framework
+*   **CIS Controls for IoT**
+    *   **Title:** CIS IoT Security Benchmark
+    *   **Type:** Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls) (Look for the "OT Controls" section or specific white papers on OT alignment)
-    *   **Description:** While the main CIS Controls are IT-focused, CIS has published specific guidance and mappings to align their controls with OT environments, helping organizations manage risk in industrial settings where availability and safety are paramount.
+    *   **URL:** https://www.cisecurity.org/cis-controls/iot-security-benchmark/
+    *   **Description:** Provides a set of best practices and technical controls specifically designed to mitigate common IoT security risks, adaptable to different risk profiles and environments.
 
-*   **Title:** MITRE ATT&CK Framework for Industrial Control Systems (ICS)
+*   **MITRE ATT&CK® for ICS**
+    *   **Title:** MITRE ATT&CK® for ICS
     *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/ics/](https://attack.mitre.org/ics/)
-    *   **Description:** A publicly available matrix that catalogs the tactics and techniques used by adversaries in ICS environments. It is essential for OT security professionals to understand threat actor behaviors and build detection strategies.
+    *   **URL:** https://attack.mitre.org/datasources/ics/
+    *   **Description:** Documents the tactics, techniques, and procedures (TTPs) used by threat actors against Industrial Control Systems, providing a framework for understanding and mapping ICS-specific threats.
 
-*   **Title:** SANS ICS/OT Security Course Materials
-    *   **Type:** Educational Course/Summary
+*   **SANS ICS/OT Security Best Practices**
+    *   **Title:** SANS ICS/OT Security Best Practices
+    *   **Type:** Whitepaper/Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Search for "ICS Security" or "OT Security" white papers)
-    *   **Description:** SANS offers high-level white papers and summaries of their in-depth ICS/OT security courses (like ICS400/401). These provide expert insights into protecting critical infrastructure and understanding the unique challenges of OT vs. IT.
+    *   **URL:** https://www.sans.org/white-papers/ics-ot-security-best-practices/
+    *   **Description:** Offers practical advice and case studies on securing ICS/OT environments, covering topics like segmentation, patch management, and monitoring tailored to industrial constraints.
 
-*   **Title:** IEC 62443 Series: Industrial communication networks - Network and system security
-    *   **Type:** International Standard
-    *   **Author/Org:** International Electrotechnical Commission (IEC)
-    *   **URL:** [https://webstore.iec.ch/publication/25113](https://webstore.iec.ch/publication/25113) (Note: Full standards require purchase, but public abstracts and summaries are available)
-    *   **Description:** The global standard for ICS security, providing a framework for the security of ICS from design through to operation and decommissioning. It is widely referenced in OT security compliance and best practices.
+*   **NIST SP 800-182**
+    *   **Title:** NIST IoT Cybersecurity Continuous Improvement and Innovation
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/182/ipd
+    *   **Description:** A comprehensive guide providing a common approach for IoT cybersecurity, including security requirements, risk assessments, and continuous improvement processes for IoT ecosystems.
 
-*   **Title:** Purdue Model (ANSI/ISA-99 / IEC 62443)
-    *   **Type:** Architectural Model
-    *   **Author/Org:** International Society of Automation (ISA) / IEC
-    *   **URL:** [https://www.isa.org/products/ansi-isa-99-01-2009-nf-ics](https://www.isa.org/products/ansi-isa-99-01-2009-nf-ics)
-    *   **Description:** While not a document itself, the Purdue Model is the foundational conceptual architecture for OT network segmentation. Many vendor docs and NIST papers reference it for structuring security boundaries between IT and OT zones.
+*   **OWASP IoT Security Top 10 Testing Methodologies**
+    *   **Title:** OWASP IoT Security Top 10 Testing Methodologies
+    *   **Type:** Testing Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-iot-security/top-ten-testing-methodologies/
+    *   **Description:** Detailed testing methodologies for assessing the security posture of IoT devices and their associated applications, aligned with the OWASP IoT Top 10 risks.
 
-*   **Title:** Vendor-Specific OT Security Documentation (e.g., Siemens, Rockwell, Schneider Electric)
+*   **CIS Industrial Controls Systems (ICS) Controls**
+    *   **Title:** CIS Industrial Controls Systems (ICS) Controls
+    *   **Type:** Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/cis-ics-controls/
+    *   **Description:** Specific technical and management controls designed to reduce the attack surface of ICS environments, focusing on segmentation, user control, and configuration management for OT assets.
+
+*   **MITRE OT Threat Matrix**
+    *   **Title:** MITRE OT Threat Matrix
+    *   **Type:** Threat Intelligence
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://ot.matrix.mitre.org/
+    *   **Description:** An open knowledge base of adversary tactics and techniques specifically observed in Operational Technology (OT) environments, used for threat modeling and detection engineering.
+
+*   **Vendor Documentation: Siemens SCALANCE Security Guidelines**
+    *   **Title:** Siemens SCALANCE Security Guidelines and Best Practices
     *   **Type:** Vendor Documentation
-    *   **Author/Org:** Major OT Vendors (e.g., [Siemens Industry Security](https://www.siemens.com/global/en/technology/cybersecurity.html), [Rockwell Automation Security](https://www.rockwellautomation.com/en-us/support/services/cybersecurity.html))
-    *   **URL:** See vendor websites
-    *   **Description:** Specific security guides, hardening guides, and vulnerability disclosures for particular OT hardware and software. These are crucial for managing the specific attack surface of installed devices, as general frameworks often lack device-level granularity.
+    *   **Author/Org:** Siemens
+    *   **URL:** https://support.industry.siemens.com/en/WW/pslc?cid=application%3D0051%26object%3D10949663%26view%3D%26pno%3D6ES7900-0CA00-0AA0
+    *   **Description:** Official vendor documentation providing security configuration guidelines, hardening recommendations, and vulnerability information for Siemens SCALANCE network switches and controllers used in ICS/OT environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

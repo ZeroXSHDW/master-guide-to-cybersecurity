@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T01:26:00Z
-Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
+Gathered at: 2026-12-29T01:50:59Z
+Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on application security, featuring authoritative organizations and vendor documentation:
+-   **Title:** OWASP Application Security Verification Standard (ASVS)
+    **Type:** Standard
+    **Author/Org:** OWASP Foundation
+    **URL:** https://github.com/OWASP/ASVS
+    **Description:** A rigorous standard for evaluating the security posture of web applications and APIs, used to define and verify application security requirements.
 
-*   **Title:** Application Security Verification Standard (ASVS) v4.0.3
-    *   **Type:** Standard/Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
-    *   **Description:** The ASVS is a list of specific application security requirements and test cases that serve as a benchmark for secure coding and testing. It is designed to help teams build security into the SDLC from the start.
+-   **Title:** NIST SP 800-53 Revision 5
+    **Type:** Security Control Catalog
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    **Description:** Provides a catalog of security and privacy controls for federal systems, including specific guidance for software development and secure application architecture.
 
-*   **Title:** NIST Special Publication 800-208: Toward a Risk-based Approach for Cybersecurity in the IoT Environment
-    *   **Type:** Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-208.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-208.pdf)
-    *   **Description:** While often associated with IoT, this document provides a risk-based framework that is highly applicable to securing modern application architectures, emphasizing secure development and operational integrity across distributed systems.
+-   **Title:** CIS Critical Security Controls (CSC) v8
+    **Type:** Best Practices Framework
+    **Author/Org:** Center for Internet Security (CIS)
+    **URL:** https://www.cisecurity.org/controls/
+    **Description:** A set of actionable security measures that help organizations prevent, detect, and respond to cyber threats, including controls for application configuration and patching.
 
-*   **Title:** CIS Application Control Benchmark - Microsoft Windows
-    *   **Type:** Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls/](https://www.cisecurity.org/controls/)
-    *   **Description:** CIS provides "CIS Controls" which offer best practices for securing critical assets, including the execution of untrusted code. This resource is vital for application security teams looking to harden endpoints and restrict application execution to prevent malicious code execution.
+-   **Title:** SANS Application Security Checklist
+    **Type:** Checklist/Resource
+    **Author/Org:** SANS Institute
+    **URL:** https://www.sans.org/white-papers/application-security-checklist/
+    **Description:** A practical guide for developers and security professionals to assess the security of web applications, focusing on common vulnerabilities like injection and authentication flaws.
 
-*   **Title:** MITRE ATT&CK Matrix for Web
-    *   **Type:** Knowledge Base/Matrix
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** MITRE ATT&CK provides a curated knowledge base of adversary tactics and techniques based on real-world observations. The web-specific matrix helps application security teams understand how attackers exploit web applications and APIs, enabling better detection and defense.
+-   **Title:** MITRE ATT&CK® Framework
+    **Type:** Knowledge Base
+    **Author/Org:** MITRE
+    **URL:** https://attack.mitre.org/
+    **Description:** While primarily focused on adversarial tactics and techniques, it provides critical context for understanding how attackers interact with applications and web servers to inform defensive strategies.
 
-*   **Title:** SANS Secure Coding Practice 5 (SCP5)
-    *   **Type:** Course/Training Material
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-courses/](https://www.sans.org/cyber-security-courses/)
-    *   **Description:** SCP5 is a hands-on course focused on secure coding practices, specifically addressing common vulnerabilities in Java, C/C++, and Python. It provides practical insights into preventing application-layer exploits through safe code construction.
+-   **Title:** OWASP Top 10 (2021)
+    **Type:** Awareness Document
+    **Author/Org:** OWASP Foundation
+    **URL:** https://owasp.org/www-project-top-ten/
+    **Description:** An awareness document for the most critical web application security risks, including Broken Access Control, Cryptographic Failures, and Injection.
 
-*   **Title:** Microsoft Secure Development Lifecycle (SDL) Documentation
-    *   **Type:** Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/previous-versions/visualstudio/](https://learn.microsoft.com/en-us/previous-versions/visualstudio/)
-    *   **Description:** Official vendor documentation detailing Microsoft’s internal process for ensuring security in software development. It outlines phases like threat modeling, secure coding, and secure verification, providing a reference for enterprise-scale application security processes.
+-   **Title:** Microsoft Secure Coding Guide
+    **Type:** Official Vendor Documentation
+    **Author/Org:** Microsoft
+    **URL:** https://learn.microsoft.com/en-us/previous-versions/msa/cc304434(v=msdn.10)?tabs=cmdline
+    **Description:** Comprehensive guidelines for writing secure code in Microsoft technologies, covering memory safety, data validation, and input sanitization.
 
-*   **Title:** OWASP API Security Project
-    *   **Type:** Project/Top 10 API Risks
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-api-security/](https://owasp.org/www-project-api-security/)
-    *   **Description:** With the rise of microservices, this resource focuses exclusively on API vulnerabilities. It includes the OWASP API Top 10, providing specific risks and mitigations for securing RESTful and GraphQL interfaces.
+-   **Title:** NIST Secure Software Development Framework (SSDF)
+    **Type:** Guide
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** https://www.nist.gov/itl/it-security-resources/internet-security-customer-guide/secure-software-development
+    **Description:** Provides a comprehensive list of security practices for producing secure software, which organizations can tailor to their development lifecycle.
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** An update to the 1.1 version, CSF 2.0 aligns better with the NIST Secure Development Lifecycle. It provides a language for organizations to describe and manage their cybersecurity risk, including specific guidance on securing the software supply chain and application development.
+-   **Title:** OWASP Testing Guide
+    **Type:** Standard/Guide
+    **Author/Org:** OWASP Foundation
+    **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    **Description:** The definitive resource for security testing web applications, covering both automated and manual testing strategies for identifying vulnerabilities.
 
-*   **Title:** OWASP Top 10 2021
-    *   **Type:** List/Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** The definitive list of the most critical web application security risks, such as Broken Access Control, Cryptographic Failures, and Injection. It is the industry standard for prioritizing application security efforts.
-
-*   **Title:** AWS Well-Architected Framework - Security Pillar
-    *   **Type:** Documentation/Framework
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/wellarchitected/latest/security-pillar.html](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar.html)
-    *   **Description:** Official vendor documentation providing detailed guidance on designing and running workloads in AWS securely. It covers application-level security controls, identity management, and data protection specific to cloud-native applications.
+-   **Title:** Cisco Application Security White Paper
+    **Type:** White Paper
+    **Author/Org:** Cisco Systems
+    **URL:** https://www.cisco.com/c/en/us/products/security/index.html
+    **Description:** Offers vendor-specific insights and best practices for securing application layers, including integration with network security technologies and zero-trust principles.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

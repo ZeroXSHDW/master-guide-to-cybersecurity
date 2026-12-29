@@ -1,80 +1,70 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T00:57:08Z
-Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
+Gathered at: 2026-12-29T01:54:32Z
+Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-63-3**
-    *   **Title:** Digital Identity Guidelines
-    *   **Type:** Standard/Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://pages.nist.gov/800-63-3/
-    *   **Description:** The foundational framework for digital identity, defining requirements for Identity Proofing, Identity Generation, Identity Binding, Identity Management, and Identity Authentication.
+- **Title:** NIST Special Publication 800-63: Digital Identity Guidelines (Part 1)
+- **Type:** Government Standard
+- **Author/Org:** National Institute of Standards and Technology (NIST)
+- **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-3.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-3.pdf)
+- **Short Description:** The foundational federal framework for managing digital identity, covering account management, authentication, and identity proofing.
 
-*   **OWASP Identity and Access Management (IAM) Cheat Sheet Series**
-    *   **Title:** OWASP Top 10 IAM & Session Management Cheat Sheets
-    *   **Type:** Cheat Sheet/Checklist
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/
-    *   **Description:** Practical, concise guidelines for securing web applications against common identity-related vulnerabilities, including session management, multi-factor authentication, and OAuth/OIDC implementation.
+- **Title:** OWASP Identity and Access Management (IAM) Cheat Sheet
+- **Type:** Security Cheat Sheet
+- **Author/Org:** Open Web Application Security Project (OWASP)
+- **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Identity_and_Access_Management_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Identity_and_Access_Management_Cheat_Sheet.html)
+- **Short Description:** A concise guide for web developers and architects on implementing secure authentication, session management, and authorization controls in applications.
 
-*   **CIS Controls**
-    *   **Title:** CIS Controls v8: Control 15 - Account Lifecycle Management
-    *   **Type:** Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://standards.cisecurity.org/
-    *   **Description:** Provides a prioritized set of technical and process safeguards, with specific controls for managing user access, de-provisioning accounts, and least privilege.
+- **Title:** CIS Benchmarks for Microsoft Active Directory
+- **Type:** Security Benchmark
+- **Author/Org:** Center for Internet Security (CIS)
+- **URL:** [https://www.cis.org/](https://www.cis.org/) (Search "CIS Microsoft Active Directory Benchmarks" for the latest PDFs)
+- **Short Description:** Detailed, actionable security configurations to harden Active Directory against common attacks, identity theft, and privilege escalation.
 
-*   **MITRE ATT&CK**
-    *   **Title:** MITRE ATT&CK: Identity and Access Management Tactics
-    *   **Type:** Knowledge Base/Mitigation
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** Details adversary tactics and techniques related to identity exploitation (e.g., Valid Accounts, Domain Accounts, Device Accounts) and provides mitigations such as MFA and Just-in-Time (JIT) access.
+- **Title:** MITRE ATT&CK Identity and Access Control Techniques
+- **Type:** Adversarial Tactic Library
+- **Author/Org:** MITRE
+- **URL:** [https://attack.mitre.org/techniques/](https://attack.mitre.org/techniques/)
+- **Short Description:** A global knowledge base of adversary tactics and techniques, specifically highlighting methods used to abuse authentication and compromise identities (e.g., Pass the Hash, Stealing Accounts).
 
-*   **SANS Institute**
-    *   **Title:** SANS ReadMe: Identity and Access Management
-    *   **Type:** Article/Guide
-    *   **Author/Org:** SANS Technology Institute
-    *   **URL:** https://www.sans.org/information-systems/
-    *   **Description:** Provides expert guidance on IAM architecture, Zero Trust implementation, and common pitfalls in identity governance, accessible through SANS' extensive library of free resources.
+- **Title:** SANS Identity and Access Management (IAM) White Paper Series
+- **Type:** Industry White Papers
+- **Author/Org:** SANS Institute
+- **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Filter by "Identity & Access Management")
+- **Short Description:** In-depth technical articles and white papers authored by industry experts covering Zero Trust, privilege escalation, and IAM implementation challenges.
 
-*   **Microsoft Entra (Azure Active Directory) Documentation**
-    *   **Title:** Microsoft Entra ID Best Practices
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/entra/identity/
-    *   **Description:** Official documentation for enterprise identity management, covering MFA policies, conditional access, Privileged Identity Management (PIM), and integration with on-premises Active Directory.
+- **Title:** Okta Identity Governance Platform Documentation
+- **Type:** Official Vendor Documentation
+- **Author/Org:** Okta
+- **URL:** [https://developer.okta.com/](https://developer.okta.com/)
+- **Short Description:** Comprehensive API references, best practices, and guides for implementing IAM solutions using one of the leading identity providers.
 
-*   **Okta Developer Network**
-    *   **Title:** Okta Identity Platform Documentation
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Okta
-    *   **URL:** https://developer.okta.com/docs/
-    *   **Description:** Comprehensive API and configuration guides for implementing OIDC, SAML, social login, and adaptive multi-factor authentication in cloud and on-prem applications.
+- **Title:** NIST Cybersecurity Framework (CSF) 2.0
+- **Type:** Risk Management Framework
+- **Author/Org:** National Institute of Standards and Technology (NIST)
+- **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+- **Short Description:** While broader than IAM, this voluntary framework includes specific categories under "Identity & Access Management" for identifying, governing, and managing user identities and roles.
 
-*   **Ping One Documentation**
-    *   **Title:** Ping One Identity and Access Management
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Ping Identity
-    *   **URL:** https://docs.pingidentity.com/
-    *   **Description:** Guides on unified identity management, device trust, and data-driven authentication, highlighting how to implement Zero Trust security within enterprise environments.
+- **Title:** CIS Controls 8.0 (Control 5: Account Management)
+- **Type:** Security Control
+- **Author/Org:** Center for Internet Security (CIS)
+- **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+- **Short Description:** The specific implementation section of the new CIS Controls dedicated to creating, managing, and reviewing user and service accounts to reduce attack surface.
 
-*   **Auth0 (Okta)**
-    *   **Title:** Auth0 Security Best Practices
-    *   **Type:** Vendor Documentation/Security
-    *   **Author/Org:** Auth0
-    *   **URL:** https://auth0.com/docs/security/
-    *   **Description:** Focused on securing application access, detailing how to implement MFA, session management, and prevention of common OAuth/OpenID Connect attacks in web and mobile apps.
+- **Title:** OWASP ASVS (Application Security Verification Standard) - V2: Identity and Access Management
+- **Type:** Security Standard
+- **Author/Org:** Open Web Application Security Project (OWASP)
+- **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+- **Short Description:** Verifiable security criteria for web applications, with a dedicated section testing the integrity of identity and access controls (e.g., session token management, role enforcement).
 
-*   **Cloudflare Zero Trust**
-    *   **Title:** Cloudflare Zero Trust Security
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cloudflare
-    *   **URL:** https://developers.cloudflare.com/zero-trust/
-    *   **Description:** Documentation for identity-aware proxy solutions, covering how to manage user identity, apply device posture checks, and enforce access policies for SaaS and self-hosted applications.
+- **Title:** Microsoft Entra ID (Azure AD) Official Documentation
+- **Type:** Official Vendor Documentation
+- **Author/Org:** Microsoft
+- **URL:** [https://learn.microsoft.com/en-us/entra/](https://learn.microsoft.com/en-us/entra/)
+- **Short Description:** The definitive guide to Microsoft's cloud IAM service, covering multi-factor authentication, conditional access policies, and hybrid identity configuration.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
