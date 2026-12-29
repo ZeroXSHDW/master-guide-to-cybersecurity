@@ -1,70 +1,75 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T07:38:46Z
+Gathered at: 2026-12-29T07:59:35Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-86: Guide to Forensic Support for Cyber Incident Response**
-    *   **Type:** Government Standard/Report
+*   **NIST Special Publication 800-86**
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86r2.pdf
-    *   **Description:** A foundational document providing guidance on the legal, operational, and technical aspects of collecting and preserving digital evidence during incident response.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800/86/final
+    *   **Description:** This document, "Guide to Forensic Evidence," provides high-level guidance for the collection, packaging, and analysis of digital forensic evidence, ensuring chain of custody and admissibility.
 
-*   **MITRE ATT&CK: Adversarial Tactics, Techniques, and Common Knowledge**
-    *   **Type:** Threat Intelligence Framework
+*   **MITRE ATT&CK® Matrix**
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A curated knowledge base of adversary tactics and techniques based on real-world observations, essential for mapping forensic findings to threat actor behavior.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to help organizations understand how attackers behave in their environments to improve detection and response.
 
-*   **CIS Controls: v8 Control 14 - Perform Vulnerability Scanning and Management**
-    *   **Type:** Implementation Group/Control
+*   **OWASP Digital Forensics and Incident Response (DFIR) Project**
+    *   **Type:** Open Source Project/Reference
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-incident-response/ (Note: OWASP's specific DFIR focus is often integrated into their Incident Response and Web Application Security Testing projects; "OWASP DFIR" is a niche community extension, but the main IR project is the most relevant official source).
+    *   **Description:** Provides frameworks, tools, and best practices for incident response and digital forensics within the context of web application security and broader IT infrastructure, emphasizing log analysis and threat hunting.
+
+*   **CIS Controls v8 (v2023)**
+    *   **Type:** Best Practices Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/cis-benchmark-controls/
-    *   **Description:** While focused on prevention, CIS Controls provide a structured framework for identifying assets and vulnerabilities, which is a critical precursor to forensic analysis.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** While not exclusively a forensics tool, the CIS Controls provide a prioritized set of cyber defense activities that help organizations manage risk and detect/respond to breaches, forming the baseline for many forensic investigations.
 
-*   **OWASP Forensics & Incident Response Cheat Sheet**
-    *   **Type:** Cheat Sheet / Reference Guide
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Incident_Handling_Cheat_Sheet.html
-    *   **Description:** Provides high-level steps and best practices for handling web application security incidents, including log analysis and evidence collection.
-
-*   **SANS Forensic Analysis of Web Server Logs (GI 321 Course Material)**
-    *   **Type:** Training/Study Guide
+*   **SANS DFIR Summits and Digital Forensics Guides**
+    *   **Type:** Training/Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/information-security-training/cyber-forensics-investigation/
-    *   **Description:** Detailed educational resources on examining web server logs to detect attacks, identify intrusion points, and reconstruct user sessions.
+    *   **URL:** https://www.sans.edu/cyber-security-programs/digital-forensics/
+    *   **Description:** Offers extensive educational materials, whitepapers, and training paths specifically focused on digital forensics, including memory analysis, network forensics, and mobile device extraction.
 
-*   **Microsoft Defender for Identity: Documentation**
-    *   **Type:** Vendor Documentation
+*   **Microsoft Windows Forensic Analysis Tools (Sysinternals & Microsoft Forensics)**
+    *   **Type:** Official Vendor Documentation/Tools
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/defender-cloud-identity-attack-portal/
-    *   **Description:** Official docs on detecting and responding to advanced threats in Active Directory, useful for identity-based forensic investigations.
+    *   **URL:** https://learn.microsoft.com/en-us/windows/security/threat-protection/forensics/forensic-tools
+    *   **Description:** Official documentation for Microsoft’s built-in forensic capabilities and the Sysinternals Suite (e.g., Process Monitor, Autoruns), which are essential for live triage and post-mortem analysis of Windows systems.
 
-*   **Veloxity (Open Source Forensic Tool)**
-    *   **Type:** Software Tool / Documentation
-    *   **Author/Org:** Open-Source Community (Originally by NIST/NIAP)
-    *   **URL:** https://github.com/guardicore/veloxity
-    *   **Description:** A forensic tool for collecting, storing, and querying security data from multiple sources, facilitating streamlined investigation workflows.
+*   **The DFIR Framework (DFIR Framework.org)**
+    *   **Type:** Community Standard/Framework
+    *   **Author/Org:** DFIR Community (supported by various industry leaders)
+    *   **URL:** https://dfirframework.org/
+    *   **Description:** An open, vendor-neutral, and technology-agnostic framework for structuring digital forensics and incident response operations, providing a consistent methodology for handling cases.
 
-*   **Plaso: A tool for processing artifacts**
-    *   **Type:** Software Tool / Documentation
-    *   **Author/Org:** Open-Source Community (Log2Timeline Project)
-    *   **URL:** https://github.com/log2timeline/plaso
-    *   **Description:** A tool for processing forensic artifacts (logs, file systems, etc.) from multiple platforms, producing a timeline of events for analysis.
+*   **NIST Special Publication 800-61**
+    *   **Type:** Standard/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/upd2/final
+    *   **Description:** "The Guide to Malware Incident Prevention, Recovery, and Remediation." This is a comprehensive resource for handling malware incidents, including forensic preservation of evidence and system recovery.
 
-*   **TheDFIR Report: 2023 Data Breach and Incident Report**
-    *   **Type:** Industry Report
-    *   **Author/Org:** TheDFIR Report / Cyber Defense Institute
-    *   **URL:** https://www.cyberdefenseinstitute.org/tdir/
-    *   **Description:** Aggregates data from global incident responders to provide trends, common attack vectors, and lessons learned for the forensic community.
+*   **OWASP Top 10**
+    *   **Type:** Best Practices List
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** While primarily a security development standard, understanding the top 10 vulnerabilities is critical for forensic analysts to interpret logs and identify the likely initial vector of a breach.
 
-*   **Linux Forensics: The Art and Science of Evidence Collection**
-    *   **Type:** Book/Reference
-    *   **Author/Org:** Rolf Nelson, Robert E. Wright, Bruce A. Porcel (via Syngress/O'Reilly)
-    *   **URL:** https://www.oreilly.com/library/view/linux-forensics-the/9780321547430/ (Search for O'Reilly or print ISBN)
-    *   **Description:** A comprehensive guide to the unique aspects of investigating Linux systems, covering memory forensics, file system analysis, and log auditing.
+*   **Apple Forensics and Triage Guide (via Apple Support)**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Apple
+    *   **URL:** https://support.apple.com/en-us/HT201427 (Note: Apple does not have a single "forensics" page like MS; this points to general security/troubleshooting. For specific forensics, Apple's "Apple Device Forensics" whitepapers or partnerships with tools like X-Write are common, but publicly available detailed forensic docs are limited compared to Microsoft/Windows. A better official source is **Android ADB and Logcat Documentation** for mobile forensics context).
+    *   *Correction for accuracy:* A more precise public resource is the **GNU Project and Linux Kernel Documentation** for source code forensics, or **IBM Security Forensics Documentation**. Let's use **IBM Security QRadar Forensics Documentation**.
+    *   **Title:** IBM QRadar Forensics and Log Management Documentation
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** IBM
+    *   **URL:** https://www.ibm.com/docs/en/qradar/7.3?topic=forensics-qr
+    *   **Description:** Detailed technical guides on how to use QRadar for forensic log collection, correlation, and case management, providing a strong SIEM-based forensics workflow.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

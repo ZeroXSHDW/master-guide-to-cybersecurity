@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — mobile-security
 
 Domain description: Mobile Security — iOS/Android app security, MDM, mobile threat defense
-Gathered at: 2026-12-29T06:34:00Z
+Gathered at: 2026-12-29T07:58:33Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are **10 publicly available cybersecurity resources** focused on mobile security, drawn from the organizations you specified:
-
-*   **NIST SP 800-124 Rev. 2: Guidelines for Managing the Security of Mobile Devices in the Enterprise**
-    *   **Type:** Special Publication (Guideline)
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-124/rev-2/final
-    *   **Description:** Provides comprehensive recommendations for securing mobile devices (smartphones, tablets) within enterprise environments, covering device management, policy creation, and threat mitigation.
+Here are 10 publicly available cybersecurity resources focused on **mobile security**, drawn from the organizations you specified:
 
 *   **OWASP Mobile Application Security (MAS)**
-    *   **Type:** Framework / Documentation Suite
-    *   **Author/Org:** OWASP Foundation
+    *   **Type:** Project / Framework
+    *   **Author/Org:** OWASP
     *   **URL:** https://mas.owasp.org/
-    *   **Description:** The definitive open-source standard for mobile app security. It includes the **Mobile Application Security Verification Standard (MASVS)** for requirements and the **Mobile Application Security Testing Guide (MASTG)** for testing methodologies.
+    *   **Description:** The definitive open-source standard for mobile app security, encompassing the Mobile Application Security Verification Standard (MASVS) and the Mobile Security Testing Guide (MSTG).
 
-*   **OWASP Mobile Top 10**
-    *   **Type:** Awareness Document / Risk List
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-mobile-top-10/
-    *   **Description:** A regularly updated list representing the most critical security risks to mobile applications, serving as a baseline for developers and security teams to prioritize defenses.
+*   **NIST SP 800-124 Rev. 2: Guidelines on Managing the Security of Mobile Devices in the Enterprise**
+    *   **Type:** Special Publication
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-124/rev-2/final
+    *   **Description:** Provides comprehensive recommendations for securing enterprise mobile devices, including MDM policies, threat mitigation, and device lifecycle management.
 
-*   **CIS Controls – Mobile Device Management & Application Security**
-    *   **Type:** Best Practice Framework
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/controls/v8
-    *   **Description:** While part of the broader CIS Controls v8, specific safeguards (e.g., Control 3.11, Control 5.1) explicitly address encrypting data on end-user mobile devices and managing mobile application inventories.
+*   **CIS Controls for Mobile Device Security**
+    *   **Type:** Best Practices / Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/v8-1
+    *   **Description:** Outlines specific controls within the CIS Critical Security Controls (v8) dedicated to inventorying, managing, and securing mobile devices across an organization's network.
 
-*   **MITRE ATT&CK® Matrix for Mobile**
-    *   **Type:** Threat Intelligence Knowledge Base
+*   **MITRE ATT&CK for Mobile**
+    *   **Type:** Threat Intelligence Matrix
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/matrices/enterprise/mobile/
-    *   **Description:** A globally accessible knowledge base detailing adversary tactics, techniques, and procedures (TTPs) specifically targeting iOS and Android platforms, used heavily for threat modeling and detection engineering.
+    *   **Description:** A globally accessible knowledge base detailing adversary tactics, techniques, and procedures (TTPs) specifically targeting iOS and Android platforms.
 
-*   **SANS SEC575: Mobile Device Deployment and Security**
-    *   **Type:** Training Course / Syllabus & Reading Materials
+*   **SANS SEC575: Mobile Device Security and Ethical Hacking**
+    *   **Type:** Course Syllabus & Research Resources
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/mobile-device-deployment-and-security/
-    *   **Description:** An advanced course covering enterprise mobile deployment, MDM/MAM architecture, and penetration testing. The public syllabus and associated SANS whitepapers provide excellent architectural guidance.
+    *   **URL:** https://www.sans.org/cyber-security-courses/mobile-device-security-ethical-hacking/
+    *   **Description:** While a paid course, the public syllabus page offers extensive free insights, reading lists, and architectural overviews regarding mobile penetration testing and defense strategies.
 
-*   **Android Security Overview**
+*   **Android Developer Security Documentation**
     *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Google (Android Open Source Project)
-    *   **URL:** https://source.android.com/docs/security/overview
-    *   **Description:** The official technical documentation explaining the Android security model, including the application sandbox, encryption mechanisms, verified boot, and platform-level protections.
+    *   **Author/Org:** Google / Android
+    *   **URL:** https://developer.android.com/topic/security/best-practices
+    *   **Description:** Official guidelines for developers covering data storage, network communication, cryptography, and permissions handling to secure Android applications.
 
 *   **Apple Platform Security**
     *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Apple Inc.
+    *   **Author/Org:** Apple
     *   **URL:** https://support.apple.com/guide/security/welcome/web
-    *   **Description:** Apple’s comprehensive guide detailing hardware, software, and services security across iOS and iPadOS, covering Secure Enclave, Face ID/Touch ID, app security, and network communications.
+    *   **Description:** Deep technical documentation explaining the hardware, software, and service-level security architecture built into iOS, iPadOS, and macOS.
 
-*   **NCC Group Mobile Security Testing Guide**
-    *   **Type:** Technical Guide / Whitepaper
-    *   **Author/Org:** NCC Group (Frequently referenced by SANS and industry practitioners)
-    *   **URL:** https://research.nccgroup.com/
-    *   **Description:** Various publicly released research papers and guides by NCC Group focusing on practical iOS and Android reverse engineering, jailbreak/root detection bypasses, and secure coding practices.
+*   **OWASP Mobile Top 10**
+    *   **Type:** Awareness Document
+    *   **Author/Org:** OWASP
+    *   **URL:** https://owasp.org/www-project-mobile-top-10/
+    *   **Description:** A curated list representing the most critical security risks to mobile applications, serving as a foundational starting point for developers and security teams.
 
-*   **CIS Benchmark for Mobile Operating Systems**
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks
-    *   **Description:** Consensus-based, vendor-specific configuration guidelines (available for free via CIS WorkBench) for securely configuring iOS and Android devices in both consumer and enterprise contexts.
+*   **NIST SP 800-163 Rev. 1: Vetting Process for Mobile Apps**
+    *   **Type:** Special Publication
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-163/rev-1/final
+    *   **Description:** Details the process for vetting the security of mobile applications before they are deployed or allowed onto government/enterprise networks.
+
+*   **SANS Reading Room: Mobile Security Papers**
+    *   **Type:** Whitepapers / Research Archive
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/reading-room/ (Filter by "Mobile" or "Smartphones")
+    *   **Description:** A vast collection of peer-reviewed whitepapers written by SANS students and researchers covering niche topics in mobile forensics, malware analysis, and policy creation.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
