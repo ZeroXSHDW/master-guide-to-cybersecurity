@@ -1,33 +1,63 @@
 # Cybersecurity Book Sources — identity-access-management
 
-Domain description: IAM covers authentication, authorization, OAuth/OIDC, SAML, MFA, and privileged access management. Resources include NIST digital identity guidelines (SP 800-63), OWASP authentication cheat sheets.
+Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
+Gathered at: 2026-12-29T00:09:06Z
+Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
-## Overview
+## Sources
 
-IAM covers authentication, authorization, OAuth/OIDC, SAML, MFA, and privileged access management. Resources include NIST digital identity guidelines (SP 800-63), OWASP authentication cheat sheets.
+Here are 10 publicly available cybersecurity resources focused on identity and access management (IAM), including the requested details:
 
-## Key Resources
-
-_Sources to be gathered via FreeLLMAPI when available._
+*   **NIST SP 800-63B**
+    *   **Type:** Standard/Guideline
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Series/NIST SP/NIST SP 800-63B.pdf
+    *   **Description:** Defines digital identity lifecycle processes and identity proofing requirements, providing guidance on verifying individual identities and managing account registration and recovery.
+*   **OWASP Top 10:2021**
+    *   **Type:** Security Framework/Threat List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A regularly updated list of the top security vulnerabilities in web applications. While not IAM-specific, it frequently includes broken access control and authentication failures, critical for securing identity layers in web apps.
+*   **CIS Controls v8: Protect and Detect Data**
+    *   **Type:** Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** A prioritized set of actionable cybersecurity safeguards. Specific controls (like 4.4 Manage User Accounts and 5.1 Manage Privileged Accounts) provide detailed steps for managing user access and privileges.
+*   **MITRE ATT&CK: Initial Access & Lateral Movement Tactics**
+    *   **Type:** Knowledge Base/Adversary Techniques
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on observed adversary behavior and cyber intrusions. The "Credential Access" and "Lateral Movement" tactics specifically detail how attackers exploit IAM weaknesses to compromise identities.
+*   **SANS Institute: Identity and Access Management (IAM) Series**
+    *   **Type:** Training/Course Materials
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-programs/ (Search for IAM specific courses like SEC559)
+    *   **Description:** Offers advanced technical training on implementing and managing IAM systems. While some content is paid, SANS publicly shares whitepapers and executive summaries of their IAM strategies and best practices.
+*   **Microsoft Entra ID Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/entra/identity/
+    *   **Description:** Official technical documentation for Microsoft's IAM platform (formerly Azure Active Directory). Covers multi-factor authentication, conditional access policies, and user lifecycle management.
+*   **Okta Developer Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Okta
+    *   **URL:** https://developer.okta.com/docs/
+    *   **Description:** Comprehensive guides for implementing IAM services using Okta’s APIs, including identity mapping, authentication flows, and access authorization for developers and administrators.
+*   **NIST SP 800-53 Rev 5**
+    *   **Type:** Security and Privacy Controls
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** Provides a comprehensive catalog of security and privacy controls. The "Access Control" (AC) family contains specific controls for managing access permissions, least privilege, and network access security.
+*   **AWS Identity and Access Management (IAM) Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/iam/
+    *   **Description:** Official guides for managing user identities, permissions, roles, and policies in AWS. Includes best practices for managing root accounts, creating fine-grained access levels, and auditing access.
+*   **Gartner Critical Capabilities: Identity and Access Management**
+    *   **Type:** Market Analysis/Report
+    *   **Author/Org:** Gartner
+    *   **URL:** https://www.gartner.com/reviews/market/identity-and-access-management (Note: Full reports may be behind a paywall, but Gartner frequently publishes free executive summaries and key findings)
+    *   **Description:** Provides insights into the capabilities required for modern IAM platforms, helping organizations evaluate vendors and understand the shift toward cloud-native and decentralized identity management.
 
 ---
-_Auto-generated by Master Guide to Cybersecurity project._
-
-## Key Public Resources
-
-### NIST
-- NIST SP 800-63 — Digital Identity Guidelines
-- NIST SP 800-63A — Enrollment and Identity Proofing
-- NIST SP 800-63B — Authentication and Lifecycle Management
-- NIST SP 800-63C — Federation and Assertions
-
-### Standards
-- OAuth 2.0 (RFC 6749)
-- OpenID Connect (OIDC)
-- SAML 2.0
-- FIDO2 / WebAuthn
-
-### Other
-- OWASP Authentication Cheat Sheet
-- OWASP Session Management Cheat Sheet
-
+_Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

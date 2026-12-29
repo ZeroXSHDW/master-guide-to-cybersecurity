@@ -75,19 +75,7 @@ def chat_completion(api_base, api_key, prompt, model="auto", timeout=60, max_ret
 
 def gather_domain(api_base, api_key, domain, description, books_dir):
     """Gather book sources for a single domain."""
-    prompt = f"""You are a cybersecurity research librarian. List publicly available, freely accessible cybersecurity book sources, reference guides, official documentation, and public learning resources for the domain: {domain} ({description}).
-
-For each entry provide:
-- Title / resource name
-- Type (book, guide, official documentation, framework, standard, cheat sheet)
-- Author / organization (if known)
-- Public URL or source location (only publicly accessible URLs)
-- Short description of what it covers
-- License or access note
-
-Focus on well-known public resources: NIST publications, OWASP guides, CIS benchmarks, SANS reading room, MITRE ATT&CK, official vendor docs, openly licensed security books.
-
-Output as markdown list grouped by subcategory. Only include publicly and legally accessible resources."""
+    prompt = f"List 10 publicly available cybersecurity resources for {domain}. Include: title, type, author/org, URL, and short description. Focus on NIST, OWASP, CIS, MITRE, SANS, and official vendor docs. Output as markdown bullet list."
 
     content = chat_completion(api_base, api_key, prompt)
     out_path = os.path.join(books_dir, domain, "sources.md")

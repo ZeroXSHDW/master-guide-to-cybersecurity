@@ -1,34 +1,70 @@
 # Cybersecurity Book Sources — defensive-security
 
-Domain description: Defensive security (Blue Team) covers SOC operations, SIEM configuration, threat hunting, and detection engineering. Resources include MITRE ATT&CK, Sigma rules, and detection engineering guides.
+Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
+Gathered at: 2026-12-29T00:08:59Z
+Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
-## Overview
+## Sources
 
-Defensive security (Blue Team) covers SOC operations, SIEM configuration, threat hunting, and detection engineering. Resources include MITRE ATT&CK, Sigma rules, and detection engineering guides.
+*   **Title:** NIST Cybersecurity Framework (CSF)
+    *   **Type:** Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/programs-projects/cybersecurity-framework
+    *   **Description:** A voluntary standard that provides guidelines for managing cyber risk, widely adopted for aligning security practices with business objectives and improving organizational resilience.
 
-## Key Resources
+*   **Title:** OWASP Top 10 Web Application Security Risks
+    *   **Type:** Document/Standard
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The most authoritative document on top web application security risks, serving as a baseline for identifying and remediating common vulnerabilities such as injection and broken access control.
 
-_Sources to be gathered via FreeLLMAPI when available._
+*   **Title:** CIS Controls (Center for Internet Security Controls)
+    *   **Type:** Framework/Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of cybersecurity actions and strategies that organizations can take to address the most critical cyber threats, organized into Implementation Groups to help scale security efforts.
+
+*   **Title:** MITRE ATT&CK
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on observed cyber adversary behavior, providing a structured way to represent attacker tactics and techniques for mapping and improving detection capabilities.
+
+*   **Title:** SANS Security Information Management (SIM) Framework
+    *   **Type:** Training Resource/Curriculum
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** https://www.sans.org/security-information-management/
+    *   **Description:** Educational materials and course outlines focused on designing, deploying, and managing Security Information Management systems, emphasizing log management and correlation for threat hunting.
+
+*   **Title:** Microsoft Defender for Endpoint Documentation
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/defender-xdr/
+    *   **Description:** Comprehensive official guides on configuring and using Microsoft’s Endpoint Detection and Response (EDR) solution, including setup for threat protection, incident response, and device onboarding.
+
+*   **Title:** Cisco Identity-Based Networking Policy Engine (IBP) and Security Best Practices
+    *   **Type:** Vendor Documentation/Guide
+    *   **Author/Org:** Cisco
+    *   **URL:** https://www.cisco.com/c/en/us/products/cloud-network-security-identity/index.html
+    *   **Description:** Technical documentation and deployment guides for Cisco’s identity and access management solutions, focusing on securing network access through segmentation and zero-trust principles.
+
+*   **Title:** Cloud Security Posture Management (CSPM) – AWS Well-Architected Framework Security Pillar
+    *   **Type:** Vendor Documentation/Guide
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://aws.amazon.com/architecture/well-architected/framework/security/
+    *   **Description:** Detailed guidance from AWS on establishing a secure architecture in the cloud, covering operational best practices, data protection, and infrastructure protection.
+
+*   **Title:** Google Cloud Threat Intelligence and Security Resources
+    *   **Type:** Vendor Documentation/Tools
+    *   **Author/Org:** Google Cloud
+    *   **URL:** https://cloud.google.com/security
+    *   **Description:** Official documentation and tools for Google Cloud’s security offerings, including Chronicle security solutions for threat intelligence, log management, and incident response.
+
+*   **Title:** OWASP Asvs (Application Security Verification Standard)
+    *   **Type:** Standard
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** A framework for describing minimum security requirements for web application architecture and design, providing a standardized method for verifying security controls in applications.
 
 ---
-_Auto-generated by Master Guide to Cybersecurity project._
-
-## Key Public Resources
-
-### MITRE
-- MITRE ATT&CK Framework
-- MITRE D3FEND — Defensive countermeasures
-
-### Detection
-- Sigma — Generic signature format for SIEM
-- YARA — Malware identification rules
-- Snort/Suricata — Network IDS/IPS rules
-
-### Frameworks
-- NIST Cybersecurity Framework (CSF)
-- CIS Controls v8
-
-### Other
-- SANS Blue Team resources
-- Detection engineering guides
-
+_Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

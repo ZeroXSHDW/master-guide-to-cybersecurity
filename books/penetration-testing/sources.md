@@ -1,31 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
-Domain description: Penetration testing methodology includes reconnaissance, scanning, exploitation, and post-exploitation. Key resources include PTES (Penetration Testing Execution Standard), OWASP Testing Guide, and NIST SP 800-115.
+Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
+Gathered at: 2026-12-29T00:08:54Z
+Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
-## Overview
+## Sources
 
-Penetration testing methodology includes reconnaissance, scanning, exploitation, and post-exploitation. Key resources include PTES (Penetration Testing Execution Standard), OWASP Testing Guide, and NIST SP 800-115.
+*   **NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment**
+    *   **Type:** Government Standard/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
+    *   **Description:** A comprehensive framework for conducting security assessments, including penetration testing, providing guidelines on scoping, testing procedures, and reporting results for federal agencies and private sectors.
 
-## Key Resources
+*   **OWASP Testing Guide v4.2**
+    *   **Type:** Technical Guide
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A detailed manual for security testing of web applications and mobile applications, covering a wide range of vulnerabilities such as injection, broken authentication, and sensitive data exposure.
 
-_Sources to be gathered via FreeLLMAPI when available._
+*   **CIS Benchmarks: Common Configuration Standards**
+    *   **Type:** Configuration Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/standards/benchmarks
+    *   **Description:** A set of best practice configuration benchmarks for operating systems (Windows, Linux), databases, and applications that serve as a baseline for hardening systems and reducing attack surface during assessments.
+
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base/Taxonomy
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A global knowledge base of techniques and tactics based on real-world observations of adversary behavior, widely used by defenders and red teams to structure penetration test reports and emulate real threat actors.
+
+*   **SANS Security 505: Cyber Deception, Social Engineering, and Phishing**
+    *   **Type:** Course Material/Summary
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** While SANS courses are often paid, their white papers and summaries provide deep dives into social engineering and human factors in security testing, which are critical components of a full-scope penetration test.
+
+*   **OWASP Top 10 Application Security Risks (2021 Version)**
+    *   **Type:** Risk List
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The top ten most critical web application security risks, serving as a foundational checklist for testers to prioritize their efforts in application security assessments.
+
+*   **NIST Special Publication 800-53 Rev. 5: Security and Privacy Controls**
+    *   **Type:** Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** While not a penetration testing tool itself, this catalog of security controls helps testers understand the baseline requirements they are verifying against during compliance-focused assessments.
+
+*   **OWASP ZAP (Zed Attack Proxy) Documentation**
+    *   **Type:** Tool Documentation
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://www.zaproxy.org/docs/
+    *   **Description:** Official documentation for one of the most popular free web application security scanners, including usage guides for penetration testers to integrate automated scanning into their manual testing workflow.
+
+*   **Microsoft Security Response Center (MSRC) Reporting Guidelines**
+    *   **Type:** Vendor Policy/Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://msrc.microsoft.com/create-report
+    *   **Description:** Official guidelines for reporting security vulnerabilities to Microsoft, essential for penetration testers who discover and need to responsibly disclose vulnerabilities in Microsoft products.
+
+*   **CIS Controls v8 (formerly CIS Controls 8.0)**
+    *   **Type:** Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of actions and best practices to help organizations protect their most critical assets; useful for mapping penetration test findings to specific security improvements.
 
 ---
-_Auto-generated by Master Guide to Cybersecurity project._
-
-## Key Public Resources
-
-### Standards
-- PTES (Penetration Testing Execution Standard)
-- OWASP Testing Guide v4.2
-- NIST SP 800-115 — Technical Guide to Information Security Testing
-
-### Frameworks
-- MITRE ATT&CK — Adversary tactics and techniques
-- Cyber Kill Chain (Lockheed Martin)
-
-### Other
-- SANS Penetration Testing resources
-- Kali Linux documentation
-- Metasploit Unleashed (free course)
-
+_Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

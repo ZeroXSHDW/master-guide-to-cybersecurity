@@ -29,7 +29,14 @@ API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3001/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 TIMEOUT="${FREELLM_TIMEOUT:-60}"
 DELAY="${GATHER_DELAY:-3}"
-DOMAIN_FILTER="${1:-}"
+# Parse arguments
+DOMAIN_FILTER=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --domain) shift; DOMAIN_FILTER="${1:-}"; shift ;;
+    *) DOMAIN_FILTER="$1"; shift ;;
+  esac
+done
 MAX_RETRIES=3
 
 ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
@@ -73,19 +80,7 @@ query_domain() {
   log "Gathering sources for domain: $domain (attempt $attempt)"
 
   local prompt
-  prompt="You are a cybersecurity research librarian. List publicly available, freely accessible cybersecurity book sources, reference guides, official documentation, and public learning resources for the domain: $domain ($description).
-
-For each entry provide:
-- Title / resource name
-- Type (book, guide, official documentation, framework, standard, cheat sheet)
-- Author / organization (if known)
-- Public URL or source location (only publicly accessible URLs)
-- Short description of what it covers
-- License or access note (e.g., public domain, freely available, open source)
-
-Focus on well-known public resources such as NIST publications, OWASP guides, CIS benchmarks, SANS reading room, MITRE ATT&CK, official vendor docs, and openly licensed security books. Do NOT include copyrighted paywalled books, pirated material, or non-public vulnerability details.
-
-Output as a markdown list grouped by subcategory. Be comprehensive but only include resources that are publicly and legally accessible."
+  prompt="List 10 publicly available cybersecurity resources for $domain. Include: title, type, author/org, URL, and short description. Focus on NIST, OWASP, CIS, MITRE, SANS, and official vendor docs. Output as markdown bullet list."
 
   local body
   body="$(python3 -c '

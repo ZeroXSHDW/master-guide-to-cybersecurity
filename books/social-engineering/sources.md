@@ -1,29 +1,72 @@
 # Cybersecurity Book Sources — social-engineering
 
-Domain description: Social engineering covers phishing, vishing, pretexting, and awareness training. Resources include SANS security awareness resources, phishing simulation guides, and human risk management frameworks.
+Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
+Gathered at: 2026-12-29T00:09:37Z
+Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
-## Overview
+## Sources
 
-Social engineering covers phishing, vishing, pretexting, and awareness training. Resources include SANS security awareness resources, phishing simulation guides, and human risk management frameworks.
+Here are 10 publicly available cybersecurity resources focused on social engineering, covering the requested organizations and standards.
 
-## Key Resources
+1.  **NIST SP 800-63B: Digital Identity Guidelines**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/b/final
+    *   **Description:** While primarily about authentication, this standard provides the critical framework for recognizing and mitigating account takeover and identity spoofing, which are common vectors in social engineering attacks.
 
-_Sources to be gathered via FreeLLMAPI when available._
+2.  **OWASP Top 10: Injection**
+    *   **Type:** Security Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** Although "Injection" is technical, OWASP resources frequently highlight that social engineering is the primary method for obtaining the credentials or access tokens required to execute many of the top 10 vulnerabilities.
+
+3.  **CIS Controls: Implement Security Awareness and Skills Training**
+    *   **Type:** Security Control
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** CIS Control 16 is dedicated to "Manage Security Settings of User Mobile Devices" and related controls emphasize "Security Awareness and Skills Training," which is the primary organizational defense against social engineering threats.
+
+4.  **MITRE ATT&CK: Phishing**
+    *   **Type:** Tactic/Technique
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/techniques/T1566/
+    *   **Description:** This entry details various sub-techniques of phishing (e.g., Spearphishing Link, Spearphishing Attachment), providing a structured map of how social engineering is executed in the real world.
+
+5.  **SANS White Paper: The Social Engineering Challenge**
+    *   **Type:** White Paper
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** SANS publishes numerous resources on "Human Security" that explore the psychology behind social engineering, moving beyond technical detection to understanding attacker manipulation tactics.
+
+6.  **Microsoft Security: Phishing Protection**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/purview/phishing-protection
+    *   **Description:** Official Microsoft documentation detailing how their tools detect phishing emails, which often accompany social engineering campaigns, and how administrators can configure these protections.
+
+7.  **Verizon 2023 Data Breach Investigations Report (DBIR)**
+    *   **Type:** Industry Report
+    *   **Author/Org:** Verizon Business
+    *   **URL:** https://www.verizon.com/business/resources/reports/dbir/
+    *   **Description:** A widely cited annual report that consistently identifies human error (social engineering) as a leading cause of data breaches, providing statistical context for the prevalence of these attacks.
+
+8.  **Cisco Talos Cyber Threat Reports**
+    *   **Type:** Threat Intelligence
+    *   **Author/Org:** Cisco
+    *   **URL:** https://talosintelligence.com/
+    *   **Description:** Cisco Talos publishes detailed analyses of active campaigns, frequently dissecting the social engineering techniques (pretexting, urgency, authority) used by threat actors in real-world incidents.
+
+9.  **AWS Security Blog: Protecting Against Social Engineering**
+    *   **Type:** Vendor Blog/Article
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://aws.amazon.com/blogs/security/
+    *   **Description:** AWS frequently publishes articles on "Identity and Access Management" that discuss the importance of multi-factor authentication (MFA) as a mitigation for credential-based social engineering attacks.
+
+10. **Gartner: Social Engineering Attacks**
+    *   **Type:** Analyst Note/Insight
+    *   **Author/Org:** Gartner
+    *   **URL:** https://www.gartner.com/en/topics/security
+    *   **Description:** Gartner provides executive-level insights into the strategic impact of social engineering, helping organizations understand the business risks and recommended governance structures to address human-centric security failures.
 
 ---
-_Auto-generated by Master Guide to Cybersecurity project._
-
-## Key Public Resources
-
-### SANS
-- SANS Security Awareness resources
-- SANS Social Engineering resources
-
-### Frameworks
-- NIST Cybersecurity Framework — Awareness and Training
-- CISA Cybersecurity Awareness Month resources
-
-### Other
-- Phishing simulation guides
-- Human risk management frameworks
-
+_Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

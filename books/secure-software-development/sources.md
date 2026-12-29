@@ -1,33 +1,72 @@
 # Cybersecurity Book Sources — secure-software-development
 
-Domain description: Secure SDLC covers DevSecOps, supply chain security, SBOM, and secure coding. Resources include OWASP SAMM, NIST SSDF, and SLSA framework.
+Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
+Gathered at: 2026-12-29T00:09:47Z
+Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
-## Overview
+## Sources
 
-Secure SDLC covers DevSecOps, supply chain security, SBOM, and secure coding. Resources include OWASP SAMM, NIST SSDF, and SLSA framework.
+Here are 10 publicly available cybersecurity resources focused on secure software development, categorized by their primary providers:
 
-## Key Resources
+*   **NIST SP 800-161 (Rev. 2)**
+    *   **Type:** Framework/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/161/r2/final
+    *   **Description:** A comprehensive framework for integrating cybersecurity supply chain risk management practices into systems and software development to improve the security of the software development lifecycle.
 
-_Sources to be gathered via FreeLLMAPI when available._
+*   **OWASP Secure Coding Practices Abstract Overview**
+    *   **Type:** Technical Guide
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_Practices.html
+    *   **Description:** A concise cheat sheet that outlines high-level secure coding practices and principles that developers should apply across different languages and frameworks to prevent common vulnerabilities.
+
+*   **CIS Controls v8 (Implementing Secure Software Development)**
+    *   **Type:** Best Practices List
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** While covering general security, CIS Controls includes specific recommendations for secure coding and software development lifecycle (SDLC) integration, such as implementing automated security testing and managing third-party software risk.
+
+*   **MITRE ATT&CK Matrix for Software Development**
+    *   **Type:** Threat Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** Although primarily an adversary emulation framework, the ATT&CK matrix helps development teams understand how adversaries exploit software vulnerabilities, aiding in threat modeling and secure design phases.
+
+*   **SANS Secure Coding Course Materials (Introduction)**
+    *   **Type:** Educational Resource
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-courses/secure-coding/
+    *   **Description:** SANS offers introductory materials and course overviews focused on secure coding principles, risk mitigation, and vulnerability prevention techniques for professional developers.
+
+*   **OWASP Top 10**
+    *   **Type:** Risk Awareness Document
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The standard list of the top ten most critical web application security risks, serving as a fundamental baseline for secure code review and development team training.
+
+*   **NIST SP 800-181 (Improving the Security of the Software Development Lifecycle)**
+    *   **Type:** Technical Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/181/final
+    *   **Description:** Provides specific guidance on integrating security practices throughout the SDLC, including design, coding, testing, and deployment, tailored for software developers.
+
+*   **Microsoft Secure Coding Guidelines**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/previous-versions/security/ff527725(v=msdn.100)
+    *   **Description:** Official documentation from Microsoft outlining security coding guidelines for C/C++ and other languages, focusing on preventing buffer overflows, memory management errors, and other common vulnerabilities.
+
+*   **CIS Secure Software Development Lifecycle (SDLC) Checklist**
+    *   **Type:** Checklist/Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/secure-software/
+    *   **Description:** A curated set of practices for organizations to implement a secure SDLC, including policies, training, and tooling recommendations to ensure software is built securely from the start.
+
+*   **OWASP Testing Guide**
+    *   **Type:** Technical Manual
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-testing-guide/
+    *   **Description:** A comprehensive manual detailing how to perform security testing during the development process, covering manual and automated testing techniques for various application components.
 
 ---
-_Auto-generated by Master Guide to Cybersecurity project._
-
-## Key Public Resources
-
-### NIST
-- NIST SP 800-218 — Secure Software Development Framework (SSDF)
-- NIST SP 800-161 — Supply Chain Risk Management
-
-### OWASP
-- OWASP SAMM (Software Assurance Maturity Model)
-- OWASP Top 10 for CI/CD Security Risks
-
-### Frameworks
-- SLSA (Supply-chain Levels for Software Artifacts)
-- SBOM (Software Bill of Materials) standards
-- Sigstore — Code signing and verification
-
-### Other
-- OpenSSF (Open Source Security Foundation) resources
-
+_Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

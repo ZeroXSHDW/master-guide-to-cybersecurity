@@ -1,32 +1,70 @@
 # Cybersecurity Book Sources — incident-response
 
-Domain description: Incident response includes IR playbooks, digital forensics, containment strategies, eradication procedures, and recovery processes. Key resources include NIST SP 800-61 (incident handling), SANS incident response resources, and CISA playbooks.
+Domain description: Incident Response — IR playbooks, forensics, containment, eradication, recovery
+Gathered at: 2026-12-29T00:08:44Z
+Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
-## Overview
+## Sources
 
-Incident response includes IR playbooks, digital forensics, containment strategies, eradication procedures, and recovery processes. Key resources include NIST SP 800-61 (incident handling), SANS incident response resources, and CISA playbooks.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A high-level, voluntary framework for improving critical infrastructure cybersecurity. It provides guidance on responding to, recovering from, and managing cybersecurity risk, which are core incident response components.
 
-## Key Resources
+*   **CIS Incident Response Plan (IRP)**
+    *   **Type:** Benchmark/Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** While CIS is known for benchmarks, their resources and associated controls provide specific technical recommendations for detecting and responding to compromises. The CIS Critical Security Controls include specific tasks for responding to and recovering from attacks.
 
-_Sources to be gathered via FreeLLMAPI when available._
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information and practices on adversary tactics and techniques based on real-world observations. Incident responders use it to map observed indicators to known attack patterns to accelerate investigation and response.
+
+*   **OWASP Incident Response Plan (IRP) for Web Applications**
+    *   **Type:** Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-incident-response-plan/
+    *   **Description:** Provides a structured approach for organizations to plan for, respond to, and recover from security incidents specifically targeting web applications and services.
+
+*   **SANS Incident Response Checklist**
+    *   **Type:** Checklist/Tool
+    *   **Author/Org:** SANS Research
+    *   **URL:** https://www.sans.org/checklists/
+    *   **Description:** SANS offers various checklists and white papers focused on incident response, including steps for containment, eradication, and recovery. Their resources are often detailed and actionable for IT security teams.
+
+*   **NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide**
+    *   **Type:** Special Publication/Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
+    *   **Description:** The definitive NIST guide for incident response, covering preparation, detection and analysis, containment, eradication, recovery, and post-incident activity. It is the foundational document for many IR processes.
+
+*   **CIS Incident Response Playbook**
+    *   **Type:** Playbook/Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/playbooks/
+    *   **Description:** CIS provides specific playbooks for common incident types (e.g., Ransomware, Phishing, Malware). These playbooks offer step-by-step procedures for responders to follow during specific scenarios.
+
+*   **OWASP ASVS (Application Security Verification Standard)**
+    *   **Type:** Standard/Checklist
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** While primarily a standard for testing, it helps responders understand if an incident is due to a known vulnerability by verifying if the application met security requirements. Useful in the eradication and recovery phases to ensure fixes are applied.
+
+*   **SANS IR Process Model**
+    *   **Type:** Model/Guide
+    *   **Author/Org:** SANS Research
+    *   **URL:** https://www.sans.org/white-papers/id/36288/
+    *   **Description:** SANS has published white papers describing their IR process model, which emphasizes preparation, detection, containment, eradication, and recovery. It provides a structured methodology for building an IR program.
+
+*   **Microsoft Secure SDLC and Incident Response Guidance**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/
+    *   **Description:** Microsoft provides extensive documentation on responding to security incidents, including their own IR process and guidance for using their security tools (like Defender for Endpoint) in incident response workflows.
 
 ---
-_Auto-generated by Master Guide to Cybersecurity project._
-
-## Key Public Resources
-
-### NIST
-- NIST SP 800-61 Rev. 2 — Computer Security Incident Handling Guide
-- NIST SP 800-86 — Guide to Integrating Forensic Techniques into Incident Response
-
-### CISA
-- CISA Incident Response Playbooks
-- CISA Cybersecurity Incident Response
-
-### SANS
-- SANS Incident Response Process
-- SANS Digital Forensics and Incident Response (DFIR) resources
-
-### Other
-- PICERL Framework (Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned)
-
+_Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
