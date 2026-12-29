@@ -72,6 +72,11 @@ if grep -q '## Per-Domain Reviews' "$PROJECT_DIR/compiled/review-log.md" 2>/dev/
   else
     fail "review-log.md per-domain reviews incomplete ($domain_reviews domains)"
   fi
+  if grep -q '^Coverage: .* entries;' "$PROJECT_DIR/compiled/review-log.md" 2>/dev/null; then
+    pass "review-log.md includes a coverage summary"
+  else
+    fail "review-log.md is missing the coverage summary line"
+  fi
 else
   fail "review-log.md has no per-domain review section"
 fi

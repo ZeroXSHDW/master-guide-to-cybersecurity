@@ -67,3 +67,19 @@ write_gather_placeholder() {
     echo "---"
   } > "$out_file"
 }
+
+# Write content to a temporary file and atomically replace the destination, so
+# readers never observe a partially written source list.
+atomic_write() {
+  local dest="$1" content="$2" tmp
+  [ -n "$dest" ] || return 1
+  tmp="$(mktemp "${dest}.XXXXXX" 2>/dev/null)" || return 1
+  if printf '%s\n' "$content" > "$tmp"; then
+    chmod 0644 "$tmp" 2>/dev/null || true
+    if mv -f "$tmp" "$dest"; then
+      return 0
+    fi
+  fi
+  rm -f "$tmp"
+  return 1
+}

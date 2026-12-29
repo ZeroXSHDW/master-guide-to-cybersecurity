@@ -77,6 +77,27 @@ write_gather_placeholder "$PLACEHOLDER_OUT" "test-domain" "Test description" "ht
 grep -q 'Gathering failed' "$PLACEHOLDER_OUT" && pass "placeholder written with failure marker" || fail "placeholder missing failure marker"
 grep -q 'test-domain' "$PLACEHOLDER_OUT" && pass "placeholder includes domain" || fail "placeholder missing domain"
 
+echo "=== atomic_write ==="
+ATOMIC_DEST="$TMP/atomic-sources.md"
+atomic_write "$ATOMIC_DEST" "$(source_list 6)"
+if [ "$(grep -c '\*\*Title:\*\*' "$ATOMIC_DEST" 2>/dev/null)" = "6" ]; then
+  pass "atomic_write creates a complete file"
+else
+  fail "atomic_write did not write a complete file"
+fi
+leftovers="$(find "$(dirname "$ATOMIC_DEST")" -maxdepth 1 -name "$(basename "$ATOMIC_DEST").*" 2>/dev/null | wc -l)"
+if [ "$leftovers" -eq 0 ]; then
+  pass "atomic_write leaves no temporary files"
+else
+  fail "atomic_write left $leftovers temporary file(s)"
+fi
+atomic_write "$ATOMIC_DEST" "$(source_list 3)"
+if [ "$(grep -c '\*\*Title:\*\*' "$ATOMIC_DEST" 2>/dev/null)" = "3" ]; then
+  pass "atomic_write overwrites an existing file"
+else
+  fail "atomic_write did not overwrite the existing file"
+fi
+
 echo "=== ensure-api.sh (check mode) ==="
 if bash "$PROJECT_DIR/loop/ensure-api.sh" --check --base http://127.0.0.1:9/v1 --timeout 2 >/dev/null 2>&1; then
   fail "ensure-api check returned 0 for a dead port"
