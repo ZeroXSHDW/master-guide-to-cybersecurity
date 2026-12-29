@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T04:30:14Z
+Gathered at: 2026-12-29T05:09:10Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-86 Guide to Forensic Readiness**
-    *   **Type:** Whitepaper / Special Publication
+*   **NIST Special Publication 800-86: Guide to Forensic Support for Mobile Devices**
+    *   **Type:** Official Publication / Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-86/final](https://csrc.nist.gov/publications/detail/sp/800-86/final)
-    *   **Description:** A comprehensive framework for establishing a digital forensics readiness process, covering acquisition, preservation, and analysis of electronic evidence in a legal and technical context.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/final
+    *   **Description:** A comprehensive guide detailing methods for extracting, processing, and analyzing forensic data from mobile devices, including best practices for handling different operating systems and device states.
 
-*   **OWASP Digital Forensics and Incident Response (DFIR) Cheat Sheet**
-    *   **Type:** Cheat Sheet
+*   **OWASP Top 10 for Mobile Applications**
+    *   **Type:** Security Framework / Documentation
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Digital_Forensics_and_Incident_Response_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Digital_Forensics_and_Incident_Response_Cheat_Sheet.html)
-    *   **Description:** Provides a structured approach to handling web application security incidents, focusing on log collection, preservation, and analysis techniques specific to web environments.
+    *   **URL:** https://owasp.org/www-project-top-ten-for-mobile-applications/
+    *   **Description:** Outlines the most critical mobile app security risks, including insecure data storage and weak client-side authentication, which are key areas for forensic analysis in mobile app incidents.
 
-*   **CIS Control 6: Assess Risk of External Entities (and associated Forensic Benchmarks)**
-    *   **Type:** Framework / Control Group
+*   **CIS Benchmarks for Forensic and Incident Response**
+    *   **Type:** Implementation Benchmark / Standard
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** While CIS controls are primarily preventive, Control 6 and related logging controls provide the foundational data requirements needed for forensic analysis. CIS also publishes specific benchmarks for hardening systems to reduce forensic complexity.
+    *   **URL:** https://www.cisecurity.org/controls/forensics-and-incident-response/
+    *   **Description:** Provides actionable security controls and benchmark guidance to prepare systems for forensic readiness, ensuring that logs, integrity verification, and evidence collection processes are in place.
 
-*   **MITRE ATT&CK® Matrix for Forensics (TTPs and Detection Strategies)**
-    *   **Type:** Knowledge Base / Matrix
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** The ATT&CK matrix lists adversary tactics and techniques. Forensic analysts use it to understand how threats leave artifacts in logs and systems, aiding in the reconstruction of attack paths during an investigation.
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on the tactics and techniques of observed adversary behavior, serving as a crucial resource for forensic investigators to map artifacts to known attacker campaigns.
 
-*   **SANS DFIR Blog / Articles**
-    *   **Type:** Blog / Article Series
+*   **SANS DFIR 550: Digital Forensics and Incident Response Fundamentals**
+    *   **Type:** Training / Course Material
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/blog/category/incident-response/](https://www.sans.org/blog/category/incident-response/)
-    *   **Description:** SANS regularly publishes in-depth articles and case studies on digital forensics, including tool comparisons (like EnCase, FTK, X-Ways), malware analysis techniques, and memory forensics.
+    *   **URL:** https://www.sans.org/courses/dfir-550/
+    *   **Description:** A foundational course description outlining core concepts of digital evidence collection, analysis, and incident response, often accompanied by freely available whitepapers and introductory reading materials on the SANS site.
 
-*   **NIST Special Publication 800-115: Guide to Evidence Collection and Packaging**
-    *   **Type:** Special Publication
+*   **Log4j CVE-2021-44228 Forensic Analysis Guidelines**
+    *   **Type:** Technical Advisory / Vendor Documentation
+    *   **Author/Org:** Apache Software Foundation (ASF) / NIST NVD
+    *   **URL:** https://nvd.nist.gov/vuln/detail/CVE-2021-44228
+    *   **Description:** Official vulnerability details and references to vendor advisories that help forensic analysts identify compromised logs, exploit patterns, and indicators of compromise associated with this critical vulnerability.
+
+*   **OWASP Mobile Security Testing Guide (MSTG)**
+    *   **Type:** Testing Guide / Documentation
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-mobile-security-testing-guide/
+    *   **Description:** A detailed guide for mobile security testing that includes forensic considerations, such as checking for sensitive data in unencrypted storage and memory extraction capabilities, useful for forensic engineers.
+
+*   **CIS Incident Response Guide**
+    *   **Type:** Best Practice Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/white-papers/incident-response-guide/
+    *   **Description:** A whitepaper providing a structured approach to handling security incidents, emphasizing evidence preservation, chain of custody, and integration with forensic workflows.
+
+*   **MITRE D3FEND Framework**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** A curated knowledge base of defensive security techniques that helps forensic professionals understand how systems can be protected and monitored, contextualizing the artifacts found during an investigation.
+
+*   **NIST Incident Response Plan (IRP) Template**
+    *   **Type:** Template / Guidance
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-115/final](https://csrc.nist.gov/publications/detail/sp/800-115/final)
-    *   **Description:** Focuses on the physical and digital handling of evidence, ensuring chain of custody and integrity when packaging and transferring forensic evidence to the lab.
-
-*   **CIS Hardening Benchmarks (e.g., Windows, Linux, Docker)**
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls/cis-benchmarks/](https://www.cisecurity.org/controls/cis-benchmarks/)
-    *   **Description:** These benchmarks are critical for forensics as they define the "known good" state. Deviations from CIS settings are often key indicators of compromise that forensic analysts investigate.
-
-*   **MITRE Cyber Analytics Repository (CAR) - Detection Artifacts**
-    *   **Type:** Analytics Repository
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://car.mitre.org/](https://car.mitre.org/)
-    *   **Description:** A collection of detection analytics that specify data requirements and detection logic. Forensic teams use these to validate if their logging and monitoring capabilities can support post-incident analysis.
-
-*   **SANS Forensic Science Board / Podcast & Webcasts**
-    *   **Type:** Audio / Video / Educational Content
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/podcasts/](https://www.sans.org/podcasts/)
-    *   **Description:** Offers expert-led discussions on the latest trends in forensics, including cloud forensics, mobile device analysis, and the integration of AI in forensic workflows.
-
-*   **Microsoft Windows Forensic Toolkit / Documentation**
-    *   **Type:** Official Vendor Documentation / Tool
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/windows/security/audit-policy-service/audit-policy-service](https://learn.microsoft.com/en-us/windows/security/audit-policy-service/audit-policy-service)
-    *   **Description:** Microsoft's official documentation on auditing, event logs, and forensic artifacts in Windows. Understanding the specific event IDs and log structures is essential for any Windows-centric forensic investigation.
+    *   **URL:** https://www.nist.gov/topics/cybersecurity/incident-response
+    *   **Description:** Official NIST guidance and templates for developing incident response plans, which include specific sections on forensic readiness and evidence handling to ensure legal and procedural compliance.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
