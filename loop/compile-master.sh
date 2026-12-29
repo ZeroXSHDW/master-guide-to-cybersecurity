@@ -168,11 +168,11 @@ if [ "$DO_REVIEW" = "--review" ] && [ -n "$API_KEY" ]; then
   master_content="$(cat "$MASTER")"
   master_chars=${#master_content}
 
-  if [ "$master_chars" -gt 40000 ]; then
-    review_prompt="You are a senior cybersecurity architect and technical editor. Review the compiled master guide to cybersecurity for completeness, consistency, and logical flow. Provide a concise review report (max 1500 words) covering: (1) domains or topics that appear thin or missing, (2) duplication or formatting inconsistencies, (3) cross-reference opportunities between domains, and (4) recommendations for the next gathering pass. Do NOT rewrite the entire guide; list specific findings with domain/file references.
+  if [ "$master_chars" -gt 12000 ]; then
+    review_prompt="You are a senior cybersecurity architect and technical editor. Review the compiled master guide to cybersecurity for completeness, consistency, and logical flow. Provide a concise review report (max 800 words) covering: (1) domains or topics that appear thin or missing, (2) duplication or formatting inconsistencies, (3) cross-reference opportunities between domains, and (4) recommendations for the next gathering pass. Do NOT rewrite the entire guide; list specific findings with domain/file references.
 
-CONTENT (first 30000 chars):
-${master_content:0:30000}"
+CONTENT (excerpt; truncated to the first 8000 chars):
+${master_content:0:8000}"
     mode="report"
   else
     review_prompt="You are a senior cybersecurity architect and technical editor. Review the following compiled master guide to cybersecurity. Reorganize it for logical flow, add cross-references between related domains, ensure consistent formatting, fix any duplication, and produce a clean, well-structured final master guide. Keep all source attributions. Output the complete revised guide in markdown.
@@ -184,7 +184,7 @@ $master_content"
 
   review_body="$(python3 -c '
 import json, sys
-print(json.dumps({"model": "qwen3.8-27b", "messages": [{"role": "user", "content": sys.argv[1]}]}))
+print(json.dumps({"model": "auto", "messages": [{"role": "user", "content": sys.argv[1]}]}))
 ' "$review_prompt")"
 
   review_resp="$(curl -sS --max-time "${REVIEW_TIMEOUT:-180}" \
