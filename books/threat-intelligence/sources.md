@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T03:23:12Z
+Gathered at: 2026-12-29T03:32:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for threat intelligence, focusing on the requested organizations and vendor documentation:
-
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Threat Model / Knowledge Base
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on observed cybersecurity threats and adversarial tactics and techniques, derived from real-world incident analysis and red team operations.
-
-*   **National Vulnerability Database (NVD)**
-    *   **Type:** Vulnerability Database
-    *   **Author/Org:** NIST
-    *   **URL:** https://nvd.nist.gov/
-    *   **Description:** A database of publicly disclosed cybersecurity vulnerabilities maintained by NIST, providing standardized vulnerability data including CVSS scores and references.
-
-*   **CIS Benchmarks**
-    *   **Type:** Configuration Guide / Best Practice
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Rigorous, actionable security benchmarks for configuring and maintaining common IT systems (e.g., Linux, Windows, AWS), which help reduce the attack surface and provide a baseline for monitoring.
+*   **Threat Intelligence: An Integrated Approach**
+    *   **Type:** Report
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.32.pdf](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.32.pdf)
+    *   **Description:** A comprehensive NIST Computer Security Workshop paper that defines threat intelligence, outlines its value, and provides a framework for integrating it into cybersecurity operations.
 
 *   **OWASP Top 10**
-    *   **Type:** Security Risk / Standard
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A standard awareness document for developers and web application security, representing a broad consensus about the most critical security risks to web applications.
+    *   **Type:** Standard/Framework
+    *   **Author/Org:** OWASP (Open Web Application Security Project)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A regularly updated list of the top ten most critical web application security risks, serving as a baseline for developers and security professionals to identify and mitigate threats.
 
-*   **SANS Incident Response Planning Guide**
-    *   **Type:** Technical Paper / Guide
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Description:** Comprehensive white papers and guides on incident response planning, threat hunting, and forensic analysis, providing frameworks for detecting and responding to breaches.
+*   **CIS Controls v8**
+    *   **Type:** Framework
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/controls/](https://www.cisecurity.org/controls/)
+    *   **Description:** A set of 18 foundational security controls that provide actionable security recommendations, often used to benchmark and improve an organization's overall security posture against common threats.
 
-*   **CISA Alerts and Advisories**
-    *   **Type:** Threat Advisory
-    *   **Author/Org:** CISA (Cybersecurity and Infrastructure Security Agency)
-    *   **URL:** https://www.cisa.gov/uscert/ics/current-known-exploited-vulnerabilities
-    *   **Description:** Official advisories listing vulnerabilities exploited by adversaries, including detailed indicators of compromise (IOCs) and guidance on mitigation for federal agencies and the public.
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** The world's most comprehensive and source of information on observed adversary tactics and techniques, used for threat hunting, detection engineering, and understanding attack patterns.
 
-*   **NIST SP 800-61 Rev. 2 (Guide to Computer Security Incident Handling)**
-    *   **Type:** Special Publication / Standard
+*   **SANS Internet Storm Center (ISC)**
+    *   **Type:** Blog/News Feed
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** [https://isc.sans.edu/](https://isc.sans.edu/)
+    *   **Description:** A leading source for daily technical news and analysis on vulnerabilities, malware, and emerging threats, providing immediate, actionable threat intelligence for defenders.
+
+*   **NIST SP 800-53 Security and Privacy Controls**
+    *   **Type:** Guide/Standard
     *   **Author/Org:** NIST
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
-    *   **Description:** A detailed framework for developing an incident response capability, including detection, containment, and analysis processes for security incidents.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800/53/r5/final](https://csrc.nist.gov/publications/detail/sp/800/53/r5/final)
+    *   **Description:** A catalog of security and privacy controls for federal information systems that can be tailored to address specific risk and threat requirements, forming the basis for a secure IT environment.
 
-*   **OWASP Threat Intelligence Maturity Model (TMMM)**
-    *   **Type:** Framework / Model
+*   **OWASP Threat Intelligence Working Group**
+    *   **Type:** Project/Resources
     *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-threat-intelligence-maturity-model/
-    *   **Description:** A maturity model that helps organizations assess and improve their threat intelligence capabilities, defining levels from passive to active and adaptive.
+    *   **URL:** [https://owasp.org/www-project-threat-intelligence/](https://owasp.org/www-project-threat-intelligence/)
+    *   **Description:** A resource hub providing open-source tooling, best practices, and documentation for collecting, processing, and analyzing threat intelligence data.
 
-*   **SANS ICS Threat Intelligence**
-    *   **Type:** Sector-Specific Threat Feed
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/ics/
-    *   **Description:** Resources specifically focused on identifying and mitigating threats to Industrial Control Systems, including common vulnerabilities and emerging attack vectors in operational technology.
+*   **CIS Benchmark Project**
+    *   **Type:** Configuration Guides
+    *   **Author/Org:** CIS
+    *   **URL:** [https://www.cisecurity.org/benchmarks/](https://www.cisecurity.org/benchmarks/)
+    *   **Description:** A collection of recommended configuration baselines for popular technologies (e.g., Windows, Linux, cloud platforms) to reduce attack surface and ensure security through hardening.
 
-*   **Microsoft Defender Advanced Threat Protection (ATP) Threat Intelligence**
-    *   **Type:** Vendor Documentation / Threat Report
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/advanced-threat-protection/
-    *   **Description:** Official vendor documentation detailing how Microsoft utilizes global threat data to detect, prevent, and respond to sophisticated cyber attacks, including detailed IOC sharing and hunting capabilities.
+*   **MITRE Engage Matrix**
+    *   **Type:** Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://engage.mitre.org/](https://engage.mitre.org/)
+    *   **Description:** A framework describing how threat actors interact with victims before, during, and after an attack, helping organizations understand and disrupt adversary operations.
+
+*   **SANS Reading Room**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
+    *   **Description:** An extensive, freely accessible repository of whitepapers, webcasts, and research articles on a wide range of cybersecurity topics, including threat intelligence analysis and defensive strategies.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

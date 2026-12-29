@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T03:10:47Z
+Gathered at: 2026-12-29T03:30:57Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-- **Title:** NIST Framework for Improving Critical Infrastructure Cybersecurity
-  **Type:** Framework/Standard
-  **Author/Org:** National Institute of Standards and Technology (NIST)
-  **URL:** https://www.nist.gov/publications/framework-improving-critical-infrastructure-cybersecurity
-  **Description:** The NIST Cybersecurity Framework (CSF) is a policy framework of recommended practices that can be used by private sector organizations and public entities to manage their cybersecurity risk. It provides a flexible, voluntary framework to understand, manage, and reduce cybersecurity risk.
+Here are 10 publicly available cybersecurity resources for defensive security, drawn from leading standards bodies and organizations:
 
-- **Title:** OWASP Top 10
-  **Type:** Document/Standard
-  **Author/Org:** Open Web Application Security Project (OWASP)
-  **URL:** https://owasp.org/www-project-top-ten/
-  **Description:** The OWASP Top 10 is an influential awareness document for developers and web application security. It serves as a baseline minimum standard for security in web application development and a helpful resource for security tool vendors and end users.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework/Guidance
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://www.nist.gov/programs-projects/cybersecurity-framework](https://www.nist.gov/programs-projects/cybersecurity-framework)
+    *   **Description:** A comprehensive, voluntary framework to help organizations understand, manage, and communicate their cybersecurity risk, focusing on core functions like Identify, Protect, Detect, Respond, and Recover.
 
-- **Title:** CIS Controls (Center for Internet Security Controls)
-  **Type:** Best Practices/Standard
-  **Author/Org:** Center for Internet Security (CIS)
-  **URL:** https://www.cisecurity.org/controls
-  **Description:** The CIS Controls provide a prioritized set of actionable technical security controls for organizations of any size to address the most common, impactful, and exploitable security threats facing enterprises today.
+*   **OWASP Top 10 (2021)**
+    *   **Type:** Project/Standard
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** An industry-facing document representing the most critical security risks to web applications, helping developers and defenders prioritize the most common threats like injection and broken access control.
 
-- **Title:** MITRE ATT&CK Framework
-  **Type:** Knowledge Base/Framework
-  **Author/Org:** MITRE
-  **URL:** https://attack.mitre.org/
-  **Description:** ATT&CK is a globally accessible knowledge base of adversary tactics and techniques based on real-world observations. It provides a structured view of the adversarial lifecycle from the perspective of defenders and is widely used to model, measure, and benchmark defensive capabilities.
+*   **CIS Controls v8**
+    *   **Type:** Framework/Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A prioritized set of best practices and security controls designed to protect organizations from the most prevalent and impactful threats, organized into three implementation groups.
 
-- **Title:** SANS Top 25 Internet-Security Threats
-  **Type:** List/Resource
-  **Author/Org:** SANS Institute
-  **URL:** https://www.sans.org/top25-software-errors/
-  **Description:** The SANS Top 25 is a list of the 25 most critical and frequently exploited software security vulnerabilities. It provides specific mitigation strategies and is frequently used to guide secure coding practices and vulnerability management.
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations, used extensively for mapping threats, testing defensive capabilities, and enhancing incident response.
 
-- **Title:** CISA Known Exploited Vulnerabilities (KEV) Catalog
-  **Type:** Dataset/List
-  **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-  **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-  **Description:** The KEV catalog is a list of vulnerabilities that have been identified as being actively exploited by threat actors. It helps federal agencies and organizations prioritize patching efforts for the most critical security flaws.
+*   **SANS Institute InfoOpps and Resources**
+    *   **Type:** Educational Resource/Newsletters
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** [https://www.sans.org/information-security-resources/](https://www.sans.org/information-security-resources/)
+    *   **Description:** Provides a wide range of public educational materials, white papers, webcasts, and industry insights focused on practical security operations, incident response, and threat intelligence.
 
-- **Title:** Microsoft Security Operations (MITRE ATT&CK Mapping)
-  **Type:** Vendor Documentation/Mapping
-  **Author/Org:** Microsoft
-  **URL:** https://learn.microsoft.com/en-us/security/mitre-attack/
-  **Description:** Microsoft provides extensive documentation on how their security products (like Sentinel, Defender) detect and respond to techniques within the MITRE ATT&CK framework, offering practical guidance for defenders using Microsoft’s ecosystem.
+*   **NIST Special Publication 800-53 Rev 5**
+    *   **Type:** Standard/Guidance
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** A widely used catalog of security and privacy controls for federal information systems and organizations, providing a structured approach to selecting and implementing protective measures.
 
-- **Title:** Palo Alto Networks Security Operations Guide
-  **Type:** Vendor Documentation/Best Practice
-  **Author/Org:** Palo Alto Networks
-  **URL:** https://docs.paloaltonetworks.com/
-  **Description:** Official documentation and security operations resources that guide users on configuring firewalls, endpoint protection (Cortex), and cloud security to defend against threats, often aligned with industry standards like MITRE ATT&CK.
+*   **OWASP Cheat Sheet Series**
+    *   **Type:** Technical Documentation
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** [https://cheatsheetseries.owasp.org/](https://cheatsheetseries.owasp.org/)
+    *   **Description:** A set of concise, developer- and architect-facing cheat sheets that provide quick-reference guidance on secure coding, design, and implementation practices to mitigate common vulnerabilities.
 
-- **Title:** AWS Well-Architected Framework (Security Pillar)
-  **Type:** Framework/Guidance
-  **Author/Org:** Amazon Web Services (AWS)
-  **URL:** https://aws.amazon.com/architecture/well-architected/
-  **Description:** The Security Pillar of the AWS Well-Architected Framework provides detailed guidance on protecting data, systems, and infrastructure to support the resiliency of solutions, covering access management, boundary defenses, data protection, and incident detection.
+*   **CIS Hardening Benchmarks**
+    *   **Type:** Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** Step-by-step configuration guidelines for hardening a broad range of operating systems, cloud platforms, and network devices to reduce their attack surface and improve security posture.
 
-- **Title:** IBM X-Force Threat Intelligence
-  **Type:** Threat Intelligence/Resource
-  **Author/Org:** IBM
-  **URL:** https://www.ibm.com/security/x-force
-  **Description:** IBM X-Force provides public threat intelligence reports, vulnerability advisories, and research on emerging cyber threats, offering defenders actionable insights into adversary behavior and global security trends.
+*   **Microsoft Defender for Endpoint - MITRE ATT&CK Coverage**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/defender-for-endpoint/mitre-attack-methodology](https://learn.microsoft.com/en-us/defender-for-endpoint/mitre-attack-methodology)
+    *   **Description:** Official vendor documentation explaining how Microsoft Defender for Endpoint features and capabilities map to MITRE ATT&CK tactics and techniques, helping defenders understand and verify their coverage.
+
+*   **NIST Incident Response Planning (SP 800-61)**
+    *   **Type:** Guidance
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/61/r2/final](https://csrc.nist.gov/pubs/sp/800/61/r2/final)
+    *   **Description:** Provides a structured process and detailed guidance for developing, testing, and maintaining an incident response plan, covering preparation, detection, analysis, containment, and recovery.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

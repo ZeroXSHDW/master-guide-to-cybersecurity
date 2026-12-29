@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T03:21:47Z
+Gathered at: 2026-12-29T03:31:14Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title**: NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type**: Standard/Guide
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: https://www.nist.gov/cyberframework
-    *   **Description**: A voluntary standard used to measure, improve, and demonstrate cyber risk management activities across the entire US federal government and the private sector.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary, risk-based framework for managing cybersecurity risk, updated in 2024 to align with evolving threats and modernize governance functions.
 
-*   **Title**: MITRE ATT&CK
-    *   **Type**: Knowledge Base
-    *   **Author/Org**: MITRE
-    *   **URL**: https://attack.mitre.org/
-    *   **Description**: A curated knowledge base of adversary tactics and techniques observed in real-world intrusions, used to develop an organization's threat model and evaluate detection capabilities.
+*   **NIST SP 800-53 Rev. 5**
+    *   **Type:** Security Controls Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A comprehensive set of security and privacy controls and control enhancement processes to protect information and information systems.
 
-*   **Title**: OWASP Top 10 (2021)
-    *   **Type**: Standard
-    *   **Author/Org**: Open Web Application Security Project (OWASP)
-    *   **URL**: https://owasp.org/www-project-top-ten/
-    *   **Description**: The industry-standard benchmark identifying the most critical web application security risks, helping organizations and developers prioritize remediation efforts.
+*   **OWASP Top 10 (2021)**
+    *   **Type:** Best Practices List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** An authoritative, widely recognized baseline for web application security risks, helping organizations prioritize common vulnerabilities and mitigations.
 
-*   **Title**: CIS Benchmarks
-    *   **Type**: Configuration Guide
-    *   **Author/Org**: Center for Internet Security (CIS)
-    *   **URL**: https://www.cisecurity.org/benchmarks
-    *   **Description**: Comprehensive, security-driven baseline configuration guides for operating systems, networking equipment, and common software to reduce attack surface.
+*   **CIS Benchmarks**
+    *   **Type:** Configuration Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A set of specific, prioritized security configuration baselines for operating systems, cloud services, and applications to reduce attack surface.
 
-*   **Title**: NIST SP 800-53 Rev. 5
-    *   **Type**: Publication/Standard
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description**: A comprehensive catalog of security and privacy controls applicable to all federal systems, widely adopted by private sector organizations for compliance mapping.
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on observed adversary behaviors in real-world intrusions, used for testing and improving detection capabilities.
 
-*   **Title**: SANS Cybersecurity Controls
-    *   **Type**: Framework
-    *   **Author/Org**: SANS Institute
-    *   **URL**: https://www.sans.org/cyber-security-controls/
-    *   **Description**: A comprehensive framework of security and cyber controls designed to help organizations meet their risk tolerance and compliance obligations with a common vocabulary.
+*   **SANS Top 20**
+    *   **Type:** Technical Guidance
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top-20/
+    *   **Description:** A curated list of the 20 most critical cybersecurity issues and vulnerabilities, providing actionable guidance for enterprise security teams.
 
-*   **Title**: NIST SP 800-171
-    *   **Type**: Standard
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: https://csrc.nist.gov/publications/detail/sp/800-171/final
-    *   **Description**: The required set of security controls for protecting Controlled Unclassified Information (CUI) in non-federal systems, often required for defense contractors.
+*   **ISO/IEC 27001 (NIST Crosswalk)**
+    *   **Type:** Standard Mapping
+    *   **Author/Org:** NIST / ISO
+    *   **URL:** https://csrc.nist.gov/pubs/cswg/iso27001/2022
+    *   **Description:** NIST provides crosswalks mapping ISO 27001 controls to NIST SP 800-53, aiding organizations in multi-standard compliance and alignment.
 
-*   **Title**: CIS Controls v8
-    *   **Type**: Best Practice Set
-    *   **Author/Org**: Center for Internet Security (CIS)
-    *   **URL**: https://www.cisecurity.org/controls
-    *   **Description**: A prioritized set of foundational actions that collectively create a layered defense to protect against today’s most prevalent and opportunistic cyber threats.
+*   **OWASP SAMM (Software Assurance Maturity Model)**
+    *   **Type:** Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-samm/
+    *   **Description:** An open-source framework to measure and improve an organization's software security practices and align them with business goals.
 
-*   **Title**: OWASP ASVS (Application Security Verification Standard)
-    *   **Type**: Standard
-    *   **Author/Org**: Open Web Application Security Project (OWASP)
-    *   **URL**: https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description**: A comprehensive and extensible standard for assessing application security in a repeatable and auditable manner, providing a framework for application security testing.
+*   **CIS Controls v8**
+    *   **Type:** Prioritized Action Plan
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A practical, risk-based prioritized set of 18 security safeguards that, when implemented, are shown to significantly reduce the threat landscape.
 
-*   **Title**: Microsoft Security Documentation
-    *   **Type**: Vendor Documentation
-    *   **Author/Org**: Microsoft
-    *   **URL**: https://learn.microsoft.com/en-us/security/
-    *   **Description**: Official documentation detailing how to secure Microsoft solutions, including identity management, device security, and compliance offerings, essential for organizations in the Microsoft ecosystem.
+*   **Microsoft Security Baselines (Azure)**
+    *   **Type:** Vendor Documentation/Guidelines
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/fundamentals/
+    *   **Description:** Official Microsoft documentation providing security guidelines, compliance mappings, and best practices specifically for securing Microsoft 365 and Azure environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,78 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T03:18:58Z
+Gathered at: 2026-12-29T03:29:41Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** OWASP Top 10 (2021)
-    *   **Type:** Framework/Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A critical document for web application security that represents a consensus about the most critical security risk factors for web applications. It is used by developers, architects, managers, and organizations to understand the importance of secure development.
+Here are 10 publicly available cybersecurity resources focused on application security, drawn from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation.
 
-*   **Title:** NIST SP 800-53 Rev 5: Security and Privacy Controls
-    *   **Type:** Guideline/Standard
+*   **OWASP Top 10**
+    *   **Type:** Industry Standard/Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** A regularly updated document that outlines the top ten most critical web application security risks, including injection, broken authentication, and cross-site scripting. It serves as a foundational benchmark for developers and security teams.
+
+*   **NIST SP 800-53 (Revision 5): Security and Privacy Controls**
+    *   **Type:** Federal Standard/Document
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** Provides a catalog of foundational and high-function security and privacy controls for federal information systems and organizations. It is essential for compliance and risk management, detailing how to apply controls to mitigate risks associated with application deployment and operation.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A comprehensive catalog of security and privacy controls for federal systems. While broad, it includes specific families of controls relevant to application development, secure coding, and data protection.
 
-*   **Title:** OWASP Testing Guide v4.2
-    *   **Type:** Handbook/Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-testing-guide/
-    *   **Description:** A framework for defining an application security testing program. It provides a list of the most important threats against web applications and guidance on how to test for them, including manual and automated testing methods.
-
-*   **Title:** CIS Controls v8 (Implementation of 18 Safeguards)
-    *   **Type:** Framework/Best Practice
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Provides a prioritized, risk-based approach to information security program management. While broader than just application security, its specific controls regarding software development and deployment (e.g., Secure Configuration, Vulnerability Management) are critical for securing applications in enterprise environments.
-
-*   **Title:** MITRE CWE (Common Weakness Enumeration)
-    *   **Type:** Knowledge Base/Dictionary
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://cwe.mitre.org/
-    *   **Description:** A list of software and system security weaknesses. It is a standard for classifying application-level vulnerabilities and weaknesses, serving as a taxonomy for discussing and identifying the "types" of flaws in software code.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A matrix of tactics and techniques used by threat actors. The "Application" layer and specific software behaviors are increasingly relevant for understanding post-exploitation movements within compromised application environments.
 
-*   **Title:** SANS Secure Code Review and Assessment Program
-    *   **Type:** Training/Certification/Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/secure-code/
-    *   **Description:** Offers educational courses and resources focused on application security, specifically secure code review techniques. It provides methodologies for identifying and remediating security flaws in source code, bridging the gap between developers and security teams.
+*   **CIS Controls (v8)**
+    *   **Type:** Best Practices Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://cis.asia/cis-controls/
+    *   **Description:** A prioritized set of safeguards that can reduce a wide range of attacks. Control 15 (Securely Configured Applications) and Control 11 (Data Protection) specifically address application security configuration and handling.
 
-*   **Title:** NIST SP 800-161: Cybersecurity Continuous Diagnostics and Compliance Program (CD3P)
-    *   **Type:** Standard/Guideline
+*   **OWASP Coding Guidelines**
+    *   **Type:** Technical Guidelines
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-coding-guidelines/
+    *   **Description:** Language-specific coding guidelines (for Java, .NET, PHP, Python, etc.) that provide developers with specific examples of how to write secure code to avoid common vulnerabilities.
+
+*   **SANS Internet Storm Center (ISC) Advisories**
+    *   **Type:** Blog/Advisories
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** https://isc.sans.edu/
+    *   **Description:** While broader than just app sec, the ISC provides daily technical insights, incident analyses, and vulnerability assessments that often highlight application-layer exploits and misconfigurations.
+
+*   **NIST SP 800-160: Cybersecurity for DoD Applications**
+    *   **Type:** Federal Standard/Document
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161.pdf
-    *   **Description:** Provides a comprehensive guide for the cybersecurity program and process required to support the CD3P. It addresses the need for continuous monitoring and risk management, including the security of software development and supply chain aspects of applications.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/160
+    *   **Description:** This publication specifically addresses the full lifecycle of application security, emphasizing a "shift left" approach, secure development lifecycle (SDL) integration, and application-specific threat modeling.
 
-*   **Title:** OWASP API Security Top 10
-    *   **Type:** Document/List
+*   **OWASP ZAP (Zed Attack Proxy)**
+    *   **Type:** Tool/Documentation
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-api-security/
-    *   **Description:** Specifically focused on API security, this resource lists the top ten most critical security risks associated with API development. It is highly relevant for modern application architectures that rely on microservices and API-based communication.
+    *   **URL:** https://www.zaproxy.org/
+    *   **Description:** The official documentation and source for this free dynamic web application scanner. It is a key resource for understanding automated security testing, integration into CI/CD pipelines, and identifying low-hanging fruit in web apps.
 
-*   **Title:** Microsoft Application Security Guidance (ASLG)
-    *   **Type:** Vendor Documentation/Standard
+*   **CIS Benchmarks for Web Servers (e.g., Apache/Nginx)**
+    *   **Type:** Benchmark/Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks
+    *   **Description:** Although hosted servers are infrastructure, these benchmarks provide specific hardening steps for the application layer (e.g., disabling unused modules, securing HTTP headers, configuring TLS versions) which directly impact application security.
+
+*   **Microsoft Secure Coding Practices**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/architecture/
-    *   **Description:** The Application Security Lifecycle Guidance (ASLG) provides a structured approach to managing application security throughout the development process. It is a vendor-specific (but industry-adopted) standard that helps in designing, building, and testing secure applications.
+    *   **URL:** https://learn.microsoft.com/en-us/security/developer-security/
+    *   **Description:** Official documentation covering secure coding for various Microsoft technologies (.NET, Azure). It includes guidelines on input validation, error handling, and protecting against common application vulnerabilities in Microsoft stacks.
 
-*   **Title:** OWASP Dependency-Check
-    *   **Type:** Tool/Software
+*   **OWASP Testing Guide v4.2**
+    *   **Type:** Testing Methodology
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-dependency-check/
-    *   **Description:** A software tool that detects publicly disclosed security vulnerabilities in project dependencies. It integrates into build tools and CI/CD pipelines, making it a practical resource for developers to identify and remediate vulnerable libraries used in their applications.
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A comprehensive reference for security testers, detailing how to test for specific weaknesses in web applications. It covers both manual testing procedures and automation integration for application security assessments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

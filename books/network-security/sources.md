@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T03:18:50Z
+Gathered at: 2026-12-29T03:29:33Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-41 (r3) - Guidelines on Firewalls and Firewall Policy**
-    *   **Type:** Standard / Publication
+Here are 10 publicly available cybersecurity resources focused on network security from the requested organizations:
+
+*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+    *   **Type:** Framework/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-41/r3/final](https://csrc.nist.gov/publications/detail/sp/800-41/r3/final)
-    *   **Description:** Provides guidance for the design and deployment of firewalls to protect network security, including rules for configuration, management, and maintenance.
+    *   **URL:** https://csrc.nist.gov/Projects/cybersecurity-framework
+    *   **Description:** A high-level blueprint for organizations to manage cybersecurity risk, categorizing activities into six core functions (Govern, Identify, Protect, Detect, Respond, and Recover).
 
-*   **OWASP Top 10**
-    *   **Type:** Best Practices / Risk Framework
+*   **Title:** OWASP Top 10
+    *   **Type:** Standard/Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A widely recognized awareness document for web application security that identifies the most critical security risks, such as broken access control and cryptographic failures.
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A regularly updated list of the most critical web application security risks, including Injection, Broken Authentication, and Security Misconfiguration, which are foundational to network and application security.
 
-*   **CIS Controls v8**
-    *   **Type:** Framework / Best Practices
+*   **Title:** CIS Network Exposure Management (NEM) Control
+    *   **Type:** Control Standard
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A set of cyberdefense best practices and technical controls, ranked by risk, to secure and defend IT systems and enterprise networks against attacks.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** Part of the CIS Controls, this specific focus area provides prioritized actions to reduce an organization's external attack surface, including managing public IP addresses, cloud resources, and email services.
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base / Tactic & Technique
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** An adversary tactics and techniques knowledge base derived from real-world observations, used to describe attacker behavior and guide defensive detection and response.
+*   **Title:** MITRE ATT&CK
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques observed in the wild, used to improve organizational defensive and offensive security posture by simulating real-world attacker behavior.
 
-*   **SANS Top 25**
-    *   **Type:** Best Practices / Benchmark
+*   **Title:** SANS Top 20 Critical Controls
+    *   **Type:** Framework
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/top25/](https://www.sans.org/top25/)
-    *   **Description:** A list of the top 25 most critical security weaknesses in software development, providing actionable guidance for developers and security professionals to remediate vulnerabilities.
+    *   **URL:** https://www.sans.org/top20/
+    *   **Description:** A prioritized list of the most important controls that can be implemented to prevent the most damaging cyber threats, including input validation, configuration management, and network access control.
 
-*   **NIST Cybersecurity Function - Network Security**
-    *   **Type:** Framework / Guide
+*   **Title:** NIST SP 800-53 Rev 5
+    *   **Type:** Security & Privacy Controls
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/lpubs/CyberFramework/2018/NIST-Cybersecurity-Framework-1.1.pdf](https://nvlpubs.nist.gov/nistpubs/lpubs/CyberFramework/2018/NIST-Cybersecurity-Framework-1.1.pdf)
-    *   **Description:** A comprehensive framework for managing cybersecurity risk that includes specific profiles and implementation tiers for network security within the "Protect" and "Respond" functions.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A comprehensive catalog of security and privacy controls applicable to all U.S. Federal information systems and organizations, including specific controls for boundary protection and system interoperability.
 
-*   **OWASP API Security Top 10**
-    *   **Type:** Best Practices / Risk Framework
+*   **Title:** OWASP ASVS (Application Security Verification Standard)
+    *   **Type:** Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-api-security/](https://owasp.org/www-project-api-security/)
-    *   **Description:** Focuses on the security challenges specific to API development, detailing the top 10 risks such as broken object level authorization and excessive data exposure.
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** A technical and functional security standard for web applications and APIs, providing a set of testable requirements to ensure the application is protected against known threats.
 
-*   **CIS Benchmarks for Network Devices**
-    *   **Type:** Benchmark / Configuration Guide
+*   **Title:** CIS Benchmark for Network Devices
+    *   **Type:** Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://benchmarks.cisecurity.org/](https://benchmarks.cisecurity.org/)
-    *   **Description:** A collection of actionable hardening guidance for a variety of network devices and operating systems, including Cisco IOS, Juniper, and Linux, to reduce attack surface.
+    *   **URL:** https://benchmarks.cisecurity.org/
+    *   **Description:** A series of prescriptive steps to take systems to a more secure state, including specific benchmarks for Cisco IOS, Juniper Junos, and other network operating systems to mitigate risk.
 
-*   **MITRE Engage (Cyber Triage)**
-    *   **Type:** Tool / Incident Response
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://engage.mitre.org/](https://engage.mitre.org/)
-    *   **Description:** A web-based application that facilitates a structured triage of a suspected security incident, helping to determine the nature of the event and potential next steps for network security teams.
-
-*   **NIST SP 800-92 - Guide to IP Network Security Monitoring**
-    *   **Type:** Guide
+*   **Title:** NIST SP 800-63B
+    *   **Type:** Digital Identity Guidelines
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-92/final](https://csrc.nist.gov/publications/detail/sp/800-92/final)
-    *   **Description:** Describes a general-purpose model for IP network security monitoring, including the types of events to be monitored and the actions to be taken, aiding in network intrusion detection.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/b/final
+    *   **Description:** Provides guidance on the use of digital identity proofs, including password-based authenticators, to ensure strong authentication, which is critical for protecting network access points.
+
+*   **Title:** Cisco Security and Safety Guide
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** https://www.cisco.com/en/US/products/solutions/hw_sw_mgmt/117146/index.html
+    *   **Description:** Official vendor documentation detailing security features, best practices, and architectural guidelines for Cisco's extensive range of network security products, including firewalls, routers, and switches.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

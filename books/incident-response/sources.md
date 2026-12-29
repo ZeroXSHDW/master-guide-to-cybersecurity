@@ -1,61 +1,70 @@
 # Cybersecurity Book Sources — incident-response
 
 Domain description: Incident Response — IR playbooks, forensics, containment, eradication, recovery
-Gathered at: 2026-12-29T03:10:20Z
+Gathered at: 2026-12-29T03:30:28Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Incident Response (SP 800-61 Rev. 2)**
-    *   **Type:** Government Standard/Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-61/rev/2/final](https://csrc.nist.gov/publications/detail/sp/800-61/rev/2/final)
-    *   **Description:** The definitive guide for computer security incident handling, covering preparation, detection, analysis, containment, and post-incident activities.
-*   **OWASP Incident Response Guide**
-    *   **Type:** Open Standard/Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-incident-response/](https://owasp.org/www-project-incident-response/)
-    *   **Description:** Provides a framework and best practices for responding to web application security incidents, including tabletop exercises and tooling recommendations.
-*   **CIS Controls V8: Control 18 - Incident Response Planning and Management**
-    *   **Type:** Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A specific section of the CIS Controls focused on planning, managing, and executing incident response, aligned with other organizational controls.
-*   **MITRE ATT&CK: Incident Response**
-    *   **Type:** Knowledge Base/Framework
+*   **NIST SP 800-61 Rev. 2: Guide for Responding to Computer Security Incidents**
+    *   **Type:** Whitepaper / Guide
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
+    *   **Description:** The foundational US federal framework for incident response, covering planning, preparation, detection, analysis, containment, eradication, and recovery.
+
+*   **NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations**
+    *   **Type:** Standard / Control Catalog
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** Provides a comprehensive catalog of security controls, including specific "Incident Response" (IR) family controls, that organizations can tailor for their risk posture.
+
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Taxonomy
     *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** While not a manual, the ATT&CK framework maps adversary techniques to detection and response capabilities, serving as a core reference for threat-aware incident response.
-*   **SANS Top 20 Incident Response Lessons**
-    *   **Type:** Article/Report
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/information-security-policies/](https://www.sans.org/information-security-policies/)
-    *   **Description:** SANS publishes various public resources and policy templates; their incident response guides offer practical checklists and policy language derived from industry experience.
-*   **Microsoft Security Incident Response Documentation**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
-    *   **Description:** Official Microsoft docs for handling security incidents within the Microsoft 365 and Azure ecosystems, including playbooks for common threats.
-*   **AWS Incident Response Guide**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/whitepapers/latest/aws-security-incident-response-and-recovery/](https://docs.aws.amazon.com/whitepapers/latest/aws-security-incident-response-and-recovery/)
-    *   **Description:** A whitepaper providing a cloud-specific incident response lifecycle, focusing on AWS services, logging, and recovery procedures.
-*   **Google Cloud Security Incident Response**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Google Cloud
-    *   **URL:** [https://cloud.google.com/architecture/security-guides/security-incident-response](https://cloud.google.com/architecture/security-guides/security-incident-response)
-    *   **Description:** An architectural guide for implementing incident response in GCP, covering detection, response, and recovery using native security tools.
-*   **NIST Incident Response Plan Template**
-    *   **Type:** Template
-    *   **Author/Org:** NIST / CNAS
-    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** NIST's Cybersecurity Framework and associated resources often include adaptable templates for creating internal incident response plans aligned with NIST standards.
-*   **OWASP WebGoat Incident Response Lab**
-    *   **Type:** Training Tool/Simulation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally-accessible source of information on observed adversary tactics and techniques, used to improve detection, response, and threat intelligence during incidents.
+
+*   **OWASP Incident Response Process**
+    *   **Type:** Guide / Methodology
     *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-webgoat/](https://owasp.org/www-project-webgoat/)
-    *   **Description:** While primarily an attack lab, WebGoat and related OWASP training modules include simulated incident response scenarios for team practice and tabletop exercises.
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Incident_Response_Cheat_Sheet.html
+    *   **Description:** A practical, step-by-step cheat sheet outlining a general incident response plan, including preparation, detection, analysis, containment, and communication.
+
+*   **CIS Controls (v8)**
+    *   **Type:** Best Practice Framework
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** https://www.cisecurity.org/cis-controls
+    *   **Description:** A prioritized set of 18 controls; Control 2 (Managed Accounts), Control 6 (Service Boundary Defenses), and others provide specific actions for detecting and responding to incidents.
+
+*   **SANS Institute: Incident Response Blog & Resources**
+    *   **Type:** Knowledge Base / Training
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/blog/category/incident-response/
+    *   **Description:** A hub for expert-led articles, tool reviews, and best practices on the evolving art and science of digital forensics and incident response.
+
+*   **CrowdStrike Falcon Complete Documentation: Incident Response**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** CrowdStrike
+    *   **URL:** https://docs.crowdstrike.com/falcon-144/en-us/ir/
+    *   **Description:** Detailed vendor-specific documentation on how to use the CrowdStrike platform for threat detection, response workflows, and automated containment.
+
+*   **Microsoft Security Operations (MDO) Response Guide**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/purview/point-in-time-rollback
+    *   **Description:** While this specific link is for a feature, the broader MDO and Microsoft 365 Defender documentation provides extensive, scenario-based guides for responding to threats in Microsoft's cloud environment.
+
+*   **VulnCheck Threat Intelligence Platform Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** VulnCheck
+    *   **URL:** https://docs.vulncheck.com/
+    *   **Description:** Documentation for a platform that aggregates vulnerability and threat data, helping IR teams understand the context and impact of exploited vulnerabilities in real-time.
+
+*   **IBM Security Response (X-Force) Incident Response Playbooks**
+    *   **Type:** Official Vendor Documentation / Playbook Library
+    *   **Author/Org:** IBM
+    *   **URL:** https://www.ibm.com/docs/en/xsi/4.0?topic=responses-create-playbooks
+    *   **Description:** A library of pre-built, actionable playbooks for common incident scenarios, designed to guide analysts through standardized response procedures.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
