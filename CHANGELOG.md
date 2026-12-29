@@ -2,6 +2,14 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.3.0] - 2026-12-29
+
+### Verified
+- `ensure-api.sh` restart path tested end-to-end: gateway stopped → helper restarted the AppImage under Xvfb → reachable within ~4s → `health-check.sh` HEALTHY
+
+### Fixed
+- `ensure-api.sh` now uses a bracketed `pkill` pattern (`freellmapi[-]desktop`) so it cannot match/kill a caller whose command line contains the process name
+
 ## [1.2.0] - 2026-12-29
 
 ### Added

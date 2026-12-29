@@ -68,7 +68,8 @@ if [ ! -f "$APPIMAGE" ]; then
 fi
 
 # Stop any stale desktop instances before starting a fresh one.
-pkill -f freellmapi-desktop 2>/dev/null || true
+# Bracketed pattern avoids matching the caller's command line.
+pkill -f 'freellmapi[-]desktop' 2>/dev/null || true
 sleep 2
 
 nohup setsid xvfb-run -a "$APPIMAGE" \
