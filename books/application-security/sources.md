@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T03:39:03Z
+Gathered at: 2026-12-29T03:48:43Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **OWASP Top 10**
-    *   **Type:** Framework / List
-    *   **Author/Org:** The OWASP Foundation
+*   **Title:** NIST Special Publication 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations
+    *   **Type:** Standards and Guidelines
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** A comprehensive catalog of security and privacy controls that form the backbone of secure application development and infrastructure configuration, including specific controls for software maintenance and access management.
+
+*   **Title:** OWASP Top 10:2021
+    *   **Type:** List/Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The industry-standard list of the ten most critical web application security risks, providing a baseline for developers and security teams to prioritize remediation efforts.
+    *   **Description:** A standard awareness document for the web application security field that describes the top ten most critical security vulnerabilities (e.g., Broken Access Control, Cryptographic Failures) to help developers and architects identify and mitigate major application risks.
 
-*   **OWASP Asvs (Application Security Verification Standard)**
-    *   **Type:** Standard / Document
-    *   **Author/Org:** The OWASP Foundation
+*   **Title:** OWASP Application Security Verification Standard (ASVS) 4.0.3
+    *   **Type:** Standard/Checklist
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A comprehensive set of requirements for secure software development and verification, often used to benchmark application security maturity levels.
+    *   **Description:** A detailed checklist of security requirements and tests for web application software, designed to guide organizations in the design, coding, and review of secure application builds.
 
-*   **CIS Web Application Security Benchmark**
-    *   **Type:** Benchmark / Checklist
+*   **Title:** CIS Benchmarks for Docker and Kubernetes
+    *   **Type:** Configuration Guidance
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/standards/webapplicationsecurity
-    *   **Description:** Provides specific, measurable, and actionable security requirements for web application infrastructure and configuration to reduce vulnerability exposure.
+    *   **URL:** https://www.cis.org/benchmarks
+    *   **Description:** Consensus-based, best-practice benchmark guides that help secure container orchestration platforms like Docker and Kubernetes, focusing on host hardening and cluster configuration to reduce the application's attack surface.
 
-*   **MITRE ATT&CK for Web Applications**
-    *   **Type:** Knowledge Base / Matrix
+*   **Title:** MITRE ATT&CK® for Enterprise
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/matrices/enterprise/
-    *   **Description:** A continuously updated knowledge base of adversary tactics and techniques based on real-world observations, useful for mapping threat scenarios to application defenses.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques observed in the wild, which helps security teams map application-specific attack paths (e.g., Initial Access, Lateral Movement) to improve detection and response capabilities.
 
-*   **NIST SP 800-53 (Security and Privacy Controls)**
-    *   **Type:** Publication / Standard
+*   **Title:** NIST Special Publication 800-218: Zero Trust Architecture
+    *   **Type:** Standard/Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** A comprehensive catalog of security and privacy controls applicable to systems and organizations, including specific controls relevant to application development and operation.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/218/final
+    *   **Description:** Defines the architectural principles of Zero Trust, providing guidelines on how to implement micro-segmentation, continuous authentication, and least-privilege access within modern application environments.
 
-*   **NIST SP 800-218 (Secure Software Development Framework)**
-    *   **Type:** Framework / Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
-    *   **Description:** Outlines a framework for secure software development, emphasizing principles and practices for creating, maintaining, and securing software throughout its lifecycle.
-
-*   **SANS Top 25 Most Dangerous Software Errors**
-    *   **Type:** List / Analysis
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-25-software-errors/
-    *   **Description:** A rigorous, data-driven list of the 25 most common and impactful software vulnerabilities, derived from static analysis of millions of code lines.
-
-*   **OWASP Testing Guide (v4.2)**
-    *   **Type:** Guide / Reference
-    *   **Author/Org:** The OWASP Foundation
+*   **Title:** OWASP Web Security Testing Guide (WSTG) 4.2
+    *   **Type:** Testing Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A detailed reference for testers and developers on how to identify security vulnerabilities in web applications, covering various attack vectors and defense mechanisms.
+    *   **Description:** A comprehensive resource providing step-by-step procedures and specific test cases for identifying vulnerabilities in web applications, serving as a manual or semi-automated testing framework for security professionals.
 
-*   **Microsoft Secure Development Lifecycle (SDL)**
-    *   **Type:** Process / Documentation
+*   **Title:** SANS Top 25 Most Dangerous Software Errors
+    *   **Type:** List
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.edu/top25-software-errors
+    *   **Description:** A research-based list identifying the most common and critical errors developers make, such as Buffer Overflows, Injection Flaws, and Path Traversal, to help prioritize coding practices and code review efforts.
+
+*   **Title:** Microsoft Secure Development Lifecycle (SDL) Documentation
+    *   **Type:** Methodology/Best Practices
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/sdl/
-    *   **Description:** Official vendor documentation outlining a structured approach to integrating security into the software development lifecycle, including threat modeling and secure coding practices.
+    *   **URL:** https://learn.microsoft.com/en-us/security/engineering/secure-engineering-guide
+    *   **Description:** Official documentation detailing Microsoft's internal process for building secure software, covering threat modeling, code review, and automated security testing techniques that can be adapted for any application development team.
 
-*   **Checkmarx SAST Documentation (OWASP Guidelines)**
-    *   **Type:** Vendor Documentation / Best Practices
-    *   **Author/Org:** Checkmarx
-    *   **URL:** https://checkmarx.com/resources/owasp/
-    *   **Description:** Vendor-provided resources and guidelines mapping static application security testing (SAST) results to OWASP standards, helping teams interpret and remediate code vulnerabilities.
+*   **Title:** OWASP Dependency-Check
+    *   **Type:** Tool/Scanner Documentation
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-dependency-check/
+    *   **Description:** An open-source scanner tool that detects publicly disclosed security vulnerabilities in project dependencies; its documentation provides guidance on integrating automated security checks into the Continuous Integration/Continuous Deployment (CI/CD) pipeline.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

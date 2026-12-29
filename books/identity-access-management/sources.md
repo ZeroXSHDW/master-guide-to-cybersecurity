@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T03:40:21Z
+Gathered at: 2026-12-29T03:49:55Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-63-3, Digital Identity Guidelines**
-    *   **Type:** Standard / Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/3/final
-    *   **Description:** The definitive reference for authentication, registration, and continuous authentication in identity management. It defines risk-based levels (AAL, IAL, FAL) and is foundational for enterprise IAM design.
-
-*   **NIST SP 800-207, Zero Trust Architecture**
-    *   **Type:** Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-207/final
-    *   **Description:** Outlines the principles for implementing zero trust, focusing on strict identity verification, least privilege, and micro-segmentation. Essential for modernizing IAM strategies beyond traditional perimeter-based security.
-
-*   **OWASP Authentication Cheat Sheet**
-    *   **Type:** Cheat Sheet / Technical Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
-    *   **Description:** Provides best practices for developing and verifying authentication schemes, including password storage, session management, and multi-factor authentication implementation details for web applications.
-
-*   **CIS Controls v8: Control 4 (Secure Configuration of Enterprise Assets and Software)**
-    *   **Type:** Implementation Standard
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/cis-controls-v8/
-    *   **Description:** Focuses on secure configuration of assets, including enforcing MFA, enforcing account lockouts, and ensuring unique user accounts. It provides practical, prioritized actions to harden identity systems.
-
-*   **MITRE ATT&CK: Credential Access & Defense Evasion Techniques**
-    *   **Type:** Knowledge Base / TTP Repository
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/techniques/
-    *   **Description:** Maps real-world attacker techniques related to identity theft (e.g., Pass-the-Hash, Token Impersonation, Valid Accounts). Useful for aligning IAM monitoring and detection strategies with known threat patterns.
-
-*   **SANS Top 20 Identity and Access Management Best Practices**
-    *   **Type:** Technical Report / Whitepaper
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/ (Search for "IAM Best Practices" or "Identity Management")
-    *   **Description:** Offers actionable guidance on lifecycle management, access reviews, and privilege management. SANS resources often bridge the gap between high-level policy and technical implementation in enterprise environments.
-
-*   **Microsoft Entra ID (Azure AD) Official Documentation: Identity Protection**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/entra/identity/identity-protection/
-    *   **Description:** Details how to configure risky user/sign-in detection, conditional access policies, and MFA enforcement within Microsoft’s identity platform. A key resource for cloud-native IAM implementation.
-
-*   **Okta Administrator Guide: Identity Security Best Practices**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Okta
-    *   **URL:** https://help.okta.com/en-us/content/topics/iam-security.htm
-    *   **Description:** Covers enterprise-specific IAM features such as user lifecycle automation, adaptive MFA, and API access management. Provides implementation guidance for one of the leading Identity-as-a-Service (IDaaS) providers.
-
-*   **NIST SP 800-63B, Digital Identity Guidelines: Enrollment and Identity Proofing**
-    *   **Type:** Standard
+*   **NIST SP 800-63B: Digital Identity Guidelines - Identification and Authentication**
+    *   **Type:** Federal Standard / Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/b/final
-    *   **Description:** Focuses specifically on how to verify and prove identity during the enrollment process. It defines Identity Assurance Levels (IAL) and provides protocols for in-person and online verification, critical for onboarding security.
+    *   **Description:** Defines how organizations should implement digital identity services, covering identity proofing, biometric matching, and continuous authentication for access management.
 
-*   **CIS Benchmark: Linux & Active Directory Best Practices for Account Management**
-    *   **Type:** Benchmark / Configuration Guide
+*   **NIST SP 800-53 Revision 5: Security and Privacy Controls (Identity & Authentication Family - IA)**
+    *   **Type:** Federal Standard / Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** Provides a comprehensive catalog of security controls, specifically the "IA" family, which governs identification, authentication, and access control mechanisms for information systems.
+
+*   **OWASP Top 10 2021: A01:2021 - Broken Access Control**
+    *   **Type:** Industry Framework / Checklist
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/A01_2021-Broken_Access_Control/
+    *   **Description:** Details common causes of access control failures (e.g., IDOR, privilege escalation) and provides mitigation strategies for implementing proper permission checks in web applications.
+
+*   **OWASP Cheat Sheet Series: Authentication Cheat Sheet**
+    *   **Type:** Best Practice Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+    *   **Description:** Offers prescriptive advice on designing secure authentication systems, covering session management, rate limiting, password strength, and multi-factor authentication implementation.
+
+*   **CIS Controls v8: Control 5 - Account Management**
+    *   **Type:** Cybersecurity Framework / Control
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
-    *   **Description:** Provides hardening guidelines for operating systems and directories that host identities. Includes specific recommendations for user account management, privilege escalation prevention, and auditing access logs.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** Focuses on the secure creation, maintenance, and termination of user accounts and credentials, emphasizing unique IDs, access reviews, and disabling inactive accounts.
+
+*   **MITRE ATT&CK: Credential Access (TA0006)**
+    *   **Type:** Threat Intelligence Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/tactics/TA0006/
+    *   **Description:** Catalogs adversary techniques for acquiring user and system credentials (e.g., Stealing Application Access Tokens, Brute Force), helping defenders design Identity Protection controls.
+
+*   **SANS Top 25 Security Controls: Access Control Management**
+    *   **Type:** Best Practice / Framework
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top25/
+    *   **Description:** A high-level, prioritized list of 25 technical and process controls, including specific guidance on enforcing role-based access control and protecting authentication mechanisms.
+
+*   **RFC 6352: The SCIM Core Protocol (Identity Management)**
+    *   **Type:** Internet Standard / RFC
+    *   **Author/Org:** Internet Engineering Task Force (IETF) - *Widely adopted in IAM vendor docs*
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc6352
+    *   **Description:** The de facto standard protocol for provisioning and deprovisioning users and groups across identity systems. While an RFC, it is central to vendor documentation for modern IAM integrations.
+
+*   **Microsoft Entra ID (formerly Azure AD) - Authentication and Access Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/entra/identity/
+    *   **Description:** Official technical documentation for Microsoft's identity platform, covering conditional access policies, MFA methods, and token issuance for cloud-based access management.
+
+*   **Okta Developer Documentation - Identity Platform Security**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Okta
+    *   **URL:** https://developer.okta.com/docs/concepts/security/
+    *   **Description:** Detailed guides on configuring Okta as an Identity Provider, including session management, API security, and best practices for securing user sign-in flows.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T03:41:51Z
+Gathered at: 2026-12-29T03:51:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for secure software development, focusing on major standards bodies and official vendor documentation:
-
-*   **NIST SP 800-53, Revision 5**
-    *   **Type:** Standard / Framework
+*   **NIST SP 800-53 Rev 5**
+    *   **Type:** Security Control Catalog
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** Provides a catalog of security and privacy controls for federal information systems. It is the foundation for many secure development lifecycle (SDLC) requirements, including secure coding and testing controls.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems. It includes specific controls for secure software development, such as software/firmware integrity, configuration management, and vulnerability monitoring.
 
-*   **OWASP Top 10**
-    *   **Type:** Document / Reference
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A regularly updated, non-partisan global standard list of the most critical web application security risks. It is widely used as a baseline for securing code and guiding application security testing.
+*   **OWASP Software Assurance Maturity Model (SAMM)**
+    *   **Type:** Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-samm/
+    *   **Description:** A model for assessing the security and privacy capabilities of the software development lifecycle (SDL). It helps organizations understand their current security maturity and provides a roadmap for improvement in areas like threat assessment, design and development, and verification.
 
-*   **OWASP ASVS (Application Security Verification Standard)**
-    *   **Type:** Standard
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A baseline standard for assessing the security quality of application software. It provides specific, testable requirements for secure development, coding, and configuration, helping teams verify their products against known security criteria.
-
-*   **CIS Secure Software Development Framework (SSDF)**
-    *   **Type:** Framework / Guide
+*   **CIS Controls v8**
+    *   **Type:** Security Best Practices
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/cis-sdf/
-    *   **Description:** A practical, flexible framework for securely building and testing software. It organizes security practices into five functions and provides actionable implementation details for integrating security into the development lifecycle.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of security actions to address the most common cyber attacks. While broad, it includes specific controls related to managing application security, such as ensuring secure configuration, managing known vulnerabilities, and using trusted code.
 
 *   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base
+    *   **Type:** Knowledge Base / Threat Model
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** While primarily a framework for adversary tactics and techniques, it is essential for secure development by helping teams understand potential threats, model attack scenarios for code, and implement defenses against known malicious behaviors.
+    *   **Description:** A globally accessible source of information on observed cyber adversary behavior. While primarily focused on threat intelligence, it helps development teams understand how vulnerabilities in their software can be exploited, guiding secure design decisions to mitigate specific attack patterns.
 
-*   **NIST SP 800-163, Secure Software Development Framework (SSDF)**
-    *   **Type:** Special Publication / Guide
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/163/r1/final
-    *   **Description:** The official NIST framework for securely building and testing software. It defines a set of practices and activities to be integrated into an organization's software development process to enhance the security and integrity of products.
-
-*   **SANS Top 25 Most Dangerous Software Weaknesses**
-    *   **Type:** Report / List
+*   **SANS Secure Coding Standards (C/C++)**
+    *   **Type:** Coding Standard
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-25/
-    *   **Description:** A research project that translates the SANS Top 25 Most Dangerous Software Weaknesses into actionable items. It helps developers understand specific coding flaws and provides guidance on how to mitigate them during the development process.
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** SANS provides various resources and white papers on secure coding practices. Their standards focus on preventing common bugs and vulnerabilities in code by adhering to strict rules for memory management, input validation, and error handling, particularly for C and C++ languages.
+
+*   **NIST SP 800-160 Rev 1: Volume 1 (Cygnet)**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-160r1vp1.pdf
+    *   **Description:** Provides guidance for the operationalization of the cybersecurity lifecycle, including the development of systems. It emphasizes integrating security into the system development lifecycle (SDLC) from the design phase through deployment and operations.
 
 *   **OWASP Testing Guide**
-    *   **Type:** Guide
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-testing-guide/
-    *   **Description:** An essential resource for security testing professionals and developers. It provides detailed instructions on how to test web applications for vulnerabilities, covering aspects from reconnaissance to authentication, injection, and business logic testing.
+    *   **Type:** Manual
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A detailed manual for performing security testing on web applications. It covers reconnaissance, risk assessment, authentication testing, and specific vulnerability testing (like SQL Injection, XSS). It serves as a checklist for QA and security teams to verify secure implementation.
 
-*   **Microsoft Secure Development Lifecycle (SDL) / Security Development Best Practices**
-    *   **Type:** Documentation / Guide
+*   **Microsoft Security Development Lifecycle (SDL) Documentation**
+    *   **Type:** Official Vendor Documentation / Guide
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/developer/
-    *   **Description:** Official vendor documentation outlining Microsoft’s approach to secure development. It includes guidelines on threat modeling, secure coding practices, and using their developer tools to identify and fix security vulnerabilities early in the process.
+    *   **URL:** https://learn.microsoft.com/en-us/security/
+    *   **Description:** Microsoft’s official documentation on security engineering practices, including their Secure Development Lifecycle principles. It offers deep dives into threat modeling (using Microsoft Threat Modeling Tool), secure coding guidelines for .NET, and vulnerability disclosure processes.
 
-*   **OWASP Cheat Sheet Series**
-    *   **Type:** Reference / Cheat Sheets
-    *   **Author/Org:** OWASP
-    *   **URL:** https://cheatsheetseries.owasp.org/
-    *   **Description:** A series of concise, actionable documents that provide recommendations on how to properly implement common security concepts in code. Topics include authentication, authorization, error handling, and input validation, making it a quick reference for developers.
+*   **CWE Top 25 Most Dangerous Software Weaknesses**
+    *   **Type:** Resource / List
+    *   **Author/Org:** MITRE (Common Weakness Enumeration - CWE)
+    *   **URL:** https://cwe.mitre.org/top25.html
+    *   **Description:** A curated list of the 25 most critical software weaknesses that have the greatest impact on software security. It is used by development teams to prioritize which vulnerabilities to fix first and to guide code review focus areas.
+
+*   **Linux Kernel Secure Coding Practices**
+    *   **Type:** Official Vendor/Project Documentation
+    *   **Author/Org:** Linux Foundation / Kernel.org
+    *   **URL:** https://docs.kernel.org/process/security.html
+    *   **Description:** Official documentation for developers contributing to the Linux kernel. It outlines specific coding standards, memory safety requirements, and security review processes that are critical for developing secure low-level system software.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

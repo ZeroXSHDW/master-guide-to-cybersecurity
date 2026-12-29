@@ -1,78 +1,71 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T03:40:30Z
+Gathered at: 2026-12-29T03:50:03Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on governance, risk, and compliance (GRC), featuring major frameworks and documentation from NIST, OWASP, CIS, MITRE, SANS, and official vendor sources:
-
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework/Guide
+*   **NIST Cybersecurity Framework (CSF)**
+    *   **Type:** Framework / Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** A voluntary standard and guidance document for managing and reducing cybersecurity risk. Version 2.0 introduces a modular approach and specific categories for governance, helping organizations of all sizes implement a risk-based strategy.
-
-*   **NIST SP 800-53 Rev 5**
-    *   **Type:** Security Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** Defines a comprehensive catalog of security and privacy controls for federal information systems. It is a critical resource for compliance with US federal regulations and serves as a baseline for many private-sector GRC programs.
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary, industry-recognized approach to managing cybersecurity risk. It outlines specific categories, information, and results that organizations can use to measure and improve their risk management programs.
+    *   **Note:** *NIST has released CSF 2.0 in 2024, which is the current standard, though CSF 1.1 is still widely referenced.*
 
 *   **OWASP Top 10**
-    *   **Type:** Security Standard/Document
+    *   **Type:** List / Reference
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** An authoritative and highly useful resource on the most critical web application security risks. While focused on technical risk, it is a foundational component of application security compliance and risk assessment within GRC frameworks.
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A widely acknowledged standard of awareness for web application security, describing the most critical security risks to web applications. It serves as a baseline for securing web applications and is essential for compliance with various standards.
 
-*   **Center for Internet Security (CIS) Controls**
-    *   **Type:** Benchmark/Framework
+*   **CIS Benchmarks**
+    *   **Type:** Best Practices / Configuration Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of specific technical and managerial actions that organizations can take to defend against the most common attacks. The CIS Controls provide a clear roadmap for improving security posture and demonstrating compliance.
+    *   **URL:** https://www.cisecurity.org/controls/cis-benchmarks
+    *   **Description:** Industry-leading security and privacy benchmark guides that enable the protection of IT assets and data. They provide specific, actionable settings for operating systems, databases, applications, and cloud platforms to reduce attack surface and ensure compliance.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base/Taxonomy
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base / Framework
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations. It helps organizations understand how attackers operate, which is essential for risk modeling, threat intelligence, and aligning detection capabilities to business risk.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A curated knowledge base and model of adversary tactics and techniques based on real-world observations. It helps organizations understand how attackers operate, map their own detection capabilities, and validate their security posture against known threat models.
 
-*   **SANS Audit & Assurance (GRC) Resources**
-    *   **Type:** Educational Content/Certification Path
+*   **SANS Top 20 Critical Security Controls**
+    *   **Type:** Control / Framework
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/information-security-audit-assurance/](https://www.sans.org/information-security-audit-assurance/)
-    *   **Description:** SANS offers a dedicated GRC curriculum and resources, including whitepapers and course materials, focused on risk management, audit, and compliance. While much of their library is paid, their introductory guides and certification overviews are publicly accessible and highly regarded in the industry.
+    *   **URL:** https://www.sans.org/white-papers/ (Search for "Critical Security Controls" or "CSC")
+    *   **Description:** A prioritized list of critical security measures that reduce the risk of a security breach. While SANS materials often require registration, the core concepts of the Top 20 (now evolving into the CIS Controls) are publicly discussed and foundational for GRC programs.
 
-*   **ISO/IEC 27001:2022 Standard**
-    *   **Type:** International Standard
-    *   **Author/Org:** International Organization for Standardization (ISO)
-    *   **URL:** [https://www.iso.org/standard/82875.html](https://www.iso.org/standard/82875.html)
-    *   **Description:** The worldwide leading standard on information security management. It provides a framework for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS), which is central to GRC efforts globally.
+*   **NIST SP 800-53 (Security and Privacy Controls)**
+    *   **Type:** Standard / Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** An extensive catalog of information security and privacy control objectives, controls, guidance, and assessment procedures. It is the primary basis for federal risk management and is widely adopted in the private sector for compliance (e.g., FedRAMP, StateRAMP).
 
-*   **PCI DSS v4.0 Standard**
-    *   **Type:** Compliance Requirement/Standard
-    *   **Author/Org:** Payment Card Industry Security Standards Council (PCI SSC)
-    *   **URL:** [https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-1-2022-March.pdf](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-1-2022-March.pdf)
-    *   **Description:** The specific security standard for organizations that store, process, or transmit credit card information. It is a mandatory compliance requirement for any business handling cardholder data, forming a key part of financial risk and regulatory compliance.
+*   **CIS Controls v8**
+    *   **Type:** Framework / Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/cis-controls
+    *   **Description:** A collection of specific, actionable security measures that enable an organization to address the most critical cybersecurity risks. Version 8 (released in 2021) emphasizes automation, continuous monitoring, and a 18-month implementation plan, making it a strong foundation for compliance programs.
 
-*   **HIPAA Security Rule**
-    *   **Type:** Regulatory Requirement
-    *   **Author/Org:** U.S. Department of Health & Human Services (HHS)
-    *   **URL:** [https://www.hhs.gov/hipaa/for-professionals/security/](https://www.hhs.gov/hipaa/for-professionals/security/)
-    *   **Description:** Federal regulations that implement the standards to protect the use and disclosure of protected health information (PHI). It provides a detailed framework for administrative, physical, and technical safeguards required in healthcare-related GRC.
+*   **OWASP Testing Guide**
+    *   **Type:** Guide / Methodology
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A comprehensive guide for performing and automating web application security testing. It is crucial for organizations needing to demonstrate due diligence in application security compliance and is often referenced in contractual security requirements.
 
-*   **GDPR (General Data Protection Regulation)**
-    *   **Type:** Legal Framework/Law
-    *   **Author/Org:** European Parliament & Council of the European Union
-    *   **URL:** [https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
-    *   **Description:** The primary legal framework for data protection and privacy in the EU. It imposes strict requirements on how organizations handle personal data, influencing global GRC strategies through its emphasis on accountability, risk assessment, and data subject rights.
+*   **NIST SP 800-66 (Implementing the NIST Cybersecurity Framework)**
+    *   **Type:** Guide / Handbook
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-66/rev-1/final
+    *   **Description:** Provides guidance on how to use the NIST CSF in practice, covering adoption, implementation, and improvement. It helps organizations align the framework with their specific business objectives and regulatory requirements.
 
-*   **Microsoft Security Benchmark**
-    *   **Type:** Vendor Documentation/Guide
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/security/benchmark/](https://learn.microsoft.com/en-us/security/benchmark/)
-    *   **Description:** A publicly available set of baseline security recommendations for Microsoft Cloud Services. It helps organizations align their cloud configurations with security best practices, aiding in technical risk reduction and compliance with various regulatory requirements.
+*   **AWS Well-Architected Framework: Security Pillar**
+    *   **Type:** Best Practices / Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/well-architected/latest/security-pillar.html
+    *   **Description:** While vendor-specific, this resource is a key reference for cloud compliance. It details how to design secure systems on AWS, covering data protection, identity and access management, and detection and response, which aligns with GRC requirements for cloud service providers.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

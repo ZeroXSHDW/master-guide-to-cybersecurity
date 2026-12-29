@@ -1,61 +1,70 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T03:40:50Z
+Gathered at: 2026-12-29T03:50:39Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-- **Title:** NIST Cryptographic Key Management Guidelines
-  - **Type:** Standard / Technical Report
-  - **Author/Org:** National Institute of Standards and Technology (NIST)
-  - **URL:** https://csrc.nist.gov/publications/detail/sp/800-57pt1/final
-  - **Description:** SP 800-57 provides the standard for key management, including generation, distribution, and protection of cryptographic keys, which is fundamental for securing blockchain private keys and transaction signing.
-  - **Title:** OWASP Top 10: 2021 (Web Application Security)
-  - **Type:** Best Practice Document
-  - **Author/Org:** OWASP Foundation
-  - **URL:** https://owasp.org/Top10/
-  - **Description:** While focused on web apps, the OWASP Top 10 covers injection, broken authentication, and insecure direct object references—vulnerability classes that directly apply to blockchain dApps, frontends, and smart contract interfaces.
-  - **Title:** OWASP Smart Contract Security Checklist
-  - **Type:** Checklist / Resource
-  - **Author/Org:** OWASP Foundation
-  - **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Smart_Contract_Security_Checklist_Cheat_Sheet.html
-  - **Description:** A dedicated cheat sheet for smart contract development, outlining common vulnerabilities like reentrancy, integer overflows, and access control issues, along with mitigation strategies.
-  - **Title:** CIS Controls v8
-  - **Type:** Framework
-  - **Author/Org:** Center for Internet Security (CIS)
-  - **URL:** https://www.cisecurity.org/controls
-  - **Description:** The CIS Controls provide a prioritized set of 18 safeguard families. They are applicable to the infrastructure hosting blockchain nodes, wallets, and APIs, focusing on data security, access control, and continuous monitoring.
-  - **Title:** MITRE ATT&CK
-  - **Type:** Knowledge Base / Framework
-  - **Author/Org:** MITRE
-  - **URL:** https://attack.mitre.org/
-  - **Description:** While primarily focused on traditional IT, MITRE ATT&CK helps model the adversary’s journey. For blockchain security, it is used to understand tactics for initial access to dev environments, lateral movement to key management systems, and data exfiltration.
-  - **Title:** SANS Institute - Blockchain Security Training & Reports
-  - **Type:** Educational Resource / Reports
-  - **Author/Org:** SANS Institute
-  - **URL:** https://www.sans.org/blockchain-security/
-  - **Description:** SANS offers specialized courses and research reports on securing blockchain ecosystems, covering private key management, secure development lifecycle for smart contracts, and threat modeling for decentralized systems.
-  - **Title:** Ethereum Foundation - Ethereum Smart Contract Security
-  - **Type:** Official Documentation / Best Practices
-  - **Author/Org:** Ethereum Foundation
-  - **URL:** https://ethereum.org/en/developers/docs/smart-contracts/
-  - **Description:** Official developer documentation including best practices for writing secure Solidity contracts, understanding gas limits, and avoiding common pitfalls like unchecked external calls.
-  - **Title:** Chainlink Documentation - Security
-  - **Type:** Official Vendor Documentation
-  - **Author/Org:** Chainlink Labs
-  - **URL:** https://docs.chain.link/security
-  - **Description:** Details the security architecture of the Chainlink oracle network, including node redundancy, staking, and mitigation strategies for data integrity and availability in Decentralized Oracle Networks (DONs).
-  - **Title:** Tenderly - Smart Contract Security
-  - **Type:** Official Vendor Documentation / Blog
-  - **Author/Org:** Tenderly
-  - **URL:** https://docs.tenderly.co/
-  - **Description:** Documentation and resources on smart contract debugging, simulation, and monitoring. Includes guides on identifying vulnerabilities in deployed contracts using Tenderly’s analysis tools.
-  - **Title:** Slither - Secureum (Smart Contract Linter)
-  - **Type:** Tool / Official Documentation
-  - **Author/Org:** Consensys (Secureum)
-  - **URL:** https://docs.slither.tools/
-  - **Description:** Documentation for Slither, a popular open-source static analysis tool for Solidity. It helps developers automatically detect common security issues in smart contracts during the development phase.
+*   **OWASP Top 10 for Web Applications**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** While not specific to blockchain, this foundational resource addresses core vulnerabilities (Injection, Broken Authentication, etc.) that often underpin smart contract front-ends and dApp interfaces.
+
+*   **OWASP Smart Contract Top 10**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-smart-contracts/
+    *   **Description:** A specialized list of top 10 smart contract vulnerabilities (e.g., reentrancy, access control, oracle manipulation) designed to guide developers and auditors in securing on-chain logic.
+
+*   **NIST Special Publication 800-209 (Cybersecurity Guidelines)**
+    *   **Type:** Government Publication / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-209.pdf
+    *   **Description:** Provides a framework for integrating security into IT systems, which is critical for blockchain infrastructure nodes and integration layers, emphasizing risk assessment and incident response.
+
+*   **CIS Controls v8 (Control 18: Securely Manage Third-Party Applications)**
+    *   **Type:** Benchmark / Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** CIS Controls offer a prioritized set of security actions. Control 18 and others related to supply chain and third-party dependency management are highly relevant to managing external smart contracts and libraries.
+
+*   **MITRE ATT&CK™ Crypto: A Framework for Adversarial Behavior in Crypto**
+    *   **Type:** Tactic/Technique Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/domains/cr/
+    *   **Description:** A framework that catalogs the tactics and techniques used by adversaries in the crypto/blockchain space, such as wallet drainers, phishing, and exchange manipulation, aiding in threat modeling.
+
+*   **SANS White Paper: Blockchain Security**
+    *   **Type:** White Paper / Technical Document
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/blockchain-security/
+    *   **Description:** A technical overview of security considerations for blockchain architectures, covering consensus mechanisms, key management, and potential attack vectors at the network and application layers.
+
+*   **Ethereum Yellow Paper**
+    *   **Type:** Official Documentation / Specification
+    *   **Author/Org:** Ethereum Foundation / Vitalik Buterin et al.
+    *   **URL:** https://ethereum.github.io/yellowpaper/paper.pdf
+    *   **Description:** The formal specification of the Ethereum protocol. Essential for understanding the exact execution environment, state transitions, and gas rules where smart contract vulnerabilities may originate.
+
+*   **Chainlink Security White Paper**
+    *   **Type:** Vendor Documentation / White Paper
+    *   **Author/Org:** Chainlink Labs
+    *   **URL:** https://docs.chain.link/security
+    *   **Description:** Details the security model of the Chainlink oracle network, covering threat models for price feeds, node security, and slashing mechanisms, which is critical for securing off-chain data ingestion.
+
+*   **OpenZeppelin Defender Security Model**
+    *   **Type:** Vendor Documentation / White Paper
+    *   **Author/Org:** OpenZeppelin
+    *   **URL:** https://docs.openzeppelin.com/defender
+    *   **Description:** Documentation for OpenZeppelin’s security tooling. It explains how automated monitoring, incident response, and smart contract upgradeability features work to enhance post-deployment security.
+
+*   **IBM Blockchain Security Best Practices**
+    *   **Type:** Vendor Documentation / Guide
+    *   **Author/Org:** IBM
+    *   **URL:** https://www.ibm.com/docs/en/blockchain/2.1.0?topic=security-best-practices
+    *   **Description:** A comprehensive guide focusing on enterprise blockchain (Hyperledger Fabric) security, covering identity management (MSPs), network encryption, and permissioning best practices.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

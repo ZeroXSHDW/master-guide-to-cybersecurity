@@ -1,61 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T03:42:05Z
+Gathered at: 2026-12-29T03:51:45Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Cybersecurity Framework (CSF)
-    *   **Type:** Standard / Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary set of guidelines, standards, and best practices to help organizations manage and reduce cybersecurity risk, widely used as a baseline for threat mitigation strategies.
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
+*   **MITRE ATT&CK®**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations, essential for understanding attacker behavior and mapping defensive controls.
-*   **Title:** CIS Controls v8
-    *   **Type:** Best Practice / Control Set
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/controls
-    *   **Description:** A prioritized list of critical actions to help prevent the most common and successful cyberattacks, providing a clear roadmap for improving security posture.
-*   **Title:** OWASP Top 10
-    *   **Type:** Security Standard
+    *   **Description:** A globally accessible source of information on the tactics, techniques, and procedures (TTPs) observed in the wild to support threat intelligence, detection, and response.
+
+*   **NIST SP 800-61 Rev. 2: Guide to Cyber Incident Response**
+    *   **Type:** Special Publication / Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
+    *   **Description:** Provides a comprehensive incident response process, including preparation, detection and analysis, containment, eradication, recovery, and post-incident activity, which feeds directly into threat intelligence loops.
+
+*   **OWASP Top 10**
+    *   **Type:** Standard / List
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/Top10/
-    *   **Description:** A widely recognized standard awareness document for developers and web app security, detailing the ten most critical web application security risks.
-*   **Title:** SANS Top 20 Internet Security Threats Report
-    *   **Type:** Annual Report
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-20-internet-security-threats/
-    *   **Description:** An in-depth analysis of the top 20 internet security threats, providing context, real-world examples, and mitigation strategies based on current threat intelligence.
-*   **Title:** NIST SP 800-61: Guide to Federal Cyber Event Incident Response
-    *   **Type:** Technical Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/final
-    *   **Description:** A comprehensive guide for responding to and recovering from security incidents, outlining best practices for incident detection, analysis, and response.
-*   **Title:** MITRE Engage
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://engage.mitre.org/
-    *   **Description:** A knowledge base focused on red teaming and adversarial engagement, detailing methodologies and techniques used by offensive security teams to test organizational resilience.
-*   **Title:** CIS Benchmarks
-    *   **Type:** Configuration Guide
+    *   **Description:** The authoritative resource on the most critical web application security risks. Essential for aligning threat intelligence with application-layer vulnerabilities and exploitation patterns.
+
+*   **CIS Controls v8**
+    *   **Type:** Benchmark / Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/controls
-    *   **Description:** A comprehensive, detailed set of hardening recommendations for specific platforms, operating systems, and software to reduce vulnerability to attack.
-*   **Title:** OWASP API Security Top 10
-    *   **Type:** Security Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/API-Security/
-    *   **Description:** A curated list of the most critical security risks associated with the design and implementation of APIs, helping organizations secure their application interfaces.
-*   **Title:** SANS Cybersecurity Reading List
-    *   **Type:** Curated Resource List
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** A prioritized set of defensive actions for organizations to manage cybersecurity risk. Used to map threat intelligence indicators and recommendations to specific technical and process controls.
+
+*   **SANS Top 25 Security Controls**
+    *   **Type:** Publication / Standard
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-list/
-    *   **Description:** A regularly updated collection of the most significant articles, white papers, and reports in the cybersecurity industry, helping professionals stay informed on emerging threats and trends.
+    *   **URL:** https://www.sans.org/top25/
+    *   **Description:** A free, comprehensive guide to the most impactful security controls. Provides a baseline for understanding what threats exist and how to mitigate them based on threat intelligence data.
+
+*   **NIST Framework for Improving Critical Infrastructure Security (NIST CSF)**
+    *   **Type:** Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary standard and framework for understanding and managing cybersecurity risk. It helps organizations contextualize threat intelligence across five core functions: Identify, Protect, Detect, Respond, and Recover.
+
+*   **CVE (Common Vulnerabilities and Exposures)**
+    *   **Type:** Database
+    *   **Author/Org:** MITRE (managed by NIST)
+    *   **URL:** https://www.cve.org/
+    *   **Description:** The primary dictionary of publicly known cybersecurity vulnerabilities. Threat intelligence feeds heavily on CVE data to prioritize patching and assess exploitability (often cross-referenced with CISA KEV).
+
+*   **OWASP Application Security Verification Standard (ASVS)**
+    *   **Type:** Standard / Specification
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** Provides a baseline of what should be done to develop secure web applications. Useful for threat intelligence teams to understand developer-side risks and validate remediation status.
+
+*   **CIS Benchmark® for Linux / Windows / Cloud Providers**
+    *   **Type:** Configuration Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
+    *   **Description:** Specific hardening guides for operating systems and cloud platforms. Threat intelligence often references specific misconfigurations listed in these benchmarks to identify attack vectors.
+
+*   **VirusTotal**
+    *   **Type:** Service / Analysis Platform
+    *   **Author/Org:** Palo Alto Networks (Acquired from VirusTotal Inc.)
+    *   **URL:** https://www.virustotal.com/
+    *   **Description:** A free service that analyzes files and URLs for traces of malware, worms, and viruses. Widely used in threat intelligence workflows to hash-check artifacts and identify new malicious samples.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

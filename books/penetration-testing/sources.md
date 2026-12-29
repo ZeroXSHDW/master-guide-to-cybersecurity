@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T03:40:05Z
+Gathered at: 2026-12-29T03:49:35Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-```markdown
-*   **Title:** NIST Special Publication 800-53 Revision 5
-    *   **Type:** Official Standard/Guideline
+*   **Title:** NIST SP 800-115: Technical Guide to Information Security Testing and Assessment
+    *   **Type:** Standard / Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** Provides a comprehensive catalog of security and privacy controls for federal systems. Essential for defining the scope and compliance requirements in penetration test engagements.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/r2/final
+    *   **Description:** The definitive U.S. government framework for planning, executing, and reporting security tests, including penetration testing methodologies and risk assessment.
 
 *   **Title:** OWASP Top 10:2021
-    *   **Type:** Industry Standard/Guide
+    *   **Type:** List / Framework
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The standard awareness document for developers and web application security. It lists the most critical web security risks, serving as a foundational checklist for web application penetration testing.
+    *   **Description:** The industry-standard list of critical web application security risks, serving as a primary target reference for web penetration testers.
 
-*   **Title:** CIS Controls (v8)
-    *   **Type:** Benchmark/Best Practice Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-controls
-    *   **Description:** A prioritized set of cybersecurity actions that reduce risk. Used by testers to validate if an organization has implemented core defensive measures and to identify gaps in the implementation of these controls.
-
-*   **Title:** MITRE ATT&CK® Framework
-    *   **Type:** Knowledge Base/Tactic Framework
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base / Adversarial Tactic Library
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics, techniques, and procedures (TTPs) observed in the wild. It is the primary resource for red teaming and mapping penetration test findings to real-world adversary behavior.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques observed in the wild, used to structure red team operations and test detection capabilities.
 
-*   **Title:** SANS Top 25 Software Risks
-    *   **Type:** Risk Report/Methodology
+*   **Title:** CIS Controls v8
+    *   **Type:** Best Practices / Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** 18 high-level controls and 86 implementation sub-controls that organizations can use to identify and prioritize their cyber risk; used by testers to verify configuration baselines.
+
+*   **Title:** SANS Penetration Testing Methodology (PTES)
+    *   **Type:** Methodology / Curriculum
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-25-software-risks/
-    *   **Description:** A comprehensive list of the top software security risks, including details on how to mitigate and detect them. Useful for testers focusing on application security and for validating the robustness of developer mitigation strategies.
+    *   **URL:** https://www.sans.org/cyber-security-courses/pentesting/
+    *   **Description:** While the full methodology is part of SANS training, the institute publishes foundational guides and the PTES book details the standard 5-phase model (Preliminary Interactions, Intelligence Gathering, Threat Modeling, Exploitation, Reporting).
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
-    *   **Description:** A voluntary standard and guidance to help organizations understand and improve their ability to identify, protect, detect, respond, and recover from cyber incidents. Provides a structured way to assess the security posture before and after a test.
-
-*   **Title:** OWASP Testing Guide v4
-    *   **Type:** Technical Methodology Guide
+*   **Title:** OWASP Testing Guide v4.2
+    *   **Type:** Guide / Methodology
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://github.com/OWASP/OWASP-Testing-Guide
-    *   **Description:** A detailed document that outlines specific tests for various security issues in web applications. It provides step-by-step instructions and expected results for testers to execute specific attack vectors.
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A detailed, practical guide for web application security testing, mapping specific test cases to OWASP Top 10 and other risks.
 
-*   **Title:** NIST SP 800-115 (Technical Guide to Information Security Testing and Assessment)
-    *   **Type:** Technical Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
-    *   **Description:** Outlines a generic approach to security assessment and test planning, including information gathering, analysis, and testing procedures. It is one of the most authoritative documents on the structural and ethical aspects of performing a security assessment.
-
-*   **Title:** MITRE D3FEND™
-    *   **Type:** Knowledge Base/Tactic Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A globally accessible catalog of defensive tactics and techniques. While ATT&CK is used by attackers, D3FEND helps testers and blue teams understand and validate defensive capabilities, ensuring that countermeasures are actually deployed and functional.
-
-*   **Title:** CIS Hardening Benchmarks
-    *   **Type:** Configuration Benchmark
+*   **Title:** CIS Benchmarks
+    *   **Type:** Configuration Standard / Checklists
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Prescriptive best practice guides for configuring security for various operating systems (Windows, Linux), cloud platforms, and applications. Penetration testers use these to identify misconfigurations that may allow for initial access or privilege escalation.
-```
+    *   **Description:** Extensive, vendor-specific configuration settings for operating systems (Windows, Linux), cloud platforms (AWS, Azure), and network devices to ensure a secure baseline.
+
+*   **Title:** NIST SP 800-53: Security and Privacy Controls
+    *   **Type:** Standard / Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** A comprehensive catalog of security controls; penetration testers often reference these to determine if a system meets specific compliance or hardening requirements.
+
+*   **Title:** Kali Linux Documentation
+    *   **Type:** Official Documentation / Toolset
+    *   **Author/Org:** Offensive Security (Vendor)
+    *   **URL:** https://www.kali.org/docs/
+    *   **Description:** Official documentation for the Kali Linux penetration testing distribution, detailing pre-installed tools and system administration for ethical hacking.
+
+*   **Title:** Metasploit Framework Documentation
+    *   **Type:** Official Documentation / Tool
+    *   **Author/Org:** Rapid7 (Vendor)
+    *   **URL:** https://www.metasploit.com/documentation
+    *   **Description:** Authoritative reference for the Metasploit Framework, including module usage, payload development, and post-exploitation techniques.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T03:41:43Z
+Gathered at: 2026-12-29T03:51:22Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title**: NIST SP 800-150: A Key-Value Metadata Architecture and Model
-    *   **Type**: Standard/Guide
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: https://csrc.nist.gov/publications/detail/sp/800-150/final
-    *   **Description**: While primarily focused on metadata management, SP 800-150 provides the foundational framework for handling metadata in information systems, which is critical for evidence integrity and metadata analysis in digital forensics investigations.
+*   **NIST Special Publication 800-86 (Forensic Science and Digital Evidence)**
+    *   **Type:** Technical Publication / Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/sp/800/86
+    *   **Short Description:** A foundational resource that provides guidance on the principles of digital forensics, including the scientific process for evidence handling, analysis, and reporting to ensure admissibility in legal proceedings.
 
-*   **Title**: NIST SP 800-86: Guide to Incident Response
-    *   **Type**: Guide
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: https://csrc.nist.gov/pubs/sp/800/86/final
-    *   **Description**: Provides a step-by-step approach to establishing, executing, and maintaining an incident response capability. It outlines the planning, handling, and post-incident activities essential for forensic readiness and response.
+*   **OWASP Mobile Application Testing Project (MSTG) & Web Security Testing Guide (WSTG)**
+    *   **Type:** Testing Methodology / Best Practices
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-mobile-security-testing-guide/
+    *   **Short Description:** While primarily focused on security testing, these guides are essential for forensic investigators to understand how vulnerabilities are exploited. The MSTG provides a framework for testing mobile devices, which is critical when analyzing mobile endpoints in digital forensics cases.
 
-*   **Title**: NIST SP 800-61: Computer Security Incident Handling Guide (Rev. 2)
-    *   **Type**: Guide
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: https://csrc.nist.gov/pubs/sp/800/61/r2/final
-    *   **Description**: Offers detailed guidance on incident response phases, including detection, containment, eradication, and recovery, with specific sections on preserving evidence and conducting forensic investigations.
+*   **CIS Controls v8 (Cybersecurity Controls)**
+    *   **Type:** Framework / Baseline Configuration
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Short Description:** Provides a prioritized, risk-based set of actions to defend an organization against the most prevalent cyber threats. For digital forensics, it helps in understanding the expected secure state of systems, allowing investigators to identify anomalies and misconfigurations that may indicate compromise or tampering.
 
-*   **Title**: MITRE ATT&CK Framework
-    *   **Type**: Knowledge Base
-    *   **Author/Org**: MITRE Corporation
-    *   **URL**: https://attack.mitre.org/
-    *   **Description**: A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Forensicators use ATT&CK to map evidence found on systems to specific adversary capabilities and understand potential attack paths.
+*   **MITRE ATT&CK® (Adversarial Tactics, Techniques, and Knowledge)**
+    *   **Type:** Knowledge Base / Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Short Description:** An extensive, up-to-date, and publicly available representation of real-world adversarial tactics and techniques. It is indispensable for digital forensics analysts to map observed indicators of compromise (IOCs) and artifacts to known adversary behaviors, aiding in incident response and root-cause analysis.
 
-*   **Title**: SANS Cybersecurity Readiness Index (CRI)
-    *   **Type**: Assessment Framework
-    *   **Author/Org**: SANS Technology Institute
-    *   **URL**: https://www.sans.org/cyber-security-readiness-index/
-    *   **Description**: While not a technical forensic tool, the CRI provides benchmarks for organizational cybersecurity maturity. It helps organizations identify gaps in their detection and response capabilities, which is a prerequisite for effective forensic readiness.
+*   **SANS DFIR (Digital Forensics and Incident Response) Training Curriculum**
+    *   **Type:** Professional Training / Certification
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/education/cyber-security-training/dfir/
+    *   **Short Description:** Offers industry-leading, practical training in digital forensics and incident response. While the courses are paid, SANS publishes various whitepapers, research papers, and conference materials (such as the SANS Internet Storm Center posts) that provide deep technical insights into forensic investigation techniques and tools.
 
-*   **Title**: CIS Controls v8
-    *   **Type**: Security Control Framework
-    *   **Author/Org**: Center for Internet Security (CIS)
-    *   **URL**: https://www.cisecurity.org/controls
-    *   **Description**: Provides a prioritized list of the most important security controls an organization can implement to prevent the most common attacks. In forensics, CIS Controls help establish a baseline of system configuration and logging that facilitates evidence collection and anomaly detection.
+*   **Microsoft Windows Forensic Analysis Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/windows/security/threat-protection/
+    *   **Short Description:** Microsoft’s official documentation on Windows security and threat protection includes sections on analyzing Windows Event Logs, understanding the Registry, and using tools like Windows Defender Offline. This is critical for investigators analyzing Windows-based systems, as it provides the authoritative reference for interpreting native system artifacts.
 
-*   **Title**: OWASP Testing Guide
-    *   **Type**: Testing Framework
-    *   **Author/Org**: Open Web Application Security Project (OWASP)
-    *   **URL**: https://owasp.org/www-project-testing-guide/
-    *   **Description**: Although focused on application security, this guide is essential for web forensics. It details testing methodologies for common vulnerabilities, helping forensic analysts understand how attackers might have exploited web applications and how to extract relevant evidence from web servers and logs.
+*   **Apple Forensic Device Support (XAMN/XAM)**
+    *   **Type:** Official Vendor Documentation / Tool
+    *   **Author/Org:** Apple
+    *   **URL:** https://developer.apple.com/documentation/
+    *   **Short Description:** Apple’s developer documentation and open-source projects like XAM (Xcode and Apple’s Forensic Tooling) provide insights into iOS and macOS file systems, encryption, and logging. Understanding the specific data structures and log formats of Apple devices is a major challenge in digital forensics, and these resources help bridge that gap.
 
-*   **Title**: Microsoft Forensic Toolkits and Documentation
-    *   **Type**: Vendor Documentation/Tools
-    *   **Author/Org**: Microsoft
-    *   **URL**: https://learn.microsoft.com/en-us/security/forensic/
-    *   **Description**: Official Microsoft resources for Windows forensics, including guides on using built-in tools like Event Viewer, System File Checker, and PowerShell for log analysis and evidence preservation on Windows systems.
+*   **Linux Foundation: The Forensic Archival Toolkit (FAT) & Autopsy Documentation**
+    *   **Type:** Open-Source Software Documentation
+    *   **Author/Org:** The SANS Institute / Foundation of Computing / Open-Source Community
+    *   **URL:** https://forensicarch.org/
+    *   **Short Description:** Although FAT is an open-source project, it is heavily influenced by NIST and SANS standards. Its documentation is a key resource for learning how to build reproducible forensic environments. Similarly, Autopsy (formerly The Sleuth Kit) is the standard open-source tool for disk forensics, and its documentation is essential for understanding file system analysis and artifact extraction.
 
-*   **Title**: Linux Forensics Documentation (The Forensic Examination of Digital Devices)
-    *   **Type**: Guide/Reference
-    *   **Author/Org**: SANS Institute / Open Source Community
-    *   **URL**: https://www.sans.org/white-papers/linux-forensics/
-    *   **Description**: SANS provides extensive white papers and courses on Linux forensics. This resource covers file system analysis, log file locations, and memory forensics specific to Linux environments, which is critical for multi-platform investigations.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Short Description:** While not a forensic tool itself, the CSF helps organizations define their cybersecurity objectives. For forensics teams, it provides a vocabulary and structure for reporting findings to non-technical stakeholders by mapping technical evidence to business risks and organizational goals.
 
-*   **Title**: NIST SP 800-117: A Unified Approach for the Development of Forensic Toolkits
-    *   **Type**: Standard
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: https://csrc.nist.gov/pubs/sp/800/117/final
-    *   **Description**: This publication defines the functional requirements and performance metrics for forensic tools. It is a key resource for understanding the standards and best practices that digital forensic tools should adhere to ensure admissibility and reliability of evidence.
+*   **Google Takeout / Data Restoration API Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Google
+    *   **URL:** https://developers.google.com/
+    *   **Short Description:** Digital forensics increasingly involves cloud data. Google’s documentation on its APIs and data export tools (like Takeout) is crucial for understanding how to legally and technically extract data from Google Workspace (Gmail, Drive) and other services, including metadata and attachment handling, which are common in e-discovery and digital investigations.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

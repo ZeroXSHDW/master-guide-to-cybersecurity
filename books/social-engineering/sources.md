@@ -1,82 +1,72 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T03:41:26Z
+Gathered at: 2026-12-29T03:51:12Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on social engineering from trusted organizations:
+Here are 10 publicly available cybersecurity resources focused on social engineering, drawn from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation.
 
-*   **NIST SP 800-63-3 Part 1: Digital Identity Guidelines**
-    *   **Type:** Special Publication
+*   **NIST SP 800-53 - Security and Privacy Controls**
+    *   **Type:** Government Standard / Control Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-3.pdf
-    *   **Description:** While not exclusively about social engineering, this guideline defines authentication assurance levels and discusses how human factors, including susceptibility to social manipulation, impact identity verification processes.
-    *   **Description Note:** Focuses on identity proofing and authentication, but highlights the human element vulnerabilities.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** While a comprehensive control catalog, the "Awareness and Training" (AT) family and "Access Control" families contain specific controls mandated to mitigate social engineering risks through user awareness and strict identity verification.
 
-*   **OWASP Top 10 - 2021**
-    *   **Type:** Standard / List
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Lists the most critical web application security risks. Several entries, such as A01: Broken Access Control and A04: Insecure Design, are directly enabled or exacerbated by social engineering techniques like credential harvesting or privilege escalation.
-    *   **Description Note:** Highlights application risks where social engineering is a common attack vector.
+*   **OWASP Social Engineering and Phishing Mitigation**
+    *   **Type:** Best Practice Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/4-14-Web_Application_Security_Testing_4_14_Social_Engineering.html
+    *   **Description:** A section within the OWASP Web Security Testing Guide detailing how to test for social engineering vulnerabilities in web applications, such as testing the effectiveness of user authentication against credential harvesting attacks.
 
-*   **MITRE ATT&CK Matrix: Enterprise**
-    *   **Type:** Knowledge Base / Matrix
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/matrices/enterprise/
-    *   **Description:** Maps adversary tactics and techniques. The "Initial Access" category specifically includes techniques like Phishing (T1566) and Valid Accounts, which are core components of social engineering attacks. It details how these techniques are used in the real world.
-    *   **Description Note:** Provides a structured framework for understanding how social engineering is executed as an initial access vector.
-
-*   **CIS Critical Security Controls (CIS Controls) - Control 4: Account Management**
-    *   **Type:** Control Set / Framework
+*   **CIS Controls - Control 4: Account Management**
+    *   **Type:** Defense Matrix
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** Control 4 focuses on managing user access, which is a primary target of social engineering (e.g., account takeover). The associated implementation guides discuss mitigating risks from compromised accounts gained through social manipulation.
-    *   **Description Note:** Emphasizes securing account lifecycle processes that are vulnerable to social engineering.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** The CIS Controls emphasize identity management and MFA (Multi-Factor Authentication) as the primary technical defenses against social engineering attacks that aim to steal or bypass credentials.
 
-*   **SANS Institute: "Phishing and Social Engineering Attacks" Research Page**
-    *   **Type:** Article / Research Collection
+*   **MITRE ATT&CK - Technique T1566: Phishing**
+    *   **Type:** Adversarial Tactic/Technique Database
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/techniques/T1566/
+    *   **Description:** A detailed breakdown of phishing sub-techniques (spear phishing, credential harvesting, file attachments) used in initial access, providing examples of adversary behaviors and detection methods.
+
+*   **SANS Phishing and Social Engineering Resources**
+    *   **Type:** Technical Library / Whitepapers
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/phishing/
-    *   **Description:** SANS publishes numerous white papers and research on social engineering tactics, including detailed breakdowns of recent phishing campaigns, spear-phishing techniques, and mitigation strategies for organizations.
-    *   **Description Note:** Offers in-depth technical and practical analysis of social engineering threat patterns.
+    *   **URL:** https://www.sans.edu/white-papers/
+    *   **Description:** SANS offers various free white papers and resources that delve into the psychology of social engineering, case studies of successful attacks, and technical detection strategies for phishing infrastructure.
 
-*   **CISA Alert: Phishing and Social Engineering**
-    *   **Type:** Alert / Advisory
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/alerts
-    *   **Description:** CISA regularly issues alerts on active social engineering campaigns, such as smishing, vishing, and business email compromise (BEC). These alerts provide specific indicators of compromise (IOCs) and recommended actions.
-    *   **Description Note:** Provides timely, actionable intelligence on current social engineering threats.
-
-*   **Microsoft Security Blog: "Understanding Social Engineering"**
-    *   **Type:** Blog / Vendor Documentation
+*   **Microsoft Defender for Identity - Social Engineering Alerts**
+    *   **Type:** Vendor Documentation / Product Guide
     *   **Author/Org:** Microsoft
-    *   **URL:** https://www.microsoft.com/en-us/security/blog/tag/social-engineering/
-    *   **Description:** Microsoft publishes articles and videos explaining various social engineering techniques, including tailgating, pretexting, and phishing, often tied to their product security features and user training recommendations.
-    *   **Description Note:** Vendor-specific context on how social engineering relates to Microsoft ecosystem threats.
+    *   **URL:** https://learn.microsoft.com/en-us/defender-for-identity/monitoring-alerts
+    *   **Description:** Official documentation detailing how Microsoft's identity protection service detects anomalous sign-in behaviors indicative of social engineering compromises, including password spray attacks and compromised identity alerting.
 
-*   **Gartner: "Hype Cycle for Security and Risk Management" (Annual)**
-    *   **Type:** Research / Report
-    *   **Author/Org:** Gartner
-    *   **URL:** https://www.gartner.com/research/ratings/security
-    *   **Description:** While a paid resource, Gartner's public abstracts and free reports often discuss the evolving threat landscape, including the growing prevalence of social engineering as a primary attack vector against enterprise security.
-    *   **Description Note:** Provides strategic context on the trend and importance of social engineering in the broader security landscape.
+*   **OWASP Testing Guide - Section 4.14 (Social Engineering)**
+    *   **Type:** Security Testing Methodology
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** Part of the broader OWASP Web Security Testing Guide, this section specifically addresses how to perform social engineering tests on web application users, focusing on email and instant messaging vectors.
 
-*   **Verizon: Data Breach Investigations Report (DBIR)**
-    *   **Type:** Report
-    *   **Author/Org:** Verizon
-    *   **URL:** https://www.verizon.com/business/resources/reports/dbir/
-    *   **Description:** This annual report analyzes data breaches and consistently ranks "social engineering" (including phishing, impersonation, and manipulation) as a primary cause or contributing factor in a majority of breaches. It includes real-world case studies.
-    *   **Description Note:** Data-driven evidence of the impact and frequency of social engineering in actual breaches.
-
-*   **NIST SP 800-115: Guide to Digital Forensics and Incident Handling**
-    *   **Type:** Special Publication
+*   **NIST SP 800-63 - Digital Identity Guidelines**
+    *   **Type:** Standard / Recommendation
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf
-    *   **Description:** Details how to handle incidents, including those initiated by social engineering. It outlines procedures for evidence collection and response that are crucial after a social engineering attack has succeeded.
-    *   **Description Note:** Focuses on the post-incident response and forensic aspects of social engineering attacks.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63
+    *   **Description:** Provides foundational guidance on authentication and account management, including risk-based authentication (FIDO2, WebAuthn), which serves as a robust defense against the credential theft vectors used in social engineering.
+
+*   **CIS Benchmarks - Authentication and Access Control**
+    *   **Type:** Configuration Standards
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks
+    *   **Description:** Specific configuration benchmarks for major platforms (Windows, Linux, AWS, Azure) that enforce strong authentication policies, lockout mechanisms, and MFA to mitigate the success rate of social engineering attempts.
+
+*   **SANS Social Engineering Attack Simulations (Overview)**
+    *   **Type:** Service / Educational Material
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.edu/services/social-engineering-attack-simulations
+    *   **Description:** While the service is paid, SANS publishes extensive public articles, webinars, and overviews on how organizations can design, execute, and measure the impact of social engineering simulations to improve user security posture.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

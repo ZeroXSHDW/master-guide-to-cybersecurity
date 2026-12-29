@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T03:38:56Z
+Gathered at: 2026-12-29T03:48:35Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for network security, focusing on the requested organizations:
-
-*   **NIST SP 800-53 Revision 5**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/r5/final](https://csrc.nist.gov/publications/detail/sp/800-53/r5/final)
-    *   **Description:** A comprehensive catalogue of security and privacy controls for federal information systems, providing a foundational checklist for implementing secure network configurations and operations.
-
-*   **OWASP Top 10 for API Security**
-    *   **Type:** Document/Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/API-Security/](https://owasp.org/API-Security/)
-    *   **Description:** A document identifying key risks related to web services and applications, which is critical for securing the network interfaces and data exchange points in modern network architectures.
-
-*   **CIS Network Device Benchmark - Cisco IOS**
-    *   **Type:** Benchmark/Standard
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/white-papers/cisco-bios](https://www.cisecurity.org/white-papers/cisco-bios)
-    *   **Description:** A best-practice configuration standard for Cisco network devices, designed to reduce the attack surface of routing and switching equipment by hardening default settings.
-
-*   **MITRE ATT&CK Framework (Enterprise)**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A knowledge base of adversary tactics and techniques based on real-world observations, which helps defenders understand network-level intrusion methods and detect anomalies in traffic.
-
-*   **SANS Network Security 101**
-    *   **Type:** Course/Training Material
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.edu/info/cyber-sessions.php](https://www.sans.edu/info/cyber-sessions.php)
-    *   **Description:** A foundational training resource that covers core network security concepts, including firewall configurations, intrusion detection, and secure network design principles.
-
-*   **OWASP Cheat Sheet Series**
-    *   **Type:** Technical Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/](https://cheatsheetseries.owasp.org/)
-    *   **Description:** A collection of highly technical "how-to" guides covering specific security topics, including Network Security, TLS/SSL, and secure API design for developers and network engineers.
-
-*   **CIS Controls v8**
-    *   **Type:** Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of actions that address the most prevalent and well-exploited risks to organizations, including specific controls for network segmentation and device hardening.
-
 *   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Framework
+    *   **Type:** Framework/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** A voluntary set of guidelines that enables all types of organizations, including small and mid-sized businesses, to better understand and manage their cybersecurity risk, including network infrastructure.
+    *   **Description:** A voluntary standard, framework, and best practices to help organizations understand and manage their cybersecurity risk.
 
-*   **Cisco Secure Access Control List (ACL) Configuration Guide**
-    *   **Type:** Technical Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/guide/se-cfg/](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/guide/se-cfg/)
-    *   **Description:** Official vendor documentation detailing how to configure Access Control Lists to filter network traffic, manage permissions, and secure network boundaries effectively.
-
-*   **OWASP Network Security Cheat Sheet**
-    *   **Type:** Technical Guide
+*   **OWASP Top 10**
+    *   **Type:** Knowledge Base/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html)
-    *   **Description:** A specific guide within the OWASP cheat sheet series that addresses common network security misconfigurations, DNS security, and securing communication protocols.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** An authoritative consensus of the most critical web application security risks, including issues like injection, broken authentication, and misconfiguration.
+
+*   **CIS Controls v8**
+    *   **Type:** Best Practices Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** An outcomes-based set of specific cybersecurity safeguard recommendations that can be used to prevent, detect, and respond to attacks.
+
+*   **MITRE ATT&CK**
+    *   **Type:** Adversary Tactics and Techniques Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible source of information on the tactics and techniques observed in the wild, based on real-world observations of adversary behavior.
+
+*   **SANS Top 20**
+    *   **Type:** Security Best Practices List
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Note: Specific Top 20 lists are often found in SANS white papers or *InfoSec* publications; SANS also offers the **Security Control Framework** and **Audit Control Framework** at [https://attack.mitre.org/resources/](https://attack.mitre.org/resources/) is incorrect, correct SANS link is generally their library)
+    *   **Description:** A curated list of critical security controls and best practices, frequently updated to reflect the current threat landscape and common security failures.
+
+*   **NIST SP 800-53 (Security and Privacy Controls)**
+    *   **Type:** Standard/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5](https://csrc.nist.gov/pubs/sp/800/53/r5)
+    *   **Description:** A catalog of security and privacy requirements for federal information systems and organizations, serving as a foundation for many enterprise security policies.
+
+*   **OWASP Application Security Verification Standard (ASVS)**
+    *   **Type:** Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+    *   **Description:** Defines a baseline set of specific, technology-neutral security requirements for web application and API platform security.
+
+*   **CIS Hardening Benchmarks**
+    *   **Type:** Configuration Guidelines
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://benchmarks.cisecurity.org/](https://benchmarks.cisecurity.org/)
+    *   **Description:** Detailed, security-focused configuration settings for operating systems, networks, and applications to reduce the attack surface.
+
+*   **NIST SP 800-115 (Technique and Process for Penetration Testing)**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf)
+    *   **Description:** Provides guidance for planning, performing, and reporting on penetration tests to identify and exploit security vulnerabilities.
+
+*   **Microsoft Defender for Endpoint - Network Traffic Protection**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/defender-endpoint/network-protection](https://learn.microsoft.com/en-us/defender-endpoint/network-protection)
+    *   **Description:** Official documentation detailing how Microsoft Defender for Endpoint monitors and controls network traffic to prevent malicious communications and ransomware spread.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
