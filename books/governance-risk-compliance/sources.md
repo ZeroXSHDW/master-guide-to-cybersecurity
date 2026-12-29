@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T09:30:44Z
+Gathered at: 2026-12-29T10:10:07Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity Governance, Risk, and Compliance (GRC) resources from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
+* **Title:** NIST Cybersecurity Framework  
+**Type:** Framework  
+**Author/Org:** National Institute of Standards and Technology (NIST)  
+**URL:** <https://www.nist.gov/cyberframework>  
+**Description:** A voluntary framework consisting of standards, guidelines, and best practices to manage cybersecurity-related risk.
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Framework / Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** A foundational taxonomy and guidance document designed to help organizations of all sizes understand, assess, prioritize, and communicate cybersecurity risks.
+* **Title:** OWASP Top Ten  
+**Type:** Guide  
+**Author/Org:** Open Web Application Security Project (OWASP)  
+**URL:** <https://owasp.org/www-project-top-ten/>  
+**Description:** A regularly updated report identifying the ten most critical web application security risks.
 
-*   **Title:** CIS Controls (Version 8)
-    *   **Type:** Best Practices / Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized, highly vetted set of 18 defensive actions (safeguards) that organizations can implement to mitigate the most prevalent cyber attacks.
+* **Title:** CIS Controls  
+**Type:** Best Practices  
+**Author/Org:** Center for Internet Security (CIS)  
+**URL:** <https://www.cisecurity.org/controls/>  
+**Description:** A prioritized set of actions that provide specific and actionable ways to stop today's most pervasive and dangerous attacks.
 
-*   **Title:** OWASP Top 10 Application Security Risks
-    *   **Type:** Vulnerability & Risk Taxonomy
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A standard awareness document that represents the most critical security risks to web applications, widely used by GRC teams to benchmark application risk posture.
+* **Title:** MITRE ATT&CK Framework  
+**Type:** Knowledge Base  
+**Author/Org:** MITRE Corporation  
+**URL:** <https://attack.mitre.org/>  
+**Description:** A globally-accessible knowledge base for describing the tactics and techniques used in cyber attacks.
 
-*   **Title:** MITRE ATT&CK Framework
-    *   **Type:** Knowledge Base / Threat Taxonomy
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used extensively for threat-informed risk assessment.
+* **Title:** SANS Top 25 Most Dangerous Software Errors  
+**Type:** List  
+**Author/Org:** SANS Institute  
+**URL:** <https://www.sans.org/top25-software-errors/>  
+**Description:** A community-driven effort to identify the 25 most dangerous software errors that lead to serious vulnerabilities.
 
-*   **Title:** NIST SP 800-53 Rev. 5 (Security and Privacy Controls for Information Systems and Organizations)
-    *   **Type:** Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems and organizations, serving as the gold standard for compliance frameworks.
+* **Title:** NIST Special Publication 800-53  
+**Type:** Guidelines  
+**Author/Org:** National Institute of Standards and Technology (NIST)  
+**URL:** <https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf>  
+**Description:** Provides a catalog of security and privacy controls for federal information systems and organizations.
 
-*   **Title:** SANS Security Policy Templates
-    *   **Type:** Policy Templates
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/information-security-policy-templates/](https://www.sans.org/information-security-policy-templates/)
-    *   **Description:** A collection of pre-written, customizable information security policy templates designed to help organizations meet regulatory governance requirements.
+* **Title:** OWASP Cheat Sheets Series  
+**Type:** Reference  
+**Author/Org:** Open Web Application Security Project (OWASP)  
+**URL:** <https://cheatsheetseries.owasp.org/>  
+**Description:** A collection of quick references to aid developers and testers in securing applications.
 
-*   **Title:** Microsoft Trust Center & Compliance Offerings
-    *   **Type:** Vendor Compliance Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://www.microsoft.com/en-us/trustcenter](https://www.microsoft.com/en-us/trustcenter)
-    *   **Description:** A repository of compliance documentation, audit reports, and shared responsibility matrices detailing how Microsoft cloud services meet global GRC standards (e.g., ISO, SOC, HIPAA).
+* **Title:** CIS Benchmarks  
+**Type:** Configuration Guides  
+**Author/Org:** Center for Internet Security (CIS)  
+**URL:** <https://www.cisecurity.org/benchmark/>  
+**Description:** Detailed implementation guides for securely configuring IT systems based on consensus-driven industry best practices.
 
-*   **Title:** AWS Artifact
-    *   **Type:** Vendor Compliance Portal
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://aws.amazon.com/artifact/](https://aws.amazon.com/artifact/)
-    *   **Description:** A self-service portal providing on-demand access to AWS security and compliance reports (such as SOC reports and PCI certifications) for third-party risk management.
+* **Title:** MITRE CAPEC  
+**Type:** Catalog  
+**Author/Org:** MITRE Corporation  
+**URL:** <https://capec.mitre.org/>  
+**Description:** A comprehensive dictionary and classification taxonomy of known attacker methods and techniques.
 
-*   **Title:** NIST SP 800-30 Rev. 1 (Guide for Conducting Risk Assessments)
-    *   **Type:** Risk Management Methodology
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/30/r1/final](https://csrc.nist.gov/pubs/sp/800/30/r1/final)
-    *   **Description:** Guidance on conducting risk assessments, helping organizations identify, estimate, and prioritize risk to organizational operations and assets.
-
-*   **Title:** CIS Risk Assessment Method (RAM)
-    *   **Type:** Risk Assessment Methodology
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/cis-ram](https://www.cisecurity.org/cis-ram)
-    *   **Description:** An independent, information security risk assessment method designed to help enterprises evaluate their implementation of the CIS Controls against specific regulatory standards.
+* **Title:** SANS Reading Room  
+**Type:** Articles/Papers  
+**Author/Org:** SANS Institute  
+**URL:** <https://www.sans.org/reading-room/>  
+**Description:** A collection of over 6,000 papers written by Information Security professionals covering various topics in the field.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

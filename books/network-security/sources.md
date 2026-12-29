@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T09:24:17Z
+Gathered at: 2026-12-29T09:52:48Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-115**
-    *   **Type:** Publication/Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
-    *   **Short Description:** Provides guidelines on the conduct of network security assessments, including the scope, approach, and reporting standards for penetration testing and vulnerability assessments.
+Here are 10 publicly available cybersecurity resources for network security, focusing on the requested organizations:
 
-*   **OWASP Top 10**
-    *   **Type:** Document/Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Short Description:** While primarily focused on web applications, it is a foundational document for understanding application-layer security threats that often intersect with network security, such as broken authentication and injection flaws.
+*   **NIST SP 800-53 Rev. 5: Security and Privacy Controls**
+    *   **Type**: Standard/Guide
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+    *   **Description**: A comprehensive catalog of security and privacy controls designed to protect the confidentiality, integrity, and availability of federal information systems, widely adopted as a baseline for enterprise network security.
 
-*   **CIS Controls**
-    *   **Type:** Framework/Control Set
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Short Description:** A prioritized set of actions to protect the most critical assets. Specifically, "Protect and Configure All Devices" and "Secure Network Services" are key sections relevant to network security architecture.
+*   **OWASP Top 10:2021**
+    *   **Type**: Framework/List
+    *   **Author/Org**: Open Web Application Security Project (OWASP)
+    *   **URL**: [https://owasp.org/Top10/](https://owasp.org/Top10/)
+    *   **Description**: While primarily application-centric, this document identifies the most critical web application security risks, which are essential for securing network-perimeter web servers and API gateways.
 
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Short Description:** A crowd-sourced knowledge base of adversary tactics and techniques observed in the wild. It helps security teams understand how attackers move through networks and exploit vulnerabilities.
+*   **CIS Benchmarks: Windows Server 2019**
+    *   **Type**: Best Practices/Benchmark
+    *   **Author/Org**: Center for Internet Security (CIS)
+    *   **URL**: [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls) *(Note: Specific benchmarks are often behind a free account; this links to the main controls library)*
+    *   **Description**: Detailed, expert-vetted configuration guidelines for operating systems and network hardware to ensure a secure state and reduce attack surface.
 
-*   **NIST SP 800-53**
-    *   **Type:** Publication/Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd2/final
-    *   **Short Description:** A comprehensive catalog of security and privacy controls for federal information systems, including specific controls for boundary protection and network access management.
+*   **MITRE ATT&CK®**
+    *   **Type**: Knowledge Base/Matrix
+    *   **Author/Org**: MITRE Corporation
+    *   **URL**: [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description**: A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to understand and improve network defense strategies.
 
-*   **CIS Benchmarks: Network Infrastructure**
-    *   **Type:** Implementation Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/network/
-    *   **Short Description:** Vendor-specific and protocol-specific configuration baselines for routers, switches, and firewalls to help ensure devices are configured securely by default.
+*   **SANS Network Security White Paper Series**
+    *   **Type**: Research/White Papers
+    *   **Author/Org**: SANS Institute
+    *   **URL**: [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/)
+    *   **Description**: Technical deep-dives into emerging network threats, zero-day exploits, and defense mechanisms, often authored by leading industry researchers.
 
-*   **SANS Top 20 Threats**
-    *   **Type:** Report/Research
-    *   **Author/Org:** SANS Research
-    *   **URL:** https://www.sans.org/top20-threats/
-    *   **Short Description:** An annual overview of the top 20 cyber threats, providing insight into current attack vectors that impact network infrastructure, such as DDoS, ransomware, and phishing.
+*   **NIST SP 800-207: Zero Trust Architecture**
+    *   **Type**: Standard/Architecture
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf)
+    *   **Description**: Defines a set of principles and requirements for implementing zero-trust network models, shifting security from perimeter-based to identity-centric models.
 
-*   **NIST SP 800-204**
-    *   **Type:** Guide/White Paper
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/204/final
-    *   **Short Description:** Provides a conceptual framework and guidelines for securing software, including considerations for secure network interfaces and dependencies.
+*   **CIS Controls v8**
+    *   **Type**: Framework
+    *   **Author/Org**: Center for Internet Security (CIS)
+    *   **URL**: [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description**: A prioritized set of cyberdefense best practices. The "Foundational" and "Enhanced" levels provide specific actionable steps for securing network infrastructure, logging, and endpoint security.
 
-*   **IETF RFC 3948: Guidelines for Network Design and Deployment**
-    *   **Type:** Technical Standard
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3948
-    *   **Short Description:** Although slightly older, this document provides foundational principles for secure network design and deployment, emphasizing defense-in-depth and redundancy.
+*   **OWASP Secure Design Principles**
+    *   **Type**: Guide
+    *   **Author/Org**: Open Web Application Security Project (OWASP)
+    *   **URL**: [https://owasp.org/www-project-secure-design-principles/](https://owasp.org/www-project-secure-design-principles/)
+    *   **Description**: Outlines fundamental principles for secure development, which are critical when securing network services and APIs that expose data to the internet.
 
-*   **Cloudflare Blog: Network Security**
-    *   **Type:** Vendor Documentation/Blog
-    *   **Author/Org:** Cloudflare
-    *   **URL:** https://blog.cloudflare.com/category/security/
-    *   **Short Description:** Offers practical insights, case studies, and technical deep dives on mitigating network-level attacks, DDoS protection, and TLS/encryption best practices from a leading CDN/security vendor.
+*   **MITRE D3FEND**
+    *   **Type**: Framework
+    *   **Author/Org**: MITRE Corporation
+    *   **URL**: [https://d3fend.mitre.org/](https://d3fend.mitre.org/)
+    *   **Description**: A knowledge base and framework that provides a common language and methodology for describing and evaluating cyber-defense technologies, particularly in network and host environments.
+
+*   **Cisco Secure Access Control Lists (ACLs) Documentation**
+    *   **Type**: Vendor Documentation
+    *   **Author/Org**: Cisco
+    *   **URL**: [https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/16-8/configuration_guide/x918/b_16_8_cg_x918/book/sec_cgn.html](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/16-8/configuration_guide/x918/b_16_8_cg_x918/book/sec_cgn.html)
+    *   **Description**: Official vendor documentation detailing the configuration and management of ACLs on Cisco hardware, which is the industry standard for enforcing network security policies at the access layer.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

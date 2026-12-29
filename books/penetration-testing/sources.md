@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T09:28:14Z
+Gathered at: 2026-12-29T10:05:18Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on penetration testing, sourced from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
+Here is a list of 10 publicly available, industry-standard cybersecurity resources for authorized penetration testing and security assessments:
 
-*   **OWASP Top Ten**
-    *   **Type:** Standard / Framework
+*   **OWASP Web Security Testing Guide (WSTG)**
+    *   **Type:** Guide / Testing Framework
     *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A standard awareness document that represents the most critical security risks to web applications, serving as a foundational checklist for penetration testers.
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** A comprehensive guide detailing a framework of techniques and tasks used by security professionals to test the security of web applications.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base / Threat Taxonomy
-    *   **Author/Org:** The MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used extensively to plan penetration tests and emulate threat actors.
-
-*   **NIST SP 800-115 (Technical Guide to Information Security Testing and Assessment)**
-    *   **Type:** Government Publication / Methodology Guide
+*   **NIST Special Publication 800-115 (Technical Guide to Information Security Testing and Assessment)**
+    *   **Type:** Technical Guideline
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-115/final](https://csrc.nist.gov/publications/detail/sp/800-115/final)
-    *   **Description:** A foundational framework providing guidelines for planning, conducting, and reporting technical information security tests, including vulnerability assessments and penetration testing.
+    *   **Description:** Provides guidelines on the basic technical aspects of conducting information security assessments, including penetration testing, vulnerability scanning, and log analysis.
+
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base / Threat Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to model realistic penetration testing scenarios.
+
+*   **OWASP Mobile Application Security Testing Guide (MASTG)**
+    *   **Type:** Guide / Testing Framework
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://mas.owasp.org/](https://mas.owasp.org/)
+    *   **Description:** A comprehensive manual for mobile app security testing and reverse engineering, covering both iOS and Android platforms.
+
+*   **SANS Penetration Testing Cheat Sheets**
+    *   **Type:** Reference Sheets / Guides
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/blog/sans-cheat-sheets/](https://www.sans.org/blog/sans-cheat-sheets/)
+    *   **Description:** A collection of quick-reference guides and command summaries covering popular command-line utilities, scripting languages, and auditing tools.
 
 *   **CIS Benchmarks**
     *   **Type:** Configuration Guidelines
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** Consensus-driven, best-practice security configuration guides for hardening operating systems, software, and cloud infrastructure that testers reference during configuration audits.
+    *   **Description:** Consensus-based secure configuration guidelines used by security auditors to assess baseline hardening across operating systems, cloud providers, and network devices.
 
-*   **OWASP Web Security Testing Guide (WSTG)**
-    *   **Type:** Testing Methodology / Manual
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
-    *   **Description:** A comprehensive cybersecurity testing framework that provides web application developers and security professionals with a standardized methodology for manual penetration testing.
+*   **Penetration Testing Execution Standard (PTES)**
+    *   **Type:** Technical Standard
+    *   **Author/Org:** PTES Community
+    *   **URL:** [http://www.pentest-standard.org/](http://www.pentest-standard.org/)
+    *   **Description:** A standard designed to define a baseline for the execution of a penetration test, covering pre-engagement, threat modeling, vulnerability analysis, and reporting.
 
-*   **SANS Penetration Testing Cheat Sheets**
-    *   **Type:** Reference Guides / Cheat Sheets
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (and specific SANS cheat sheet portals)
-    *   **Description:** Quick-reference guides covering critical penetration testing commands, scripting languages (PowerShell, Python), network pivoting, and post-exploitation techniques.
+*   **Nmap Reference Guide**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Nmap Project (Gordon Lyon)
+    *   **URL:** [https://nmap.org/book/man.html](https://nmap.org/book/man.html)
+    *   **Description:** The official user manual and reference guide for Nmap, detailing network discovery, port scanning, and host detection methodologies.
 
-*   **Microsoft Security Compliance Toolkit (SCT)**
-    *   **Type:** Official Vendor Documentation / Tools
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://www.microsoft.com/en-us/download/details.aspx?id=55319](https://www.microsoft.com/en-us/download/details.aspx?id=55319)
-    *   **Description:** Official Microsoft resource providing recommended security baseline settings, Group Policy Objects (GPOs), and tools to test and evaluate Windows environment configurations.
+*   **Metasploit Framework User Guide**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Rapid7
+    *   **URL:** [https://docs.rapid7.com/metasploit/](https://docs.rapid7.com/metasploit/)
+    *   **Description:** Official documentation detailing the usage of the Metasploit framework for exploit verification, payload configuration, and vulnerability validation.
 
-*   **OWASP API Security Top 10**
-    *   **Type:** Standard / Framework
+*   **OWASP API Security Project**
+    *   **Type:** Security Risks & Guidelines
     *   **Author/Org:** OWASP Foundation
     *   **URL:** [https://owasp.org/www-project-api-security/](https://owasp.org/www-project-api-security/)
-    *   **Description:** A specialized ranking and remediation guide focusing on the top ten security vulnerabilities unique to Application Programming Interfaces (APIs).
-
-*   **AWS Security Documentation & Well-Architected Framework**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://aws.amazon.com/architecture/well-architected/](https://aws.amazon.com/architecture/well-architected/)
-    *   **Description:** Official guidelines and documentation outlining cloud security best practices, IAM policies, and AWS's explicit rules of engagement for conducting authorized penetration testing in cloud environments.
-
-*   **Exploit-DB (Exploit Database)**
-    *   **Type:** Vulnerability & Exploit Archive
-    *   **Author/Org:** Offensive Security
-    *   **URL:** [https://www.exploit-db.com/](https://www.exploit-db.com/)
-    *   **Description:** An archive of exploits, shellcode, and security papers maintained by Offensive Security, serving as a vital reference library for vulnerability verification during penetration testing.
+    *   **Description:** Outlines the most critical API vulnerabilities and provides strategies and testing methodologies to identify risks in application programming interfaces.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

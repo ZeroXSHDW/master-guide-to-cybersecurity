@@ -1,62 +1,70 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T09:36:07Z
+Gathered at: 2026-12-29T10:13:33Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for blockchain-security:
-* **Blockchain Security Guide** 
-  * Type: Guide
-  * Author/Org: NIST
-  * URL: https://csrc.nist.gov/publications/detail/sp/800-218/final
-  * Short description: A comprehensive guide to blockchain security, covering topics such as key management, authentication, and authorization.
-* **OWASP Blockchain Security Project** 
-  * Type: Project
-  * Author/Org: OWASP
-  * URL: https://owasp.org/www-project-blockchain-security/
-  * Short description: A project focused on providing guidance and resources for securing blockchain systems, including a comprehensive guide and a list of common vulnerabilities.
-* **CIS Blockchain Security Controls** 
-  * Type: Controls
-  * Author/Org: CIS
-  * URL: https://www.cisecurity.org/controls/blockchain-security-controls/
-  * Short description: A set of controls for securing blockchain systems, including guidelines for key management, authentication, and authorization.
-* **MITRE ATT&CK for Blockchain** 
-  * Type: Framework
-  * Author/Org: MITRE
-  * URL: https://attack.mitre.org/wiki/Blockchain
-  * Short description: A framework for understanding and mitigating blockchain-specific attacks, including a list of tactics and techniques used by attackers.
-* **SANS Blockchain Security Training** 
-  * Type: Training
-  * Author/Org: SANS
-  * URL: https://www.sans.org/cyber-security-training/blockchain-security-training/
-  * Short description: A training program focused on teaching cybersecurity professionals about blockchain security, including topics such as key management and authentication.
-* **Ethereum Security Guide** 
-  * Type: Guide
-  * Author/Org: Ethereum
-  * URL: https://ethereum.org/en/developers/docs/security/
-  * Short description: A guide to securing Ethereum, including topics such as key management, authentication, and authorization.
-* **Hyperledger Fabric Security Guide** 
-  * Type: Guide
-  * Author/Org: Hyperledger
-  * URL: https://hyperledger-fabric.readthedocs.io/en/latest/security.html
-  * Short description: A guide to securing Hyperledger Fabric, including topics such as key management, authentication, and authorization.
-* **Ripple Security Guide** 
-  * Type: Guide
-  * Author/Org: Ripple
-  * URL: https://ripple.com/developer/security/
-  * Short description: A guide to securing Ripple, including topics such as key management, authentication, and authorization.
-* **Polkadot Security Guide** 
-  * Type: Guide
-  * Author/Org: Polkadot
-  * URL: https://polkadot.network/security/
-  * Short description: A guide to securing Polkadot, including topics such as key management, authentication, and authorization.
-* **Cosmos Security Guide** 
-  * Type: Guide
-  * Author/Org: Cosmos
-  * URL: https://cosmos.network/security/
-  * Short description: A guide to securing Cosmos, including topics such as key management, authentication, and authorization.
+- **Title:** NIST Special Publication 800-160: Framework for Cyber-Physical Systems**
+  - **Type:** Publication**
+  - **Author/Org:** National Institute of Standards and Technology (NIST)**
+  - **URL:** <https://csrc.nist.gov/publications/detail/sp/800-160/final>
+  - **Description:** This publication provides a framework for understanding and managing cybersecurity risks in cyber-physical systems, which can include blockchain applications.
+
+- **Title:** OWASP Top 10 for Smart Contracts**
+  - **Type:** Report**
+  - **Author/Org:** Open Web Application Security Project (OWASP)**
+  - **URL:** <https://owasp.org/www-project-top-10-smart-contracts/>
+  - **Description:** This report identifies the top 10 security risks for smart contracts, which are a key component of blockchain technology, and provides guidance on how to mitigate these risks.
+
+- **Title:** CIS Controls for Blockchain**
+  - **Type:** Guide**
+  - **Author/Org:** Center for Internet Security (CIS)**
+  - **URL:** <https://www.cisecurity.org/cis-controls/blockchain/>
+  - **Description:** This guide adapts the CIS Controls to the blockchain environment, providing a set of best practices to protect blockchain systems from cyber threats.
+
+- **Title:** MITRE ATT&CK for Blockchain**
+  - **Type:** Framework**
+  - **Author/Org:** MITRE Corporation**
+  - **URL:** <https://attack.mitre.org/techniques-by-technique/>
+  - **Description:** The MITRE ATT&CK framework is adapted for blockchain environments to help organizations understand and defend against cyber threats specific to blockchain technology.
+
+- **Title:** SANS Top 20 for Blockchain**
+  - **Type:** Report**
+  - **Author/Org:** SANS Institute**
+  - **URL:** <https://www.sans.org/top20/blockchain/>
+  - **Description:** This report provides a list of the top 20 security risks for blockchain and offers recommendations for mitigating these risks.
+
+- **Title:** Ethereum Smart Contract Security Guide**
+  - **Type:** Guide**
+  - **Author/Org:** Ethereum Foundation**
+  - **URL:** <https://consensys.github.io/smart-contract-best-practices/>
+  - **Description:** This guide offers best practices for developing secure smart contracts on the Ethereum blockchain, covering common vulnerabilities and how to avoid them.
+
+- **Title:** Hyperledger Security Best Practices**
+  - **Type:** Guide**
+  - **Author/Org:** Hyperledger Project**
+  - **URL:** <https://hyperledger.github.io/composer/latest/security/>
+  - **Description:** This guide provides security best practices for developing applications on the Hyperledger Fabric blockchain, including secure coding practices and deployment considerations.
+
+- **Title:** IBM Blockchain Security Best Practices**
+  - **Type:** White Paper**
+  - **Author/Org:** IBM**
+  - **URL:** <https://www.ibm.com/downloads/cas/76255832-0575-436a-965d-244289024002>
+  - **Description:** This white paper offers a comprehensive set of security best practices for IBM Blockchain, covering both technical and operational aspects.
+
+- **Title:** Microsoft Blockchain Security Guide**
+  - **Type:** Guide**
+  - **Author/Org:** Microsoft**
+  - **URL:** <https://docs.microsoft.com/en-us/azure/blockchain/platform/blockchain-security>
+  - **Description:** This guide provides security recommendations for deploying and managing blockchain solutions on Microsoft Azure, including network security, access control, and compliance.
+
+- **Title:** Amazon Web Services (AWS) Blockchain Security Best Practices**
+  - **Type:** Guide**
+  - **Author/Org:** Amazon Web Services (AWS)**
+  - **URL:** <https://docs.aws.amazon.com/whitepapers/latest/blockchain-security-best-practices/blockchain-security-best-practices.html>
+  - **Description:** This guide offers best practices for securing blockchain applications on AWS, including network security, encryption, and key management.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
