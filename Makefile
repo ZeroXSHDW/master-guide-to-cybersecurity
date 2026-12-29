@@ -10,6 +10,9 @@ help:
 	@echo "  loop     - Run full coding loop once (gather + compile + commit + push)"
 	@echo "  push     - Push committed changes to GitHub"
 	@echo "  clean    - Remove compiled output and source files"
+	@echo "  test     - Run smoke tests (21 checks)"
+	@echo "  py-check - Verify Python script syntax"
+	@echo "  shellcheck - Run ShellCheck on loop scripts"
 	@echo "  status   - Show project status"
 
 gather:
