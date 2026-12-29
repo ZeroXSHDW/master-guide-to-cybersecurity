@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
-"""gather.py — FreeLLMAPI-powered cybersecurity book source gatherer (Python)."""
+"""gather.py — FreeLLMAPI-powered cybersecurity book source gatherer (Python).
 
+Behavior mirrors loop/gather-books.sh:
+  - 5 attempts per domain with backoff
+  - accepts only responses containing a real source list (>=5 "**Title:**" entries)
+  - never overwrites previously valid sources with a failure placeholder
+"""
+
+import http.client
 import json
 import os
 import sys
@@ -11,21 +18,9 @@ import urllib.error
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENV_FILE = os.path.join(PROJECT_DIR, "loop", "freellmapi.env")
 
-def load_env():
-    """Load FreeLLMAPI credentials from env file."""
-    env = {}
-    if os.path.exists(ENV_FILE):
-        with open(ENV_FILE) as f:
-            for line in f:
-                line = line.strip()
-                if line and not line.startswith("#") and "=" in line:
-                    key, val = line.split("=", 1)
-                    env[key.strip()] = val.strip()
-    # Also check environment variables
-    for key in ["FREELLM_API_KEY", "FREELLM_API_BASE_URL", "FREELLM_TIMEOUT"]:
-        if key in os.environ:
-            env[key] = os.environ[key]
-    return env
+MAX_RETRIES = 5
+MIN_SOURCES = 5
+DELAY = 3
 
 DOMAINS = [
     ("network-security", "Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security"),
@@ -48,60 +43,107 @@ DOMAINS = [
     ("threat-intelligence", "Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking"),
 ]
 
-def chat_completion(api_base, api_key, prompt, model="auto", timeout=60, max_retries=3):
-    """Send a chat completion request to FreeLLMAPI with retries."""
+
+def load_env():
+    """Load FreeLLMAPI credentials from env file and environment."""
+    env = {}
+    if os.path.exists(ENV_FILE):
+        with open(ENV_FILE) as f:
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith("#") and "=" in line:
+                    key, val = line.split("=", 1)
+                    env[key.strip()] = val.strip()
+    for key in ["FREELLM_API_KEY", "FREELLM_API_BASE_URL", "FREELLM_TIMEOUT"]:
+        if key in os.environ:
+            env[key] = os.environ[key]
+    return env
+
+
+def chat_completion(api_base, api_key, prompt, timeout=60):
+    """Send a single chat completion request; return content or None."""
     url = f"{api_base}/chat/completions"
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
     }
     body = json.dumps({
-        "model": model,
+        "model": "auto",
         "messages": [{"role": "user", "content": prompt}],
     }).encode("utf-8")
+    try:
+        req = urllib.request.Request(url, data=body, headers=headers, method="POST")
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            return data["choices"][0]["message"]["content"]
+    except (urllib.error.URLError, urllib.error.HTTPError, http.client.HTTPException, ConnectionError, TimeoutError, json.JSONDecodeError, KeyError, IndexError):
+        return None
 
-    for attempt in range(1, max_retries + 1):
-        try:
-            req = urllib.request.Request(url, data=body, headers=headers, method="POST")
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                return data["choices"][0]["message"]["content"]
-        except (urllib.error.URLError, urllib.error.HTTPError, json.JSONDecodeError, KeyError) as e:
-            if attempt < max_retries:
-                time.sleep(5 * attempt)
-            else:
-                return None
-    return None
 
-def gather_domain(api_base, api_key, domain, description, books_dir):
-    """Gather book sources for a single domain."""
-    prompt = f"List 10 publicly available cybersecurity resources for {domain}. Include: title, type, author/org, URL, and short description. Focus on NIST, OWASP, CIS, MITRE, SANS, and official vendor docs. Output as markdown bullet list."
+def is_usable(content):
+    """True when the response looks like a real source list."""
+    if not content:
+        return False
+    return content.count("**Title:**") >= MIN_SOURCES
 
-    content = chat_completion(api_base, api_key, prompt)
+
+def write_placeholder(out_path, domain, description, api_base):
+    with open(out_path, "w") as f:
+        f.write(f"# Cybersecurity Book Sources — {domain}\n\n")
+        f.write(f"Domain description: {description}\n")
+        f.write(f"Gathered at: {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}\n")
+        f.write(f"Source: FreeLLMAPI ({api_base})\n\n")
+        f.write("## Sources\n\n")
+        f.write("_Gathering failed — FreeLLMAPI temporarily unavailable for this domain._\n")
+        f.write(f"_Re-run ./loop/gather-books.sh --domain {domain} to retry._\n\n")
+        f.write("---\n")
+
+
+def gather_domain(api_base, api_key, domain, description, books_dir, timeout=60):
+    """Gather book sources for a single domain. Returns True on success."""
+    prompt = (
+        f"List 10 publicly available cybersecurity resources for {domain}. "
+        "Include: title, type, author/org, URL, and short description. "
+        "Focus on NIST, OWASP, CIS, MITRE, SANS, and official vendor docs. "
+        "Output as markdown bullet list with **Title:** entries."
+    )
     out_path = os.path.join(books_dir, domain, "sources.md")
 
-    if content:
-        with open(out_path, "w") as f:
-            f.write(f"# Cybersecurity Book Sources — {domain}\n\n")
-            f.write(f"Domain description: {description}\n")
-            f.write(f"Gathered at: {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}\n")
-            f.write(f"Source: FreeLLMAPI ({api_base})\n\n")
-            f.write("## Sources\n\n")
-            f.write(content + "\n\n")
-            f.write("---\n")
-            f.write("_Auto-generated by gather.py via FreeLLMAPI._\n")
-        return True
-    else:
-        with open(out_path, "w") as f:
-            f.write(f"# Cybersecurity Book Sources — {domain}\n\n")
-            f.write(f"Domain description: {description}\n")
-            f.write("_Gathering failed — FreeLLMAPI unavailable._\n")
-        return False
+    for attempt in range(1, MAX_RETRIES + 1):
+        print(f"Gathering sources for domain: {domain} (attempt {attempt})")
+        content = chat_completion(api_base, api_key, prompt, timeout=timeout)
+        if is_usable(content):
+            with open(out_path, "w") as f:
+                f.write(f"# Cybersecurity Book Sources — {domain}\n\n")
+                f.write(f"Domain description: {description}\n")
+                f.write(f"Gathered at: {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}\n")
+                f.write(f"Source: FreeLLMAPI ({api_base})\n\n")
+                f.write("## Sources\n\n")
+                f.write(content.strip() + "\n\n")
+                f.write("---\n")
+                f.write("_Auto-generated by gather.py via FreeLLMAPI. Only publicly accessible resources are listed._\n")
+            print(f"  ✅ Saved {out_path} ({content.count('**Title:**')} sources)")
+            return True
+        print(f"  ⚠️  Attempt {attempt} produced no usable source list for {domain}, retrying in 5s...")
+        if attempt < MAX_RETRIES:
+            time.sleep(5)
+
+    print(f"  ❌ All {MAX_RETRIES} attempts failed for domain {domain}")
+    # Do not clobber a previously good source file with a failure placeholder.
+    if os.path.exists(out_path):
+        with open(out_path) as f:
+            existing = f.read()
+        if "Gathering failed" not in existing:
+            print("  ℹ️  Keeping existing valid sources (not overwriting with failure placeholder).")
+            return False
+    write_placeholder(out_path, domain, description, api_base)
+    return False
+
 
 def main():
     env = load_env()
     api_key = env.get("FREELLM_API_KEY", "")
-    api_base = env.get("FREELLM_API_BASE_URL", "http://127.0.0.1:3001/v1")
+    api_base = env.get("FREELLM_API_BASE_URL", "http://127.0.0.1:3002/v1")
     timeout = int(env.get("FREELLM_TIMEOUT", "60"))
 
     if not api_key:
@@ -109,7 +151,12 @@ def main():
         sys.exit(1)
 
     books_dir = os.path.join(PROJECT_DIR, "books")
-    domain_filter = sys.argv[1] if len(sys.argv) > 1 else None
+    domain_filter = None
+    args = sys.argv[1:]
+    if args and args[0] == "--domain":
+        args = args[1:]
+    if args:
+        domain_filter = args[0]
 
     succeeded = 0
     total = 0
@@ -118,14 +165,15 @@ def main():
             continue
         total += 1
         os.makedirs(os.path.join(books_dir, domain), exist_ok=True)
-        if gather_domain(api_base, api_key, domain, description, books_dir):
+        if gather_domain(api_base, api_key, domain, description, books_dir, timeout):
             succeeded += 1
-            print(f"  ✅ {domain}")
         else:
             print(f"  ❌ {domain}")
-        time.sleep(3)
+        if not domain_filter and domain != "threat-intelligence":
+            time.sleep(DELAY)
 
     print(f"\nGather complete: {succeeded}/{total} domains succeeded.")
+
 
 if __name__ == "__main__":
     main()

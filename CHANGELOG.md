@@ -2,6 +2,17 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [0.6.0] - 2026-12-29
+
+### Added
+- Python implementations (`src/gather.py`, `src/compile.py`) with parity to the bash loop: 5 retries, source-list validation, non-destructive placeholders, size-aware review, `compiled/review-log.md`, and `REVIEW_TIMEOUT`
+- Makefile targets: `py-check`, `test`, and `shellcheck`; `clean` now removes `compiled/review-log.md`
+- Robust handling of `RemoteDisconnected`/connection errors in Python chat clients
+
+### Fixed
+- `gather.py` crashed on `RemoteDisconnected` instead of retrying; now catches `http.client.HTTPException` and connection/timeout errors
+- Python compiler previously rewrote the full guide unconditionally and could clobber valid output; now uses the same report/validate-and-keep logic as the bash script
+
 ## [0.5.0] - 2026-12-29
 
 ### Added
