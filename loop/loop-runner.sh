@@ -123,11 +123,17 @@ while true; do
   # --- Stage 4: Commit ---
   log "Stage 4/5: Committing to git..."
   cd "$PROJECT_DIR" || exit 1
+  # Rebase onto the latest remote state to avoid push rejections from concurrent commits.
+  git pull --rebase origin "$GITHUB_BRANCH" >/dev/null 2>&1 || true
   git add -A
-  if git -c core.editor=true commit --no-gpg-sign --no-verify --allow-empty -m "chore(loop): iteration $iteration — gather + compile cybersecurity master guide ($(ts))" >/dev/null 2>&1; then
-    log "  ✅ Committed iteration $iteration"
+  if git diff --cached --name-only | grep -qv 'compiled/build.log$'; then
+    if git -c core.editor=true commit --no-gpg-sign --no-verify -m "chore(loop): iteration $iteration — gather + compile cybersecurity master guide ($(ts))" >/dev/null 2>&1; then
+      log "  ✅ Committed iteration $iteration"
+    else
+      log "  ⚠️  Commit failed"
+    fi
   else
-    log "  ⚠️  No changes to commit or commit failed"
+    log "  ℹ️  No substantive changes (build.log only) — skipping commit"
   fi
 
   # --- Stage 5: Push ---
