@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T03:11:04Z
+Gathered at: 2026-12-29T03:21:47Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for governance, risk, and compliance (GRC), focused on the requested organizations:
+*   **Title**: NIST Cybersecurity Framework (CSF) 2.0
+    *   **Type**: Standard/Guide
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://www.nist.gov/cyberframework
+    *   **Description**: A voluntary standard used to measure, improve, and demonstrate cyber risk management activities across the entire US federal government and the private sector.
 
-*   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary standard and policy to improve the cybersecurity of the U.S. critical infrastructure; provides a risk-based approach to managing cyber risks and is widely used as a baseline for GRC programs.
+*   **Title**: MITRE ATT&CK
+    *   **Type**: Knowledge Base
+    *   **Author/Org**: MITRE
+    *   **URL**: https://attack.mitre.org/
+    *   **Description**: A curated knowledge base of adversary tactics and techniques observed in real-world intrusions, used to develop an organization's threat model and evaluate detection capabilities.
 
-*   **NIST SP 800-53: Security and Privacy Controls**
-    *   **Type:** Publication/Guidance
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** Provides a compendium of security and privacy controls designed to protect the confidentiality, integrity, and availability of information; essential for compliance with federal requirements and many industry standards.
+*   **Title**: OWASP Top 10 (2021)
+    *   **Type**: Standard
+    *   **Author/Org**: Open Web Application Security Project (OWASP)
+    *   **URL**: https://owasp.org/www-project-top-ten/
+    *   **Description**: The industry-standard benchmark identifying the most critical web application security risks, helping organizations and developers prioritize remediation efforts.
 
-*   **OWASP Top 10**
-    *   **Type:** Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A critical document for understanding top security weaknesses in web applications; serves as a shared foundation for web application security and guides risk assessment in application development and compliance efforts.
+*   **Title**: CIS Benchmarks
+    *   **Type**: Configuration Guide
+    *   **Author/Org**: Center for Internet Security (CIS)
+    *   **URL**: https://www.cisecurity.org/benchmarks
+    *   **Description**: Comprehensive, security-driven baseline configuration guides for operating systems, networking equipment, and common software to reduce attack surface.
 
-*   **CIS Controls (v8)**
-    *   **Type:** Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** An prioritized set of specific cybersecurity best practices that establish an organizational baseline of cyber defense, helping to mitigate common threats and align with regulatory requirements like HIPAA and GDPR.
+*   **Title**: NIST SP 800-53 Rev. 5
+    *   **Type**: Publication/Standard
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description**: A comprehensive catalog of security and privacy controls applicable to all federal systems, widely adopted by private sector organizations for compliance mapping.
 
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations; used to inform cyber threat detection and response strategies within GRC frameworks.
+*   **Title**: SANS Cybersecurity Controls
+    *   **Type**: Framework
+    *   **Author/Org**: SANS Institute
+    *   **URL**: https://www.sans.org/cyber-security-controls/
+    *   **Description**: A comprehensive framework of security and cyber controls designed to help organizations meet their risk tolerance and compliance obligations with a common vocabulary.
 
-*   **SANS SEC Mini: Risk Assessment**
-    *   **Type:** Training/Certification Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/secmini/risk-assessment/
-    *   **Description:** A self-paced, video-based course that provides foundational skills in identifying, assessing, and mitigating security risks, supporting GRC maturity and compliance auditing.
+*   **Title**: NIST SP 800-171
+    *   **Type**: Standard
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/publications/detail/sp/800-171/final
+    *   **Description**: The required set of security controls for protecting Controlled Unclassified Information (CUI) in non-federal systems, often required for defense contractors.
 
-*   **ISO/IEC 27001 Implementation Guidance**
-    *   **Type:** Standard/Document
-    *   **Author/Org:** International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC)
-    *   **URL:** https://www.iso.org/iso-27001-information-security.html
-    *   **Description:** The standard for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS); widely adopted globally for GRC certification and compliance.
+*   **Title**: CIS Controls v8
+    *   **Type**: Best Practice Set
+    *   **Author/Org**: Center for Internet Security (CIS)
+    *   **URL**: https://www.cisecurity.org/controls
+    *   **Description**: A prioritized set of foundational actions that collectively create a layered defense to protect against today’s most prevalent and opportunistic cyber threats.
 
-*   **OWASP Software Assurance Maturity Model (SAMM)**
-    *   **Type:** Framework
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-samm/
-    *   **Description:** Provides an objective, business-risk-based method for evaluating and improving the security aspects of a software development lifecycle, aiding in governance of development processes.
+*   **Title**: OWASP ASVS (Application Security Verification Standard)
+    *   **Type**: Standard
+    *   **Author/Org**: Open Web Application Security Project (OWASP)
+    *   **URL**: https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description**: A comprehensive and extensible standard for assessing application security in a repeatable and auditable manner, providing a framework for application security testing.
 
-*   **CIS Benchmarks**
-    *   **Type:** Configuration Guidelines
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks
-    *   **Description:** Free, community-developed, expert-reviewed security configuration baselines for operating systems, cloud services, and applications; used to harden environments and ensure compliance with security policies.
-
-*   **NIST SP 800-37: Risk Management Framework (RMF)**
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/37/r2/final
-    *   **Description:** An iterative, six-step process that integrates information security risk management into system development lifecycle activities; specifically designed for federal systems but applicable broadly for structured GRC implementation.
+*   **Title**: Microsoft Security Documentation
+    *   **Type**: Vendor Documentation
+    *   **Author/Org**: Microsoft
+    *   **URL**: https://learn.microsoft.com/en-us/security/
+    *   **Description**: Official documentation detailing how to secure Microsoft solutions, including identity management, device security, and compliance offerings, essential for organizations in the Microsoft ecosystem.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

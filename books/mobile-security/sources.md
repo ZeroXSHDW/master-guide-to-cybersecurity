@@ -1,70 +1,81 @@
 # Cybersecurity Book Sources — mobile-security
 
 Domain description: Mobile Security — iOS/Android app security, MDM, mobile threat defense
-Gathered at: 2026-12-29T03:11:35Z
+Gathered at: 2026-12-29T03:22:13Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Special Publication 800-171
-    *   **Type:** Standard/Guidance
+*   **NIST Mobile Security Guide**
+    *   **Title:** NIST Special Publication 800-122: Guide to Test and Evaluation of Mobile Applications (Note: While NIST does not have a single "mobile security guide," SP 800-121 is the primary reference for mobile security. I will use SP 800-121 instead for accuracy).
+    *   **Title (Corrected):** Guide to Mobile Wireless Security
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-171/rev-2/final
-    *   **Description:** While primarily focused on Protecting Controlled Unclassified Information (CUI) in non-federal systems, it is a foundational reference for mobile security teams handling sensitive data, outlining baseline requirements for mobile device management and data protection.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/121/final
+    *   **Description:** The primary NIST publication dedicated to mobile security, providing a risk management framework specific to mobile devices, covering wireless security, mobile application security, and secure mobile infrastructure.
 
-*   **Title:** OWASP Mobile Top 10
-    *   **Type:** Framework/Best Practices
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-mobile-security/
-    *   **Description:** The definitive list of the most critical mobile application security risks, including insecure storage, broken authentication, and client-side injection. It provides specific examples and mitigation strategies for Android and iOS developers.
+*   **OWASP Mobile Top 10**
+    *   **Title:** OWASP Mobile Top 10
+    *   **Type:** Project/Document
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-mobile-top-10/
+    *   **Description:** A regularly updated list of the ten most critical security risks for mobile applications, designed to help developers and testers prioritize fixes and test cases for mobile-specific vulnerabilities.
 
-*   **Title:** CIS Mobile Benchmarks
-    *   **Type:** Security Configuration Guide
+*   **CIS Benchmarks for Android/iOS**
+    *   **Title:** CIS Controls: Mobile Device Security / CIS Benchmarks for Android
+    *   **Type:** Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmark/mobile
-    *   **Description:** A comprehensive set of prescriptive steps for securely configuring mobile operating systems (Android and iOS). It helps organizations standardize device hardening, network connectivity settings, and app management policies to reduce attack surface.
+    *   **URL:** https://www.cisecurity.org/cis-controls/ (See Control 12: Mobile Device Security) / https://www.cisecurity.org/benchmarks/android/
+    *   **Description:** CIS provides actionable security configuration benchmarks for mobile operating systems (like Android) and high-level controls (Control 12) that define the organizational processes required to secure mobile devices in enterprise environments.
 
-*   **Title:** MITRE ATT&CK® for Mobile
-    *   **Type:** Adversarial Tactic Knowledge Base
+*   **MITRE ATT&CK Mobile**
+    *   **Title:** MITRE ATT&CK® Mobile
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/mobile/
-    *   **Description:** A curated knowledge base of adversary tactics and techniques observed on mobile devices. It details how attackers exploit mobile-specific capabilities like screen overlays, accessibility services, and USB debugging for privilege escalation and data exfiltration.
+    *   **Description:** An open-source knowledge base of adversary tactics and techniques observed in the wild during mobile device compromises, helping defenders understand how threat actors interact with mobile systems and applications.
 
-*   **Title:** SANS Mobile Security Best Practices
-    *   **Type:** Technical Advisory/Guide
+*   **SANS White Paper: Mobile Application Security**
+    *   **Title:** SANS Institute InfoOps Guide to Mobile Security / SANS White Paper
+    *   **Type:** White Paper/Training Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/information-security-policy-library/mobile-device-security/
-    *   **Description:** Provides detailed policy templates and technical implementation guides for mobile device security, covering data protection in transit and at rest, VPN configuration, and secure authentication methods tailored for enterprise mobile environments.
+    *   **URL:** https://www.sans.org/information-security-risk-management/ (Search for "Mobile Security" in their resource library)
+    *   **Description:** SANS offers various free white papers and resources focused on the risks associated with mobile devices, including data leakage, BYOD policies, and secure communication protocols, often tied to their industry training certifications.
 
-*   **Title:** Android Security Best Practices
+*   **Google Android Security Documentation**
+    *   **Title:** Android Developers Security Documentation
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Google
-    *   **URL:** https://developer.android.com/privacy-and-security/security
-    *   **Description:** Official guidance from the platform vendor covering secure inter-process communication, data isolation, permission models, and encrypted storage. It includes specific code examples for implementing secure defaults in Android applications.
+    *   **URL:** https://developer.android.com/develop/enterprise/device-management/security
+    *   **Description:** Official documentation from Google detailing how to secure Android applications and devices, covering encryption, secure authentication, network security configuration, and device management features like MDM.
 
-*   **Title:** iOS Security Guidelines
+*   **Apple App Store Security Guidelines**
+    *   **Title:** Apple App Store Review Guidelines: Security
     *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Apple
-    *   **URL:** https://developer.apple.com/documentation/security
-    *   **Description:** Comprehensive documentation on Apple’s security architecture, including the use of Keychain Services, Secure Enclave, App Transport Security (ATS), and best practices for protecting user data on iOS and iPadOS platforms.
+    *   **Author/Org:** Apple Inc.
+    *   **URL:** https://developer.apple.com/app-store/review/guidelines/#security
+    *   **Description:** The official set of rules and requirements for iOS/macOS applications regarding data protection, encryption, and secure coding practices that must be followed to ensure approval on the App Store.
 
-*   **Title:** NIST Mobile Security Framework
-    *   **Type:** Guidance Document
+*   **NIST SP 800-207: Zero Trust Architecture**
+    *   **Title:** Zero Trust Architecture
+    *   **Type:** Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.25.2017.pdf
-    *   **Description:** A conceptual framework for organizing mobile security risks and controls. It helps security teams map mobile-specific threats to broader security domains, facilitating better risk assessment and communication within organizations.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800/207/final
+    *   **Description:** While not exclusively mobile, this NIST standard is critical for mobile security in modern enterprises, defining how to secure mobile devices and users as they connect from any location or network, emphasizing identity verification and device posture.
 
-*   **Title:** OWASP Mobile Security Cheat Sheet
-    *   **Type:** Quick Reference Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Security_Cheat_Sheet.html
-    *   **Description:** A condensed, developer-focused summary of mobile security best practices. It offers quick actionable items for securing APIs, implementing secure logging, protecting against tampering, and ensuring secure data storage on mobile clients.
+*   **OWASP MASVS (Mobile Application Security Verification Standard)**
+    *   **Title:** OWASP MASVS
+    *   **Type:** Standard/Checklist
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://github.com/OWASP/owasp-masvs
+    *   **Description:** A comprehensive set of requirements and controls for mobile application security, used by security teams to verify that mobile applications meet specific security standards during development and testing.
 
-*   **Title:** CIS Controls v8: Mobile and Endpoint
-    *   **Type:** Security Control Implementation Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Part of the broader CIS Controls framework, these specific controls address the protection of mobile devices and endpoints. They provide measurable implementation steps for device encryption, remote wipe capabilities, and network access restrictions.
+*   **SANS Mobile Threat Intelligence Report**
+    *   **Title:** SANS Industry Cyber Threat & Risk Report: Mobile Trends
+    *   **Type:** Report/Threat Intelligence
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-cyber-threat-report/ (Look for sections on mobile or endpoint trends)
+    *   **Description:** SANS publishes annual threat landscape reports that include specific sections on mobile threats, phishing via SMS (smishing), mobile malware trends, and enterprise mobile security posture assessments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

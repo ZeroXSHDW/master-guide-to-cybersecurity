@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T03:09:39Z
+Gathered at: 2026-12-29T03:18:58Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for application security, focusing on the requested organizations and types:
+*   **Title:** OWASP Top 10 (2021)
+    *   **Type:** Framework/Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A critical document for web application security that represents a consensus about the most critical security risk factors for web applications. It is used by developers, architects, managers, and organizations to understand the importance of secure development.
 
-*   **OWASP Top 10**
-    *   **Type:** Security Standard/Document
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A widely recognized initiative to improve the security of web applications by identifying and ranking the most critical security risks. It serves as a baseline for developers and security professionals to focus on high-impact vulnerabilities.
-
-*   **NIST Special Publication 800-218: Secure by Design: Applying Security in the SDLC**
-    *   **Type:** Government Publication/Guide
+*   **Title:** NIST SP 800-53 Rev 5: Security and Privacy Controls
+    *   **Type:** Guideline/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SP/NIST.SP.800-218.pdf](https://nvlpubs.nist.gov/nistpubs/SP/NIST.SP.800-218.pdf)
-    *   **Description:** A comprehensive guide that describes how to embed security into the software development lifecycle (SDLC). It provides best practices for designing secure software and managing security risks from inception through retirement.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** Provides a catalog of foundational and high-function security and privacy controls for federal information systems and organizations. It is essential for compliance and risk management, detailing how to apply controls to mitigate risks associated with application deployment and operation.
 
-*   **CIS Controls**
-    *   **Type:** Security Baseline
+*   **Title:** OWASP Testing Guide v4.2
+    *   **Type:** Handbook/Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-testing-guide/
+    *   **Description:** A framework for defining an application security testing program. It provides a list of the most important threats against web applications and guidance on how to test for them, including manual and automated testing methods.
+
+*   **Title:** CIS Controls v8 (Implementation of 18 Safeguards)
+    *   **Type:** Framework/Best Practice
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls/](https://www.cisecurity.org/controls/)
-    *   **Description:** A set of priority, prescriptive controls for reducing risk of cyber incidents. While often used for infrastructure, many controls (like those for logging, patching, and configuration management) directly apply to securing application hosting environments and development practices.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** Provides a prioritized, risk-based approach to information security program management. While broader than just application security, its specific controls regarding software development and deployment (e.g., Secure Configuration, Vulnerability Management) are critical for securing applications in enterprise environments.
 
-*   **MITRE ATT&CK Framework (Mobile & Cloud)**
-    *   **Type:** Threat Model/Knowledge Base
+*   **Title:** MITRE CWE (Common Weakness Enumeration)
+    *   **Type:** Knowledge Base/Dictionary
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations. It helps teams understand how attacks against application layers (APIs, web interfaces) can be mapped to specific threat models and informs security control testing.
+    *   **URL:** https://cwe.mitre.org/
+    *   **Description:** A list of software and system security weaknesses. It is a standard for classifying application-level vulnerabilities and weaknesses, serving as a taxonomy for discussing and identifying the "types" of flaws in software code.
 
-*   **OWASP Testing Guide v4.2**
-    *   **Type:** Methodology/Documentation
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
-    *   **Description:** A detailed guide for testing web applications for security flaws. It covers technical testing methodologies for common vulnerabilities, including authentication, authorization, injection, and business logic flaws, intended for manual testers and security engineers.
-
-*   **SANS Application Security Checklist**
-    *   **Type:** Assessment Tool/Checklist
+*   **Title:** SANS Secure Code Review and Assessment Program
+    *   **Type:** Training/Certification/Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/checklists/](https://www.sans.org/checklists/)
-    *   **Description:** SANS offers various checklists and guides that help teams assess their application security posture. These resources provide actionable steps to identify gaps in coding standards, code review processes, and secure deployment practices.
+    *   **URL:** https://www.sans.org/secure-code/
+    *   **Description:** Offers educational courses and resources focused on application security, specifically secure code review techniques. It provides methodologies for identifying and remediating security flaws in source code, bridging the gap between developers and security teams.
 
-*   **OWASP API Security Top 10**
-    *   **Type:** Security Standard
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-api-security/](https://owasp.org/www-project-api-security/)
-    *   **Description:** Specifically addresses the unique security challenges of API-based architectures. It identifies the top 10 threats to API security, helping developers and architects design, build, and test secure API applications.
+*   **Title:** NIST SP 800-161: Cybersecurity Continuous Diagnostics and Compliance Program (CD3P)
+    *   **Type:** Standard/Guideline
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161.pdf
+    *   **Description:** Provides a comprehensive guide for the cybersecurity program and process required to support the CD3P. It addresses the need for continuous monitoring and risk management, including the security of software development and supply chain aspects of applications.
 
-*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
-    *   **Type:** Control Catalog
-    *   **Author/Org:** NIST
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-    *   **Description:** A comprehensive list of security and privacy controls that can be tailored for use in developing security and privacy plans. Application-specific controls can be derived from this catalog to ensure comprehensive coverage of secure coding and deployment.
+*   **Title:** OWASP API Security Top 10
+    *   **Type:** Document/List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-api-security/
+    *   **Description:** Specifically focused on API security, this resource lists the top ten most critical security risks associated with API development. It is highly relevant for modern application architectures that rely on microservices and API-based communication.
 
-*   **OWASP Cheat Sheet Series**
-    *   **Type:** Practical Guidance/Documentation
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://cheatsheetseries.owasp.org/](https://cheatsheetseries.owasp.org/)
-    *   **Description:** A collection of concise, high-value resources for software developers, security engineers, and architects. Each cheat sheet focuses on a specific security domain (e.g., SQL Injection Prevention, Authentication, Access Control) and provides actionable, code-level advice.
+*   **Title:** Microsoft Application Security Guidance (ASLG)
+    *   **Type:** Vendor Documentation/Standard
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/architecture/
+    *   **Description:** The Application Security Lifecycle Guidance (ASLG) provides a structured approach to managing application security throughout the development process. It is a vendor-specific (but industry-adopted) standard that helps in designing, building, and testing secure applications.
 
-*   **GitHub Security Documentation (Official)**
-    *   **Type:** Vendor Documentation/Best Practices
-    *   **Author/Org:** GitHub (Microsoft)
-    *   **URL:** [https://docs.github.com/en/code-security](https://docs.github.com/en/code-security)
-    *   **Description:** Official documentation from a major platform detailing built-in security features for software development. Covers code scanning, dependency graph, and secret scanning, providing guidance on how to integrate these vendor-specific tools into secure application development workflows.
+*   **Title:** OWASP Dependency-Check
+    *   **Type:** Tool/Software
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-dependency-check/
+    *   **Description:** A software tool that detects publicly disclosed security vulnerabilities in project dependencies. It integrates into build tools and CI/CD pipelines, making it a practical resource for developers to identify and remediate vulnerable libraries used in their applications.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

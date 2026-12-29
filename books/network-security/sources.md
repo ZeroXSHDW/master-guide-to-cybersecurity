@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T03:09:30Z
+Gathered at: 2026-12-29T03:18:50Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Framework / Guideline
+*   **NIST SP 800-41 (r3) - Guidelines on Firewalls and Firewall Policy**
+    *   **Type:** Standard / Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary set of guidelines and standards for organizations to better manage and reduce cybersecurity risk, including specific profiles for network security infrastructure.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-41/r3/final](https://csrc.nist.gov/publications/detail/sp/800-41/r3/final)
+    *   **Description:** Provides guidance for the design and deployment of firewalls to protect network security, including rules for configuration, management, and maintenance.
 
 *   **OWASP Top 10**
-    *   **Type:** Document / List
+    *   **Type:** Best Practices / Risk Framework
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** While primarily focused on web application security, it provides critical context for network-level protections against common vulnerabilities like injection and broken access control that impact network perimeters.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A widely recognized awareness document for web application security that identifies the most critical security risks, such as broken access control and cryptographic failures.
 
-*   **CIS Controls**
-    *   **Type:** Best Practices / Framework
+*   **CIS Controls v8**
+    *   **Type:** Framework / Best Practices
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of critical actions that, when combined, form a comprehensive security program. Includes specific controls for network monitoring, segmentation, and access management.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A set of cyberdefense best practices and technical controls, ranked by risk, to secure and defend IT systems and enterprise networks against attacks.
 
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base / Matrix
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base / Tactic & Technique
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org
-    *   **Description:** A globally accessible source of information and patterns regarding adversary tactics and techniques. It helps in detecting and mitigating network-based attacks by mapping them to known adversary behaviors.
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** An adversary tactics and techniques knowledge base derived from real-world observations, used to describe attacker behavior and guide defensive detection and response.
 
-*   **SANS Top 20 Internet Security Risks**
-    *   **Type:** Report / List
+*   **SANS Top 25**
+    *   **Type:** Best Practices / Benchmark
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-20-internet-security-risks/
-    *   **Description:** An annual survey identifying the most significant security risks faced by organizations, providing insights into network-related threats like DDoS, zero-day exploits, and misconfigured systems.
+    *   **URL:** [https://www.sans.org/top25/](https://www.sans.org/top25/)
+    *   **Description:** A list of the top 25 most critical security weaknesses in software development, providing actionable guidance for developers and security professionals to remediate vulnerabilities.
 
-*   **Cisco Network Security Resources**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/site/us/en/products/security/index.html
-    *   **Description:** Comprehensive documentation, configuration guides, and threat intelligence for Cisco’s network security devices (ASA, FTD, ISE), including best practices for securing network infrastructure.
-
-*   **Palo Alto Networks Cyber Range**
-    *   **Type:** Training / Lab Environment
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** https://cyberrange.paloaltonetworks.com
-    *   **Description:** An official resource providing simulated network environments for hands-on security operations training, including firewall configuration, IDS/IPS tuning, and threat investigation.
-
-*   **NIST SP 800-41 (Guidelines on Firewalls and Firewall Policy)**
-    *   **Type:** Special Publication / Guide
+*   **NIST Cybersecurity Function - Network Security**
+    *   **Type:** Framework / Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/41/final
-    *   **Description:** A detailed guide on the proper use of firewalls in network security, covering architectural considerations, policy management, and operational procedures.
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/lpubs/CyberFramework/2018/NIST-Cybersecurity-Framework-1.1.pdf](https://nvlpubs.nist.gov/nistpubs/lpubs/CyberFramework/2018/NIST-Cybersecurity-Framework-1.1.pdf)
+    *   **Description:** A comprehensive framework for managing cybersecurity risk that includes specific profiles and implementation tiers for network security within the "Protect" and "Respond" functions.
 
-*   **OWASP Network Security Cheat Sheet**
-    *   **Type:** Reference / Guide
+*   **OWASP API Security Top 10**
+    *   **Type:** Best Practices / Risk Framework
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html
-    *   **Description:** A concise guide for developers and security professionals on implementing secure network protocols, handling TLS/SSL, and protecting against common network-level attacks.
+    *   **URL:** [https://owasp.org/www-project-api-security/](https://owasp.org/www-project-api-security/)
+    *   **Description:** Focuses on the security challenges specific to API development, detailing the top 10 risks such as broken object level authorization and excessive data exposure.
 
-*   **Microsoft Security Baseline**
-    *   **Type:** Configuration Guide
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security-compliance/
-    *   **Description:** Official documentation for securing Microsoft environments, including guidelines for network isolation, identity protection, and endpoint security integration within corporate networks.
+*   **CIS Benchmarks for Network Devices**
+    *   **Type:** Benchmark / Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://benchmarks.cisecurity.org/](https://benchmarks.cisecurity.org/)
+    *   **Description:** A collection of actionable hardening guidance for a variety of network devices and operating systems, including Cisco IOS, Juniper, and Linux, to reduce attack surface.
+
+*   **MITRE Engage (Cyber Triage)**
+    *   **Type:** Tool / Incident Response
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://engage.mitre.org/](https://engage.mitre.org/)
+    *   **Description:** A web-based application that facilitates a structured triage of a suspected security incident, helping to determine the nature of the event and potential next steps for network security teams.
+
+*   **NIST SP 800-92 - Guide to IP Network Security Monitoring**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-92/final](https://csrc.nist.gov/publications/detail/sp/800-92/final)
+    *   **Description:** Describes a general-purpose model for IP network security monitoring, including the types of events to be monitored and the actions to be taken, aiding in network intrusion detection.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
