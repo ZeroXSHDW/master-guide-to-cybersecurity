@@ -2,6 +2,16 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.5.0] - 2026-12-29
+
+### Added
+- Per-domain review passes in `compile-master.sh --review`: each of the 18 domains gets a short excerpt (up to 1,200 chars), a bounded 25s call, and one retry with 3s backoff for transient rate limits
+- `compiled/review-log.md` now includes both the 3 sampled windows and a `## Per-Domain Reviews` section (18 entries)
+- `llm_chat` accepts an optional per-call timeout so per-domain calls stay bounded
+
+### Verified
+- A full review pass completes in ~52s with 3 windows and 18/18 domain reviews, 0 unavailable
+
 ## [1.4.0] - 2026-12-29
 
 ### Added

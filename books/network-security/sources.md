@@ -1,72 +1,80 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T01:10:59Z
+Gathered at: 2026-12-29T01:15:01Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for network security, focusing on the requested organizations:
-
-*   **Title:** NIST Network Security Framework
-    *   **Type:** Standard/Guidance
+*   **NIST SP 800-53 Rev 5**
+    *   **Title:** Security and Privacy Controls for Information Systems and Organizations
+    *   **Type:** Framework/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** The NIST Cybersecurity Framework provides a voluntary set of guidelines and best practices for managing cybersecurity-related risks, including specific focus on network and infrastructure security.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A comprehensive catalog of security and privacy controls that provide a common, trusted, and organizationally consistent set of security controls for federal information systems and organizations.
 
-*   **Title:** CIS Network Devices Controls Benchmark
-    *   **Type:** Best Practice Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/network
-    *   **Description:** A collection of best practice configurations for common network devices (routers, switches, firewalls) to secure them against known vulnerabilities and misconfigurations.
-
-*   **Title:** MITRE ATT&CK Network Initial Access Techniques
-    *   **Type:** Adversarial Tactics
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/techniques/T1190/
-    *   **Description:** Documents how adversaries gain initial access to networks, providing defenders with a framework to understand and detect threats targeting network perimeter and internal segments.
-
-*   **Title:** OWASP ASVS (Application Security Verification Standard) - Network Security Controls
-    *   **Type:** Security Standard
+*   **OWASP Top 10**
+    *   **Title:** The Project to Identify the Top 10 Most Critical Application Security Risks
+    *   **Type:** Framework/Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** While application-focused, the OWASP ASVS includes specific sections on securing network components, ensuring secure communication, and protecting against common network-based attacks targeting web applications.
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** An awareness document for developers and web application security engineers representing a general baseline of knowledge about application security.
 
-*   **Title:** NIST SP 800-41: Guidelines on Firewalls and Firewall Policy
-    *   **Type:** Technical Guidance Document
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/sp800-41.pdf
-    *   **Description:** An older but foundational NIST publication that provides detailed guidance on firewall selection, implementation, and policy management to secure network boundaries.
-
-*   **Title:** CIS Critical Security Controls
-    *   **Type:** Security Framework
+*   **CIS Controls v8**
+    *   **Title:** CIS Controls: The Essential Building Blocks for Cybersecurity
+    *   **Type:** Best Practices/Standard
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of actions to defend against the most prevalent threats. Controls like "Control 13: Network Infrastructure Management" and "Control 14: Network Monitoring and Defense" are directly relevant to network security.
+    *   **Description:** A prioritized set of specific cybersecurity actions for organizations of any size, designed to prevent the most common and impactful cyber attacks.
 
-*   **Title:** SANS Top 25 Most Dangerous Software Flaws - Network-Focused Flaws
-    *   **Type:** Threat List
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-25-software-flaws/
-    *   **Description:** While focused on software, this list highlights flaws like "Improper Neutralization of Input" and "Cross-Site Scripting" that have significant network-level impacts and exploitation vectors.
+*   **MITRE ATT&CK**
+    *   **Title:** Adversary Tactic and Technique Knowledge Base
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information about the tactics and techniques observed being used by real-world adversaries in cyber intrusions.
 
-*   **Title:** NIST SP 800-123: Guide for Integrating Information Technology into the System Development Life Cycle
-    *   **Type:** Technical Guidance Document
+*   **SANS Top 20 Critical Security Controls (v4)**
+    *   **Title:** SANS Top 20 Critical Security Controls
+    *   **Type:** Framework
+    *   **Author/Org:** SANS Research Team
+    *   **URL:** https://www.sans.org/top20-initiative/top-20-csc/
+    *   **Description:** A framework designed to give organizations a clear and measurable way to identify and mitigate the most common and impactful cyber attacks.
+
+*   **NIST SP 800-115**
+    *   **Title:** Guide to Conducting a Risk Assessment
+    *   **Type:** Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-123/final
-    *   **Description:** Provides guidance on how to incorporate secure networking practices and considerations into the entire system development lifecycle, ensuring network security is designed-in, not an afterthought.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
+    *   **Description:** Provides guidance for assessing the risk to organizational operations and assets, resulting from the operation of information systems, and for selecting appropriate safeguards.
 
-*   **Title:** Cisco Security Documentation (Official Vendor Docs)
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/c/en/us/td/docs/security/index.html
-    *   **Description:** Comprehensive official documentation for Cisco's networking and security products (firewalls, switches, routers), including configuration guides, best practices, and security feature explanations.
+*   **OWASP Testing Guide v4**
+    *   **Title:** OWASP Web Security Testing Guide (WSTG)
+    *   **Type:** Technical Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A comprehensive testing guide that provides a technical process and techniques to be used by individuals seeking to test web applications for security defects.
 
-*   **Title:** Fortinet Security Documentation (Official Vendor Docs)
+*   **CIS Benchmark: Internet Firewalls**
+    *   **Title:** CIS Internet Firewalls Benchmark
+    *   **Type:** Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmark/internet_firewalls
+    *   **Description:** Provides security configuration recommendations for internet firewalls, helping organizations improve their baseline security and reduce the attack surface.
+
+*   **Microsoft Defender for Cloud**
+    *   **Title:** Microsoft Defender for Cloud Documentation
     *   **Type:** Vendor Documentation
-    *   **Author/Org:** Fortinet
-    *   **URL:** https://docs.fortinet.com/
-    *   **Description:** Official documentation for Fortinet's firewall and network security appliances, covering configuration, management, and security policies, providing detailed, product-specific network security guidance.
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/azure/defender-for-cloud/
+    *   **Description:** Official documentation for Microsoft's cloud-native unified security posture management tool, which includes information on its capabilities for protecting cloud resources.
+
+*   **AWS Security Best Practices**
+    *   **Title:** AWS Well-Architected Framework Security Pillar
+    *   **Type:** Best Practices
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/security-pillar.html
+    *   **Description:** Official documentation detailing AWS's recommended security practices, covering topics such as infrastructure security, data protection, and incident management.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -48,12 +48,13 @@ log() { echo "[$(ts)] $*"; }
 # Prints the assistant message content, or an empty string on failure.
 llm_chat() {
   local prompt="$1"
+  local max_time="${2:-$REVIEW_TIMEOUT}"
   local body resp
   body="$(python3 -c '
 import json, sys
 print(json.dumps({"model": "auto", "messages": [{"role": "user", "content": sys.argv[1]}]}))
 ' "$prompt")"
-  resp="$(curl -sS --max-time "$REVIEW_TIMEOUT" \
+  resp="$(curl -sS --max-time "$max_time" \
       -H "Authorization: Bearer $API_KEY" \
       -H "Content-Type: application/json" \
       -d "$body" \
@@ -281,16 +282,49 @@ _review unavailable for this window._
 "
       fi
     done
+    # Per-domain reviews: short excerpts, bounded per-call timeout, so every
+    # domain gets feedback without a single oversized prompt.
+    domain_sections=""
+    for domain in "${DOMAIN_ORDER[@]}"; do
+      src="$PROJECT_DIR/books/$domain/sources.md"
+      [ -f "$src" ] || continue
+      body="$(sed -n '/## Sources/,$p' "$src" | tail -n +2 | head -c 1200)"
+      [ -n "$body" ] || body="$(head -c 1200 "$src")"
+      domain_prompt="You are editing a cybersecurity domain section. Review this excerpt from the $domain section of a master guide. Provide a concise list (max 120 words) of gaps, thin topics, or improvements. Do NOT rewrite. If the excerpt is insufficient, say so.
+
+EXCERPT:
+$body"
+      domain_review="$(llm_chat "$domain_prompt" 25)"
+      if [ -z "$domain_review" ]; then
+        # One retry with a short backoff to absorb transient rate limits.
+        sleep 3
+        domain_review="$(llm_chat "$domain_prompt" 25)"
+      fi
+      if [ -n "$domain_review" ]; then
+        domain_sections="${domain_sections}
+### Domain: $domain
+$domain_review
+"
+      else
+        domain_sections="${domain_sections}
+### Domain: $domain
+_review unavailable._
+"
+      fi
+    done
     {
       echo "# Master Guide Review Log"
       echo ""
       echo "Generated at: $(ts)"
-      echo "Guide size: ${master_chars} characters (multi-window report mode)"
+      echo "Guide size: ${master_chars} characters (multi-window + per-domain report mode)"
       echo "Windows: 3 x ${window} chars (beginning/middle/end)"
       echo ""
       printf '%s' "$report_sections"
+      echo ""
+      echo "## Per-Domain Reviews"
+      printf '%s' "$domain_sections"
     } > "$REVIEW_LOG"
-    log "  ✅ Multi-window review report saved to $REVIEW_LOG"
+    log "  ✅ Multi-window + per-domain review report saved to $REVIEW_LOG"
   else
     review_prompt="You are a senior cybersecurity architect and technical editor. Review the following compiled master guide to cybersecurity. Reorganize it for logical flow, add cross-references between related domains, ensure consistent formatting, fix any duplication, and produce a clean, well-structured final master guide. Keep all source attributions. Output the complete revised guide in markdown.
 
