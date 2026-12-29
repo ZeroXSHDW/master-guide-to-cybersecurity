@@ -3,8 +3,9 @@
 
 Behavior mirrors loop/compile-master.sh:
   - aggregates books/<domain>/sources.md into compiled/master-guide.md and index.md
-  - for guides >12,000 chars, writes a size-bounded review report to
-    compiled/review-log.md instead of an unreliable full rewrite
+  - writes compiled/coverage.md with per-domain entry counts and thin-domain flags
+  - for guides >12,000 chars, writes a 3-window (2,500 chars each) plus
+    per-domain review report to compiled/review-log.md instead of a rewrite
   - for small guides, attempts a full rewrite but only accepts it when it
     contains "## " sections and is at least half the original length
 """
@@ -12,6 +13,7 @@ Behavior mirrors loop/compile-master.sh:
 import http.client
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -29,7 +31,11 @@ DOMAIN_ORDER = [
 ]
 
 REVIEW_THRESHOLD = 12000
-EXCERPT_CHARS = 8000
+WINDOW_CHARS = 2500
+DOMAIN_EXCERPT_CHARS = 1200
+DOMAIN_TIMEOUT = 25
+DOMAIN_RETRY_DELAY = 3
+MIN_SOURCES = 5
 REVIEW_TIMEOUT = 180
 
 
@@ -64,6 +70,188 @@ def chat_completion(api_base, api_key, prompt, timeout=120):
 def rewrite_accepted(review, original):
     """A full rewrite is accepted only if it looks like a complete guide."""
     return bool(review) and "## " in review and len(review) >= len(original) // 2
+
+
+def file_title_count(path, min_sources=MIN_SOURCES):
+    """Count entries in a sources file, with a bold-title fallback."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            lines = f.read().splitlines()
+    except OSError:
+        return 0
+    count = sum(1 for line in lines if "**Title:**" in line)
+    if count < min_sources:
+        alt = sum(1 for line in lines if re.match(r"^\*+\s+\*\*", line))
+        if alt > count:
+            count = alt
+    return count
+
+
+def coverage_rows(project_dir, domain_order=DOMAIN_ORDER):
+    """Return (total, weak_domains, rows) for the coverage report."""
+    total = 0
+    rows = []
+    weak = []
+    for domain in domain_order:
+        src = os.path.join(project_dir, "books", domain, "sources.md")
+        titles = file_title_count(src) if os.path.exists(src) else 0
+        total += titles
+        status = " ⚠️ thin" if titles < MIN_SOURCES else ""
+        rows.append(f"| {domain} | {titles} |{status} |")
+        if titles < MIN_SOURCES:
+            weak.append(f"{domain} ({titles})")
+    return total, weak, rows
+
+
+def write_coverage(project_dir, ts, domain_order=DOMAIN_ORDER):
+    """Write compiled/coverage.md and return (total, weak_domains)."""
+    total, weak, rows = coverage_rows(project_dir, domain_order)
+    path = os.path.join(project_dir, "compiled", "coverage.md")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    lines = [
+        "# Coverage Report",
+        "",
+        f"Generated at: {ts}",
+        "",
+        "| Domain | Sources | Status |",
+        "|---|---|---|",
+    ]
+    lines.extend(rows)
+    lines.extend(["", f"**Total validated entries:** {total}"])
+    if weak:
+        lines.extend(["", f"**⚠️ Thin/missing domains:** {' '.join(weak)}"])
+    else:
+        lines.extend(["", f"**All domains meet the minimum of {MIN_SOURCES} sources.**"])
+    with open(path, "w") as f:
+        f.write("\n".join(lines) + "\n")
+    return total, weak
+
+
+def build_coverage_note(project_dir, ts, domain_order=DOMAIN_ORDER):
+    """Write coverage.md and return a one-line summary for logs."""
+    total, weak = write_coverage(project_dir, ts, domain_order)
+    if weak:
+        return f"{total} entries; thin/missing domains: {' '.join(weak)}"
+    return f"{total} entries; all domains meet the minimum of {MIN_SOURCES} sources"
+
+
+def review_windows(text, window=WINDOW_CHARS):
+    """Return (number, start, end) tuples for the three review windows."""
+    length = len(text)
+    if length <= REVIEW_THRESHOLD or window <= 0:
+        return []
+    starts = [0, (length - window) // 2, length - window]
+    return [(n, start, start + window) for n, start in enumerate(starts, start=1)]
+
+
+def domain_excerpt(src_path, limit=DOMAIN_EXCERPT_CHARS):
+    """Return the body after '## Sources', capped at limit characters."""
+    try:
+        with open(src_path, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        return ""
+    marker = "## Sources"
+    idx = text.find(marker)
+    if idx != -1:
+        rest = text[idx + len(marker):]
+        body = rest.split("\n", 1)[1] if "\n" in rest else ""
+        body = body.strip()
+    else:
+        body = text.strip()
+    if not body:
+        body = text.strip()
+    return body[:limit]
+
+
+def domain_excerpts(project_dir, domain_order=DOMAIN_ORDER):
+    """Yield (domain, excerpt) for every domain with a sources file."""
+    for domain in domain_order:
+        src = os.path.join(project_dir, "books", domain, "sources.md")
+        if not os.path.exists(src):
+            continue
+        yield domain, domain_excerpt(src)
+
+
+def write_report_log(path, ts, chars, coverage_note, sections, domain_sections):
+    """Write the multi-window + per-domain review report."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    text = (
+        "# Master Guide Review Log\n\n"
+        f"Generated at: {ts}\n"
+        f"Guide size: {chars} characters (multi-window + per-domain report mode)\n"
+        f"Windows: 3 x {WINDOW_CHARS} chars (beginning/middle/end)\n"
+        f"Coverage: {coverage_note}\n\n"
+    )
+    if sections:
+        text += "\n".join(sections) + "\n\n"
+    text += "## Per-Domain Reviews\n"
+    if domain_sections:
+        text += "\n".join(domain_sections) + "\n"
+    with open(path, "w") as f:
+        f.write(text)
+
+
+def run_review(api_base, api_key, master, project_dir, review_log, ts, review_timeout, coverage_note):
+    """Run the FreeLLMAPI review pass; return (note, new_master_or_None)."""
+    chars = len(master)
+    if chars > REVIEW_THRESHOLD:
+        sections = []
+        for number, start, end in review_windows(master):
+            prompt = (
+                "You are a senior cybersecurity architect and technical editor. "
+                f"Review excerpt {number}/3 (characters {start}-{end}) of a ~{chars}-character "
+                "master guide to cybersecurity. Provide a concise report (max 400 words) for this "
+                "section only: (1) thin or missing topics, (2) duplication or formatting "
+                "inconsistencies, and (3) cross-reference opportunities with other sections. "
+                "Do NOT rewrite the guide and do not assume content outside this excerpt. "
+                "List specific findings with domain references.\n\n"
+                f"EXCERPT:\n{master[start:end]}"
+            )
+            content = chat_completion(api_base, api_key, prompt, timeout=review_timeout)
+            if content:
+                sections.append(f"### Window {number}/3 (chars {start}-{end})\n{content}")
+            else:
+                sections.append(f"### Window {number}/3 (chars {start}-{end})\n_review unavailable for this window._")
+
+        domain_sections = []
+        for domain, excerpt in domain_excerpts(project_dir):
+            prompt = (
+                "You are editing a cybersecurity domain section. "
+                f"Review this excerpt from the {domain} section of a master guide. "
+                "Provide a concise list (max 120 words) of gaps, thin topics, or improvements. "
+                "Do NOT rewrite. If the excerpt is insufficient, say so.\n\n"
+                f"EXCERPT:\n{excerpt}"
+            )
+            content = chat_completion(api_base, api_key, prompt, timeout=DOMAIN_TIMEOUT)
+            if not content:
+                # One retry with a short backoff to absorb transient rate limits.
+                time.sleep(DOMAIN_RETRY_DELAY)
+                content = chat_completion(api_base, api_key, prompt, timeout=DOMAIN_TIMEOUT)
+            if content:
+                domain_sections.append(f"### Domain: {domain}\n{content}")
+            else:
+                domain_sections.append(f"### Domain: {domain}\n_review unavailable._")
+
+        write_report_log(review_log, ts, chars, coverage_note, sections, domain_sections)
+        return "report saved", None
+
+    prompt = (
+        "You are a senior cybersecurity architect and technical editor. Review the following "
+        "compiled master guide to cybersecurity. Reorganize it for logical flow, add "
+        "cross-references between related domains, ensure consistent formatting, fix any "
+        "duplication, and produce a clean, well-structured final master guide. Keep all source "
+        "attributions. Output the complete revised guide in markdown.\n\n"
+        f"CONTENT:\n{master}"
+    )
+    review = chat_completion(api_base, api_key, prompt, timeout=review_timeout)
+    if review and rewrite_accepted(review, master):
+        return "guide reorganized", review + "\n"
+    if review:
+        write_review_log(review_log, ts, chars, "guide", review)
+        return "rewrite rejected (kept compiled guide)", None
+    write_review_log(review_log, ts, chars, "guide", "")
+    return "skipped (no valid response)", None
 
 
 def read_body(src_path):
@@ -134,6 +322,7 @@ def build_master(ts, api_base):
 
 
 def write_review_log(path, ts, guide_chars, mode, content):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as f:
         f.write("# Master Guide Review Log\n\n")
         f.write(f"Generated at: {ts}\n")
@@ -178,57 +367,33 @@ def main():
     with open(index_path, "w") as f:
         f.write("\n".join(index_lines) + "\n")
 
+    coverage_note = build_coverage_note(PROJECT_DIR, ts)
     review_note = "not requested"
+    new_master = None
     if "--review" in sys.argv and api_key:
         print("Running FreeLLMAPI review pass...")
-        chars = len(master)
-        if chars > REVIEW_THRESHOLD:
-            mode = "report"
-            prompt = (
-                "You are a senior cybersecurity architect and technical editor. Review the compiled "
-                "master guide to cybersecurity for completeness, consistency, and logical flow. "
-                "Provide a concise review report (max 800 words) covering: (1) domains or topics that "
-                "appear thin or missing, (2) duplication or formatting inconsistencies, "
-                "(3) cross-reference opportunities between domains, and (4) recommendations for the "
-                "next gathering pass. Do NOT rewrite the entire guide; list specific findings with "
-                "domain/file references.\n\n"
-                f"CONTENT (excerpt; truncated to the first {EXCERPT_CHARS} chars):\n{master[:EXCERPT_CHARS]}"
-            )
-        else:
-            mode = "guide"
-            prompt = (
-                "You are a senior cybersecurity architect and technical editor. Review the following "
-                "compiled master guide to cybersecurity. Reorganize it for logical flow, add "
-                "cross-references between related domains, ensure consistent formatting, fix any "
-                "duplication, and produce a clean, well-structured final master guide. Keep all source "
-                "attributions. Output the complete revised guide in markdown.\n\n"
-                f"CONTENT:\n{master}"
-            )
-
-        review = chat_completion(api_base, api_key, prompt, timeout=review_timeout)
-        if review:
-            if mode == "report":
-                write_review_log(review_log, ts, chars, mode, review)
-                review_note = "report saved"
-                print("  ✅ Review report saved to compiled/review-log.md")
-            elif rewrite_accepted(review, master):
-                with open(master_path, "w") as f:
-                    f.write(review + "\n")
-                review_note = "guide reorganized"
-                print("  ✅ Review pass complete — master guide reorganized.")
-            else:
-                write_review_log(review_log, ts, chars, mode, review)
-                review_note = "rewrite rejected (kept compiled guide)"
-                print("  ⚠️  Review response rejected — keeping compiled guide.")
-        else:
-            review_note = "skipped (no valid response)"
+        review_note, new_master = run_review(
+            api_base, api_key, master, PROJECT_DIR, review_log, ts,
+            review_timeout, coverage_note,
+        )
+        if new_master is not None:
+            with open(master_path, "w") as f:
+                f.write(new_master)
+        if review_note == "report saved":
+            print("  ✅ Review report saved to compiled/review-log.md")
+        elif review_note == "guide reorganized":
+            print("  ✅ Review pass complete — master guide reorganized.")
+        elif review_note == "skipped (no valid response)":
             print("  ⚠️  Review pass skipped — no valid response from FreeLLMAPI.")
+        else:
+            print("  ⚠️  Review response rejected — keeping compiled guide.")
 
     with open(build_log, "w") as f:
         f.write(f"Compile started: {ts}\n")
         f.write(f"Domains processed: {len(DOMAIN_ORDER)}\n")
         f.write(f"Master guide: {master_path}\n")
         f.write(f"Index: {index_path}\n")
+        f.write(f"Coverage: {coverage_note}\n")
         f.write(f"Review: {review_note}\n")
 
     print(f"Master guide: {master_path}")

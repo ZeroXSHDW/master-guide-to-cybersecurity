@@ -257,6 +257,11 @@ if [ "$DO_REVIEW" = "--review" ] && [ -n "$API_KEY" ]; then
 
   if [ "$master_chars" -gt 12000 ]; then
     window=2500
+    if [ -n "$weak_domains" ]; then
+      coverage_note="${total_titles} entries; thin/missing domains: ${weak_domains% }"
+    else
+      coverage_note="${total_titles} entries; all domains meet the minimum of ${MIN_SOURCES:-5} sources"
+    fi
     report_sections=""
     for w in 1 2 3; do
       case "$w" in
@@ -318,6 +323,7 @@ _review unavailable._
       echo "Generated at: $(ts)"
       echo "Guide size: ${master_chars} characters (multi-window + per-domain report mode)"
       echo "Windows: 3 x ${window} chars (beginning/middle/end)"
+      echo "Coverage: ${coverage_note}"
       echo ""
       printf '%s' "$report_sections"
       echo ""

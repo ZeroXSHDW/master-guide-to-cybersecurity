@@ -17,6 +17,7 @@ help:
 	@echo "  shellcheck - Run ShellCheck on loop scripts"
 	@echo "  coverage       - Run domain/compiled coverage tests"
 	@echo "  coverage-check - Recompile and fail if any domain is thin"
+	@echo "  parity         - Compile with Python and verify coverage"
 	@echo "  api-check      - Verify FreeLLMAPI is reachable (no restart)"
 	@echo "  check    - Run all checks (tests, py-check, shellcheck, coverage)"
 	@echo "  status   - Show project status"
@@ -61,6 +62,10 @@ coverage:
 
 coverage-check:
 	@bash loop/compile-master.sh --check
+
+parity:
+	@python3 src/compile.py
+	@bash tests/test_coverage.sh
 
 api-check:
 	@bash loop/ensure-api.sh --check

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T00:54:41Z
+Gathered at: 2026-12-29T01:20:01Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Title:** NIST Special Publication 800-131A: Guide to Cryptographic Algorithm and Key Size Transition
-    *   **Type:** Federal Standard / Technical Guide
+*   **Title:** FIPS 140-3 Security Requirements for Cryptographic Modules
+    *   **Type:** Standard/Specification
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131A.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131A.pdf)
-    *   **Description:** This authoritative document provides guidance on the transition from legacy cryptographic algorithms (like SHA-1 and MD5) to more secure, modern standards (like SHA-2/3). It is essential for compliance and long-term security planning for any organization handling sensitive data.
+    *   **URL:** https://csrc.nist.gov/pubs/fips/140/3/final
+    *   **Description:** Defines the security requirements for cryptographic modules, covering physical protection, key management, and self-tests. It is the primary standard used to validate cryptographic hardware and software implementations.
 
 *   **Title:** OWASP Cryptographic Storage Cheat Sheet
-    *   **Type:** Cheat Sheet / Best Practices
+    *   **Type:** Cheat Sheet/Guideline
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-    *   **Description:** Focused on protecting data at rest, this resource covers best practices for key management, secure hashing, and encryption storage mechanisms. It provides actionable advice for developers and security architects to prevent data leaks from databases and file systems.
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
+    *   **Description:** Provides practical guidance on storing credentials, API keys, and other sensitive data securely, including best practices for using salted hashes and key derivation functions.
 
-*   **Title:** CIS Benchmark: NIST Special Publication 800-53
-    *   **Type:** Security Control Framework / Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS) & NIST
-    *   **URL:** [https://www.cisecurity.org/](https://www.cisecurity.org/) *(Search for "SP 800-53" benchmarks)*
-    *   **Description:** While NIST 800-53 is the foundational control catalog, CIS provides industry-specific benchmark implementations of these controls. This resource helps organizations translate abstract cryptographic requirements (e.g., encryption of data in transit/rest) into specific, audit-ready technical configurations for their environment.
+*   **Title:** CIS Crypto Control Benchmark
+    *   **Type:** Benchmark/Control
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/crypto-control/
+    *   **Description:** A dedicated control within the CIS Controls framework that outlines how to encrypt data in storage and in transit, including key management and encryption algorithm selection.
 
-*   **Title:** MITRE ATT&CK: Cryptojacking
-    *   **Type:** Threat Knowledge Base / Tactic
+*   **Title:** MITRE ATT&CK – Cryptography and Security
+    *   **Type:** Knowledge Base/Matrix
     *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/techniques/T1496/](https://attack.mitre.org/techniques/T1496/)
-    *   **Description:** Although primarily focused on threat techniques, this entry and related ATT&CK matrix items illustrate how adversaries misuse cryptographic infrastructure, such as hijacking CPU cycles for mining or exploiting vulnerabilities in cryptographic libraries. It is vital for understanding the offensive side of cryptographic implementation flaws.
+    *   **URL:** https://attack.mitre.org/techniques/T1556/
+    *   **Description:** Details adversary tactics and techniques related to cryptographic manipulation, such as exploiting weak crypto implementations or intercepting TLS traffic (TLS-Interception).
 
-*   **Title:** SANS Read: 10 Things to Know About PKI
-    *   **Type:** Educational Article / Read
+*   **Title:** SANS Institute Cryptography Course Materials
+    *   **Type:** Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/information/10-things-to-know-about-pki/](https://www.sans.org/information/10-things-to-know-about-pki/)
-    *   **Description:** A concise, accessible overview of Public Key Infrastructure (PKI), which is the backbone of secure web communications (TLS/HTTPS). It explains key components like CA, CRL, and OCSP, making it a helpful resource for IT professionals needing a refresher on how digital trust is established cryptographically.
+    *   **URL:** https://www.sans.org/cyber-security-courses/cryptography/
+    *   **Description:** Overview of SANS’ specialized courses on practical cryptography, covering symmetric/asymmetric algorithms, PKI, and real-world implementation pitfalls. (Note: Detailed content often requires registration/purchase).
 
 *   **Title:** NIST SP 800-57 Part 1: Recommendation for Key Management
-    *   **Type:** Federal Standard / Recommendation
+    *   **Type:** Special Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/57/part1/r4/final](https://csrc.nist.gov/pubs/sp/800/57/part1/r4/final)
-    *   **Description:** This is the definitive guide on managing cryptographic keys throughout their lifecycle, from generation to destruction. It details key strength, key derivation functions, and security levels, providing the necessary framework for secure key management in enterprise environments.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/upd1/final
+    *   **Description:** Provides comprehensive recommendations for the cryptographic key lifecycle, including key generation, distribution, storage, rotation, and destruction.
 
-*   **Title:** Cloudflare Cryptography Reference
+*   **Title:** Mozilla PKI & CA Operation Best Practices
+    *   **Type:** Technical Documentation
+    *   **Author/Org:** Mozilla
+    *   **URL:** https://wiki.mozilla.org/CA/Ops
+    *   **Description:** Documents the operational procedures and security policies used by Mozilla’s internal CA and PKI infrastructure, offering deep insights into real-world certificate management.
+
+*   **Title:** OpenSSL Security Advisories and Documentation
     *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Cloudflare
-    *   **URL:** [https://developers.cloudflare.com/fundamentals/understand-http/encryption/](https://developers.cloudflare.com/fundamentals/understand-http/encryption/)
-    *   **Description:** This vendor documentation provides practical, up-to-date insights into TLS 1.3, certificate management, and encryption practices at the edge. It is particularly useful for understanding how major web infrastructure providers implement and secure cryptographic protocols in real-world, high-scale scenarios.
+    *   **Author/Org:** The OpenSSL Project
+    *   **URL:** https://www.openssl.org/news/secadv/
+    *   **Description:** Lists critical security vulnerabilities (SECADV) affecting OpenSSL, along with links to detailed man pages and coding guidelines for secure use of the library.
 
-*   **Title:** OWASP Cryptographic Key Management Cheat Sheet
-    *   **Type:** Cheat Sheet / Best Practices
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Key_Management_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Key_Management_Cheat_Sheet.html)
-    *   **Description:** Complements the NIST key management standard with a developer-centric perspective. It offers clear guidelines on how to securely generate, store, and rotate cryptographic keys in application code, helping to prevent common implementation errors that lead to security vulnerabilities.
+*   **Title:** Cloud Security Provider Cryptographic Guidelines (AWS/GCP/Azure)
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** AWS / Google Cloud / Microsoft Azure
+    *   **URL:** https://docs.aws.amazon.com/whitepapers/latest/securing-data-with-aws-cryptography-and-encryption-in-the-cloud.html
+    *   **Description:** While not a single URL, AWS’s whitepaper “Securing Data with AWS Cryptography” is a prominent official resource explaining how to apply encryption at rest and in transit in cloud environments. Similar resources exist for GCP (https://cloud.google.com/architecture/security-overview) and Azure.
 
-*   **Title:** NIST SP 800-130: Recommendation for Cryptographic Key Generation
-    *   **Type:** Federal Standard / Recommendation
+*   **Title:** NIST Post-Quantum Cryptography Standardization
+    *   **Type:** Research/Standardization
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/130/final](https://csrc.nist.gov/pubs/sp/800/130/final)
-    *   **Description:** This resource details the standards for generating cryptographic keys, including requirements for random number generators and entropy sources. It is critical for ensuring that the foundational input to all cryptographic systems is secure and unpredictable.
-
-*   **Title:** Let's Encrypt Documentation: Getting Started
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Let's Encrypt (a joint project of the Electronic Frontier Foundation, ICANN, and others)
-    *   **URL:** [https://letsencrypt.org/docs/](https://letsencrypt.org/docs/)
-    *   **Description:** While not a cryptographic algorithm document, this resource is indispensable for understanding the deployment and automation of X.509 certificates via ACME protocol. It demonstrates practical cryptographic application, focusing on the issuance and renewal of TLS certificates, which is a core component of modern internet security.
+    *   **URL:** https://csrc.nist.gov/projects/post-quantum-cryptography
+    *   **Description:** Details the ongoing efforts to standardize post-quantum cryptographic algorithms, including the selected algorithms (e.g., CRYSTALS-Kyber, CRYSTALS-Dilithium) and migration guidance.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

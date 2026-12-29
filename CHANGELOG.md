@@ -2,6 +2,19 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.6.0] - 2026-12-29
+
+### Added
+- `src/compile.py` parity with the bash compiler: 3 x 2,500-char review windows plus per-domain 1,200-char reviews (25s timeout, one retry with 3s backoff), and `compiled/coverage.md` generation
+- `health-check.sh --strict` exit codes, review-log completeness counters, and explicit degraded reasons (coverage report missing/stale, compiled guide missing)
+- CI hardening: aggregate `make check`, Python compile parity step, `compile-master.sh --check` coverage gate, and failure-placeholder checks on compiled artifacts
+- `tests/test_coverage.sh` coverage of per-domain review completeness (>=18), index/build artifacts, no failure placeholders, and coverage.md domain rows (63 assertions total)
+- `make parity` target for Python compilation plus coverage verification
+
+### Verified
+- Python `--review` end-to-end in an isolated copy: 3 windows, 18/18 domains, 0 unavailable, 63/63 coverage assertions
+- `make check` green: 14 unit tests, 19 bash assertions, 21 smoke assertions, ShellCheck clean, 63 coverage assertions
+
 ## [1.5.0] - 2026-12-29
 
 ### Added

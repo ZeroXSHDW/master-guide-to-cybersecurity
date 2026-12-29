@@ -51,7 +51,8 @@ else
 fi
 
 if [ -f "$PROJECT_DIR/compiled/review-log.md" ]; then
-  windows=$(grep -c '^### Window' "$PROJECT_DIR/compiled/review-log.md" 2>/dev/null || echo 0)
+  windows=$(grep -c '^### Window' "$PROJECT_DIR/compiled/review-log.md" 2>/dev/null || true)
+  windows=${windows:-0}
   if [ "$windows" -ge 3 ]; then
     pass "review-log.md contains $windows review windows"
   else
@@ -59,6 +60,60 @@ if [ -f "$PROJECT_DIR/compiled/review-log.md" ]; then
   fi
 else
   fail "review-log.md missing (run loop/compile-master.sh --review)"
+fi
+
+echo ""
+echo "=== Review Log Completeness ==="
+if grep -q '## Per-Domain Reviews' "$PROJECT_DIR/compiled/review-log.md" 2>/dev/null; then
+  domain_reviews=$(grep -c '^### Domain:' "$PROJECT_DIR/compiled/review-log.md" 2>/dev/null || true)
+  domain_reviews=${domain_reviews:-0}
+  if [ "$domain_reviews" -ge 18 ]; then
+    pass "review-log.md has per-domain reviews for $domain_reviews domains"
+  else
+    fail "review-log.md per-domain reviews incomplete ($domain_reviews domains)"
+  fi
+else
+  fail "review-log.md has no per-domain review section"
+fi
+
+echo ""
+echo "=== Index and Build Artifacts ==="
+if [ -f "$PROJECT_DIR/compiled/index.md" ]; then
+  pass "index.md exists"
+  index_entries=$(grep -c '^- \[' "$PROJECT_DIR/compiled/index.md" 2>/dev/null || true)
+  index_entries=${index_entries:-0}
+  if [ "$index_entries" -ge 18 ]; then
+    pass "index.md lists $index_entries domains"
+  else
+    fail "index.md has only $index_entries entries"
+  fi
+else
+  fail "index.md missing"
+fi
+
+if [ -f "$PROJECT_DIR/compiled/build.log" ]; then
+  pass "build.log exists"
+else
+  fail "build.log missing"
+fi
+
+if grep -q 'Gathering failed' "$PROJECT_DIR/compiled/master-guide.md" 2>/dev/null; then
+  fail "master-guide.md contains a failure placeholder"
+else
+  pass "master-guide.md has no failure placeholder"
+fi
+
+if [ -f "$PROJECT_DIR/compiled/coverage.md" ]; then
+  missing_cov=""
+  for dir in "$PROJECT_DIR"/books/*/; do
+    domain="$(basename "$dir")"
+    grep -q "^| ${domain} |" "$PROJECT_DIR/compiled/coverage.md" 2>/dev/null || missing_cov="$missing_cov $domain"
+  done
+  if [ -z "$missing_cov" ]; then
+    pass "coverage.md lists every domain"
+  else
+    fail "coverage.md missing domains:$missing_cov"
+  fi
 fi
 
 echo ""

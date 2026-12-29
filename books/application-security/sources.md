@@ -1,72 +1,80 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T00:47:22Z
+Gathered at: 2026-12-29T01:19:27Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for application security, focusing on major standards bodies, threat intelligence organizations, and industry leaders.
-
-*   **Title:** NIST SP 800-53 Revision 5: Security and Privacy Controls for Information Systems and Organizations
-    *   **Type:** Official Government Standard
+*   **NIST SP 800-53**
+    *   **Title:** Security and Privacy Controls for Federal Information Systems and Organizations
+    *   **Type:** Standard / Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/ipd
-    *   **Short Description:** A comprehensive set of security and privacy control catalogs used to protect the confidentiality, integrity, and availability of information. While broad, it provides the foundational controls required for securing web applications and systems in the U.S. federal government.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** A comprehensive catalog of security and privacy controls to protect federal information systems. While often cited for general compliance, its application security controls (like configuration management and input validation) are foundational for secure development.
 
-*   **Title:** OWASP Top 10 (2021)
-    *   **Type:** Industry Standard/Guideline
+*   **OWASP Application Security Verification Standard (ASVS)**
+    *   **Title:** OWASP Application Security Verification Standard (ASVS)
+    *   **Type:** Standard / Framework
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Short Description:** The most widely recognized document identifying the most critical web application security risks, such as Broken Access Control, Cryptographic Failures, and Injection. It serves as a baseline for securing applications and a common language for developers and security teams.
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** Provides a set of requirements for verifying the security of web applications. It serves as a foundation for security testing and verification activities, helping teams define security test cases.
 
-*   **Title:** MITRE ATT&CK®
-    *   **Type:** Knowledge Base/Adversarial Intelligence
+*   **MITRE ATT&CK**
+    *   **Title:** MITRE ATT&CK® Framework
+    *   **Type:** Knowledge Base / Tactic
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Short Description:** A globally shared knowledge base of adversary tactics and techniques based on real-world observations. The "Application" and "Enterprise" matrices help defenders understand how attackers exploit application vulnerabilities and move laterally within a system.
+    *   **Description:** A globally accessible source of information about the tactics and techniques of real-world cyber adversaries. While broader than just application security, it is critical for understanding post-exploitation paths and defense-in-depth strategies.
 
-*   **Title:** CIS Controls v8
-    *   **Type:** Best Practices Framework
+*   **CIS Controls**
+    *   **Title:** CIS Critical Security Controls (CSC)
+    *   **Type:** Framework / Best Practices
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Short Description:** A prioritized set of best practices designed to protect organizational assets. Control 14 (Secure Configuration of Application Software) and Control 15 (Network Infrastructure Management) specifically address hardening applications and their environments against common exploits.
+    *   **URL:** https://www.cisecurity.org/cis-controls/
+    *   **Description:** A prioritized set of important cybersecurity activities that enable an effective baseline of cyber defense for organizations. Control 7 (Continuous Vulnerability and Penetration Testing) and Control 8 (Application and Data Inventory) are particularly relevant to application security.
 
-*   **Title:** SANS Application Security Maturity Model (SAMM) - OWASP Reference
-    *   **Type:** Maturity Framework
-    *   **Author/Org:** OWASP / NIST (SAMM was originally developed by OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Short Description:** Although SAMM is an OWASP project, it is heavily referenced alongside NIST. It provides a framework for defining an organization’s application security program and measuring its maturity, helping teams prioritize risks and automate secure development processes.
-
-*   **Title:** NIST SP 800-92 Guide to Cybersecurity for Cloud Computing
-    *   **Type:** Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/92/upd3/final
-    *   **Short Description:** Specifically addresses the security and privacy risks of cloud applications. It is essential for securing SaaS and PaaS application architectures, focusing on identity management, data isolation, and API security in cloud environments.
-
-*   **Title:** CISA Cybersecurity Resources
-    *   **Type:** Government Advisory/Tooling
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/resources-tools
-    *   **Short Description:** While CISA focuses on critical infrastructure, their knowledge base and alerts frequently detail vulnerabilities in specific enterprise applications and libraries. It provides actionable mitigation strategies and IOCs for threats targeting application layers.
-
-*   **Title:** SANS Internet Storm Center - Application Security Threats
-    *   **Type:** Threat Intelligence/Analysis
+*   **SANS AppSec 201 Course**
+    *   **Title:** Introduction to Application Security
+    *   **Type:** Training / Course
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://isc.sans.edu/
-    *   **Short Description:** A daily-updated resource providing expert analysis of current malware, botnets, and attack vectors targeting web applications. It is highly practical for staying current with emerging threats that exploit application logic flaws.
+    *   **URL:** https://www.sans.org/information-security-training/course/499-appsec/
+    *   **Description:** A hands-on, in-depth training course that covers secure coding principles, the OWASP Top 10, and practical application security testing techniques. It is a widely recognized resource for developer and security engineer upskilling.
 
-*   **Title:** Microsoft Secure Application Development Life Cycle (SDL)
-    *   **Type:** Vendor Documentation/Process Framework
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/previous-versions//security/sa-18c92e73(v=vs.100)
-    *   **Short Description:** An official vendor guide that outlines how to integrate security into every phase of the software development lifecycle, from design to deployment. It provides concrete guidance on code review, threat modeling, and secure coding standards.
+*   **OWASP Top 10**
+    *   **Title:** The OWASP Top 10: 2021
+    *   **Type:** List / Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** The most authoritative list of the top 10 most critical web application security risks. It is a primary resource for identifying and mitigating common vulnerabilities like Injection, Broken Authentication, and Cryptographic Failures.
 
-*   **Title:** OWASP Testing Guide v4.2
-    *   **Type:** Methodology/Standard
+*   **Google Secure Coding Guide**
+    *   **Title:** Secure Coding Guidelines
+    *   **Type:** Documentation / Guide
+    *   **Author/Org:** Google
+    *   **URL:** https://security.google.com/trustedpartnernet/sdl/secure-coding.html
+    *   **Description:** Official vendor documentation from Google that outlines secure coding practices and guidelines. It provides practical advice on preventing common vulnerabilities and integrating security into the development lifecycle.
+
+*   **CISA Secure Software Development Framework (SSDF)**
+    *   **Title:** Secure Software Development Framework (SSDF)
+    *   **Type:** Framework / Guidance
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/secure-software/secure-software-development-framework
+    *   **Description:** A comprehensive collection of security practices that an organization can use to structure its internal processes for developing secure code. It is a free, open framework designed to help developers build secure software from the start.
+
+*   **NIST SP 800-63 Digital Identity Guidelines**
+    *   **Title:** SP 800-63-3 Digital Identity Guidelines
+    *   **Type:** Standard / Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-3.pdf
+    *   **Description:** Provides detailed guidance on establishing digital identity. This is crucial for application security, particularly for designing secure authentication and identity management systems that adhere to federal standards.
+
+*   **OWASP Testing Guide**
+    *   **Title:** OWASP Web Security Testing Guide (WSTG)
+    *   **Type:** Guide / Manual
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Short Description:** The authoritative reference for application security testers. It provides detailed testing procedures for identifying vulnerabilities in web applications, including specific techniques for testing authentication, authorization, and input validation.
+    *   **Description:** A manual for web application security testing that covers a wide range of security tests, from reconnaissance to specific vulnerability checks. It is a vital resource for security testers and penetration testers.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
