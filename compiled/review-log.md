@@ -1,58 +1,48 @@
 # Master Guide Review Log
 
-Generated at: 2026-12-29T00:37:38Z
-Guide size: 88655 characters (review report mode)
+Generated at: 2026-12-29T00:46:19Z
+Guide size: 86281 characters (review report mode)
 
 **Review Report: Master Guide to Cybersecurity**
-
-**Date:** 2026-12-29
-**Reviewer:** Senior Cybersecurity Architect
-**Scope:** Excerpt Review (First 8000 chars) & Structural Audit
-**Status:** Draft – Incomplete
+**Date:** 2026-12-30
+**Scope:** Initial Pass Review (Network, Application Security excerpts; TOC analysis)
+**Status:** Draft
 
 ### 1. Domains or Topics That Appear Thin or Missing
 
-The Table of Contents (TOC) lists 18 domains, but the excerpt reveals significant gaps in depth and coverage, particularly in the initial entries.
-
-*   **Network Security (Critical Gap):** The `network-security` section is currently a "hollow shell." It lists high-level frameworks (NIST CSF, CIS Controls, MITRE ATT&CK) that are enterprise-wide, not specific to network infrastructure.
-    *   **Missing Specifics:** No dedicated sources for protocol security (TLS 1.3, IPsec, MACsec), network segmentation strategies (ZTNA vs. mZTNA), or specific hardware security module (HSM) deployments.
-    *   **Misalignment:** "OWASP Proactive Controls" and "OWASP Top 10" are included under Network Security. While web apps run *on* networks, these are primarily application-layer concerns. Placing them here creates conceptual blurring. They belong in `application-security` or `secure-software-development`.
-*   **Application Security (Incomplete):** The excerpt cuts off mid-entry for NIST SP 800-218. There is no evidence of source lists for API Security, Container Security (K8s, Docker), or Mobile App Security within this specific section, despite `mobile-security` being a separate TOC entry.
-*   **Cryptography & IoT/OT:** These TOC entries are completely missing from the excerpt. If the "truncated" nature implies the rest of the document contains these, a full audit is needed. However, historically, "IoT/OT" is often the thinnest section in such compilations.
-    *   **Recommendation:** Ensure `iot-ot-security` includes IEC 62443 and NIST SP 800-82, not just general NIST CSF references.
-*   **Zero Trust:** Listed in TOC, but NIST SP 800-207 (Zero Trust Architecture) is not visible in the excerpt. This is a core document for this domain and likely `network-security`.
+*   **Human Factors & Physical Security:** While `social-engineering` is listed in the TOC, there is no domain dedicated to **Physical Security** (data center hardening, biometric access control, CCTV integration). Given the emphasis on zero-trust, the physical layer is a critical missing pillar.
+*   **Supply Chain Security:** `network-security` mentions supply chain attacks in the SANS Top 20 description, but there is no dedicated domain for **Software Supply Chain Security** (SBOM, dependency management, vendor risk assessment). This is currently a high-priority gap in modern cyber hygiene.
+*   **Secure Coding Practices:** `secure-software-development` exists in the TOC, but the excerpt lacks specific references to coding standards (CWE, SANS Top 25, CERT C/C++). The current Application Security section focuses on verification (ASVS) and frameworks, not the *implementation* side.
+*   **Quantum Cryptography:** `cryptography` is listed, but no mention of **Post-Quantum Cryptography (PQC)** migration strategies. In 2026, NIST PQC standards are likely active; the guide appears to be static on traditional algorithms.
+*   **Resilience Engineering:** There is no focus on **Cyber Resilience** or **Recovery**. The `incident-response` domain likely covers detection/response, but the strategy for maintaining operations during degradation (resilient design) is missing.
 
 ### 2. Duplication and Formatting Inconsistencies
 
-*   **Source Duplication:**
-    *   **NIST SP 800-53:** Listed under `application-security` (Rev 5). It will likely appear again under `governance-risk-compliance` or `defensive-security`. While cross-listing is acceptable, the *description* in `application-security` is generic ("federal security control catalog"). It fails to highlight *why* it is relevant to AppSec specifically (e.g., SC controls for boundary protection).
-    *   **CIS Controls:** Listed under `network-security` as "CIS Controls (v8)". This is a general framework. If `cloud-security` or `governance-risk-compliance` also lists CIS Benchmarks or Controls, there is a risk of redundant listing without context-specific tags.
-*   **Formatting Inconsistency:**
-    *   **Hyperlink Syntax:** In `network-security`, URLs are wrapped in Markdown links `[text](url)`. In `application-security`, URLs are plain text (`https://...`). This inconsistency breaks the user experience. All sources must use consistent Markdown link syntax.
-    *   **Field Structure:**
-        *   `network-security` sources include: Title, Type, Author/Org, URL, Description.
-        *   `application-security` sources (first two) include: Title, Type, Author/Org, URL, Description.
-        *   However, the first source in `application-security` (`OWASP ASVS`) does not have the bullet indentation of the `network-security` sources. The `network-security` section uses `*` bullets with indented sub-bullets. The `application-security` section appears to use `*` for the main item but lacks the nested indentation for metadata fields in the raw text view, or the indentation is inconsistent compared to the first section.
-    *   **Footer Inconsistency:** `network-security` ends with a footer: `_Auto-generated by gather-books.sh..._`. `application-security` does not show this footer in the excerpt. All domains must have consistent footers indicating source provenance and timestamp.
+*   **Inconsistent Citation Depth:**
+    *   `network-security` includes 10 detailed sources with descriptions.
+    *   `application-security` includes fewer sources, and the ASVS entry lacks the structured "Type/Author/URL/Description" consistency found in NIST entries. The ASVS entry uses bolding for "Type" but not for "Title," whereas NIST uses bold for "Title."
+*   **URL Stability Issues:**
+    *   `network-security` references a specific PDF version of Cisco ACL guides (`asa-9-1-config-guide.pdf`). Hard-coding version-specific URLs in a "master guide" creates high maintenance debt. Recommendation: Link to the vendor's *documentation hub* or use version-agnostic paths.
+    *   `application-security` cuts off mid-sentence in the excerpt (MITRE ATLAS), suggesting incomplete generation or truncation errors in the `gather-books.sh` script.
+*   **Framework Overlap:**
+    *   NIST SP 800-53 appears in both `network-security` and `application-security`. While applicable, the guide should clearly delineate *which* control families are relevant to each domain to avoid reader confusion.
+    *   CIS Controls/Benchmarks are duplicated across domains. Consider a dedicated `compliance-benchmarks` domain or a tag system to avoid repetitive content.
 
 ### 3. Cross-Reference Opportunities
 
-*   **Zero Trust ↔ Network Security:** The `zero-trust` domain (not shown in excerpt) should explicitly reference NIST SP 800-207. `network-security` should link to Zero Trust concepts as the modern replacement for perimeter security.
-*   **Threat Intelligence ↔ Incident Response:** `threat-intelligence` (TOC) should cross-reference `incident-response` (TOC). Specifically, TTPs from MITRE ATT&CK (listed in `network-security`) should be linked to detection logic in `incident-response`.
-*   **Secure Software Development ↔ Application Security:** The OWASP Top 10 (currently in `network-security`) should be cross-referenced or moved to `secure-software-development` or `application-security` to emphasize developer responsibility.
-*   **Cryptography ↔ Cloud Security:** As `cloud-security` likely appears later, it must cross-reference modern crypto standards (PQC - Post-Quantum Cryptography) which are missing from the current `cryptography` preview.
+*   **Zero Trust ↔ Identity-Access Management (IAM):** `zero-trust` is a separate TOC item. It should explicitly cross-reference `identity-access-management` (specifically MFA, PAM, and device posture) and `network-security` (segmentation). Zero Trust is not a product; it is an architecture relying on these pillars.
+*   **Threat Intelligence ↔ Incident Response:** `threat-intelligence` should feed into `incident-response` (IOCs, TTPs). Currently, these appear as siloed domains. Add cross-refs: "See [Threat Intel] for MITRE ATT&CK mappings used in [IR] playbooks."
+*   **Malware Analysis ↔ Digital Forensics:** `malware-analysis` and `digital-forensics` are tightly coupled. The guide should link forensics collection methods to malware sample handling procedures to ensure chain of custody.
+*   **Cloud Security ↔ DevSecOps:** `cloud-security` should reference `secure-software-development` for IaC (Infrastructure as Code) security (e.g., securing Terraform templates).
 
-### 4. Recommendations for the Next Gathering Pass
+### 4. Recommendations for Next Gathering Pass
 
-1.  **Standardize Metadata Schema:** Enforce a strict JSON/YAML-like structure for all entries.
-    *   *Required Fields:* `id`, `title`, `type`, `org`, `url`, `year`, `domain_tags`, `description`.
-    *   *Action:* Rewrite the `network-security` section to remove "Generic" items (CSF, ATT&CK) and replace them with "Specific" items (NIST SP 800-139 (Firewalls), NIST SP 800-139 (ID/PSA), RFC 4865, RFC 5246/8446).
-2.  **De-duplicate Frameworks:** Move NIST CSF, CIS Controls, and MITRE ATT&CK to a top-level "Foundational Frameworks" section, rather than duplicating them in `network-security`, `governance-risk-compliance`, and `defensive-security`. Use cross-references instead.
-3.  **Fix Formatting Pipeline:** Update `gather-books.sh` to ensure:
-    *   Consistent Markdown link usage.
-    *   Consistent indentation.
-    *   Inclusion of the "Auto-generated" footer in *every* domain section.
-4.  **Content Audit for `iot-ot`:** Verify that `iot-ot-security` contains industrial-specific standards (IEC 62443) and not just consumer IoT. If missing, flag for immediate addition.
-5.  **Expand `zero-trust`:** Ensure NIST SP 800-207 and DoD Zero Trust Architecture are the primary sources, not just general references.
+1.  **Standardize Metadata Schema:** Enforce a strict YAML/JSON schema for all entries (Title, Type, Org, URL, Description, Tags). Use a linter in `gather-books.sh` to reject non-compliant entries (fixing the ASVS inconsistency).
+2.  **De-duplicate NIST/CIS Content:** Create a `core-frameworks` section that lists NIST 800-53, CIS Controls, and ISO 27001 once. Other domains should *link* to these rather than re-listing them.
+3.  **Add "Living Document" Timestamps:** The guide is generated on 2026-12-29. Add a "Last Verified" date to each URL. NIST and MITRE links change; hard-coded PDFs rot.
+4.  **Expand Quantum & PQC:** Add a subsection under `cryptography` specifically for NIST PQC standards (ML-KEM, ML-DSA) and migration guides.
+5.  **Implement Tagging System:** Replace or supplement the domain-based structure with tags (e.g., `#networking`, `#compliance`, `#tooling`) to allow the guide to be searched across domains.
+6.  **Fix Truncation:** Investigate why `application-security` ended abruptly. Ensure the scraper handles long-context responses and includes stop-word checks.
+7.  **Add Practical Examples:** Most entries are "reference only." Add a "Quick Win" or "Implementation Example" field to key entries (e.g., sample Snort rule for `network-security`, sample SAST config for `application-security`).
 
-**Conclusion:** The guide is structurally sound but content-thin in the visible excerpt. The `network-security` section is misclassified with Application Security content. Formatting is inconsistent. **Do not proceed to publication** until the next gathering pass standardizes the metadata schema and de-duplicates foundational frameworks.
+**Conclusion:** The foundation is strong but suffers from redundancy and lack of dynamic maintenance. The next pass must prioritize structural integrity (deduplication) and modern topics (PQC, Supply Chain).

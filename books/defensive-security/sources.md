@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T00:31:03Z
+Gathered at: 2026-12-29T00:41:29Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary framework that provides guidance for managing cybersecurity risk through a set of core functions: Govern, Identify, Protect, Detect, Respond, and Recover.
+- **Title:** NIST Cybersecurity Framework (CSF)
+  **Type:** Framework/Guidance
+  **Author/Org:** National Institute of Standards and Technology (NIST)
+  **URL:** https://csrc.nist.gov/publications/framework
+  **Description:** A voluntary framework to help organizations better understand and manage their cybersecurity risk. It outlines core functions: Identify, Protect, Detect, Respond, and Recover.
 
-*   **OWASP Top 10**
-    *   **Type:** Standard/List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The authoritative list of the top ten most critical web application security risks, such as Injection and Broken Access Control, helping developers and testers prioritize mitigation efforts.
+- **Title:** MITRE ATT&CK
+  **Type:** Knowledge Base
+  **Author/Org:** MITRE Corporation
+  **URL:** https://attack.mitre.org/
+  **Description:** A globally accessible source of information on the tactics and techniques used by known adversary groups and their campaigns in the real-world. Essential for threat intelligence and blue team defense.
 
-*   **CIS Controls v8**
-    *   **Type:** Control Set
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** An evidence-based set of 18 foundational controls that help organizations of all sizes and industries identify, prioritize, and implement the most effective defensive measures.
+- **Title:** OWASP Top Ten
+  **Type:** Document/Standard
+  **Author/Org:** Open Web Application Security Project (OWASP)
+  **URL:** https://owasp.org/www-project-top-ten/
+  **Description:** A standard awareness document for developers and web application security. It describes the ten most critical security risks to web applications, such as Broken Access Control and Injection.
 
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A matrix of adversarial tactics and techniques based on real-world observations, enabling defenders to map threats to specific defensive capabilities and detect intrusions more effectively.
+- **Title:** CIS Controls v8
+  **Type:** Control Set
+  **Author/Org:** Center for Internet Security (CIS)
+  **URL:** https://www.cisecurity.org/controls/
+  **Description:** A prioritized set of 18 actions to implement to mitigate the most serious vulnerabilities and attacks. It provides a foundational framework for protecting data and systems.
 
-*   **SANS Top 20 Critical Security Controls (v4)**
-    *   **Type:** Control Set
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Description:** A structured approach to security operations that focuses on the most critical controls to address the highest-risk vulnerabilities, often used to build a baseline for organizational security.
+- **Title:** NIST SP 800-53 Security and Privacy Controls
+  **Type:** Publication/Standard
+  **Author/Org:** National Institute of Standards and Technology (NIST)
+  **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5
+  **Description:** A comprehensive catalog of security and privacy control families to protect the confidentiality, integrity, and availability of organizational information and information systems.
 
-*   **NIST Special Publication 800-53**
-    *   **Type:** Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** The standard for security and privacy controls for federal information systems, providing a comprehensive catalog of controls that can be tailored for various impact levels.
+- **Title:** SANS Cyber Defense Summit Content
+  **Type:** Training/Conference Materials
+  **Author/Org:** SANS Institute
+  **URL:** https://www.sans.org/cyber-defense-summit/
+  **Description:** While full courses are paid, SANS often publishes keynotes, articles, and resources related to the summit, which features hands-on labs focused on real-world cyber defense scenarios.
 
-*   **CIS Benchmarks**
-    *   **Type:** Best Practice Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://benchmarks.cisecurity.org/
-    *   **Description:** A collection of recommended security settings for hardware, software, cloud services, and operating systems (like Windows, Linux, AWS) to harden assets against common attacks.
+- **Title:** OWASP Cheat Sheet Series
+  **Type:** Reference Document
+  **Author/Org:** Open Web Application Security Project (OWASP)
+  **URL:** https://cheatsheetseries.owasp.org/
+  **Description:** A collection of short, actionable security guidelines that provide immediate guidance on common security concerns, such as Secure Coding, Cryptographic Storage, and Session Management.
 
-*   **OWASP Web Application Security Testing Guide (WSTG)**
-    *   **Type:** Guide/Manual
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive manual for conducting security testing of web applications and APIs, detailing how to identify and exploit common security flaws.
+- **Title:** CIS Benchmarks
+  **Type:** Configuration Standard
+  **Author/Org:** Center for Internet Security (CIS)
+  **URL:** https://www.cisecurity.org/resources/cis-benchmarks/
+  **Description:** Detailed, best-practice security configuration baselines for operating systems, cloud services, and applications. Used to harden systems against known misconfigurations.
 
-*   **Microsoft Security Documentation (Defender)**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/defender
-    *   **Description:** Official documentation for Microsoft Defender for Endpoint and other Microsoft security services, providing guides on configuration, threat detection, and response for enterprise environments.
+- **Title:** NIST Cybersecurity Resources
+  **Type:** Hub/Directory
+  **Author/Org:** National Institute of Standards and Technology (NIST)
+  **URL:** https://www.nist.gov/itl/ian/cyberres
+  **Description:** A central directory of tools, frameworks, and publications from NIST, including the Cybersecurity Verification Council and various incident response guides.
 
-*   **IETF RFC 3552: Security Considerations for Internet Protocols**
-    *   **Type:** Standard/RFC
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3552
-    *   **Description:** While a foundational document, it outlines general security considerations that underpin secure protocol design, useful for understanding the defensive principles behind many network-layer implementations.
+- **Title:** Microsoft Security Response Center (MSRC)
+  **Type:** Vendor Documentation/Advisories
+  **Author/Org:** Microsoft
+  **URL:** https://www.microsoft.com/en-us/security/
+  **Description:** Official documentation for Microsoft's security advisories, patch management, and threat intelligence. Includes detailed security bulletins and guidance on mitigating vulnerabilities in Microsoft products.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T00:30:06Z
+Gathered at: 2026-12-29T00:39:10Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **OWASP Application Security Verification Standard (ASVS)**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A comprehensive standard for software security requirements and testing, categorizing security controls by level (L1, L2, L3) to provide a baseline for application security assessment.
+*   **Title:** Application Security Verification Standard (ASVS)
+    **Type:** Standard/Guide
+    **Author/Org:** OWASP
+    **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    **Description:** A standard for testing the security aspects of web applications and APIs. It provides a checklist of security requirements and control objectives to assess and verify the security of an application.
 
-*   **OWASP Testing Guide**
-    *   **Type:** Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A detailed resource for security testers covering manual and automated testing techniques for a wide variety of common and advanced web application vulnerabilities.
+*   **Title:** NIST SP 800-53 (Rev. 5)
+    **Type:** Security Control Catalog
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    **Description:** A comprehensive catalog of security and privacy controls for federal systems, which are widely adopted for securing applications and systems. It includes controls specifically related to application development, testing, and maintenance.
 
-*   **NIST SP 800-53, Security and Privacy Controls**
-    *   **Type:** Standard/Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
-    *   **Description:** While a general federal security control catalog, it provides extensive guidance on security controls for systems, including specific families relevant to application security such as access control, boundary protection, and audit.
+*   **Title:** MITRE ATLAS
+    **Type:** Knowledge Base/Framework
+    **Author/Org:** MITRE
+    **URL:** https://atlas.mitre.org/
+    **Description:** An open-source knowledge base of AI threats, attacks, and mitigations. It is specifically designed for AI Security and provides a framework for understanding and addressing threats to AI models and applications.
 
-*   **NIST SP 800-218, Guide to AI Risk Management Framework**
-    *   **Type:** Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/ai/nist-ai-100-4.pdf
-    *   **Description:** Provides a risk management framework specifically for artificial intelligence, increasingly relevant to application security as AI components are integrated into software development and deployment pipelines.
+*   **Title:** CIS Controls v8
+    **Type:** Implementation Group/Best Practices
+    **Author/Org:** Center for Internet Security (CIS)
+    **URL:** https://www.cisecurity.org/controls
+    **Description:** A set of prioritized, best-practice security actions. Several of the 18 controls are directly relevant to application security, such as implementing a baseline configuration, maintaining an application inventory, and developing a secure application design.
 
-*   **MITRE ATT&CK® Application Security**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on observed adversary tactics and techniques, including those relevant to cloud infrastructure and application layer attacks, used to assess defensive coverage and improve security posture.
+*   **Title:** SANS Cigital Secure Coding Course / SANS 501 (I)
+    **Type:** Training Course/Certification
+    **Author/Org:** SANS Institute
+    **URL:** https://www.sans.org/cyber-security-resources/courses
+    **Description:** SANS offers several courses focused on secure coding practices, particularly SANS SEC501 (Web Application Security and Secure Coding). These provide in-depth training on developing secure applications in various languages.
 
-*   **CIS Controls - Control 1: Inventory and Control of Assets**
-    *   **Type:** Best Practice
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** Part of the CIS Controls framework which emphasizes asset discovery and management, a foundational step for securing applications by ensuring visibility into all software components and dependencies.
+*   **Title:** NIST SP 800-59
+    **Type:** Guideline
+    **Author/Org:** National Institute of Standards and Technology (NIST)
+    **URL:** https://csrc.nist.gov/publications/sp/800-59
+    **Description:** This publication provides a guide for performing quantitative risk analysis and assessing application security risks. It helps organizations understand and measure the impact of security vulnerabilities in their applications.
 
-*   **SANS Application Security Testing Methodology**
-    *   **Type:** Methodology/Training Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/application-security-testing/
-    *   **Description:** Offers professional training and resources focused on systematic approaches to security testing, including static analysis, dynamic analysis, and code review, aimed at identifying vulnerabilities in application code.
+*   **Title:** OWASP Top 10 (2021)
+    **Type:** Industry Standard
+    **Author/Org:** OWASP
+    **URL:** https://owasp.org/www-project-top-ten/
+    **Description:** A regularly updated document describing the ten most critical web application security risks. It is a foundational reference for any application security project, helping teams identify and prioritize the most common threats.
 
-*   **CWE (Common Weakness Enumeration)**
-    *   **Type:** Standard/Taxonomy
-    *   **Author/Org:** MITRE / CERT/CC
-    *   **URL:** https://cwe.mitre.org/
-    *   **Description:** A comprehensive, hierarchical list of software security weaknesses, used to consistently categorize vulnerabilities found during application security assessments and code reviews.
+*   **Title:** Microsoft Secure Coding Guide
+    **Type:** Vendor Documentation/Guide
+    **Author/Org:** Microsoft
+    **URL:** https://learn.microsoft.com/en-us/previous-versions/tech-archive/security/fz1w52f7(v=vs.110)
+    **Description:** A comprehensive guide to secure coding practices for .NET and C/C++ developers. It includes guidelines on memory safety, input validation, and other critical security principles.
 
-*   **OWASP Dependency-Check**
-    *   **Type:** Tool/Documentation
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-dependency-check/
-    *   **Description:** An open-source tool that scans project dependencies for publically disclosed vulnerabilities, providing documentation on how to integrate it into the build pipeline to manage third-party risk.
+*   **Title:** OWASP API Security Project
+    **Type:** Project/Resource
+    **Author/Org:** OWASP
+    **URL:** https://owasp.org/API-Security/
+    **Description:** Focuses on the unique security challenges of Application Programming Interfaces (APIs). It provides resources like the API Security Top 10, which highlights the most critical API security risks and weaknesses.
 
-*   **Microsoft Secure Application Development Lifecycle (SDL)**
-    *   **Type:** Best Practice/Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/engineering/
-    *   **Description:** Official vendor documentation outlining Microsoft's approach to integrating security into the software development process, including design patterns, threat modeling, and verification activities.
+*   **Title:** CISA Secure Web Development
+    **Type:** Guidance/Best Practices
+    **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    **URL:** https://www.cisa.gov/secure-web-development
+    **Description:** A set of best practices and resources from the US government agency to help developers build secure websites and web applications. It provides practical advice on common vulnerabilities and secure development practices.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

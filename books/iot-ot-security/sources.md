@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — iot-ot-security
 
 Domain description: IoT / OT Security — embedded security, SCADA, ICS, industrial control systems
-Gathered at: 2026-12-29T00:31:32Z
+Gathered at: 2026-12-29T00:43:04Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-- **Title:** NIST SP 800-161R1: Cybersecurity Guide for Internet of Things  
-  **Type:** Technical Standard  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://csrc.nist.gov/pubs/sp/800/161/r1/upd2/final  
-  **Description:** A framework for IoT security that defines risk assessment, device design, and operational security controls, specifically addressing the unique challenges of interconnected devices in both IT and OT contexts.
+*   **Title:** NIST Internet of Things (IoT) Cybersecurity Risk Management Framework  
+    **Type:** Report / Framework  
+    **Author/Org:** National Institute of Standards and Technology (NIST)  
+    **URL:** [https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.34.pdf](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.34.pdf)  
+    **Description:** A foundational white paper that identifies key IoT security risks and proposes a framework to address them, widely cited for its high-level strategic guidance on IoT risk management.
 
-- **Title:** OWASP IoT Top 10: 2023  
-  **Type:** Industry Standard  
-  **Author/Org:** OWASP Foundation  
-  **URL:** https://owasp.org/www-project-internet-of-things/owasp-iot-top-10  
-  **Description:** A prioritized list of the ten most critical security risks to IoT devices, including insecure default credentials, insufficient protection of data in transit, and lack of update mechanisms, guiding secure development practices.
+*   **Title:** NIST Special Publication 800-82 Guide to Operational Technology (OT) Security  
+    **Author/Org:** National Institute of Standards and Technology (NIST)  
+    **Type:** Technical Report / Guide  
+    **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r2.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r2.pdf)  
+    **Description:** Provides a comprehensive set of security guidelines for OT environments, including industrial control systems (ICS) and SCADA, focusing on risk assessment and mitigation strategies.
 
-- **Title:** CIS Controls v8: Controls for IoT/OT Environments  
-  **Type:** Benchmark/Control Framework  
-  **Author/Org:** Center for Internet Security (CIS)  
-  **URL:** https://www.cisecurity.org/controls  
-  **Description:** Provides a hierarchical set of actionable security safeguards, with specific guidance on adapting standard IT controls to the unique constraints of Operational Technology (OT) and IoT environments, such as limited patching capabilities.
+*   **Title:** OWASP Industrial Internet of Things (IIoT) Security Verification Standard  
+    **Author/Org:** Open Web Application Security Project (OWASP)  
+    **Type:** Standard / Checklist  
+    **URL:** [https://owasp.org/www-project-industrial-internet-of-things-security-verification-standard/](https://owasp.org/www-project-industrial-internet-of-things-security-verification-standard/)  
+    **Description:** A specific set of security verification steps for Industrial IoT (IIoT) devices and systems, extending standard OWASP practices to the harsh and complex OT environment.
 
-- **Title:** MITRE ATT&CK: Industrial (ICS) Matrix  
-  **Type:** Knowledge Base  
-  **Author/Org:** MITRE Corporation  
-  **URL:** https://attack.mitre.org/matrix/ics/  
-  **Description:** Maps adversarial tactics and techniques used to compromise Industrial Control Systems (ICS), providing a detailed taxonomy for threat modeling and defensive strategy in OT networks.
+*   **Title:** CIS Benchmark: Microsoft Windows 11 / Server 2022 (with OT notes)  
+    **Author/Org:** Center for Internet Security (CIS)  
+    **Type:** Configuration Benchmark  
+    **URL:** [https://www.cisecurity.org/benchmark/windows_11](https://www.cisecurity.org/benchmark/windows_11)  
+    **Description:** While not exclusively for OT, CIS benchmarks are often adapted for Windows-based SCADA and HMIs. They provide strict, industry-vetted configuration baselines to reduce attack surfaces in OT-adjacent systems.
 
-- **Title:** SANS ICS/OT Security Handbook  
-  **Type:** Educational Resource/Guide  
-  **Author/Org:** SANS Institute  
-  **URL:** https://www.sans.edu/info/p/3343/sans-ics-ot-security-handbook.php  
-  **Description:** A comprehensive resource covering ICS fundamentals, common protocols (Modbus, DNP3, OPC), security challenges in OT environments, and recommended defensive strategies for protecting critical infrastructure.
+*   **Title:** MITRE ATT&CK: Industrial Sector (ICS)  
+    **Author/Org:** MITRE Corporation  
+    **Type:** Knowledge Base / Matrix  
+    **URL:** [https://attack.mitre.org/datasets/ics/](https://attack.mitre.org/datasets/ics/)  
+    **Description:** A matrix of tactics and techniques observed in attacks on Industrial Control Systems. It helps security teams understand how adversaries move from IT to OT environments and what detection opportunities exist.
 
-- **Title:** IEC 62443-1-1: Industrial Communication Networks – Network and System Security – Part 1-1: Overview and Terminology  
-  **Type:** International Standard  
-  **Author/Org:** International Electrotechnical Commission (IEC) / ICS-CERT  
-  **URL:** https://webstore.ansi.org/standards/iec/iec62443112018  
-  **Description:** Defines terminology and provides an overview of security principles for industrial communication networks, serving as the foundational reference for the broader IEC 62443 series used in global OT security.
+*   **Title:** SANS Industrial Cybersecurity Program  
+    **Author/Org:** SANS Institute  
+    **Type:** Training / Education  
+    **URL:** [https://www.sans.org/cyber-security-programs/industrial-cybersecurity/](https://www.sans.org/cyber-security-programs/industrial-cybersecurity/)  
+    **Description:** Offers specialized training courses (like ICS610) focused on the unique challenges of securing OT environments, including protocol analysis and air-gapped network security.
 
-- **Title:** Microsoft Azure IoT Central Security Best Practices  
-  **Type:** Vendor Documentation  
-  **Author/Org:** Microsoft  
-  **URL:** https://learn.microsoft.com/en-us/azure/iot-central/concept-security  
-  **Description:** Official guidance on securing IoT solutions using Azure IoT Central, covering identity management, data encryption, and threat protection features specific to cloud-managed IoT devices.
+*   **Title:** NIST Cybersecurity Framework (CSF) 2.0  
+    **Author/Org:** National Institute of Standards and Technology (NIST)  
+    **Type:** Framework  
+    **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)  
+    **Description:** While general-purpose, the CSF is the standard reference for structuring IoT/OT security programs. It provides the five functions (Govern, Identify, Protect, Detect, Respond, Recover) essential for IoT risk management.
 
-- **Title:** Siemens Industrial Cybersecurity White Paper: Security Concepts for Industrial Automation and Control Systems  
-  **Type:** Vendor White Paper  
-  **Author/Org:** Siemens  
-  **URL:** https://assets.siemens.com/assets/01e2b6b550204e9b9d0c8b1304b7317e/  
-  **Description:** Details Siemens' approach to OT security, including the "Secure by Design" methodology, integration of security into the product lifecycle, and specific recommendations for protecting PLCs and HMIs.
+*   **Title:** Cisco ICS Protocol Analysis Guide  
+    **Author/Org:** Cisco  
+    **Type:** Vendor Documentation / Technical Guide  
+    **URL:** [https://community.cisco.com/t5/industrial-security/bd-p/ics](https://community.cisco.com/t5/industrial-security/bd-p/ics)  
+    **Description:** Cisco provides extensive documentation on securing ICS environments, including specific configurations for their ICS security devices and deep-dive analyses of OT protocols like Modbus and DNP3.
 
-- **Title:** Rockwell Automation: Cybersecurity White Paper – Building a Secure OT Environment  
-  **Type:** Vendor White Paper  
-  **Author/Org:** Rockwell Automation  
-  **URL:** https://www.rockwellautomation.com/en-us/literature/type/white-papers/  
-  **Description:** Provides practical insights into securing Allen-Bradley and Rockwell industrial systems, focusing on network segmentation, asset visibility, and compliance with industry standards in OT contexts.
+*   **Title:** Siemens TIA Portal Security Guidelines  
+    **Author/Org:** Siemens  
+    **Type:** Vendor Documentation  
+    **URL:** [https://support.industry.siemens.com/cs/ww/en/view/109474223](https://support.industry.siemens.com/cs/ww/en/view/109474223)  
+    **Description:** Official vendor documentation detailing security features, recommended settings, and vulnerability management for Siemens PLCs and HMIs, which are the most common OT devices in manufacturing.
 
-- **Title:** NISTIR 8428: The NIST Cybersecurity Framework (CSF)  
-  **Type:** Technical Publication  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf  
-  **Description:** While general-purpose, this document is frequently applied to IoT/OT environments; it offers a voluntary framework for organizations to improve their cybersecurity posture through core functions of Identify, Protect, Detect, Respond, and Recover.
+*   **Title:** Rockwell Automation OT Security Guide  
+    **Author/Org:** Rockwell Automation (Allen-Bradley)  
+    **Type:** Vendor Documentation  
+    **URL:** [https://www.rockwellautomation.com/en-us/support/ot-security.html](https://www.rockwellautomation.com/en-us/support/ot-security.html)  
+    **Description:** Provides specific guidance on securing ControlLogix PLCs and FactoryTalk View HMI/SCADA systems, including secure communication protocols and user access management.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
