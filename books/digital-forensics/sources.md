@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T00:30:42Z
+Gathered at: 2026-12-29T00:32:07Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Framework / Guidance Document
+*   **NIST Special Publication 800-86: Guide to Forensic Data Collection for Digital Evidence**
+    *   **Type:** Federal Standard / Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/csf/self-assessment-tool/1-0
-    *   **Description:** A voluntary framework to help organizations understand, manage, and reduce cybersecurity risk. While broad, it is foundational for establishing the baseline security posture that forensic investigations often evaluate.
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86.pdf)
+    *   **Description:** This document provides detailed guidance on forensic data collection, including media preservation, acquisition, and documentation, serving as a foundational reference for establishing legally defensible digital forensic procedures.
 
-*   **NIST Special Publication 800-61: Computer Security Incident Handling Guide**
-    *   **Type:** Standard / Best Practice
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/final
-    *   **Description:** Provides a detailed overview of the principles, policies, and guidelines for developing an incident response capability. It covers preparation, detection and analysis, containment, eradication, recovery, and post-incident activity, directly supporting forensic workflow.
-
-*   **OWASP Top 10: Web Application Security**
-    *   **Type:** List / Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/
-    *   **Description:** While primarily focused on application security, the Top 10 is a critical resource for digital forensics experts investigating web application breaches, as it defines the most critical risks and provides context for interpreting logs and artifacts related to common attack vectors.
-
-*   **MITRE ATT&CK®**
-    *   **Type:** Knowledge Base / Matrix
+*   **MITRE ATT&CK Framework (Digital Forensics & Incident Response)**
+    *   **Type:** Threat Intelligence / Adversarial Tactics
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Forensic analysts use ATT&CK to map observed artifacts to known adversary behaviors, improving hypothesis generation and detection logic.
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** While primarily a threat knowledge base, MITRE ATT&CK is critical for digital forensics as it provides the "TTPs" (Tactics, Techniques, and Procedures) used by adversaries. Forensics practitioners use it to correlate findings with known attack behaviors and prioritize artifacts.
 
-*   **CIS Benchmarks: Security Configuration for Operating Systems**
-    *   **Type:** Configuration Standard
+*   **CIS Controls v8: Controlled Use of End User Privileges**
+    *   **Type:** Best Practice / Control Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
-    *   **Description:** Detailed configuration and assessment benchmarks for various operating systems, applications, and cloud services. Forensic investigators use these to determine if a system was misconfigured prior to an incident, helping to distinguish between user error and targeted attack.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** The CIS Controls provide a risk-based approach to information security. Forensic teams use these controls to identify misconfigurations and privilege abuse during post-incident investigations, particularly focusing on account management and system hardening.
 
-*   **SANS DFIR (Digital Forensics and Incident Response) Resources**
-    *   **Type:** Training / Whitepapers / Research
+*   **OWASP Web Security Testing Guide (DAST) & OWASP Application Security Verification Standard (ASVS)**
+    *   **Type:** Testing Methodology / Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** When investigating web-based incidents, forensic analysts rely on OWASP standards to understand application vulnerabilities, session handling, and data flows. This helps in determining the root cause of data breaches or unauthorized access at the application layer.
+
+*   **SANS DFIR (Digital Forensics and Incident Response) Training Materials / DFIRIR Blog**
+    *   **Type:** Training / Professional Development
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-resources/digital-forensics-and-incident-response/
-    *   **Description:** SANS offers a wide array of publicly available whitepapers, research papers, and training outlines focused on advanced forensic techniques, memory analysis, malware reverse engineering, and incident response strategies.
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/)
+    *   **Description:** SANS offers numerous whitepapers and course summaries focused on DFIR. Their "Forensic Science" and "Incident Response" resources are widely cited for advanced techniques in memory forensics, network traffic analysis, and legal admissibility.
 
-*   **NIST SP 800-92: Guide to Cyber Event Recovery**
-    **Type:** Guide / Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/92/final
-    *   **Description:** Provides guidance on how to effectively recover a cyber-enabled device from a compromised or damaged state. It covers the process of identifying the cause of compromise and restoring functionality while ensuring forensic evidence is preserved where necessary.
+*   **Velocidrome: Memory Forensics for Malware Analysis**
+    *   **Type:** Vendor Documentation / Tool
+    *   **Author/Org:** Mandiant (Google)
+    *   **URL:** [https://github.com/fireeye/MemoryHunter](https://github.com/fireeye/MemoryHunter)
+    *   **Description:** Mandiant (formerly FireEye) provides open-source tools and documentation for memory analysis. This resource is essential for advanced forensic analysis of volatile data, such as identifying malware persistence and extracting secrets from RAM.
 
-*   **Microsoft Digital Forensics and Incident Response (DFIR) Tools**
-    *   **Type:** Vendor Documentation / Tools
+*   **Microsoft Defender Threat Intelligence Documentation**
+    *   **Type:** Vendor Documentation / Platform
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/purview/dfir-tools
-    *   **Description:** Official documentation and links to Microsoft's own forensic tools, such as the Forensic Disk Imaging and Analysis Tool, and integration with Windows Defender Offline and Event ID analysis for Windows-based forensic investigations.
+    *   **URL:** [https://learn.microsoft.com/en-us/defender-threat-intelligence/](https://learn.microsoft.com/en-us/defender-threat-intelligence/)
+    *   **Description:** Provides comprehensive guides on using Microsoft Defender for Endpoint data for forensic investigations. It details how to query KQL (Kusto Query Language) for hunting threats, analyzing process trees, and tracing lateral movement in enterprise environments.
 
-*   **Elastic Observability Documentation: Security & Forensics**
-    *   **Type:** Vendor Documentation
+*   **Elastic Security and Forensics Documentation (Elastic Observability)**
+    *   **Type:** Vendor Documentation / Platform
     *   **Author/Org:** Elastic
-    *   **URL:** https://www.elastic.co/docs/reference/observability/security
-    *   **Description:** Details how to use Elastic Security to collect, store, and analyze logs, metrics, and traces for forensic purposes. It includes guides on setting up detection rules and visualizing forensic data streams.
+    *   **URL:** [https://www.elastic.co/docs/en/security-observing-security/](https://www.elastic.co/docs/en/security-observing-security/)
+    *   **Description:** Offers resources on integrating ELK stack (Elasticsearch, Logstash, Kibana) for security forensics. It covers building dashboards for incident response, correlating logs, and using machine learning for anomaly detection in security data.
 
-*   **Linux Audit & Log Files Documentation (Syslog/Journald)**
-    *   **Type:** Vendor/OSS Documentation
-    *   **Author/Org:** Linux Kernel Organization / GNU Project
-    *   **URL:** https://www.kernel.org/doc/html/latest/admin-guide/audit.html
-    *   **Description:** Comprehensive reference for the Linux audit subsystem and standard log files (`/var/log/audit/audit.log`, `journalctl`). Essential for forensic analysts performing log analysis and system call tracking on Linux-based systems.
+*   **Splunk Enterprise Security User Documentation**
+    *   **Type:** Vendor Documentation / Platform
+    *   **Author/Org:** Splunk
+    *   **URL:** [https://docs.splunk.com/Documentation/ES/latest/User/AboutEnterpriseSecurity](https://docs.splunk.com/Documentation/ES/latest/User/AboutEnterpriseSecurity)
+    *   **Description:** Detailed guides on utilizing Splunk Enterprise Security for forensic analysis. It includes tutorials on creating correlation searches, investigating alerts, and exporting forensic data for deeper analysis, which is standard practice in many SOC environments.
+
+*   **FBI Cyber Division: Digital Forensics Investigations and Tools**
+    *   **Type:** Government Resource / Tool
+    *   **Author/Org:** Federal Bureau of Investigation (FBI)
+    *   **URL:** [https://www.fbi.gov/investigate/cyber/digital-forensics](https://www.fbi.gov/investigate/cyber/digital-forensics)
+    *   **Description:** The FBI publishes lists of certified digital forensics labs and tools (like EnCase and FTK) that meet their standards. It also provides guidelines for handling electronic evidence in criminal investigations, crucial for legal compliance.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T00:31:05Z
+Gathered at: 2026-12-29T00:32:45Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Title:** The MITRE ATT&CK Framework
-    **Type:** Framework / Knowledge Base
-    **Author/Org:** MITRE Corporation
-    **URL:** https://attack.mitre.org/
-    **Description:** A globally-accessible knowledge base of adversary tactics and techniques based on real-world observations, used to understand enterprise and mobile threat actor behavior.
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base / Taxonomy
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible matrix of adversary tactics and techniques based on real-world observations, serving as the foundation for threat intelligence mapping and defense strategies.
 
-*   **Title:** Cybersecurity Framework (CSF) 2.0
-    **Type:** Framework
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://www.nist.gov/programs-projects/cybersecurity-framework-csf
-    **Description:** A voluntary set of standards, guidelines, and best practices to help organizations of all types and sizes manage cybersecurity risk.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary set of guidelines and recommended practices for managing cybersecurity risk, including specific functions for identifying, protecting, detecting, responding to, and recovering from threats.
 
-*   **Title:** CIS Controls (v8)
-    **Type:** Control Set / Best Practices
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://www.cisecurity.org/cis-controls
-    **Description:** A prioritized set of specific cybersecurity actions that organizations of any size can adopt to protect their assets from the most common and impactful threats.
+*   **OWASP Top 10**
+    *   **Type:** List / Documentation
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** The world’s most authoritative and trusted source of information on top web application security risks, providing a baseline for identifying common vulnerabilities.
 
-*   **Title:** OWASP Top 10
-    **Type:** Risk Assessment / Documentation
-    **Author/Org:** Open Web Application Security Project (OWASP)
-    **URL:** https://owasp.org/Top10/
-    **Description:** A widely recognized standard awareness document for developers and web app security. It describes the most critical security risks to web applications.
+*   **CIS Controls**
+    *   **Type:** Best Practices Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of 18 basic cyber hygiene controls that provide organizations with the fundamental actions necessary to protect their critical data and systems.
 
-*   **Title:** NIST Special Publication 800-53
-    **Type:** Security & Privacy Controls
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    **Description:** Provides a catalog of security and privacy controls for federal information systems and organizations, serving as a foundation for secure development and operations.
+*   **SANS Top 25**
+    *   **Type:** List / Curriculum
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://sans.org/blog/sans-top-25-most-dangerous-software-coding-errors-2023/
+    *   **Description:** A list of the most critical software coding errors that pose risks to data security, designed to help developers and security professionals prioritize remediation efforts.
 
-*   **Title:** SANS Top 25 Critical Software Security Faults
-    **Type:** List / Best Practices
-    **Author/Org:** SANS Research
-    **URL:** https://www.sans.org/top25-software-errors/
-    **Description:** A list of 25 security-related software faults that, when fixed, would prevent a large percentage of vulnerabilities, focusing on software development security.
+*   **NIST SP 800-61 Rev. 2**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
+    *   **Description:** "Guide for Responding to Security Incidents," which provides a framework and processes for incident response, a critical component of threat intelligence actionability.
 
-*   **Title:** IBM X-Force Threat Intelligence
-    **Type:** Threat Intelligence Platform / Reports
-    **Author/Org:** IBM Security
-    **URL:** https://www.ibm.com/security/threat-intelligence
-    **Description:** Provides global threat visibility, including malware research, phishing campaigns, and emerging threat landscapes derived from IBM's global security operations.
+*   **MITRE D3FEND**
+    *   **Type:** Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** An actionable framework for defensive security that maps defensive actions and techniques to offensive adversary tactics, facilitating threat intelligence alignment with specific defensive capabilities.
 
-*   **Title:** Microsoft Threat Intelligence (Security Operations)
-    **Type:** Vendor Documentation / Blog
-    **Author/Org:** Microsoft
-    **URL:** https://www.microsoft.com/en-us/security/business/threat-intelligence
-    **Description:** Offers insights into the tactics and techniques of threat actors, including state-sponsored groups, as well as data on active threats and vulnerabilities.
+*   **OWASP Threat Intelligence Resources**
+    *   **Type:** Whitepaper / Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-threat-intelligence/
+    *   **Description:** A dedicated project area within OWASP focused on web application threat intelligence, providing guidance on how to effectively use threat intelligence to secure web applications.
 
-*   **Title:** CISA Known Vulnerability Catalog (KEV)
-    **Type:** Vulnerability Data / Threat Intel
-    **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-list
-    **Description:** A catalog of vulnerabilities that CISA has identified as "Known to be Exploited," providing specific guidance on mitigation and priority for federal agencies and the public.
+*   **CIS Benchmark Tools**
+    *   **Type:** Tools / Documentation
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks
+    *   **Description:** Detailed benchmark configurations for operating systems, cloud platforms, and applications, which help in detecting deviations that may indicate a security threat.
 
-*   **Title:** The Hacker News
-    **Type:** News / Threat Intelligence
-    **Author/Org:** The Hacker News (Media/Publisher)
-    **URL:** https://thehackernews.com/
-    **Description:** A prominent publication that aggregates real-time information on cybersecurity incidents, zero-day vulnerabilities, and threat actor activities for a broad audience.
+*   **NISTIR 8376 - Threat Intelligence Playbook**
+    *   **Type:** Report / Playbook
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/nistir/8376/final
+    *   **Description:** Provides a framework for integrating threat intelligence into operational security processes, detailing how to collect, analyze, and disseminate intelligence for decision-making.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
