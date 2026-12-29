@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T04:09:42Z
+Gathered at: 2026-12-29T04:19:03Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Official Framework
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/Projects/csrc1656](https://csrc.nist.gov/Projects/csrc1656)
-    *   **Description:** A flexible, voluntary framework to help organizations manage and reduce cybersecurity risk through identifying, protecting, detecting, responding, and recovering.
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary framework to help organizations understand, manage, and reduce their cybersecurity risk, organized around four functions: Govern, Identify, Protect, Detect, Respond, and Recover.
 
-*   **Title:** NIST Special Publication 800-53 Rev. 5
-    *   **Type:** Security Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/final](https://csrc.nist.gov/pubs/sp/800/53/r5/final)
-    *   **Description:** Provides a comprehensive catalog of security and privacy control baseline sets and guidance for federal information systems, widely adopted as an industry standard.
+*   **OWASP Top 10**
+    *   **Type:** Reference Document/Checklist
+    *   **Author/Org:** The OWASP Foundation
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** An educational document that represents a broad consensus about the most critical security risks to web applications, serving as a baseline for secure coding and review practices.
 
-*   **Title:** OWASP Top Ten Project
-    *   **Type:** Web Application Security Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** Represents a broad consensus about the most critical security problems that affect Web applications, helping developers and assessors focus on the highest-impact risks.
-
-*   **Title:** CIS Controls v8
-    *   **Type:** Security Implementation Framework
+*   **CIS Controls v8**
+    *   **Type:** Best Practice Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** An actionable set of prioritized, concrete technical and non-technical best practices to defend organizations against common attacks and critical data breaches.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of defensive cyber hygiene actions, derived from existing security frameworks and standards, designed to help organizations prevent the most common cyber attacks.
 
-*   **Title:** MITRE ATT&CK Framework
-    *   **Type:** Knowledge Base / Adversary Tactic Model
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible source of information on the tactics, techniques, and procedures observed in real-world attacks to inform the development of defensive strategies.
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Adversary Knowledge Base/Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on observed adversary tactics and techniques on endpoints and cloud services, used to understand and measure adversary behavior.
 
-*   **Title:** SANS 25 Security Controls
-    *   **Type:** Security Control Hierarchy
-    *   **Author/Org:** SANS Research
-    *   **URL:** [https://www.sans.org/information-security/25-controls/](https://www.sans.org/information-security/25-controls/)
-    *   **Description:** A high-level, concise view of the security controls needed for effective cyber defense, designed to help CISOs and executives manage their overall security posture.
+*   **SANS Top 20**
+    *   **Type:** Best Practice Benchmark
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/analyst-reports/the-sans-top-20/
+    *   **Description:** A list of the top 20 critical cybersecurity risks that an organization should address, originally derived from CIS Controls but refined by SANS analysts with specific remediation guidance.
 
-*   **Title:** NIST SP 800-171
-    *   **Type:** Security Requirement
+*   **NIST SP 800-53 Rev 5 (Security and Privacy Controls)**
+    *   **Type:** Regulation/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/171/r2/final](https://csrc.nist.gov/pubs/sp/800/171/r2/final)
-    *   **Description:** Standardizes a set of security requirements for protecting Controlled Unclassified Information (CUI) and is mandatory for Department of Defense contractors under DFARS 7019.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
+    *   **Description:** A comprehensive set of security and privacy controls for federal systems and information that can be adapted for private sector use to satisfy legal, regulatory, policy, and business requirements.
 
-*   **Title:** CIS Benchmarks (e.g., Microsoft Windows, AWS)
-    *   **Type:** Configuration Baselines
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/benchmarks](https://www.cisecurity.org/benchmarks)
-    *   **Description:** Detailed, prescriptive configuration settings for hardware, operating systems, network components, and databases to ensure a secure baseline.
+*   **ISO/IEC 27001:2022 (IT Security Management)**
+    *   **Type:** International Standard
+    *   **Author/Org:** International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC)
+    *   **URL:** https://www.iso.org/iso-27001-security.html
+    *   **Description:** The international standard for information security management systems (ISMS), providing a framework for setting up, implementing, maintaining, and continually improving an organization's security program.
 
-*   **Title:** NIST SP 800-63 Digital Identity Guidelines
-    *   **Type:** Identity Management Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/63/final](https://csrc.nist.gov/pubs/sp/800/63/final)
-    *   **Description:** Provides guidelines on the security, identity, and privacy aspects of authentication systems and their components for digital identity management.
+*   **PCI DSS 4.0 (Payment Card Industry Data Security Standard)**
+    *   **Type:** Compliance Standard
+    *   **Author/Org:** PCI Security Standards Council
+    *   **URL:** https://www.pcisecuritystandards.org/
+    *   **Description:** A set of security requirements for organizations that store, process, or transmit credit card information, mandated by major card brands to reduce fraud and data breaches.
 
-*   **Title:** AWS Well-Architected Framework (Security Pillar)
-    *   **Type:** Vendor Documentation / Guidance
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/wellarchitected/latest/security-pillar.html](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar.html)
-    *   **Description:** Detailed guidance on how to apply security best practices to AWS workloads, covering identity and access, data protection, detection, incident response, and network security.
+*   **GDPR (General Data Protection Regulation)**
+    *   **Type:** Legal Regulation
+    *   **Author/Org:** European Union (European Parliament and Council of the EU)
+    *   **URL:** https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    *   **Description:** A comprehensive privacy and data protection law that applies to all organizations operating in the EU and outside, governing how personal data of EU residents is collected, processed, and stored.
+
+*   **Microsoft Security Compliance Analyzer**
+    *   **Type:** Tool/Assessment Resource
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://www.microsoft.com/en-us/security/assurance/compliance/compliance-assessments
+    *   **Description:** A free online tool that provides guidance on how to configure Microsoft cloud services to comply with various security benchmarks, including CIS, NIST, and ISO, through interactive checklists and remediation steps.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

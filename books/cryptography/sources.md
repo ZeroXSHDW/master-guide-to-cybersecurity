@@ -1,61 +1,70 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T04:08:55Z
+Gathered at: 2026-12-29T04:18:00Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-57 Part 1**
-    *   **Type:** Standard
+*   **NIST Special Publication 800-131A: Recommendation for Transitioning the Use of Cryptographic Algorithms and Key Lengths**
+    *   **Type:** Standard/Guideline
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/r1/upd1/final
-    *   **Description:** Provides guidelines on the use of cryptographic key lengths and algorithms to ensure the security of federal information systems.
-*   **NIST Special Publication 800-131A**
-    *   **Type:** Guidance Document
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/131a/r1/final
-    *   **Description:** Offers guidance for migrating from weak cryptographic algorithms and key lengths to stronger alternatives in federal systems.
-*   **OWASP Crypto Cheat Sheet**
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/131a/r2/upd1/final
+    *   **Description:** Provides recommendations for transitioning to strong cryptographic algorithms and key lengths, detailing which algorithms are approved, disallowed, or limited for federal use.
+
+*   **OWASP Cryptographic Storage Cheat Sheet**
     *   **Type:** Cheat Sheet
-    *   **Author/Org:** The OWASP Foundation
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Crypto_Keys_Cheat_Sheet.html
-    *   **Description:** A concise resource outlining best practices for using cryptographic algorithms, key management, and protocol selection in web applications.
-*   **CIS Encryption Key Management Controls**
-    *   **Type:** Control Baseline
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** https://www.cisecurity.org/controls/11-key-management
-    *   **Description:** Part of the CIS Controls, this section provides specific actions for developing, generating, storing, and destroying cryptographic keys.
-*   **MITRE CRYPTOGRAPHIC TECHNIQUES**
-    *   **Type:** Knowledge Base Article
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/mitigations/
-    *   **Description:** While primarily focused on adversary tactics, MITRE’s documentation on mitigations often references cryptographic techniques to protect data in transit and at rest from specific attack vectors.
-*   **SANS Institute: Cryptography Fundamentals**
-    *   **Type:** Training/Research
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
+    *   **Description:** Offers guidance on the secure storage of cryptographic keys, secrets, and tokens, including best practices for encryption at rest and key management systems.
+
+*   **CIS Controls v8: Control 4 - Cryptography and Key Management**
+    *   **Type:** Cybersecurity Control
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/cis-controls-v8
+    *   **Description:** Part of the CIS Controls framework, this section details specific actions for managing the confidentiality, integrity, and availability of data through cryptographic protection and key management.
+
+*   **MITRE ATT&CK: Cryptography/Obfuscation Techniques**
+    *   **Type:** Threat Intelligence/Technique
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/techniques/T1029/
+    *   **Description:** Documents adversary techniques that use encryption, steganography, or other obfuscation methods to hide malicious artifacts, providing context for detection and defense against cryptographic misuse by threat actors.
+
+*   **SANS RSA 2040: The End of the Road**
+    *   **Type:** Paper/Research
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-resources/
-    *   **Description:** SANS provides numerous white papers, articles, and course materials (some public, some paid) that cover cryptographic fundamentals, implementation errors, and real-world security challenges.
-*   **RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3**
-    *   **Type:** Internet Standard
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc8446
-    *   **Description:** The official document defining the TLS 1.3 protocol, detailing its cryptographic primitives, key exchange mechanisms, and security considerations.
-*   **RFC 7525: Guidance for Cryptographic Key Generation**
-    *   **Type:** Informational
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc7525
-    *   **Description:** Provides recommendations for generating cryptographic keys, including entropy sources, algorithm selection, and key size considerations for various applications.
-*   **Mozilla SSL Configuration Generator**
-    *   **Type:** Tool/Resource
-    *   **Author/Org:** Mozilla
-    *   **URL:** https://ssl-config.mozilla.org/
-    *   **Description:** An interactive tool that helps system administrators configure their servers with strong cryptographic settings, including recommended TLS versions, cipher suites, and key sizes.
-*   **OpenSSL Documentation**
-    *   **Type:** Technical Documentation
-    *   **Author/Org:** OpenSSL Project
-    *   **URL:** https://www.openssl.org/docs/
-    *   **Description:** Official documentation for the widely-used OpenSSL library, providing reference materials for cryptographic functions, algorithms, and library usage.
+    *   **URL:** https://www.sans.edu/info/paper/rsa-2040-the-end-of-the-road/
+    *   **Description:** Analyzes the projected end-of-life timeline for RSA 2048-bit keys due to quantum computing threats and outlines transition strategies for post-quantum cryptographic readiness.
+
+*   **NIST FIPS 197: Advanced Encryption Standard (AES)**
+    *   **Type:** Federal Information Processing Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197.pdf
+    *   **Description:** The official standard defining the AES block cipher, detailing its structure, key sizes, and implementation requirements as the primary standard for symmetric encryption in the U.S. federal government.
+
+*   **Microsoft Security: Implementing Data Protection Using Cryptography**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/compass/data-protection
+    *   **Description:** Provides architectural guidance for implementing data protection using encryption in Microsoft environments, covering key management, HSM integration, and compliance with data residency requirements.
+
+*   **NIST SP 800-57 Part 1: Recommendation for Key Management**
+    *   **Type:** Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/part1/r5/upd1/final
+    *   **Description:** Outlines recommended key management processes, including key generation, distribution, storage, and destruction, ensuring the security of cryptographic keys throughout their lifecycle.
+
+*   **OWASP API Security Cheat Sheet**
+    *   **Type:** Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/API_Security_Cheat_Sheet.html
+    *   **Description:** Focuses on cryptographic aspects of API security, such as using TLS/SSL, implementing proper authentication mechanisms (JWT, OAuth), and preventing cryptographic vulnerabilities in API interactions.
+
+*   **AWS Key Management Service (KMS) Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/kms/latest/developerguide/index.html
+    *   **Description:** Official documentation for AWS KMS, detailing how to create, use, and manage cryptographic keys for various AWS services, including support for customer-managed keys (CMKs) and hardware security modules.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

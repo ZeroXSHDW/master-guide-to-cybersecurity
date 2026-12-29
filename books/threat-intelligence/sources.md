@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T04:11:15Z
+Gathered at: 2026-12-29T04:20:24Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Threat Hunting Playbook**
-    *   **Type:** Whitepaper / Guide
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/paper-library/threat-hunting-playbook/
-    *   **Description:** A comprehensive resource outlining methodologies, data sources, and workflows for proactively identifying adversary activity within networks, designed to help analysts move from reactive to offensive security.
+Here are 10 publicly available cybersecurity resources focused on threat intelligence, adhering to your requested organizations and formats:
 
-*   **ATT&CK® Framework**
-    *   **Type:** Knowledge Base
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base / Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accepted knowledge base of adversary tactics and techniques based on real-world observations, serving as a foundational taxonomy for threat intelligence and detection engineering.
+    *   **Short Description:** An evolving knowledge base of adversary tactics and techniques observed in the wild, serving as the foundational standard for mapping and understanding post-breach threat behavior.
 
-*   **OWASP Top 10**
-    *   **Type:** Standard / Reference List
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A critical awareness document for developers and web application security containing the top ten most critical application security risks, widely used for prioritizing web security threat intelligence.
+*   **NIST SP 800-115: A Framework for Cybersecurity Threat Intelligence**
+    *   **Type:** Special Publication / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-115/final
+    *   **Short Description:** Provides guidance on how to develop and apply a threat intelligence program, defining key concepts and offering a structured approach to managing threat data and analysis.
 
-*   **CIS Controls v8**
-    *   **Type:** Best Practice Framework
+*   **CIS Controls v8: Control 13 - Controlled Use of Administrative Privileges**
+    *   **Type:** Best Practices / Control Set
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-controls
-    *   **Description:** A prioritized set of actions for addressing the most common and impactful cybersecurity risks, providing a clear roadmap for organizations to enhance their threat detection and response capabilities.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Short Description:** While the full CIS Controls are broad, specific controls like 13 and 14 (Security Software Management) are critical for mitigating the exploitation of vulnerabilities identified through threat intelligence feeds.
 
-*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
-    *   **Type:** Publication / Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** A catalog of security and privacy controls for federal systems, including specific controls for cyber incident management, security assessment, and monitoring that form the basis for threat-driven security operations.
+*   **OWASP Threat Intelligence for Web Application Security**
+    *   **Type:** Article / Guidance Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Short Description:** Part of the broader OWASP testing and security guidance, this focuses on integrating external threat data with web application specific vulnerabilities and business logic flaws.
 
-*   **CISA Alerts & Advisories**
-    *   **Type:** Live Threat Feeds / Bulletins
-    *   **Author/Org:** U.S. Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/news-events/cybersecurity-advisories
-    *   **Description:** Official U.S. government advisories regarding active threats, vulnerabilities, and malicious infrastructure, providing critical, timely threat intelligence for defenders to patch and monitor.
-
-*   **Microsoft Digital Defense Office (DDO) Reports**
-    *   **Type:** Vendor Threat Report
-    *   **Author/Org:** Microsoft Corporation
-    *   **URL:** https://www.microsoft.com/en-us/security/blog/category/reports/
-    *   **Description:** In-depth analyses of sophisticated threat actors, malware families, and attack campaigns, leveraging massive global telemetry to provide actionable intelligence on current threats targeting enterprises.
-
-*   **Trellix Threat Intelligence Platform Documentation**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Trellix (formerly McAfee Enterprise + FireEye)
-    *   **URL:** https://docs.trellix.com/
-    *   **Description:** Official technical documentation and guides for deploying and utilizing Trellix’s threat intelligence tools, offering insights into how enterprise-grade threat data is ingested, correlated, and operationalized.
-
-*   **SANS Cyber Threat Intelligence Blog**
-    *   **Type:** Blog / Article Series
+*   **SANS Cyber Security Summit: Threat Intelligence Sharing**
+    *   **Type:** Conference / Training Series
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/blog/
-    *   **Description:** A frequent publication channel for expert analyses on emerging threats, CTP (Cyber Threat Perception) frameworks, and operational lessons learned from industry experts in the threat intelligence field.
+    *   **URL:** https://www.sans.org/cyber-security-summit/
+    *   **Short Description:** Offers specialized briefings and deep-dive sessions on how to operationalize threat intelligence, including STIX/TAXII implementation and analyst workflows.
 
-*   **NIST Incident Response Playbook**
-    *   **Type:** Guide / Playbook
+*   **MITRE D3FEND™**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://d3.mitre.org/
+    *   **Short Description:** A framework of defensive actions and techniques, mirroring ATT&CK, which helps security teams map threat intelligence findings to specific defensive capabilities and countermeasures.
+
+*   **NIST 800-226: NIST Special Publication 800-226: Cybersecurity Awareness and Reporting**
+    *   **Type:** Special Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/nsp/nsp-12/nsp-10-012/final
-    *   **Description:** A structured guide for incident response teams, detailing phases of response (preparation, identification, containment, etc.) that integrate threat intelligence to improve decision-making and recovery.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-226/final
+    *   **Short Description:** While focused on awareness, it outlines the mechanisms for reporting and sharing security incidents, which is a critical component of internal threat intelligence dissemination.
+
+*   **CIS Benchmark Project: Security Configuration Benchmarks**
+    *   **Type:** Benchmarks / Guidelines
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks
+    *   **Short Description:** Provides rigorous, specific security settings for operating systems, cloud, and applications. These benchmarks are essential for validating the threat intelligence that highlights misconfigurations as attack vectors.
+
+*   **OWASP Top 10: 2021 Web Application Security Risks**
+    *   **Type:** List / Risk Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Short Description:** Identifies the most critical web application security risks. Threat intelligence teams use this to prioritize which vulnerabilities to monitor in external threat feeds based on prevalence and impact.
+
+*   **SANS Top 20 Critical Threats**
+    *   **Type:** Threat Landscape Report / Framework
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top-20/
+    *   **Short Description:** An annual report analyzing the most significant threats to IT and OT systems, providing actionable guidance on how to defend against the highest-risk attack vectors identified in threat intelligence.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

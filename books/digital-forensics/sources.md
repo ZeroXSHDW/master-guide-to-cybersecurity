@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T04:10:47Z
+Gathered at: 2026-12-29T04:19:57Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Computer Forensics Tool Test (CFTT)**
-    *   **Type:** Official Standard/Program
+Here are 10 publicly available cybersecurity resources related to digital forensics, featuring organizations such as NIST, MITRE, SANS, CIS, and official vendors.
+
+*   **Title:** NIST SP 800-86: Guide to Forensics and Incident Processing
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/projects/computer-forensics-tool-test
-    *   **Description:** A public program by NIST that evaluates the accuracy, reliability, and repeatability of digital forensics tools to ensure they meet rigorous standards for use in legal and investigative contexts.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-86/final](https://csrc.nist.gov/publications/detail/sp/800-86/final)
+    *   **Description:** This is a foundational document that provides a process for digital forensic investigation, including planning, collection, analysis, and reporting. It is widely used as a best-practice framework for ensuring evidence admissibility and integrity.
 
-*   **OWASP Mobile Security Testing Guide (MSTG)**
-    *   **Type:** Testing Framework/Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://github.com/OWASP/owasp-mstg
-    *   **Description:** A comprehensive guide for testing the security of mobile applications, including methodologies for extracting and analyzing data from mobile devices, which is a critical subset of digital forensics.
-
-*   **CIS Controls and Benchmarks (Forensics & Logging)**
-    *   **Type:** Security Controls/Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Provides detailed benchmarks for system logging and monitoring (e.g., Control 8: Audit, Alerting, and Response), which are foundational for collecting the data necessary for digital forensics investigations.
-
-*   **MITRE ATT&CK Framework (Tactic: Collection/Exfiltration)**
-    *   **Type:** Knowledge Base/Matrix
+*   **Title:** The MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques. Forensics professionals use it to understand how attackers move and exfiltrate data, aiding in the reconstruction of incidents from log and artifact analysis.
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** While primarily a threat intelligence framework, ATT&CK is essential for forensic analysts to understand adversary tactics, techniques, and procedures (TTPs). It helps forensicators map findings to known threat actor behaviors for better context in incident reports.
 
-*   **SANS Cyber Forensics and Incident Response Blog**
-    *   **Type:** Blog/Educational Resource
+*   **Title:** SANS Institute Digital Forensics Certification (DFC) Resources
+    *   **Type:** Educational Program/Documentation
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-blog/category/forensics/
-    *   **Description:** Offers deep-dive articles, case studies, and technical breakdowns of recent breaches, providing practical insights into forensic techniques, tool usage, and investigative workflows.
+    *   **URL:** [https://www.sans.org/cyber-security-certs/digital-forensics-certification-dfc/](https://www.sans.org/cyber-security-certs/digital-forensics-certification-dfc/)
+    *   **Description:** While the full certification is paid, SANS offers public read articles, white papers, and a glossary related to digital forensics. This page serves as a hub for their methodology on forensic investigations and evidence handling.
 
-*   **Microsoft Forensic Readiness (Official Docs)**
+*   **Title:** CIS Benchmarks for Mobile Devices
+    *   **Type:** Configuration Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks/mobile](https://www.cisecurity.org/cis-benchmarks/mobile)
+    *   **Description:** Provides secure configuration baselines for mobile operating systems (iOS, Android). Forensics teams use these benchmarks to determine the default "secure" state of a device to identify tampering, jailbreaks, or unauthorized modifications during analysis.
+
+*   **Title:** Forensic Toolkit (FTK) Documentation
     *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/forensic-readiness/
-    *   **Description:** Official Microsoft guidance on enabling and managing features (like Windows Advanced Audit Policy) that capture the necessary data to support security and forensics investigations in Windows environments.
+    *   **Author/Org:** OpenText (formerly Symantec)
+    *   **URL:** [https://www.opentext.com/en_us/products/forensic-investigation/forensic-toolkit](https://www.opentext.com/en_us/products/forensic-investigation/forensic-toolkit)
+    *   **Description:** Official product page and documentation for FTK, one of the industry-standard digital forensics tools. It includes manuals for data processing, file recovery, and network artifact analysis, providing details on how the tool handles evidence.
 
-*   **The Sleuth Kit (TSK) Documentation**
+*   **Title:** Autopsy Digital Forensics Framework
     *   **Type:** Open-Source Tool Documentation
-    *   **Author/Org:** The Sleuth Kit Project (maintained by various community contributors)
-    *   **URL:** https://the sleuthkit.github.io/TSK_docs/
-    *   **Description:** The technical documentation for the Sleuth Kit, a command-line library for performing basic forensics on disk images, including file system analysis, timeline generation, and metadata extraction.
+    *   **Author/Org:** Sleuth Kit / The Digital Forensic Foundation
+    *   **URL:** [https://www.sleuthkit.org/autopsy/](https://www.sleuthkit.org/autopsy/)
+    *   **Description:** Autopsy is a well-known open-source graphical interface to the Sleuth Kit. This resource provides public documentation on its capabilities for examining disk images, network data, and memory dumps, serving as a free reference for forensic workflows.
 
-*   **GRR Rapid Response**
-    *   **Type:** Open-Source Tool
-    *   **Author/Org:** The GRR Project (initially developed by Google)
-    *   **URL:** https://github.com/google/grr
-    *   **Description:** An advanced incident response tool that allows for remote collection of forensic data from endpoints, designed to help analysts perform forensics quickly at scale during active incidents.
+*   **Title:** NIST SP 800-104: Guidelines on Evidence Collection and Preservation
+    *   **Type:** Standard/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/104/final](https://csrc.nist.gov/pubs/sp/800/104/final)
+    *   **Description:** This publication outlines best practices for the initial handling of digital evidence, specifically focusing on data preservation, packaging, and the chain of custody required for legal proceedings.
 
-*   **Autopsy Forensic Browser**
-    *   **Type:** Open-Source Tool
-    *   **Author/Org:** Autopsy Team (originally from the Carnegie Mellon University SANS Institute)
-    *   **URL:** https://www.sleuthkit.org/autopsy/
-    *   **Description:** A free, graphically-oriented tool that allows users to perform digital forensics investigations, including file system analysis, keyword searching, and timeline building, built on top of The Sleuth Kit.
+*   **Title:** OWASP Mobile Security Testing Guide (MSTG)
+    *   **Type:** Testing Guide
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** [https://github.com/MobSF/OWASP-MSTG](https://github.com/MobSF/OWASP-MSTG)
+    *   **Description:** Although focused on security testing, this guide provides deep technical knowledge on how mobile apps store data, handle memory, and process inputs. Forensics professionals use it to understand where sensitive data might be found or exfiltrated on mobile devices.
 
-*   **IETF RFC 3227: A Method for the Enactment of Forensic Evidence in Data Networks**
-    *   **Type:** Technical Standard (RFC)
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3227
-    *   **Description:** A foundational document outlining the principles and procedures for collecting and analyzing digital evidence in network environments, ensuring that forensic data is admissible and technically sound.
+*   **Title:** EnCase Forensic Product Support
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** OpenText (formerly Guidance Software)
+    *   **URL:** [https://www.opentext.com/en_us/products/forensic-investigation/encase-forensic](https://www.opentext.com/en_us/products/forensic-investigation/encase-forensic)
+    *   **Description:** Official documentation for EnCase, another leading digital forensics platform. It includes user guides for case management, acquisition, and reporting, detailing the proprietary methods and file systems supported for evidence analysis.
+
+*   **Title:** NIST SP 800-115: A Guide to Conducting a Network Security Investigation
+    *   **Type:** Standard/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final)
+    *   **Description:** This guide focuses on network forensics, providing a step-by-step process for capturing, analyzing, and reporting on network traffic. It is critical for investigations involving intrusion detection, malware C2 communications, and data exfiltration over networks.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

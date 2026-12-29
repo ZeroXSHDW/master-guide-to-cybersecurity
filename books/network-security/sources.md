@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T04:08:19Z
+Gathered at: 2026-12-29T04:17:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
--   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    -   **Type:** Framework/Guide
-    -   **Author/Org:** National Institute of Standards and Technology (NIST)
-    -   **URL:** [https://csrc.nist.gov/publications/detail/csrf/101/final](https://csrc.nist.gov/publications/detail/csrf/101/final)
-    -   **Description:** The primary voluntary standard for identifying, protecting, detecting, responding to, and recovering from cybersecurity risk. It provides a risk-based approach to managing information security.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework/Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://www.nist.gov/itl/executive-office-cybersecurity/cybersecurity-framework](https://www.nist.gov/itl/executive-office-cybersecurity/cybersecurity-framework)
+    *   **Description:** The primary US government framework for improving cybersecurity of critical infrastructure and organizations, focusing on identifying, protecting, detecting, responding, and recovering from threats.
 
--   **Title:** OWASP Top 10:2021
-    -   **Type:** List/Best Practices
-    -   **Author/Org:** Open Web Application Security Project (OWASP)
-    -   **URL:** [https://owasp.org/Top10/](https://owasp.org/Top10/)
-    -   **Description:** A standard awareness document for developers and web application security. It lists the top ten most critical security risks to web applications, directly impacting network-facing services.
+*   **OWASP Top 10**
+    *   **Type:** Document/Resource
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/Project/top-ten/](https://owasp.org/Project/top-ten/)
+    *   **Description:** A widely recognized document that lists the most critical web application security risks, including injection, broken authentication, and sensitive data exposure, essential for developers and network security teams securing web endpoints.
 
--   **Title:** CIS Controls v8
-    -   **Type:** Control Set
-    -   **Author/Org:** Center for Internet Security (CIS)
-    -   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    -   **Description:** The "CIS Controls" are an prioritized, unambiguous, and technology-neutral set of actions designed to defend against the most common attacks on networks and systems.
+*   **CIS Controls Version 8**
+    *   **Type:** Framework/Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A prioritized set of 18 specific actions and 153 safeguards that organizations can implement to protect their systems against the most common attacks and vulnerabilities, including network access control and intrusion detection.
 
--   **Title:** MITRE ATT&CK Framework
-    -   **Type:** Knowledge Base/Tactic
-    -   **Author/Org:** MITRE Corporation
-    -   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    -   **Description:** A globally accessible source of information on the tactics and techniques of observed adversary behavior, which helps in mapping and detecting network intrusions and lateral movement.
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** An extensively maintained knowledge base of adversary tactics and techniques observed in the wild, used by security professionals to formalize and operationalize the knowledge about adversary behavior for network defense and threat hunting.
 
--   **Title:** SANS Reading Room: Network Security Resources
-    -   **Type:** White Papers/Reports
-    -   **Author/Org:** SANS Institute
-    -   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
-    -   **Description:** A vast repository of free, industry-leading white papers, reports, and guides on topics ranging from firewalls and IDS/IPS to cloud security and incident response.
+*   **SANS SEC501: Security Essentials Course**
+    *   **Type:** Educational Resource/Training
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/info/security-essentials/](https://www.sans.org/info/security-essentials/)
+    *   **Description:** A comprehensive introductory course that covers the fundamentals of network security, including perimeter defense, access control, and incident response, suitable for security professionals entering the field.
 
--   **Title:** NIST SP 800-41: Guide to Firewall Usage in Internet Protocol (IP) Networks
-    -   **Type:** Standard/Guide
-    -   **Author/Org:** National Institute of Standards and Technology (NIST)
-    -   **URL:** [https://csrc.nist.gov/pubs/sp/800/41/final](https://csrc.nist.gov/pubs/sp/800/41/final)
-    -   **Description:** Provides guidance on the appropriate and effective use of firewalls, including design principles, implementation, and management practices for network boundaries.
+*   **IETF RFC 4086: Randomness Requirements for Security**
+    *   **Type:** Standard/Technical Specification
+    *   **Author/Org:** Internet Engineering Task Force (IETF)
+    *   **URL:** [https://www.rfc-editor.org/rfc/rfc4086.html](https://www.rfc-editor.org/rfc/rfc4086.html)
+    *   **Description:** An official vendor-independent technical document that provides guidelines on random number generation, which is critical for the security of encryption keys and protocols used in network security systems.
 
--   **Title:** OWASP Network Security Cheat Sheet
-    -   **Type:** Cheat Sheet
-    -   **Author/Org:** Open Web Application Security Project (OWASP)
-    -   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html)
-    -   **Description:** A condensed, actionable guide on securing network infrastructure, covering segmentation, traffic inspection, and securing remote access, aimed at quick implementation.
+*   **Cisco Secure Network Design Guide**
+    *   **Type:** Vendor Documentation/Best Practices
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** [https://community.cisco.com/t5/security-blog/bd-p/211](https://community.cisco.com/t5/security-blog/bd-p/211)
+    *   **Description:** A collection of design principles and implementation guides from Cisco, the leading network vendor, detailing how to build resilient and secure network architectures using their proprietary and standard security features.
 
--   **Title:** CIS Benchmark: Firewall Configuration
-    -   **Type:** Configuration Benchmark
-    -   **Author/Org:** Center for Internet Security (CIS)
-    -   **URL:** [https://www.cisecurity.org/benchmarks/firewall](https://www.cisecurity.org/benchmarks/firewall)
-    -   **Description:** Specific, auditable configuration settings for popular firewall vendors and platforms (like Windows Firewall, iptables, or commercial appliances) to ensure secure default states.
+*   **NIST SP 800-123: Guide for Applying TLS in Practice**
+    *   **Type:** Special Publication/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/123/final](https://csrc.nist.gov/pubs/sp/800/123/final)
+    *   **Description:** A detailed guide on the correct implementation and configuration of Transport Layer Security (TLS) for secure data transmission over networks, covering algorithm selection, key management, and deployment strategies.
 
--   **Title:** Fortinet Security Resource Center
-    -   **Type:** Vendor Documentation/Knowledge Base
-    -   **Author/Org:** Fortinet
-    -   **URL:** [https://www.fortinet.com/resource-center.html](https://www.fortinet.com/resource-center.html)
-    -   **Description:** Official vendor documentation including security research, white papers on emerging threats (like ransomware and zero-days), and technical guides for deploying Fortinet network security products.
+*   **OWASP Network Project**
+    *   **Type:** Documentation/Resource
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-network/](https://owasp.org/www-project-network/)
+    *   **Description:** A dedicated OWASP project that provides resources, checklists, and best practices specifically focused on securing network infrastructure, including segmentation, monitoring, and vulnerability management.
 
--   **Title:** Cisco Secure Network Design Guide
-    -   **Type:** Vendor Documentation/Best Practice
-    -   **Author/Org:** Cisco Systems
-    -   **URL:** [https://www.cisco.com/c/dam/en/us/solutions/enterprise/security/security-design-guide.pdf](https://www.cisco.com/c/dam/en/us/solutions/enterprise/security/security-design-guide.pdf)
-    -   **Description:** An official Cisco document outlining architectural patterns for secure network design, including segmentation, identity-aware networking, and integrated security services.
+*   **CIS Benchmark for Microsoft Windows Server**
+    *   **Type:** Benchmark/Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/benchmarks/microsoft/windows](https://www.cisecurity.org/benchmarks/microsoft/windows)
+    *   **Description:** A detailed, community-driven benchmark that provides specific, actionable configuration settings for hardening Windows servers, which is crucial for securing the most common operating system in enterprise networks.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,232 +1,191 @@
 # Master Guide Review Log
 
-Generated at: 2026-12-29T04:12:21Z
-Guide size: 88373 characters (multi-window + per-domain report mode)
+Generated at: 2026-12-29T04:21:29Z
+Guide size: 92427 characters (multi-window + per-domain report mode)
 Windows: 3 x 2500 chars (beginning/middle/end)
 Coverage: 180 entries; all domains meet the minimum of 5 sources
 
 
 ### Window 1/3 (chars 0-2500)
-**Review Report: Excerpt 1/3 (Characters 0–2500)**
+### Section 1 Review Report (Characters 0–2500)
+
+**(1) Thin or Missing Topics**
+*   **Lack of Domain-Specific Content:** The excerpt concludes immediately after introducing two generic standards (NIST CSF 2.0 and OWASP Top 10) under the `network-security` header. It lacks specific network security domains such as firewalls, IDS/IPS, segmentation, SDN, or 5G security.
+*   **Misclassification:** OWASP Top 10 is an application security standard. Listing it under `network-security` in the *first* source block suggests potential categorization errors that may persist throughout the section.
+*   **Missing Context:** No definition of network security boundaries or architectural layers (e.g., perimeter vs. internal) is provided before diving into sources.
+
+**(2) Duplication and Formatting Inconsistencies**
+*   **Source Duplication/Overlap Risk:** NIST CSF 2.0 is a high-level framework. It likely appears again under `governance-risk-compliance` or `defensive-security`. Without deduplication logic, this creates redundancy.
+*   **Inconsistent Source Granularity:** The excerpt mixes high-level *frameworks* (NIST CSF) with *specific vulnerability lists* (OWASP Top 10). A consistent hierarchy (e.g., Standards -> Frameworks -> Tools) is absent.
+*   **Formatting:** The "Sources" subsection uses a nested bulleted list with bolded metadata keys. While consistent within this snippet, it differs from standard academic citation styles or technical reference formats. The lack of "Last Accessed" dates for URLs is a formatting gap in a "living" guide.
+
+**(3) Cross-Reference Opportunities**
+*   **OWASP to `application-security`:** Since OWASP Top 10 is explicitly about web applications, it should cross-reference or be moved to `application-security`. If kept here, it must link to the `secure-software-development` section for remediation guidance.
+*   **NIST CSF to `governance-risk-compliance`:** NIST CSF 2.0 is fundamentally a governance and risk framework. This section should explicitly state that deep governance details are found in `governance-risk-compliance` to avoid scope creep.
+*   **Network Security to `iot-ot-security` and `cloud-security`:** The current `network-security` entry is generic. It must cross-reference `iot-ot-security` for protocol-specific network risks (e.g., Modbus, DNP3) and `cloud-security` for VPC/subnet isolation concepts, which differ significantly from traditional on-premise networks.
+
+**Recommendation:**
+This excerpt appears to be a "Sources" repository rather than a technical guide. The `network-security` section is critically thin on actual technical content (concepts, configurations, threats). It currently functions as a bibliography. To align with a "master guide," the section requires substantive technical explanations and clear demarcation of what constitutes *network* vs. *application* security to prevent categorization drift.
+
+### Window 2/3 (chars 44963-47463)
+**Review Report: Excerpt 2/3 (Governance, Risk, and Compliance)**
 
 **1. Thin or Missing Topics**
-*   **Lack of Technical Depth in Network Security:** The `network-security` section currently contains only source metadata (NIST CSF 2.0 and OWASP Top 10) without substantive content. It lacks core domains such as:
-    *   Perimeter defense mechanisms (firewalls, WAF, IPS/IDS signatures).
-    *   Secure network architecture patterns (segmentation, DMZ design).
-    *   Protocol-specific vulnerabilities (BGP/OSPF security, DNSSEC, IPsec).
-    *   Network visibility and monitoring (flow logs, packet capture best practices).
-*   **Missing Foundational Context:** The "Disclaimer" does not explicitly address the legal nuances of *accessing* third-party systems for educational purposes, which is critical for a "master guide" intended for broad use.
-*   **Scope Mismatch in Sources:** Citing OWASP Top 10 under `network-security` is a weak cross-reference. OWASP is primarily an application-layer (L7) framework. Network security typically focuses on L2/L3/L4. While L7 is network-adjacent, the section lacks dedicated references for *pure* network infrastructure security (e.g., Cisco/Aruba secure architectures, BGPsec, NIST SP 800-53 Rev. 20 Network Security Controls).
+The "governance-risk-compliance" section is critically underdeveloped. It contains only a heading and a truncated source list. Crucially, it lacks substantive discussion on:
+*   **Regulatory Frameworks:** No mention of GDPR, HIPAA, PCI-DSS, or SOX, which are central to GRC.
+*   **Risk Management Process:** The excerpt lists NIST CSF 2.0 but fails to detail the risk assessment lifecycle (Identification, Analysis, Response, Monitoring) distinct from the control implementation in Section 1.
+*   **Compliance Auditing:** No coverage of continuous monitoring, audit log retention policies, or third-party assurance programs (e.g., SOC 2).
+*   **Incident Response & Recovery:** While CSF 2.0 lists "Respond" and "Recover," there is no explanatory text, leaving the section as a bare bibliography.
 
-**2. Duplication or Formatting Inconsistencies**
-*   **TOC Anchor Mismatch Risk:** The Table of Contents uses lowercase kebab-case anchors (e.g., `#network-security`), but the heading is `## network-security`. Depending on the rendering engine (GitHub Markdown vs. Jupyter), heading text might need to be title-case or the anchors might fail if the renderer auto-generates anchors from title-case text. Standard Markdown often generates `#network-security` from `## Network Security`, but `## network-security` generates `#network-security`. This is technically consistent but stylistically inconsistent with standard English headings.
-*   **Redundant Metadata Structure:** The source list format includes "Title," "Type," "Author/Org," "URL," and "Description." For a compiled guide, this is verbose. If every source in the 88k-character guide uses this 5-field bullet structure, it will create significant visual noise and bloat. A more compact reference format (e.g., a single Markdown link with a tag) is recommended for consistency and readability.
-*   **Missing Content Hierarchy:** The `network-security` section jumps directly from the heading to `## Sources`. There is no introductory narrative, key concepts summary, or categorization of the sources (e.g., "Frameworks," "Protocols," "Tools"). This makes the section feel incomplete as a "guide" rather than just a bibliography.
+**2. Duplication and Formatting Inconsistencies**
+*   **Duplication:** NIST SP 800-53r5 and CIS AD Benchmarks are listed in the preceding Identity & Access Management (IAM) section and repeated here without contextual distinction. This creates redundancy; GRC should reference specific control families (e.g., AC, AU, SC) rather than re-listing full benchmarks.
+*   **Formatting Errors:** The NIST CSF 2.0 description is factually inconsistent: it states "organized around four functions" but lists six (Govern, Identify, Protect, Detect, Respond, Recover). This is a significant technical error.
+*   **Structural Truncation:** The CIS Controls v8 entry ends abruptly with a URL, lacking the "Type," "Author/Org," and "Description" fields present in other entries, breaking the established template.
+*   **Meta-Data Leak:** The line "_Auto-generated by gather-books.sh..._" is an internal script artifact that must be removed from the final guide.
 
 **3. Cross-Reference Opportunities**
-*   **NIST CSF 2.0 Linkage:** The NIST CSF reference should explicitly cross-reference `governance-risk-compliance` and `incident-response`. CSF is a holistic framework; isolating it under "Network Security" creates a silo. A note indicating that CSF applies to *all* sections (Application, Cloud, etc.) would improve navigability.
-*   **OWASP Top 10 Placement:** The OWASP Top 10 is listed here but logically belongs under `application-security` or `secure-software-development`. Its presence here implies it is a "network" document. A cross-reference note should clarify that while it impacts network-facing services, its primary domain is application code security. This prevents readers from assuming the `network-security` section covers web application vulnerabilities comprehensively.
-*   **Threat Intelligence Connection:** Network security sections typically benefit from real-time threat context. A forward-reference to `threat-intelligence` (for IOCs and network detection) is missing. Similarly, `digital-forensics` should be referenced when discussing network packet capture (PCAP) for post-incident analysis.
+*   **IAM ↔ GRC:** Link the "System and Communication Protection" controls from NIST 800-53 (listed in IAM) to the GRC audit requirements, specifically Control AU-9 (Audit Record Generation) and AC-2 (Account Management), to show how technical controls feed compliance evidence.
+*   **Web Security ↔ GRC:** Connect the OWASP Top 10 (listed here) to secure coding standards and developer training, which are often part of GRC program management (Govern function).
+*   **CIS Controls ↔ GRC:** Map the CIS Controls v8 (truncated here) to NIST CSF 2.0 categories to demonstrate how operational benchmarks satisfy framework goals, rather than treating them as isolated checklists.
 
-**Conclusion:** The excerpt establishes the repository structure but lacks the "guide" element. The `network-security` section is currently an empty container for metadata. To meet the "master guide" promise, it requires immediate injection of core conceptual content and better alignment of source materials to their primary domains.
+**Recommendation:** Expand the GRC section to include specific regulatory mappings, correct the CSF function count error, complete the truncated CIS entry, remove script artifacts, and explicitly cross-reference technical controls from previous sections to demonstrate operational compliance.
 
-### Window 2/3 (chars 42936-45436)
-**Review Report: Excerpt 2/3 (governance-risk-compliance / Sources)**
+### Window 3/3 (chars 89927-92427)
+**Review Report: Excerpt 3/3 (Characters 89927–92427)**
 
 **1. Thin or Missing Topics**
-*   **Fragmented Source Entry:** The `CIS Controls v8` entry is truncated immediately after "Type: Security Implementation Framework." It lacks the mandatory `Author/Org`, `URL`, and `Description` fields present in all other entries, breaking the established template.
-*   **Regulatory Gaps:** The section title "governance-risk-compliance" lacks specific standards for major compliance regimes such as GDPR, HIPAA, or ISO 27001. These are critical for the "Compliance" aspect of the domain and are absent from this source list.
-*   **Risk Management Nuance:** While NIST CSF 2.0 is included, specific sources dedicated to quantitative risk assessment (e.g., NIST SP 800-39 or FAIR method resources) are missing, leaving the "Risk" component reliant solely on high-level frameworks.
+*   **Inconsistent Depth in References:** The excerpt lists NIST 800-226, CIS Benchmarks, OWASP Top 10, and SANS Top 20 with varying levels of detail. NIST 800-226 is described briefly regarding "awareness and reporting," whereas OWASP and SANS entries include specific use-case mappings (e.g., prioritizing vulnerabilities, defending against high-risk vectors). NIST 800-226 lacks specific linkage to threat intelligence workflows beyond "internal dissemination."
+*   **Missing Operational Details:** The "Short Description" fields do not explain *how* these frameworks integrate with the threat intelligence lifecycle (e.g., specific ATT&CK mapping examples for CIS Benchmarks, or how SANS Top 20 data feeds into indicator enrichment).
+*   **Absence of Modern Threat Sources:** The excerpt omits references to contemporary threat intelligence platforms or open-source intelligence (OSINT) aggregation tools, limiting the scope to static benchmark/framework documents.
 
 **2. Duplication or Formatting Inconsistencies**
-*   **Inconsistent Metadata Structure:** Previous entries (NIST 800-63, OWASP Cheat Sheet) included a `**Description:**` field that provided context. The GRC entries list descriptions, but the `CIS Controls` entry fails completely. The lack of the `Author/Org` for CIS (Center for Internet Security) creates a formatting inconsistency within the same block.
-*   **Redundancy Potential:** The `OWASP Top Ten Project` is a recurring source. If earlier sections (likely 1/3) covered web app security, this listing may be redundant depending on the guide's cross-section strategy. However, as a GRC source, it is acceptable but should ideally reference the 2021 version specifically, as the URL points to the general project page rather than a specific revision.
-*   **Header Formatting:** The header `## governance-risk-compliance` lacks a human-readable title (e.g., "## Governance, Risk, and Compliance"), reducing readability compared to other likely sections in the master guide.
+*   **Inconsistent URL Formatting:** NIST 800-226 uses a deep-link to a specific publication page (`/publications/detail/sp/800-226/final`), while CIS, OWASP, and SANS use root or generic landing pages (`/cis-benchmarks`, `/Top10/`, `/top-20/`). This inconsistency may hinder direct access to specific version-controlled documents.
+*   **Redundant Attribution Block:** The text contains two distinct attribution/footer sections: one stating "Auto-generated by gather-books.sh" and another stating "All content... gathered via FreeLLMAPI." These sections overlap in purpose and create visual clutter.
+*   **Inconsistent Capitalization in Headers:** "Appendix: Source Attribution" is capitalized, but preceding section headers (implied by context) may not follow this pattern, though within this excerpt, the inconsistency lies in the mix of full URLs and domain-only links.
 
 **3. Cross-Reference Opportunities**
-*   **NIST CSF 2.0 to 800-53:** The description of NIST CSF 2.0 mentions "identifying, protecting, detecting..." which aligns with the 800-53 controls listed below. A cross-reference is needed to show how CSF functions map to specific 800-53 control families, helping users move from strategy (CSF) to implementation (800-53).
-*   **OWASP Top Ten to Development Security:** The OWASP Top Ten entry should explicitly link to any "Secure Development Lifecycle" or "Code Review" sections in the guide to demonstrate where in the SDLC these risks are mitigated.
-*   **CIS Controls to Hardening:** Since the entry is cut off, the complete entry should cross-reference "Host Hardening" or "Network Security" sections. CIS Controls are practical implementation guides, whereas NIST is more strategic; highlighting this distinction will aid user navigation.
-*   **Missing ISO 27001:** If other sections of the guide cover international standards, a cross-reference to ISO 27001:2022 is needed to balance the US-centric NIST/CIS focus in this GRC section.
-
-### Window 3/3 (chars 85873-88373)
-**Review Report: Excerpt 3/3 (Characters 85873–88373)**
-
-**1. Thin or Missing Topics**
-*   **Inconsistent Resource Categorization:** The list mixes operational playbooks (NIST) with vendor marketing/documentation (Trellix, Microsoft DDO) without distinguishing between actionable frameworks and commercial tooling.
-*   **Lack of Non-US Perspectives:** The excerpt focuses exclusively on US-centric sources (NIST, SANS, US government advisories). It misses critical non-US regulatory or threat intel sources (e.g., ENISA, NCSC, or local CERTs).
-*   **Absence of Open-Source Intel:** No mention of free, community-driven threat intel platforms (e.g., AlienVault OTX, Abuse.ch), limiting the resource pool to paid/enterprise solutions.
-*   **Vulnerability Database Omission:** While "active threats" are mentioned, specific references to NVD (National Vulnerability Database) or CVE feeds are absent from this final section.
-
-**2. Duplication or Formatting Inconsistencies**
-*   **Formatting Break:** The excerpt begins with a fragment "sories," indicating a broken word from the previous section (likely "Stories" or "Advisories"). This creates a formatting error at the start of the section.
-*   **Inconsistent URL Specificity:** NIST provides a specific deep link, while SANS and Microsoft provide generic blog/category roots. This inconsistency may cause reader confusion about where to find specific content.
-*   **Redundant Disclaimer:** The footer contains two distinct attribution blocks: one mentioning `gather-books.sh` and another mentioning `FreeLLMAPI`. These appear to be conflicting or overlapping metadata, creating visual clutter and ambiguity regarding the true source pipeline.
-
-**3. Cross-Reference Opportunities**
-*   **NIST Playbook to IR Section:** The NIST Incident Response Playbook entry should explicitly reference the main "Incident Response" chapter of the guide to show how these phases integrate with the broader operational workflow.
-*   **Trellix to Tooling Section:** The Trellix documentation entry links to vendor software. This should cross-reference the "SIEM & Threat Intelligence Tools" section (if it exists in earlier excerpts) to connect the *concept* of threat intel with the *specific tool implementation*.
-*   **Microsoft DDO to APT Analysis:** The DDO reports entry mentions "sophisticated threat actors." This should cross-reference any "Advanced Persistent Threats (APT)" or "Threat Actor Profiles" section to provide specific case studies that utilize this data.
-*   **SANS CTP Framework:** The mention of "CTP (Cyber Threat Perception)" frameworks in the SANS entry should link to the "Threat Intelligence Frameworks" section to explain the theoretical models (e.g., PPTF, IAB) that SANS experts discuss.
+*   **NIST 800-226 & Threat Intelligence Lifecycle:** The description notes NIST 800-226 outlines "reporting and sharing security incidents." This should be explicitly cross-referenced with the **Incident Response** and **Threat Intelligence Sharing** sections of the master guide to clarify how awareness mechanisms feed into intelligence dissemination.
+*   **CIS Benchmarks & Hardening:** The entry mentions validating "misconfigurations as attack vectors." This requires a direct cross-reference to the **System Hardening** or **Configuration Management** sections to show how benchmark gaps are identified and prioritized using threat intel.
+*   **OWASP/SANS & Prioritization:** Both OWASP and SANS entries discuss prioritization. These should be cross-referenced with the **Risk Assessment** or **Threat Modeling** sections to illustrate how prevalence and impact data from these sources informs risk scoring.
+*   **ATT&CK Mapping:** The first sentence mentions "mirroring ATT&CK." This is a strong hook for cross-referencing the **MITRE ATT&CK Framework** section to explain the specific mapping methodology between threat intelligence findings and defensive capabilities.
 
 ## Per-Domain Reviews
 
 ### Domain: network-security
-The excerpt is insufficient. The third item (CIS Controls v8) is truncated mid-sentence, cutting off the description and lacking a URL or complete context. 
+**Gaps & Improvements:**
 
-Additionally, the list focuses exclusively on high-level frameworks and control sets, completely omitting core network security topics such as:
-*   Network segmentation and microsegmentation strategies
-*   Zero Trust Architecture implementation
-*   Specific protocol hardening (TLS, IPsec)
-*   Intrusion Detection/Prevention Systems (IDS/IPS)
-*   Network Traffic Analysis and monitoring
-*   Firewall rule management
-
-Including only NIST, OWASP, and CIS leaves the "network-security" section lacking specific technical operational guidance, focusing instead on general risk management and web application awareness.
+1.  **CIS Controls Incomplete:** The entry cuts off after "URL:", missing the actual link, description, and potentially implementation details.
+2.  **Version Specificity:** NIST CSF 2.0 is mentioned, but the description still lists "Identify, Protect, Detect, Respond, Recover" (the 1.1 functional model), omitting the new "Govern" function.
+3.  **OWASP Scope:** The description is generic. Consider mentioning specific updates (e.g., 2021 version additions like Cryptographic Failures) to distinguish it from older iterations.
+4.  **Missing Context:** No guidance on how these three resources interact or where they fit in a maturity model.
+5.  **Lack of Implementation Notes:** No bullet points suggesting practical adoption steps or common pitfalls for organizations new to these frameworks.
+6.  **Inconsistent Detail Level:** NIST and OWASP entries have full descriptions, while CIS is truncated, creating uneven depth.
 
 ### Domain: application-security
-The excerpt is insufficient for a complete assessment of the Application Security section, as it only lists three items. However, based on the provided text, here are specific gaps and improvements:
-
-1.  **Incompleteness:** The description for NIST SP 800-53 is cut off mid-sentence ("application securi"). This must be corrected.
-2.  **Scope Limitation:** OWASP Top 10 and ASVS are primarily web-centric. The section lacks coverage for mobile application security, API-specific frameworks (e.g., OWASP API Security Top 10), or desktop software security.
-3.  **Depth:** Descriptions are generic. They lack details on specific usage contexts (e.g., ASVS for third-party verification vs. Top 10 for awareness).
-4.  **Missing Categories:** No mention of secure development life cycle (SDLC) standards, threat modeling methodologies, or secure coding guidelines (e.g., CERT C/C++, OWASP Coding Rules).
-5.  **Currency:** No versioning details provided for any item, which is critical for compliance frameworks.
+*   **Incomplete Entry**: The MITRE ATT&CK item is truncated; finish the URL, type, and description to avoid a broken reference.
+*   **Vague Descriptions**: "Level 2 compliance" in OWASP ASVS is unclear; specify target audience or mapping to specific industries.
+*   **Thin Coverage**: Missing critical modern standards like SCA (Software Composition Analysis) or threat modeling frameworks (STRIDE/PASTA).
+*   **Lack of Context**: NIST SP 800-53 entry focuses on federal systems; add relevance for commercial/non-federal environments.
+*   **Missing Implementation Guidance**: Entries list "what" but not "how" to apply them in DevSecOps pipelines.
+*   **No Versioning**: OWASP ASVS version (4.0) is unspecified.
+*   **Gaps in Attack Vectors**: MITRE entry should explicitly mention API abuse patterns or SSRF techniques, not just general surface.
+*   **Redundancy Risk**: Ensure these don’t overlap excessively with existing "Controls" or "Testing" sections.
+*   **Missing Metrics**: No KPIs or success metrics for adopting these standards.
+*   **Tone**: Descriptions are passive; make them actionable for security engineers.
+*   **Missing References**: No link to implementation guides or tool integrations.
+*   **Scope Limit**: Explicitly state if these apply to mobile or cloud-native specifically.
 
 ### Domain: cloud-security
-The excerpt is insufficient. The OWASP Cloud Security Guide entry is truncated mid-field, missing its Type, Author/Org, URL, and Description. Additionally, the section lacks context: no introductory text defines the scope of "cloud-security," nor are specific frameworks like NIST SP 800-144 (Zero Trust) or CSA STAR mentioned, which are standard in cloud contexts. The CIS Benchmarks entry is generic, failing to distinguish between specific service benchmarks (e.g., IAM, S3) or note that these are often updated more frequently than the linked main page suggests. There is no discussion of shared responsibility models, specific cloud-native risks (like API abuse), or integration strategies between these disparate standards. The list format is too sparse to constitute a comprehensive guide section.
+The excerpt is sufficient for a high-level gap analysis, though the final description is truncated.
+
+**Gaps & Improvements:**
+1.  **Truncated Text:** The OWASP description ends abruptly ("checklis"). Complete the sentence.
+2.  **Missing Key Frameworks:** Notable omissions include ISO/IEC 27001 (cloud controls), CSA Cloud Controls Matrix, and FedRAMP.
+3.  **Scope Clarity:** "CIS Cloud Benchmarks" is vague. Specify which major clouds are covered (AWS, Azure, GCP) or link to specific benchmark documents.
+4.  **Recency Check:** Verify NIST SP 500-292 is still the *primary* foundational document, as NIST now recommends SP 800-145 and the recent Cybersecurity Framework 2.0 for broader cloud security contexts.
+5.  **Practicality:** The list reads as a bibliography. Add context on *how* these apply (e.g., "Use CIS for automated compliance," "Use OWASP for threat modeling").
+6.  **Hyperlinking:** Ensure URLs are active and point to the latest revisions, as security standards update frequently.
 
 ### Domain: cryptography
-The excerpt is insufficient to identify comprehensive gaps or thin topics, as it consists primarily of a bibliography list rather than narrative content covering cryptographic principles, implementation details, or domain-specific applications.
-
-However, based on the listed references, the following improvements are suggested:
-
-1.  **Missing Core Standards:** No mention of FIPS 140-2/140-3 (validation) or RFC 6979 (deterministic ECDSA).
-2.  **Lack of Detail:** No explanation of post-quantum cryptography (PQC) migration, which is critical given SP 800-131A’s deprecation timeline.
-3.  **Thin Coverage:** No discussion of TLS 1.3 specifics, certificate pinning, or HSM/KMS integration.
-4.  **Incomplete Entry:** The "CIS Encryption Key Management Controls" entry lacks a URL, description, and type details compared to others.
-5.  **Modern Context:** Missing references to CISA’s recommendations on deprecating SHA-1 and MD5 in modern contexts.
-6.  **Operational Gap:** No mention of key rotation strategies, key lifecycle management, or secure random number generation standards (NIST SP 800-90B).
-
-Add narrative text connecting these standards to practical implementation before listing them.
+The excerpt is insufficient for a complete review because it is truncated and covers only specific standards and references. It lacks practical implementation details, such as key rotation policies, hash function migration (SHA-2/3), post-quantum cryptography considerations, and common implementation pitfalls (e.g., padding oracles). Additionally, it misses guidance on specific libraries, cloud provider KMS integration, and compliance mapping (e.g., FIPS 140-3). To improve, add sections on practical key lifecycle management, secure coding examples, and current threats like side-channel attacks. Consider including resources on TLS protocol specifics and hardware security modules. The current list focuses on high-level documentation without actionable steps or modern context, leaving significant gaps for practitioners needing hands-on cryptographic security strategies.
 
 ### Domain: incident-response
-This excerpt is insufficient. It lists only three source entries with truncated metadata, missing the actual incident-response procedural content (e.g., detection, containment, eradication, recovery, post-mortem).
-
-**Gaps & Improvements:**
-1.  **Missing Core Content:** No operational steps, team roles, communication protocols, or decision trees.
-2.  **Truncated Entry:** The OWASP description cuts off mid-sentence ("respon...").
-3.  **Outdated Citations:** NIST SP 800-61 Rev. 2 was superseded by Rev. 3 in 2021; update the reference.
-4.  **Thin Scope:** Lacks coverage of legal hold, evidence preservation, chain-of-custody, and crisis communication.
-5.  **Redundancy:** Describes frameworks rather than actionable response procedures.
-6.  **Missing Context:** No integration with logging, threat intelligence, or recovery backup strategies.
-
-Focus on adding actionable IR workflows and correcting outdated source versions.
+Gaps:
+1.  **Incomplete Entry**: The CIS guide entry cuts off mid-URL and lacks a description.
+2.  **Missing Frameworks**: No mention of SANS PICERL, MITRE ATT&CK for detection mapping, or ISO/IEC 27001/27035.
+3.  **Lack of Modern Context**: No references to cloud-specific incident response (AWS/Azure/GCP) or DevSecOps integration.
+4.  **Thin Topics**: No guidance on post-incident reporting (lessons learned) or regulatory compliance (GDPR/HIPAA breach notification timelines).
+5.  **Versioning**: NIST SP 800-61 Rev. 3 was released in 2024; citing only Rev. 2 is outdated.
+6.  **Operational Tools**: No mention of EDR/XDR, SOAR, or ticketing systems.
+7.  **Role Definition**: Lacks detail on Incident Commander roles vs. technical responders.
+8.  **Threat Intelligence**: Missing integration of real-time threat intel feeds during response.
+9.  **Testing**: No advice on tabletop exercises or red teaming for plan validation.
+10. **Legal**: Insufficient coverage on privilege/attorney-client issues during forensics.
 
 ### Domain: malware-analysis
-The excerpt is insufficient. It cuts off mid-sentence during the CIS Controls description and omits potential entries for specific malware analysis tools (e.g., YARA, Cuckoo, Ghidra) or detection standards (e.g., STIX, OpenIOC). Additionally, it lacks guidance on how to apply these frameworks specifically to static or dynamic malware analysis workflows.
+The excerpt lists two resources but cuts off mid-sentence, making it insufficient for a full structural review. However, observable gaps include:
+
+1.  **Incomplete Content:** The MITRE ATT&CK entry ends abruptly ("analys"), indicating missing text.
+2.  **Lack of Malware-Specific Detail:** NIST 800-53 is framed as a baseline control catalog; it lacks specific malware triage procedures, log analysis workflows, or forensic integration steps expected in a malware-analysis section.
+3.  **Shallow ATT&CK Integration:** The description lists tactics but omits practical mapping examples (e.g., specific TTPs linked to common malware families like ransomware or APTs).
+4.  **Missing Context:** No guidance on how these two resources interact operationally (e.g., using ATT&CK to define monitoring requirements within NIST controls).
+5.  **No Limitations Noted:** Fails to mention version volatility or the distinction between theoretical frameworks and hands-on malware sandboxing/analysis tools.
 
 ### Domain: penetration-testing
-The excerpt is insufficient to provide a comprehensive list of gaps. It is truncated mid-sentence.
-
-To make a meaningful review, please provide the full excerpt. Currently, I can only note:
-1.  The MITRE ATT&CK description is cut off.
-2.  No specific penetration testing techniques (e.g., reconnaissance, exploitation, post-exploitation) are listed, only frameworks.
-3.  Missing references to key standards like PCI-DSS or specific tools (e.g., Nmap, Burp Suite) might be relevant gaps, but this cannot be confirmed without the full text.
-
-Please share the complete section for a detailed critique.
+The excerpt is insufficient. It consists only of three bibliographic entries that are truncated, cutting off mid-sentence at "common cyber se." Without the actual narrative content, methodology steps, scope definitions, or analytical text from the penetration-testing section, I cannot identify specific gaps, thin topics, or areas for improvement. Please provide the full text of the section for a meaningful review.
 
 ### Domain: defensive-security
-The excerpt is insufficient for a complete review, as it cuts off after the third resource and lacks a concluding section. However, the visible gaps in the listed items are:
-
-1.  **Missing Descriptions:** CIS Controls v8 lacks its Type, Author, URL, and Description fields.
-2.  **Narrow Scope:** Only three resources are detailed, missing critical defensive pillars like SIEM implementations, Incident Response playbooks (e.g., SANS), Cloud Security (CIS Benchmarks), or Threat Intelligence feeds.
-3.  **Lack of Depth:** Descriptions are high-level. They omit implementation guidance, maturity models, or specific technical controls.
-4.  **Formatting Inconsistency:** The first two items have full details, while the third is incomplete, breaking the structure.
-5.  **Outdated References:** No mention of newer frameworks like MITRE ATT&CK for defensive mapping or ISO 27001 standards.
+CIS Controls entry is truncated ("designed to addr"). NIST CSF description claims "comprehensive" but lacks adoption context or limitations. OWASP Top 10 is correctly framed as an "awareness document," which is a strength, but omitting the "Top 10 is a prioritization, not a checklist" nuance may mislead readers into thinking it covers all web risks. Missing: scope clarification (e.g., web-only for OWASP vs. enterprise-wide for NIST/CIS). No mention of how these interact or where they diverge in practice. Suggest adding a "Limitations/Scope" line to each item or a brief comparative note at the section level. The excerpt is too short to assess overall defensive-security coverage—many core topics (incident response playbooks, zero-trust, threat intel) appear absent.
 
 ### Domain: identity-access-management
-The excerpt is insufficient to evaluate comprehensively; it cuts off mid-sentence after only two of the ten claimed resources. 
+The excerpt is insufficient for a comprehensive gap analysis. It abruptly cuts off during the third item (OWASP), leaving the remaining seven "publicly available resources" unlisted. Consequently, I cannot evaluate the breadth of topics covered (e.g., MFA, PAM, Zero Trust integration) or identify thin areas within the full intended list. 
 
-Gaps and improvements:
-1.  **Incompleteness:** The text breaks off, missing eight resources and likely the section’s conclusion or navigation links.
-2.  **Lack of Context:** It provides a list of external resources but offers no domain-specific guidance, architectural patterns, or implementation best practices typical of an IAM section.
-3.  **Missing Topics:** No mention of critical IAM sub-domains like Privileged Access Management (PAM), Zero Trust Identity, Identity Governance (IGA), or Multi-Factor Authentication (MFA) implementation details.
-4.  **Thin Descriptions:** The provided descriptions are generic summaries rather than actionable insights.
-5.  **Structure:** As a "section," it lacks headings, sub-sections, or thematic grouping. It reads as a resource bibliography rather than an educational guide.
-6.  **Vendor Bias:** Claiming "major vendors" without listing them in this view creates a gap between promise and delivery.
-7.  **Actionability:** Lacks concrete steps for integrating these standards into a security posture.
+However, based on the visible content:
+1.  **Scope Limitation:** The list focuses heavily on foundational guidelines (NIST, CIS) and web application security (OWASP), potentially neglecting advanced enterprise topics like Privileged Access Management (PAM), Identity Governance and Administration (IGA), or Zero Trust Architecture (ZTA) specifics.
+2.  **Granularity:** Descriptions are high-level. A robust master guide might need more granular sub-topics (e.g., specific MFA protocols within NIST 800-63-4) rather than just general control sets.
+3.  **Missing Context:** No mention of cloud-specific IAM challenges (e.g., AWS/Azure IAM differences) or API security, which are critical in modern architectures.
 
 ### Domain: governance-risk-compliance
-The excerpt is insufficient to provide a comprehensive review. It lists only three entries, with the third (OWASP Top Ten) truncated mid-description. Consequently, it lacks coverage of critical GRC domains such as risk assessment methodologies (e.g., NIST SP 800-39, ISO 31000), compliance frameworks (CIS, PCI-DSS, HIPAA, GDPR), incident response standards (NIST SP 800-61), and third-party risk management. Existing entries remain superficial, lacking details on implementation nuances, version-specific changes (e.g., CSF 2.0’s added "Govern" function), or specific control families within SP 800-53. To be a robust master guide, this section needs substantial expansion to address these omissions and complete the truncated content.
+*   **Fact Error:** CSF 2.0 has five functions (Govern, Identify, Protect, Detect, Respond, Recover), not four. The text incorrectly lists six.
+*   **Incomplete Entry:** The MITRE ATT&CK section is cut off, lacking type, author, URL, and description details.
+*   **Missing Context:** No mention of compliance frameworks (e.g., ISO 27001, SOC 2), which are core to GRC.
+*   **Thin Scope:** Focuses heavily on defensive frameworks (OWASP, CIS) but lacks risk assessment methodologies or regulatory mapping strategies.
+*   **Version Specificity:** Does not specify OWASP version (2021 vs. legacy), which affects relevance.
+*   **Gap:** No reference to audit standards or continuous monitoring mechanisms within GRC.
 
 ### Domain: iot-ot-security
-Gaps and improvements:
-*   Incomplete data: The CIS Controls entry lacks a full URL and description.
-*   Missing entries: Only three resources are visible; the prompt implies ten.
-*   Scope ambiguity: "IoT/OT" is conflated. NIST and OWASP entries lean toward consumer/enterprise IoT, lacking specific OT (ICS) focus.
-*   Thin coverage: No mention of critical OT standards like IEC 62443, ISA/IEC 62443, or NIST SP 800-82.
-*   Lack of depth: Descriptions are superficial. They fail to explain applicability to OT environments, such as legacy protocol risks or air-gapped segments.
-*   Missing categories: No guidance on firmware security, secure boot, or specific threat models (e.g., supply chain, ransomware in OT).
-*   Inconsistent detail: Entries mix "Type" categories (Framework, Risk Framework, Implementation Guide) without a clear taxonomy.
-*   Lack of context: No explanation of how these resources integrate into a broader security strategy.
-*   Outdated risk: OWASP IoT Top 10 has evolved; the entry does not specify which version or year is referenced.
+The excerpt is insufficient to evaluate the complete iot-ot-security section. It truncates the 10th resource and omits any substantive discussion of OT-specific protocols (e.g., Modbus, DNP3), ICS architecture, air-gapping challenges, or integration with NIST 800-82. It currently serves only as a partial bibliography rather than a comprehensive guide section. To assess gaps, thin topics, or necessary improvements for a master guide, the full narrative content covering operational technology environments is required. Please provide the complete text or the remaining resources and explanatory sections for an accurate review.
 
 ### Domain: blockchain-security
-The excerpt is insufficient. The final entry for CIS Controls is truncated mid-word ("essenti"), preventing full review of that item.
-
-Gaps in the visible portion:
-1.  **Lack of Specificity:** References are too generic. "Blockchain Web Apps (Legacy)" does not specify which exact legacy document or version, making historical context vague.
-2.  **Missing Core Threat Vectors:** No mention of consensus layer attacks (51%, selfish mining) or cryptographic vulnerabilities.
-3.  **Outdated Focus:** Heavy reliance on "Legacy" and general Zero Trust standards ignores modern, blockchain-specific frameworks like the EVM security standards or DeFi-specific audit checklists.
-4.  **Thin Descriptions:** Short descriptions focus on origin rather than actionable security controls or specific threat mitigation strategies relevant to current permissioned/permissionless networks.
-5.  **Ambiguity:** "Frequently applied" in the NIST entry lacks examples of how Zero Trust maps specifically to decentralized trust models.
+The excerpt is insufficient to evaluate depth, as it cuts off mid-item and lacks sections on consensus vulnerabilities, key management, oracle risks, or DeFi exploits. However, visible gaps include missing MITRE ATT&CK framework integration, undefined vendor documentation examples, and lack of distinct differentiation between node and smart contract security. The "Docker" item is misaligned; container security should specifically address blockchain node isolation, not just generic CIS benchmarks. Additionally, the NIST entry conflates algorithm selection with implementation guidance, and "reentrancy" is described too narrowly, ignoring flash loans or logic errors. No topics cover supply chain attacks, cross-chain bridge vulnerabilities, or social engineering targeting developers. The list format is static, lacking actionable mitigation strategies or severity ratings for identified risks.
 
 ### Domain: mobile-security
-The excerpt is insufficient for a complete review, as the final entry is truncated. However, the provided section shows gaps:
-*   **Scope Limitations:** It only covers Android and iOS; missing cross-platform (React Native/Flutter), Wearables, and IoT-specific mobile security.
-*   **Emerging Tech:** No mention of AI/ML model security on devices, 5G-specific risks, or biometric spoofing.
-*   **Threat Modeling:** Lacks explicit references to threat modeling frameworks (like PASTA) or mobile-specific attack vectors (e.g., sideloading, JIT).
-*   **Regulatory Compliance:** Missing references to GDPR, HIPAA, or regional data residency laws impacting mobile data storage.
-*   **Development Lifecycle:** Focuses on testing/benchmarks; lacks secure development lifecycle (SDL) integration or code review guidelines.
-*   **Data Privacy:** Thin on privacy-enhancing technologies (PETs) and local data minimization strategies.
-*   **Updates:** No indication of version currency or community maintenance status for CIS.
+The excerpt is insufficient for a comprehensive mobile-security domain section. It lists only reference materials (NIST 800-62, OWASP MASVS) but omits core technical topics such as reverse engineering, static analysis, dynamic instrumentation, API security, certificate pinning, and sandbox evasion. It lacks guidance on secure development lifecycles, cryptographic storage (Keystore/Keychain), and threat modeling. Additionally, the description for "OWASP Mobile Application Security Threats" cuts off mid-word. To improve, expand the section to cover technical controls, common vulnerabilities (CWEs specific to mobile), secure coding practices, and testing methodologies, rather than solely listing standards. These missing topics constitute the bulk of practical mobile security expertise.
 
 ### Domain: social-engineering
-The excerpt is insufficient to fully review the "social-engineering section," as it truncates mid-sentence and covers only two resources. However, based on the visible text, here are specific gaps and improvements:
-
-1.  **Scope Mismatch:** NIST SP 800-63 is a stretch for "social engineering." It focuses on authentication mechanisms. It lacks resources explicitly targeting human-centric frameworks (e.g., NIST SP 800-123, CISA Human-Centric Security, or ISO/IEC 27001 awareness controls).
-2.  **Missing Control Families:** The text claims SP 800-53 contains "Ac-4" for social engineering. This is incorrect. Ac-4 is "Information Flow." The relevant families are At (Awareness and Training) and Sc (System and Communication Protection), or specifically control At-2.
-3.  **Lack of Diversity:** Both entries are NIST documents. A robust guide should include diverse sources like MITRE ATT&CK, SANS, or OSEP resources.
-4.  **Vague Descriptions:** The SP 800-63 description is generic. It should cite specific sections addressing identity spoofing or phishing defenses.
-5.  **Formatting Inconsistency:** The list claims "10 resources," but the excerpt cuts off after the second. Verify if the full list actually contains 10 distinct, relevant items.
+_review unavailable._
 
 ### Domain: digital-forensics
-The excerpt is **insufficient** — the CIS entry is truncated mid-sentence.
+The excerpt is insufficient to provide a comprehensive list of gaps, as it only displays two of the ten advertised resources and cuts off mid-sentence. However, based on the visible content:
 
-**Gaps & Improvements:**
-
-- **Missing core frameworks:** No NIST SP 800-86, ISO/IEC 27037, or SWGDE guidelines.
-- **Scope mismatch:** OWASP MSTG is primarily mobile *app security testing*, not digital forensics; its inclusion needs clearer justification.
-- **Thin coverage:** Lacks memory forensics, network forensics, cloud forensics, and anti-forensics topics.
-- **No tools mentioned:** Absence of standard forensic tool references (e.g., Autopsy, Volatility, FTK).
-- **Chain of custody:** Not addressed despite being fundamental to legal admissibility.
-- **Fix truncation:** Complete the CIS description.
+1.  **Incompleteness:** The text abruptly ends, leaving the second resource description unfinished.
+2.  **Relevance:** MITRE ATT&CK is a threat intelligence framework, not a core digital forensics standard. Its inclusion as a "primary" resource may dilute the section's focus on forensic processes (e.g., hashing, chain of custody, disk imaging).
+3.  **Missing Core Topics:** No mention of essential forensic artifacts (e.g., memory dumps, registry hives, file system analysis) or specific tools (e.g., X-Ways, EnCase, Autopsy).
+4.  **Lack of Depth:** Descriptions are generic. Specific sections within NIST SP 800-86 regarding evidence handling or legal admissibility are not highlighted.
+5.  **Scope:** "Official vendors" are mentioned in the intro but not detailed in the visible entries.
 
 ### Domain: secure-software-development
-_review unavailable._
+The excerpt is insufficient. It contains only three partial entries, with the third item cut off mid-sentence ("CIS Controls V8 - Sa"). A concise gap analysis cannot be produced because the bulk of the secure software development section is missing. Please provide the complete excerpt for a meaningful review.
 
 ### Domain: zero-trust
-_review unavailable._
+Several key gaps limit the excerpt's utility. The text appears truncated, omitting the conclusion of the OWASP entry. Furthermore, it relies heavily on NIST documents, lacking practical tooling references, vendor-neutral implementation patterns, or emerging threats like AI-driven identity risks. There is no mention of Zero Trust Network (ZTNA) architecture specifics, identity-centric security models, or specific use cases beyond general transitions. The list feels introductory, missing advanced concepts such as micro-segmentation details, device posture assessment mechanisms, or integration with existing identity providers. Additionally, it lacks a discussion on the operational challenges of scaling Zero Trust across hybrid cloud environments. To improve comprehensiveness, include references to CIS Benchmarks, specific protocol standards (like SPIFFE/SPIRE), and case studies demonstrating successful Zero Trust deployment outcomes in real-world scenarios.
 
 ### Domain: threat-intelligence
-The excerpt is **insufficient** — the CIS Controls v8 entry is cut off, preventing a full review.
-
-Based on what’s visible, here are the gaps:
-
-- **Missing core TI topics:** No coverage of STIX/TAXII, MISP, OpenCTI, or threat intel sharing platforms.
-- **No CTI frameworks:** Diamond Model, Cyber Kill Chain, and F3EAD are absent.
-- **Thin scope:** OWASP Top 10 leans toward appsec; its role in strategic threat intelligence needs clarification.
-- **No IOCs/TTPs focus:** Lacks resources on indicator management or behavioral detection.
-- **Missing OSINT:** No open-source intelligence tools or feeds listed.
-- **No versioning/dates:** Publication years are omitted, risking outdated references.
+- The excerpt is **insufficient for a full review**: it is truncated during the third entry and does not present all 10 resources.
+- Coverage appears narrow and standards-focused; only ATT&CK, NIST SP 800-115, and part of a CIS control are visible.
+- It lacks operational threat-intelligence topics such as intelligence requirements, collection, analysis, dissemination, feedback, and intelligence-cycle evaluation.
+- No discussion of **STIX/TAXII**, MISP, IOC formats, ATT&CK mapping, threat hunting, or confidence/handling labels.
+- No source-quality assessment, update cadence, licensing, access constraints, or suitability by audience.
+- Several descriptions may need tighter distinction between **knowledge bases, frameworks, standards, control sets, platforms, and feeds**.
+- The requested organizations and formats are not shown, so adherence cannot be verified.
+- URLs should be checked for canonical locations, redirects, and continued availability.
