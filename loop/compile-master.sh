@@ -32,6 +32,29 @@ DO_REVIEW="${1:-}"
 
 ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
 log() { echo "[$(ts)] $*"; }
+# FreeLLMAPI chat completion using model "auto" and REVIEW_TIMEOUT.
+# Prints the assistant message content, or an empty string on failure.
+llm_chat() {
+  local prompt="$1"
+  local body resp
+  body="$(python3 -c '
+import json, sys
+print(json.dumps({"model": "auto", "messages": [{"role": "user", "content": sys.argv[1]}]}))
+' "$prompt")"
+  resp="$(curl -sS --max-time "$REVIEW_TIMEOUT" \
+      -H "Authorization: Bearer $API_KEY" \
+      -H "Content-Type: application/json" \
+      -d "$body" \
+      "$API_BASE/chat/completions" 2>/dev/null || true)"
+  printf '%s' "$resp" | python3 -c '
+import json, sys
+try:
+    d = json.load(sys.stdin)
+    print(d["choices"][0]["message"]["content"])
+except Exception:
+    print("")
+' 2>/dev/null || true
+}
 
 mkdir -p "$PROJECT_DIR/compiled"
 
@@ -159,8 +182,9 @@ log "Master guide written to $MASTER"
 log "Index written to $INDEX"
 
 # Optional FreeLLMAPI review pass to organize and cross-reference content.
-# Large guides (>40KB) cannot be reliably rewritten in one model call, so the
-# review becomes a structured report saved to compiled/review-log.md.
+# Large guides are reviewed in 3 sampled windows (beginning/middle/end) so the
+# report covers the whole document without a single oversized prompt. Small
+# guides get a full rewrite, but only if it preserves content.
 REVIEW_LOG="$PROJECT_DIR/compiled/review-log.md"
 
 if [ "$DO_REVIEW" = "--review" ] && [ -n "$API_KEY" ]; then
@@ -169,53 +193,52 @@ if [ "$DO_REVIEW" = "--review" ] && [ -n "$API_KEY" ]; then
   master_chars=${#master_content}
 
   if [ "$master_chars" -gt 12000 ]; then
-    review_prompt="You are a senior cybersecurity architect and technical editor. Review the compiled master guide to cybersecurity for completeness, consistency, and logical flow. Provide a concise review report (max 800 words) covering: (1) domains or topics that appear thin or missing, (2) duplication or formatting inconsistencies, (3) cross-reference opportunities between domains, and (4) recommendations for the next gathering pass. Do NOT rewrite the entire guide; list specific findings with domain/file references.
+    window=2500
+    report_sections=""
+    for w in 1 2 3; do
+      case "$w" in
+        1) start=0 ;;
+        2) start=$(( (master_chars - window) / 2 )) ;;
+        3) start=$(( master_chars - window )) ;;
+      esac
+      excerpt="${master_content:$start:$window}"
+      review_prompt="You are a senior cybersecurity architect and technical editor. Review excerpt $w/3 (characters $start-$((start + window))) of a ~${master_chars}-character master guide to cybersecurity. Provide a concise report (max 400 words) for this section only: (1) thin or missing topics, (2) duplication or formatting inconsistencies, and (3) cross-reference opportunities with other sections. Do NOT rewrite the guide and do not assume content outside this excerpt. List specific findings with domain references.
 
-CONTENT (excerpt; truncated to the first 8000 chars):
-${master_content:0:8000}"
-    mode="report"
+EXCERPT:
+$excerpt"
+      review_content="$(llm_chat "$review_prompt")"
+      if [ -n "$review_content" ]; then
+        report_sections="${report_sections}
+### Window $w/3 (chars $start-$((start + window)))
+$review_content
+"
+      else
+        report_sections="${report_sections}
+### Window $w/3 (chars $start-$((start + window)))
+_review unavailable for this window._
+"
+      fi
+    done
+    {
+      echo "# Master Guide Review Log"
+      echo ""
+      echo "Generated at: $(ts)"
+      echo "Guide size: ${master_chars} characters (multi-window report mode)"
+      echo "Windows: 3 x ${window} chars (beginning/middle/end)"
+      echo ""
+      printf '%s' "$report_sections"
+    } > "$REVIEW_LOG"
+    log "  ✅ Multi-window review report saved to $REVIEW_LOG"
   else
     review_prompt="You are a senior cybersecurity architect and technical editor. Review the following compiled master guide to cybersecurity. Reorganize it for logical flow, add cross-references between related domains, ensure consistent formatting, fix any duplication, and produce a clean, well-structured final master guide. Keep all source attributions. Output the complete revised guide in markdown.
 
 CONTENT:
 $master_content"
-    mode="guide"
-  fi
-
-  review_body="$(python3 -c '
-import json, sys
-print(json.dumps({"model": "auto", "messages": [{"role": "user", "content": sys.argv[1]}]}))
-' "$review_prompt")"
-
-  review_resp="$(curl -sS --max-time "$REVIEW_TIMEOUT" \
-      -H "Authorization: Bearer $API_KEY" \
-      -H "Content-Type: application/json" \
-      -d "$review_body" \
-      "$API_BASE/chat/completions" 2>/dev/null || true)"
-
-  review_content="$(printf '%s' "$review_resp" | python3 -c '
-import json, sys
-try:
-    d = json.load(sys.stdin)
-    print(d["choices"][0]["message"]["content"])
-except Exception:
-    print("")
-' 2>/dev/null || true)"
-
-  if [ -n "$review_content" ]; then
-    if [ "$mode" = "report" ]; then
-      {
-        echo "# Master Guide Review Log"
-        echo ""
-        echo "Generated at: $(ts)"
-        echo "Guide size: ${master_chars} characters (review report mode)"
-        echo ""
-        printf '%s\n' "$review_content"
-      } > "$REVIEW_LOG"
-      log "  ✅ Review report saved to $REVIEW_LOG"
-    elif printf '%s' "$review_content" | grep -q '^## ' && \
-         [ "${#review_content}" -ge $((master_chars / 2)) ]; then
-      printf '%s\n' "$review_content" > "$MASTER"
+    review_content="$(llm_chat "$review_prompt")"
+    if printf '%s' "$review_content" | grep -q '^## ' && \
+       [ "${#review_content}" -ge $((master_chars / 2)) ]; then
+      printf '%s
+' "$review_content" > "$MASTER"
       log "  ✅ Review pass complete — master guide reorganized."
     else
       log "  ⚠️  Review response rejected (too short or not a full guide) — keeping compiled guide."
@@ -226,11 +249,10 @@ except Exception:
         echo ""
         echo "Review response rejected: guide not rewritten to preserve content."
         echo ""
-        printf '%s\n' "$review_content"
+        printf '%s
+' "$review_content"
       } > "$REVIEW_LOG"
     fi
-  else
-    log "  ⚠️  Review pass skipped — no valid response from FreeLLMAPI."
   fi
 fi
 

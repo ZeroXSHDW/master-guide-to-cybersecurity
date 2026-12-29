@@ -2,6 +2,16 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [0.7.0] - 2026-12-29
+
+### Added
+- Multi-window review: large guides are reviewed in 3 sampled windows (beginning/middle/end, 2,500 chars each) so reports cover the whole document without oversized prompts
+- `loop-runner.sh` now `git pull --rebase` before committing and skips commits when the only change is `compiled/build.log`
+
+### Fixed
+- Removed an accidental trailing quote in the `llm_chat` helper that broke `compile-master.sh` syntax
+- Replaced the unused `mode` variable flagged by ShellCheck
+
 ## [0.6.0] - 2026-12-29
 
 ### Added
