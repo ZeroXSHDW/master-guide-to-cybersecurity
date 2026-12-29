@@ -6,9 +6,9 @@ The Master Guide to Cybersecurity project uses an autonomous coding loop powered
 
 ## Components
 
-### FreeLLMAPI (127.0.0.1:3002)
+### FreeLLMAPI (127.0.0.1:3003)
 
-FreeLLMAPI is a local LLM provider gateway that routes requests to various free LLM providers (Gemini, Qwen, GLM, GPT, etc.). It provides an OpenAI-compatible API at `http://127.0.0.1:3002/v1`.
+FreeLLMAPI is a local LLM provider gateway that routes requests to various free LLM providers (Gemini, Qwen, GLM, GPT, etc.). It provides an OpenAI-compatible API at `http://127.0.0.1:3003/v1`.
 
 ### OpenWork
 

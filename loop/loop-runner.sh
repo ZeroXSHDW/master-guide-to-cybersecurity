@@ -12,7 +12,7 @@
 #
 # Env (sourced from loop/freellmapi.env if present):
 #   FREELLM_API_KEY       FreeLLMAPI API key
-#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3002/v1)
+#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3003/v1)
 #   GITHUB_REPO           GitHub repo (default ZeroXSHDW/master-guide-to-cybersecurity)
 #   GITHUB_BRANCH         GitHub branch (default main)
 set -uo pipefail
@@ -27,7 +27,7 @@ if [ -f "$ENV_FILE" ]; then
   set +a
 fi
 
-API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
+API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3003/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 INTERVAL="${LOOP_INTERVAL:-300}"
 MAX_ITER="${LOOP_MAX_ITERATIONS:--1}"
@@ -56,6 +56,14 @@ if bash "$SCRIPT_DIR/ensure-api.sh" --timeout "${API_RESTART_TIMEOUT:-60}"; then
   log "FreeLLMAPI ensured available"
 else
   log "⚠️  FreeLLMAPI unavailable after restart attempt; continuing with retries"
+fi
+
+# Re-source the env in case ensure-api adapted to the gateway's actual port.
+if [ -f "$ENV_FILE" ]; then
+  set -a
+  source "$ENV_FILE"
+  set +a
+  API_BASE="${FREELLM_API_BASE_URL:-$API_BASE}"
 fi
 
 # Verify FreeLLMAPI backend is reachable (with retries)

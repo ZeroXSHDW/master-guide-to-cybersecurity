@@ -2,7 +2,7 @@
 # shellcheck disable=SC1090,SC1091
 # gather-books.sh — FreeLLMAPI-powered cybersecurity book source gatherer.
 #
-# Queries FreeLLMAPI (127.0.0.1:3002/v1) for publicly available cybersecurity
+# Queries FreeLLMAPI (127.0.0.1:3003/v1) for publicly available cybersecurity
 # book sources, references, and documentation per domain category, and saves
 # structured results into books/<category>/sources.md.
 #
@@ -10,7 +10,7 @@
 #
 # Env (sourced from loop/freellmapi.env if present):
 #   FREELLM_API_KEY       FreeLLMAPI API key
-#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3002/v1)
+#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3003/v1)
 #   FREELLM_TIMEOUT       curl timeout seconds (default 60)
 #   GATHER_DELAY          seconds between domain requests (default 3)
 set -uo pipefail
@@ -25,7 +25,7 @@ if [ -f "$ENV_FILE" ]; then
   set +a
 fi
 
-API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
+API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3003/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 TIMEOUT="${FREELLM_TIMEOUT:-60}"
 DELAY="${GATHER_DELAY:-3}"

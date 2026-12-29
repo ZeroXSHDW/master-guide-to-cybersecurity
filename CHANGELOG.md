@@ -2,6 +2,18 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.8.0] - 2026-12-29
+
+### Added
+- Pin the gateway base URL/default to port 3003 (the app's active/configured port) across loop scripts, `loop/freellmapi.env`, README, and architecture docs
+- `ensure-api.sh` port-drift adaptation: when the configured base is down but the alternate (3002/3003) is up, it updates `loop/freellmapi.env` and exits 0; during restart it accepts either port and persists the working base. Explicit `--base` bypasses adaptation for isolated tests
+- `loop-runner.sh` re-sources the env after `ensure-api` so the loop uses the adapted base
+
+### Verified
+- FreeLLMAPI confirmed listening on 3003; `ensure-api --check` exits 0
+- Alternate-port fallback tested in a temp copy (env 3002 → detected 3003 → env updated, exit 0)
+- `make check` green: 22 bash assertions, 64 coverage assertions, 14 unit tests, 21 smoke assertions, ShellCheck clean
+
 ## [1.7.0] - 2026-12-29
 
 ### Added

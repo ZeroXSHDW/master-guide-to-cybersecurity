@@ -7,7 +7,7 @@
 #
 # Env (sourced from loop/freellmapi.env if present):
 #   FREELLM_API_KEY       FreeLLMAPI API key
-#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3002/v1)
+#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3003/v1)
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -20,7 +20,7 @@ if [ -f "$ENV_FILE" ]; then
   set +a
 fi
 
-export FREELLM_API_BASE_URL="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
+export FREELLM_API_BASE_URL="${FREELLM_API_BASE_URL:-http://127.0.0.1:3003/v1}"
 export FREELLM_API_KEY="${FREELLM_API_KEY:-}"
 export OPencode_WORKDIR="$PROJECT_DIR"
 

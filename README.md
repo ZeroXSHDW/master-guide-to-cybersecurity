@@ -17,7 +17,7 @@ This repository exists to aggregate, organize, and compile publicly available cy
 
 ## How It Works
 
-The project runs an **OpenWork + OpenCode coding loop** powered by **FreeLLMAPI** (`127.0.0.1:3002`):
+The project runs an **OpenWork + OpenCode coding loop** powered by **FreeLLMAPI** (`127.0.0.1:3003`):
 
 | Component | Role |
 |-----------|------|
@@ -120,18 +120,18 @@ while true; do ./loop/loop-runner.sh; sleep 300; done
 
 ## FreeLLMAPI Setup
 
-FreeLLMAPI must be running at `http://127.0.0.1:3002/v1`. Credentials live in `loop/freellmapi.env`:
+FreeLLMAPI must be running at `http://127.0.0.1:3003/v1`. Credentials live in `loop/freellmapi.env`:
 
 ```
 FREELLM_API_KEY=<your-key>
-FREELLM_API_BASE_URL=http://127.0.0.1:3002/v1
+FREELLM_API_BASE_URL=http://127.0.0.1:3003/v1
 ```
 
 Verify the API is reachable:
 
 ```bash
 curl -s -H "Authorization: Bearer $FREELLM_API_KEY" \
-  http://127.0.0.1:3002/v1/models | python3 -m json.tool | head -20
+  http://127.0.0.1:3003/v1/models | python3 -m json.tool | head -20
 ```
 
 ## License
@@ -178,7 +178,7 @@ This repository compiles **publicly available** cybersecurity information only. 
 │       └────────────┴────────────┴────────────┘               │
 │                          │                                  │
 │                   FreeLLMAPI Gateway                         │
-│                   127.0.0.1:3002/v1                          │
+│                   127.0.0.1:3003/v1                          │
 │                          │                                  │
 │              ┌───────────┼───────────┐                       │
 │              ▼           ▼           ▼                       │

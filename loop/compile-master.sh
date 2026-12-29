@@ -11,7 +11,7 @@
 #
 # Env (sourced from loop/freellmapi.env if present):
 #   FREELLM_API_KEY       FreeLLMAPI API key
-#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3002/v1)
+#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3003/v1)
 #   REVIEW_TIMEOUT        curl timeout seconds for review (default 180)
 set -uo pipefail
 
@@ -25,7 +25,7 @@ if [ -f "$ENV_FILE" ]; then
   set +a
 fi
 
-API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
+API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3003/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 REVIEW_TIMEOUT="${REVIEW_TIMEOUT:-180}"
 # Shared coverage/validation helpers (functions only)

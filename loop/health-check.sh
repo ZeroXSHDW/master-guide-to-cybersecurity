@@ -29,7 +29,7 @@ if [ -f "$ENV_FILE" ]; then
   set +a
 fi
 
-API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
+API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3003/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 
 # Check FreeLLMAPI
