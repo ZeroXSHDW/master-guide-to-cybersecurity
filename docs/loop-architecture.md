@@ -48,9 +48,10 @@ OpenCode is the AI coding agent interface. It runs sessions bound to FreeLLMAPI 
 - Queries FreeLLMAPI for publicly available cybersecurity book sources per domain
 - 18 domains: network-security, application-security, cloud-security, cryptography, etc.
 - Saves structured results to `books/<domain>/sources.md`
-- Retries up to 5 times per domain (`MAX_RETRIES`) with 5s backoff
+- Retries up to 5 times per domain (`MAX_RETRIES`) with 5s backoff (`GATHER_MAX_RETRIES` / `GATHER_RETRY_DELAY` override the defaults)
 - Keeps existing valid sources on total failure instead of overwriting with a placeholder
 - Writes each list atomically (temp file + `mv`) so readers never see partial content
+- Accepts both `**Title:**` marker lists and top-level bold-titled lists (`*   **Title**` with nested metadata bullets) via `content_entry_count`, which mirrors `src/compile.py::file_title_count`
 
 ### 2. Compile
 - Aggregates all domain sources from `books/*/sources.md`
@@ -107,9 +108,10 @@ python3 src/compile.py --review # Compile with review
 ## Health Checks and CI
 
 - `loop/health-check.sh` reports API, source, compiled, review-log, and git status; `--json` emits machine-readable output and `--strict` exits 1 when degraded
-- `make check` runs smoke, Python syntax/logic, bash logic, ShellCheck, and coverage assertions
+- `make check` runs smoke, Python syntax/logic (including hermetic gatherer integration tests against a fake API), bash logic, ruff lint (`E9,F`), ShellCheck, and coverage assertions
 - `make parity` compiles with `src/compile.py` and re-runs coverage assertions
-- `.github/workflows/ci.yml` runs `make check`, a Python parity step, a coverage gate (`compile-master.sh --check`), and failure-placeholder checks; ShellCheck runs without `|| true`
+- `.github/workflows/ci.yml` runs `make check` (including the ruff lint gate), a Python parity step, a coverage gate (`compile-master.sh --check`), and failure-placeholder checks; ShellCheck runs without `|| true`
+- `tests/test_gather_integration.py` runs `gather-books.sh` against a fake FreeLLMAPI: bold-title and marker lists are accepted, thin output writes a placeholder when no file exists, and thin output keeps an existing valid file without partial writes
 
 ## Monitoring
 

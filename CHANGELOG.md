@@ -2,6 +2,17 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.9.0] - 2026-12-29
+
+### Added
+- Hermetic gatherer integration tests (`tests/test_gather_integration.py`) with a fake FreeLLMAPI: bold-title and `**Title:**` lists are accepted, thin output writes a placeholder when no file exists, and thin output keeps an existing valid file; covers the format-drift regression end to end
+- `GATHER_MAX_RETRIES` / `GATHER_RETRY_DELAY` overrides in `gather-books.sh` (defaults 5 / 5s unchanged) for fast, controllable retries
+- `make lint-py` (ruff `E9,F` on `src`/`tests`) wired into `make check`, and CI now installs/runs ruff before the aggregate check
+
+### Verified
+- New integration suite: 4/4 pass (hermetic, no network)
+- `make check` green: 27 bash assertions, 64 coverage assertions, 20 unit/integration tests, 21 smoke assertions, ruff clean, ShellCheck clean
+
 ## [1.8.1] - 2026-12-29
 
 ### Fixed

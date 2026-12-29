@@ -12,14 +12,15 @@ help:
 	@echo "  clean    - Remove compiled output and source files"
 	@echo "  test     - Run smoke tests (21 checks)"
 	@echo "  py-check - Verify Python script syntax"
-	@echo "  test-logic - Run Python unit tests for gather/compile logic"
+	@echo "  lint-py  - Run ruff lint (E9,F) on Python sources/tests"
+	@echo "  test-logic - Run Python unit/integration tests for gather/compile logic"
 	@echo "  test-bash  - Run bash unit tests for loop/lib.sh helpers"
 	@echo "  shellcheck - Run ShellCheck on loop scripts"
 	@echo "  coverage       - Run domain/compiled coverage tests"
 	@echo "  coverage-check - Recompile and fail if any domain is thin"
 	@echo "  parity         - Compile with Python and verify coverage"
 	@echo "  api-check      - Verify FreeLLMAPI is reachable (no restart)"
-	@echo "  check    - Run all checks (tests, py-check, shellcheck, coverage)"
+	@echo "  check    - Run all checks (tests, py-check, lint, shellcheck, coverage)"
 	@echo "  status   - Show project status"
 
 gather:
@@ -51,6 +52,9 @@ shellcheck:
 py-check:
 	@python3 -m py_compile src/gather.py src/compile.py && echo "Python syntax OK"
 
+lint-py:
+	@if command -v ruff >/dev/null 2>&1; then ruff check --select E9,F src tests; elif python3 -m ruff --version >/dev/null 2>&1; then python3 -m ruff check --select E9,F src tests; else echo "ruff not found; install with pipx install ruff" >&2; exit 1; fi
+
 test-logic:
 	@python3 -m unittest discover -s tests -p 'test_*.py' -v
 
@@ -70,7 +74,7 @@ parity:
 api-check:
 	@bash loop/ensure-api.sh --check
 
-check: test py-check test-logic test-bash shellcheck coverage
+check: test py-check lint-py test-logic test-bash shellcheck coverage
 	@echo "All checks passed ✅"
 
 clean:

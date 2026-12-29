@@ -13,6 +13,8 @@
 #   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3003/v1)
 #   FREELLM_TIMEOUT       curl timeout seconds (default 60)
 #   GATHER_DELAY          seconds between domain requests (default 3)
+#   GATHER_MAX_RETRIES    attempts per domain before giving up (default 5)
+#   GATHER_RETRY_DELAY    seconds between attempts (default 5)
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -37,7 +39,8 @@ while [ $# -gt 0 ]; do
     *) DOMAIN_FILTER="$1"; shift ;;
   esac
 done
-MAX_RETRIES=5
+MAX_RETRIES="${GATHER_MAX_RETRIES:-5}"
+RETRY_DELAY="${GATHER_RETRY_DELAY:-5}"
 
 ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
 log() { echo "[$(ts)] $*"; }
@@ -133,9 +136,9 @@ except Exception:
       return 1
     fi
 
-    log "  ⚠️  Attempt $attempt produced no usable source list for $domain, retrying in 5s..."
+    log "  ⚠️  Attempt $attempt produced no usable source list for $domain, retrying in ${RETRY_DELAY}s..."
     attempt=$((attempt + 1))
-    sleep 5
+    sleep "$RETRY_DELAY"
   done
 
   log "  ❌ All $MAX_RETRIES attempts failed for domain $domain"
