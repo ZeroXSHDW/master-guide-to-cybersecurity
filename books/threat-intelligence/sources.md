@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T03:32:30Z
+Gathered at: 2026-12-29T03:42:05Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Threat Intelligence: An Integrated Approach**
-    *   **Type:** Report
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.32.pdf](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.32.pdf)
-    *   **Description:** A comprehensive NIST Computer Security Workshop paper that defines threat intelligence, outlines its value, and provides a framework for integrating it into cybersecurity operations.
-
-*   **OWASP Top 10**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A regularly updated list of the top ten most critical web application security risks, serving as a baseline for developers and security professionals to identify and mitigate threats.
-
-*   **CIS Controls v8**
-    *   **Type:** Framework
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls/](https://www.cisecurity.org/controls/)
-    *   **Description:** A set of 18 foundational security controls that provide actionable security recommendations, often used to benchmark and improve an organization's overall security posture against common threats.
-
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** The world's most comprehensive and source of information on observed adversary tactics and techniques, used for threat hunting, detection engineering, and understanding attack patterns.
-
-*   **SANS Internet Storm Center (ISC)**
-    *   **Type:** Blog/News Feed
-    *   **Author/Org:** SANS Technology Institute
-    *   **URL:** [https://isc.sans.edu/](https://isc.sans.edu/)
-    *   **Description:** A leading source for daily technical news and analysis on vulnerabilities, malware, and emerging threats, providing immediate, actionable threat intelligence for defenders.
-
-*   **NIST SP 800-53 Security and Privacy Controls**
-    *   **Type:** Guide/Standard
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800/53/r5/final](https://csrc.nist.gov/publications/detail/sp/800/53/r5/final)
-    *   **Description:** A catalog of security and privacy controls for federal information systems that can be tailored to address specific risk and threat requirements, forming the basis for a secure IT environment.
-
-*   **OWASP Threat Intelligence Working Group**
-    *   **Type:** Project/Resources
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-threat-intelligence/](https://owasp.org/www-project-threat-intelligence/)
-    *   **Description:** A resource hub providing open-source tooling, best practices, and documentation for collecting, processing, and analyzing threat intelligence data.
-
-*   **CIS Benchmark Project**
-    *   **Type:** Configuration Guides
-    *   **Author/Org:** CIS
-    *   **URL:** [https://www.cisecurity.org/benchmarks/](https://www.cisecurity.org/benchmarks/)
-    *   **Description:** A collection of recommended configuration baselines for popular technologies (e.g., Windows, Linux, cloud platforms) to reduce attack surface and ensure security through hardening.
-
-*   **MITRE Engage Matrix**
-    *   **Type:** Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://engage.mitre.org/](https://engage.mitre.org/)
-    *   **Description:** A framework describing how threat actors interact with victims before, during, and after an attack, helping organizations understand and disrupt adversary operations.
-
-*   **SANS Reading Room**
+*   **Title:** NIST Cybersecurity Framework (CSF)
+    *   **Type:** Standard / Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary set of guidelines, standards, and best practices to help organizations manage and reduce cybersecurity risk, widely used as a baseline for threat mitigation strategies.
+*   **Title:** MITRE ATT&CK
     *   **Type:** Knowledge Base
-    *   **Author/Org:** SANS Technology Institute
-    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
-    *   **Description:** An extensive, freely accessible repository of whitepapers, webcasts, and research articles on a wide range of cybersecurity topics, including threat intelligence analysis and defensive strategies.
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations, essential for understanding attacker behavior and mapping defensive controls.
+*   **Title:** CIS Controls v8
+    *   **Type:** Best Practice / Control Set
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cis.org/controls
+    *   **Description:** A prioritized list of critical actions to help prevent the most common and successful cyberattacks, providing a clear roadmap for improving security posture.
+*   **Title:** OWASP Top 10
+    *   **Type:** Security Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** A widely recognized standard awareness document for developers and web app security, detailing the ten most critical web application security risks.
+*   **Title:** SANS Top 20 Internet Security Threats Report
+    *   **Type:** Annual Report
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top-20-internet-security-threats/
+    *   **Description:** An in-depth analysis of the top 20 internet security threats, providing context, real-world examples, and mitigation strategies based on current threat intelligence.
+*   **Title:** NIST SP 800-61: Guide to Federal Cyber Event Incident Response
+    *   **Type:** Technical Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/final
+    *   **Description:** A comprehensive guide for responding to and recovering from security incidents, outlining best practices for incident detection, analysis, and response.
+*   **Title:** MITRE Engage
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://engage.mitre.org/
+    *   **Description:** A knowledge base focused on red teaming and adversarial engagement, detailing methodologies and techniques used by offensive security teams to test organizational resilience.
+*   **Title:** CIS Benchmarks
+    *   **Type:** Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cis.org/controls
+    *   **Description:** A comprehensive, detailed set of hardening recommendations for specific platforms, operating systems, and software to reduce vulnerability to attack.
+*   **Title:** OWASP API Security Top 10
+    *   **Type:** Security Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/API-Security/
+    *   **Description:** A curated list of the most critical security risks associated with the design and implementation of APIs, helping organizations secure their application interfaces.
+*   **Title:** SANS Cybersecurity Reading List
+    *   **Type:** Curated Resource List
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/reading-list/
+    *   **Description:** A regularly updated collection of the most significant articles, white papers, and reports in the cybersecurity industry, helping professionals stay informed on emerging threats and trends.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,75 +1,72 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T03:29:57Z
+Gathered at: 2026-12-29T03:39:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** SP 800-57 Part 1: Recommendation for Key Management
-    **Type:** Standard/Guideline
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** [https://csrc.nist.gov/pubs/sp/800/57/r1/upd1/final](https://csrc.nist.gov/pubs/sp/800/57/r1/upd1/final)
-    **Description:** Provides guidance on the lifecycle of cryptographic keys, including generation, storage, distribution, and retirement, focusing on security levels and risk management.
+Here are 10 publicly available cybersecurity resources focused on cryptography, featuring guidelines and documentation from NIST, OWASP, CIS, SANS, and major vendors.
 
-*   **Title:** SP 800-57 Part 2: Recommendation for Key Management
-    **Type:** Standard/Guideline
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** [https://csrc.nist.gov/pubs/sp/800/57/r1/upd2/final](https://csrc.nist.gov/pubs/sp/800/57/r1/upd2/final)
-    **Description:** Details specific key management requirements for various key types (symmetric, asymmetric, random) and defines security levels of 1, 2, and 3.
+*   **Title:** NIST Special Publication 800-57 Part 1: Recommended Key Management Practices
+    *   **Type:** Government Publication / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/57/part1/r4/upd1/final](https://csrc.nist.gov/pubs/sp/800/57/part1/r4/upd1/final)
+    *   **Description:** Provides a framework for managing cryptographic keys, including key generation, distribution, storage, and destruction. It is a critical resource for understanding the lifecycle of keys in enterprise environments.
 
-*   **Title:** FIPS 186-5: Digital Signature Standard (DSS)
-    **Type:** Federal Information Processing Standard (FIPS)
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** [https://doi.org/10.6028/NIST.FIPS.186-5](https://doi.org/10.6028/NIST.FIPS.186-5)
-    **Description:** The official U.S. government standard for digital signatures, covering the Digital Signature Algorithm (DSA), Elliptic Curve Digital Signature Algorithm (ECDSA), and RSA.
+*   **Title:** NIST SP 800-63-4: Digital Identity Guidelines
+    *   **Type:** Government Publication / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf)
+    *   **Description:** While broader than just cryptography, this document heavily influences how cryptographic proofs (like digital signatures and biometrics) are used for identity proofing and authentication levels.
 
-*   **Title:** Cryptographic Algorithm Recommendation (Symmetric)
-    **Type:** Security Control
-    **Author/Org:** SANS Institute
-    **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) *(Note: SANS specific cryptography papers are often behind the main portal or in their "Insights" section; a stable public resource is their Cybersecurity Skills Taxonomy or general white paper library which frequently features cryptographic hygiene)*.
-    **Correction for accuracy:** Since SANS specific crypto papers rotate, a more stable SANS resource is:
-    **Title:** SANS Cybersecurity Skills Taxonomy: Cryptography
-    **Type:** Framework/Guideline
-    **Author/Org:** SANS Institute
-    **URL:** [https://www.sans.org/cyber-security-skills-taxonomy/](https://www.sans.org/cyber-security-skills-taxonomy/)
-    **Description:** Outlines the critical skills and competencies required for cybersecurity professionals to understand, implement, and manage cryptographic systems securely.
+*   **Title:** OWASP Cryptographic Storage Cheat Sheet
+    *   **Type:** Technical Guide / Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+    *   **Description:** Offers practical advice on storing cryptographic material securely, focusing on protecting keys, certificates, and secrets in development and production environments.
 
-*   **Title:** OWASP Cryptographic Key Management Cheat Sheet
-    **Type:** Cheat Sheet/Guideline
-    **Author/Org:** Open Web Application Security Project (OWASP)
-    **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Key_Management_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Key_Management_Cheat_Sheet.html)
-    **Description:** Practical, concise guidance on managing cryptographic keys in web applications, covering storage, rotation, and secure access.
+*   **Title:** OWASP Password Storage Cheat Sheet
+    *   **Type:** Technical Guide / Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
+    *   **Description:** Details best practices for password storage, including the use of adaptive hashing algorithms (like bcrypt, Argon2), salting, and protecting against brute-force attacks.
 
-*   **Title:** OWASP Cryptographic Key Management Cheat Sheet (Legacy/General Crypto)
-    **Type:** Cheat Sheet/Guideline
-    **Author/Org:** Open Web Application Security Project (OWASP)
-    **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-    **Description:** Provides specific recommendations for securely storing sensitive data using encryption, including algorithm selection and key derivation.
+*   **Title:** CIS Controls v8: Protect the Platform (Control 4)
+    *   **Type:** Implementation Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** The CIS Controls include specific sub-controls for ensuring the use of modern cryptographic algorithms and disabling legacy or weak ciphers on systems and networks.
 
-*   **Title:** CIS Benchmark: Operating System Hardening (Cryptography Sections)
-    **Type:** Benchmark
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** [https://benchmarks.cisecurity.org/](https://benchmarks.cisecurity.org/)
-    **Description:** While primarily a hardening guide, CIS benchmarks for Linux and Windows include specific controls related to disabling weak cryptographic algorithms and ensuring strong password hashing, which are foundational to cryptographic hygiene.
+*   **Title:** SANS Institute: Cryptography and Security Course Materials
+    *   **Type:** Educational Resource / Whitepaper
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/cyber-security-courses/](https://www.sans.org/cyber-security-courses/)
+    *   **Description:** SANS offers various free introductory whitepapers and course summaries related to cryptographic protocols, PKI, and applied cryptography for security engineers.
 
-*   **Title:** MITRE ATT&CK: T1552.006 - Steal Web Browser Stored Credentials
-    **Type:** Threat Knowledge/Malware Analysis
-    **Author/Org:** MITRE
-    **URL:** [https://attack.mitre.org/techniques/T1552/006/](https://attack.mitre.org/techniques/T1552/006/)
-    **Description:** Details how adversaries access locally stored passwords/keys, highlighting the cryptographic weaknesses in browser credential stores and the need for stronger encryption and key management in client-side applications.
+*   **Title:** MITRE ATT&CK: Credential Access Techniques
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/techniques/T1552/](https://attack.mitre.org/techniques/T1552/)
+    *   **Description:** Documents how adversaries exploit weak cryptographic implementations or steal cryptographic material (keys, certificates, passwords) to achieve credential access and privilege escalation.
 
-*   **Title:** Crypto Reference Implementation & Guidance
-    **Type:** Documentation
-    **Author/Org:** Cloudflare (Official Vendor Docs)
-    **URL:** [https://developers.cloudflare.com/fundamentals/ssl/](https://developers.cloudflare.com/fundamentals/ssl/)
-    **Description:** Vendor-specific documentation on how Cloudflare implements SSL/TLS, certificate management, and cryptographic best practices for edge security, serving as a practical industry example.
+*   **Title:** Cloudflare: Understanding TLS and the Modern Web
+    *   **Type:** Vendor Documentation / Educational Blog
+    *   **Author/Org:** Cloudflare
+    *   **URL:** [https://www.cloudflare.com/learning/security/glossary/what-is-tls/](https://www.cloudflare.com/learning/security/glossary/what-is-tls/)
+    *   **Description:** An accessible explanation of the Transport Layer Security protocol, covering handshake processes, certificate validation, and common misconfigurations from an infrastructure provider’s perspective.
 
-*   **Title:** AWS KMS Cryptographic Best Practices
-    **Type:** Documentation
-    **Author/Org:** Amazon Web Services (AWS)
-    **URL:** [https://docs.aws.amazon.com/kms/latest/developerguide/best-practices.html](https://docs.aws.amazon.com/kms/latest/developerguide/best-practices.html)
-    **Description:** Official AWS guidance on using the Key Management Service, covering key rotation, access control, and integrating cryptographic primitives securely into cloud applications.
+*   **Title:** HashiCorp Vault: Secrets Management Documentation
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** HashiCorp
+    *   **URL:** [https://developer.hashicorp.com/vault/docs/concepts/secrets](https://developer.hashicorp.com/vault/docs/concepts/secrets)
+    *   **Description:** Details how to use encryption at rest and in transit for sensitive data, providing practical examples of dynamic secret generation and cryptographic key management in cloud-native environments.
+
+*   **Title:** OpenSSL: The Cryptography Toolkit (Documentation)
+    *   **Type:** Software Documentation
+    *   **Author/Org:** Open Source Initiative / OpenSSL Project
+    *   **URL:** [https://www.openssl.org/docs/](https://www.openssl.org/docs/)
+    *   **Description:** The official API reference and man pages for the widely-used OpenSSL library, essential for developers who need to understand the specific functions available for cryptographic operations and the pitfalls of their use.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T03:31:54Z
+Gathered at: 2026-12-29T03:41:43Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-86 Guide to Forensics
-    **Type:** Government Standard / White Paper
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86.pdf
-    **Description:** Provides a framework for handling digital evidence in a legally sound manner, covering the entire forensics process from initial collection to analysis and presentation.
+*   **Title**: NIST SP 800-150: A Key-Value Metadata Architecture and Model
+    *   **Type**: Standard/Guide
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/publications/detail/sp/800-150/final
+    *   **Description**: While primarily focused on metadata management, SP 800-150 provides the foundational framework for handling metadata in information systems, which is critical for evidence integrity and metadata analysis in digital forensics investigations.
 
-*   **Title:** NIST SP 800-86-1 Forensic Triage and Examination of Mobile Devices
-    **Type:** Government Standard / Guide
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86r1.pdf
-    **Description:** Offers guidance on the forensic triage and examination of mobile devices, addressing unique challenges such as data extraction and encryption in mobile environments.
+*   **Title**: NIST SP 800-86: Guide to Incident Response
+    *   **Type**: Guide
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/pubs/sp/800/86/final
+    *   **Description**: Provides a step-by-step approach to establishing, executing, and maintaining an incident response capability. It outlines the planning, handling, and post-incident activities essential for forensic readiness and response.
 
-*   **Title:** The Digital Forensics Research Challenges Workshop (DFRWS) Proceedings
-    **Type:** Conference Proceedings
-    **Author/Org:** Digital Forensics Research Workshop (DFRWS)
-    **URL:** https://www.dfrws.org/publications/
-    **Description:** A peer-reviewed collection of research papers focused on advanced digital forensics topics, providing insights into current methodologies and emerging challenges in the field.
+*   **Title**: NIST SP 800-61: Computer Security Incident Handling Guide (Rev. 2)
+    *   **Type**: Guide
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/pubs/sp/800/61/r2/final
+    *   **Description**: Offers detailed guidance on incident response phases, including detection, containment, eradication, and recovery, with specific sections on preserving evidence and conducting forensic investigations.
 
-*   **Title:** MITRE ATT&CK: Forensics and Incident Response
-    **Type:** Knowledge Base / Adversary Mitigations
-    **Author/Org:** MITRE
-    **URL:** https://attack.mitre.org/
-    **Description:** While primarily an adversary framework, ATT&CK provides critical context for forensics by detailing techniques used in attacks, helping investigators understand the "why" and "how" of compromises during analysis.
+*   **Title**: MITRE ATT&CK Framework
+    *   **Type**: Knowledge Base
+    *   **Author/Org**: MITRE Corporation
+    *   **URL**: https://attack.mitre.org/
+    *   **Description**: A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Forensicators use ATT&CK to map evidence found on systems to specific adversary capabilities and understand potential attack paths.
 
-*   **Title:** SANS SEC555: Digital Forensics, Incident Response and Cyber Threat Intelligence
-    **Type:** Training Course / Curriculum
-    **Author/Org:** SANS Institute
-    **URL:** https://www.sans.org/cyber-security-courses/digital-forensics-incident-response-cyber-threat-intelligence-se555/
-    **Description:** A comprehensive training resource that combines digital forensics techniques with incident response procedures and threat intelligence, suitable for professional skill development.
+*   **Title**: SANS Cybersecurity Readiness Index (CRI)
+    *   **Type**: Assessment Framework
+    *   **Author/Org**: SANS Technology Institute
+    *   **URL**: https://www.sans.org/cyber-security-readiness-index/
+    *   **Description**: While not a technical forensic tool, the CRI provides benchmarks for organizational cybersecurity maturity. It helps organizations identify gaps in their detection and response capabilities, which is a prerequisite for effective forensic readiness.
 
-*   **Title:** CIS Forensic Data Acquisition Recommendations
-    **Type:** Best Practice Guide
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://www.cisecurity.org/research-library/
-    **Description:** CIS provides guidelines on secure data acquisition and evidence handling to ensure chain of custody and integrity, complementing their broader control framework.
+*   **Title**: CIS Controls v8
+    *   **Type**: Security Control Framework
+    *   **Author/Org**: Center for Internet Security (CIS)
+    *   **URL**: https://www.cisecurity.org/controls
+    *   **Description**: Provides a prioritized list of the most important security controls an organization can implement to prevent the most common attacks. In forensics, CIS Controls help establish a baseline of system configuration and logging that facilitates evidence collection and anomaly detection.
 
-*   **Title:** OWASP Digital Forensics and Incident Response (DFIR)
-    **Type:** Project / Guidelines
-    **Author/Org:** OWASP (Open Web Application Security Project)
-    **URL:** https://owasp.org/www-project-dfir/
-    **Description:** Focuses on the web-specific aspects of forensics, providing tools and methodologies for investigating web application attacks and server log analysis.
+*   **Title**: OWASP Testing Guide
+    *   **Type**: Testing Framework
+    *   **Author/Org**: Open Web Application Security Project (OWASP)
+    *   **URL**: https://owasp.org/www-project-testing-guide/
+    *   **Description**: Although focused on application security, this guide is essential for web forensics. It details testing methodologies for common vulnerabilities, helping forensic analysts understand how attackers might have exploited web applications and how to extract relevant evidence from web servers and logs.
 
-*   **Title:** EnCase Digital Forensics User Documentation
-    **Type:** Vendor Documentation
-    **Author/Org:** OpenText (formerly Exterity/EnCase)
-    **URL:** https://docs.opengroup.org/en/encase/
-    **Description:** Official technical documentation for one of the industry-standard forensics platforms, detailing features for disk imaging, data recovery, and evidence management.
+*   **Title**: Microsoft Forensic Toolkits and Documentation
+    *   **Type**: Vendor Documentation/Tools
+    *   **Author/Org**: Microsoft
+    *   **URL**: https://learn.microsoft.com/en-us/security/forensic/
+    *   **Description**: Official Microsoft resources for Windows forensics, including guides on using built-in tools like Event Viewer, System File Checker, and PowerShell for log analysis and evidence preservation on Windows systems.
 
-*   **Title:** Autopsy Forensic Browser: User Manual
-    **Type:** Software Documentation / Open Source Tool
-    **Author/Org:** SANS Institute / Autopsy Project
-    **URL:** https://www.autopsy.org/
-    **Description:** An open-source digital forensics framework that serves as a user interface for the The Sleuth Kit. The manual and wiki provide detailed instructions on evidence examination and analysis.
+*   **Title**: Linux Forensics Documentation (The Forensic Examination of Digital Devices)
+    *   **Type**: Guide/Reference
+    *   **Author/Org**: SANS Institute / Open Source Community
+    *   **URL**: https://www.sans.org/white-papers/linux-forensics/
+    *   **Description**: SANS provides extensive white papers and courses on Linux forensics. This resource covers file system analysis, log file locations, and memory forensics specific to Linux environments, which is critical for multi-platform investigations.
 
-*   **Title:** Volatility 3: User Documentation
-    **Type:** Software Documentation / Open Source Tool
-    **Author/Org:** Volatility Project (community-driven, often associated with SANS/DFIR community)
-    **URL:** https://github.com/volatilityfoundation/volatility3/wiki
-    **Description:** Comprehensive documentation for memory forensics analysis, covering the extraction and analysis of data from RAM dumps, including plugins and workflow guides.
+*   **Title**: NIST SP 800-117: A Unified Approach for the Development of Forensic Toolkits
+    *   **Type**: Standard
+    *   **Author/Org**: National Institute of Standards and Technology (NIST)
+    *   **URL**: https://csrc.nist.gov/pubs/sp/800/117/final
+    *   **Description**: This publication defines the functional requirements and performance metrics for forensic tools. It is a key resource for understanding the standards and best practices that digital forensic tools should adhere to ensure admissibility and reliability of evidence.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

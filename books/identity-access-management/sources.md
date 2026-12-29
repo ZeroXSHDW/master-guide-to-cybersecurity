@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T03:31:06Z
+Gathered at: 2026-12-29T03:40:21Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** SP 800-63B - Digital Identity Guidelines: Entity Authentication
-    *   **Type:** Technical Standard / Guide
+*   **NIST SP 800-63-3, Digital Identity Guidelines**
+    *   **Type:** Standard / Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-63b/final
-    *   **Description:** The primary federal standard for digital identity authentication in the U.S. government. It defines authentication assurance levels (AAL) and registration assurance levels (RAL), providing detailed requirements for authenticating individuals and verifying identity for access to federal information systems.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/3/final
+    *   **Description:** The definitive reference for authentication, registration, and continuous authentication in identity management. It defines risk-based levels (AAL, IAL, FAL) and is foundational for enterprise IAM design.
 
-*   **Title:** CIS Controls v8 - Identity and Access Management (Control 5)
-    *   **Type:** Framework / Best Practice
+*   **NIST SP 800-207, Zero Trust Architecture**
+    *   **Type:** Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-207/final
+    *   **Description:** Outlines the principles for implementing zero trust, focusing on strict identity verification, least privilege, and micro-segmentation. Essential for modernizing IAM strategies beyond traditional perimeter-based security.
+
+*   **OWASP Authentication Cheat Sheet**
+    *   **Type:** Cheat Sheet / Technical Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+    *   **Description:** Provides best practices for developing and verifying authentication schemes, including password storage, session management, and multi-factor authentication implementation details for web applications.
+
+*   **CIS Controls v8: Control 4 (Secure Configuration of Enterprise Assets and Software)**
+    *   **Type:** Implementation Standard
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls/cis-controls-v8/
-    *   **Description:** Provides actionable, priority-ordered safeguards for managing user identification, access control, privilege management, and session management. It offers implementation details for securing identities across various environments, from initial identification to ongoing access review.
+    *   **Description:** Focuses on secure configuration of assets, including enforcing MFA, enforcing account lockouts, and ensuring unique user accounts. It provides practical, prioritized actions to harden identity systems.
 
-*   **Title:** MITRE ATT&CK - Credential Access (T1557)
-    *   **Type:** Adversary Framework / Knowledge Base
-    *   **Author/Org:** MITRE
+*   **MITRE ATT&CK: Credential Access & Defense Evasion Techniques**
+    *   **Type:** Knowledge Base / TTP Repository
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/techniques/
-    *   **Description:** Maps real-world adversary techniques used to compromise identity and access mechanisms. It details methods like valid accounts, multi-factor authentication bypass, and credential dumping, helping defenders understand how attackers gain and abuse identities to break through security controls.
+    *   **Description:** Maps real-world attacker techniques related to identity theft (e.g., Pass-the-Hash, Token Impersonation, Valid Accounts). Useful for aligning IAM monitoring and detection strategies with known threat patterns.
 
-*   **Title:** OWASP Identity and Authentication Top 10 (2022)
-    *   **Type:** Security Checklist / Framework
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/2022/A01-2022-Broken-Authentication/
-    *   **Description:** Focuses on common vulnerabilities in web application identity management, including broken authentication, identification, and session management. It provides guidance on mitigating risks related to session fixation, weak password policies, and inadequate multi-factor authentication (MFA) implementation in web contexts.
-
-*   **Title:** SANS IDIOT (Identity, Authentication, Authorization, and Session Management)
-    *   **Type:** Technical Guide / Whitepaper
+*   **SANS Top 20 Identity and Access Management Best Practices**
+    *   **Type:** Technical Report / Whitepaper
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/resources/white-papers/
-    *   **Description:** While SANS offers various resources, their whitepapers on identity management typically cover the lifecycle of user identities, the implementation of federated authentication (like SAML, OAuth, OIDC), and the secure design of access control lists (ACLs). *Note: Specific deep-dive articles are often behind paywalls, but the SANS Reading Room and public whitepapers provide foundational vendor-agnostic concepts.*
+    *   **URL:** https://www.sans.org/white-papers/ (Search for "IAM Best Practices" or "Identity Management")
+    *   **Description:** Offers actionable guidance on lifecycle management, access reviews, and privilege management. SANS resources often bridge the gap between high-level policy and technical implementation in enterprise environments.
 
-*   **Title:** ISO/IEC 27001:2022 - Information Security Management Systems
-    *   **Type:** Standard
-    *   **Author/Org:** International Organization for Standardization (ISO)
-    *   **URL:** https://www.iso.org/standard/82875.html
-    *   **Description:** Although not exclusively IAM, Annex A of ISO 27001 contains specific controls for identity management (e.g., A.5.15 Identity Management, A.5.16 Authentication). It provides a structured approach for organizations to establish, implement, maintain, and continually improve an information security management system, including identity governance.
-
-*   **Title:** NIST SP 800-207 - Zero Trust Architecture
-    *   **Type:** Technical Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf
-    *   **Description:** Defines a model for security that relies on continuously verifying the identity and context of every user and device. It is foundational for modern IAM strategies that move beyond perimeter-based security to micro-segmentation and continuous authorization, emphasizing strong identity as the primary security control.
-
-*   **Title:** CIS Microsoft Azure Benchmarks
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/
-    *   **Description:** Provides specific, actionable configuration guidelines for securing identity and access within Microsoft Azure Active Directory (now Entra ID). It covers best practices for privileged roles, MFA enforcement, conditional access policies, and guest user management to reduce the attack surface in cloud identity systems.
-
-*   **Title:** OWASP OpenID Connect Security Implementation Guide
-    *   **Type:** Technical Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/OpenID_Connect_Security_Implementation_Cheat_Sheet.html
-    *   **Description:** A developer-focused resource detailing secure implementation practices for OpenID Connect (OIDC). It covers critical security considerations such as state parameter validation, secure token handling, and proper use of nonces to prevent replay and man-in-the-middle attacks in federated identity systems.
-
-*   **Title:** Cisco ISE / Identity-Driven Security Documentation
+*   **Microsoft Entra ID (Azure AD) Official Documentation: Identity Protection**
     *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/c/dam/en/us/td/docs/security/ise/
-    *   **Description:** Official vendor documentation for Cisco Identity Services Engine, focusing on how to configure network access control (NAC) based on user identity. It includes guides for integrating with Active Directory, implementing 802.1X authentication, and managing dynamic VLAN assignment based on identity attributes.
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/entra/identity/identity-protection/
+    *   **Description:** Details how to configure risky user/sign-in detection, conditional access policies, and MFA enforcement within Microsoft’s identity platform. A key resource for cloud-native IAM implementation.
+
+*   **Okta Administrator Guide: Identity Security Best Practices**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Okta
+    *   **URL:** https://help.okta.com/en-us/content/topics/iam-security.htm
+    *   **Description:** Covers enterprise-specific IAM features such as user lifecycle automation, adaptive MFA, and API access management. Provides implementation guidance for one of the leading Identity-as-a-Service (IDaaS) providers.
+
+*   **NIST SP 800-63B, Digital Identity Guidelines: Enrollment and Identity Proofing**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/b/final
+    *   **Description:** Focuses specifically on how to verify and prove identity during the enrollment process. It defines Identity Assurance Levels (IAL) and provides protocols for in-person and online verification, critical for onboarding security.
+
+*   **CIS Benchmark: Linux & Active Directory Best Practices for Account Management**
+    *   **Type:** Benchmark / Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
+    *   **Description:** Provides hardening guidelines for operating systems and directories that host identities. Includes specific recommendations for user account management, privilege escalation prevention, and auditing access logs.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

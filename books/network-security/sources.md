@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T03:29:33Z
+Gathered at: 2026-12-29T03:38:56Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on network security from the requested organizations:
+Here are 10 publicly available cybersecurity resources for network security, focusing on the requested organizations:
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Framework/Guide
+*   **NIST SP 800-53 Revision 5**
+    *   **Type:** Standard/Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/Projects/cybersecurity-framework
-    *   **Description:** A high-level blueprint for organizations to manage cybersecurity risk, categorizing activities into six core functions (Govern, Identify, Protect, Detect, Respond, and Recover).
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/r5/final](https://csrc.nist.gov/publications/detail/sp/800-53/r5/final)
+    *   **Description:** A comprehensive catalogue of security and privacy controls for federal information systems, providing a foundational checklist for implementing secure network configurations and operations.
 
-*   **Title:** OWASP Top 10
-    *   **Type:** Standard/Guide
+*   **OWASP Top 10 for API Security**
+    *   **Type:** Document/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A regularly updated list of the most critical web application security risks, including Injection, Broken Authentication, and Security Misconfiguration, which are foundational to network and application security.
+    *   **URL:** [https://owasp.org/API-Security/](https://owasp.org/API-Security/)
+    *   **Description:** A document identifying key risks related to web services and applications, which is critical for securing the network interfaces and data exchange points in modern network architectures.
 
-*   **Title:** CIS Network Exposure Management (NEM) Control
-    *   **Type:** Control Standard
+*   **CIS Network Device Benchmark - Cisco IOS**
+    *   **Type:** Benchmark/Standard
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Part of the CIS Controls, this specific focus area provides prioritized actions to reduce an organization's external attack surface, including managing public IP addresses, cloud resources, and email services.
+    *   **URL:** [https://www.cisecurity.org/white-papers/cisco-bios](https://www.cisecurity.org/white-papers/cisco-bios)
+    *   **Description:** A best-practice configuration standard for Cisco network devices, designed to reduce the attack surface of routing and switching equipment by hardening default settings.
 
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base
+*   **MITRE ATT&CK Framework (Enterprise)**
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques observed in the wild, used to improve organizational defensive and offensive security posture by simulating real-world attacker behavior.
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A knowledge base of adversary tactics and techniques based on real-world observations, which helps defenders understand network-level intrusion methods and detect anomalies in traffic.
 
-*   **Title:** SANS Top 20 Critical Controls
-    *   **Type:** Framework
+*   **SANS Network Security 101**
+    *   **Type:** Course/Training Material
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top20/
-    *   **Description:** A prioritized list of the most important controls that can be implemented to prevent the most damaging cyber threats, including input validation, configuration management, and network access control.
+    *   **URL:** [https://www.sans.edu/info/cyber-sessions.php](https://www.sans.edu/info/cyber-sessions.php)
+    *   **Description:** A foundational training resource that covers core network security concepts, including firewall configurations, intrusion detection, and secure network design principles.
 
-*   **Title:** NIST SP 800-53 Rev 5
-    *   **Type:** Security & Privacy Controls
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** A comprehensive catalog of security and privacy controls applicable to all U.S. Federal information systems and organizations, including specific controls for boundary protection and system interoperability.
-
-*   **Title:** OWASP ASVS (Application Security Verification Standard)
-    *   **Type:** Standard
+*   **OWASP Cheat Sheet Series**
+    *   **Type:** Technical Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A technical and functional security standard for web applications and APIs, providing a set of testable requirements to ensure the application is protected against known threats.
+    *   **URL:** [https://cheatsheetseries.owasp.org/](https://cheatsheetseries.owasp.org/)
+    *   **Description:** A collection of highly technical "how-to" guides covering specific security topics, including Network Security, TLS/SSL, and secure API design for developers and network engineers.
 
-*   **Title:** CIS Benchmark for Network Devices
-    *   **Type:** Benchmark
+*   **CIS Controls v8**
+    *   **Type:** Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://benchmarks.cisecurity.org/
-    *   **Description:** A series of prescriptive steps to take systems to a more secure state, including specific benchmarks for Cisco IOS, Juniper Junos, and other network operating systems to mitigate risk.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A prioritized set of actions that address the most prevalent and well-exploited risks to organizations, including specific controls for network segmentation and device hardening.
 
-*   **Title:** NIST SP 800-63B
-    *   **Type:** Digital Identity Guidelines
+*   **NIST Cybersecurity Framework (CSF)**
+    *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63/b/final
-    *   **Description:** Provides guidance on the use of digital identity proofs, including password-based authenticators, to ensure strong authentication, which is critical for protecting network access points.
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** A voluntary set of guidelines that enables all types of organizations, including small and mid-sized businesses, to better understand and manage their cybersecurity risk, including network infrastructure.
 
-*   **Title:** Cisco Security and Safety Guide
-    *   **Type:** Vendor Documentation
+*   **Cisco Secure Access Control List (ACL) Configuration Guide**
+    *   **Type:** Technical Documentation
     *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/en/US/products/solutions/hw_sw_mgmt/117146/index.html
-    *   **Description:** Official vendor documentation detailing security features, best practices, and architectural guidelines for Cisco's extensive range of network security products, including firewalls, routers, and switches.
+    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/guide/se-cfg/](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/configuration/guide/se-cfg/)
+    *   **Description:** Official vendor documentation detailing how to configure Access Control Lists to filter network traffic, manage permissions, and secure network boundaries effectively.
+
+*   **OWASP Network Security Cheat Sheet**
+    *   **Type:** Technical Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html)
+    *   **Description:** A specific guide within the OWASP cheat sheet series that addresses common network security misconfigurations, DNS security, and securing communication protocols.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

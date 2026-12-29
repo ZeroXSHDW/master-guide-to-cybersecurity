@@ -1,19 +1,19 @@
 # Coverage Report
 
-Generated at: 2026-12-29T03:32:30Z
+Generated at: 2026-12-29T03:42:06Z
 
 | Domain | Sources | Status |
 |---|---|---|
 | network-security | 10 | |
-| application-security | 11 | |
+| application-security | 10 | |
 | cloud-security | 10 | |
-| cryptography | 11 | |
-| incident-response | 10 | |
+| cryptography | 10 | |
+| incident-response | 11 | |
 | malware-analysis | 10 | |
 | penetration-testing | 10 | |
 | defensive-security | 10 | |
 | identity-access-management | 10 | |
-| governance-risk-compliance | 10 | |
+| governance-risk-compliance | 11 | |
 | iot-ot-security | 10 | |
 | blockchain-security | 10 | |
 | mobile-security | 10 | |
