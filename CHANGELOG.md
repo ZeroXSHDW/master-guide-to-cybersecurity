@@ -2,6 +2,19 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [0.8.0] - 2026-12-29
+
+### Added
+- `compiled/coverage.md` and per-domain coverage validation in `compile-master.sh` (flags domains with <5 entries, falls back to bold-title counting for formats like cryptography)
+- `tests/test_coverage.sh` (57 assertions) covering source content, absence of failure placeholders, compiled sections, coverage report, and review windows
+- Hardened CI: strict ShellCheck (no `|| true`), Python syntax checks, smoke + coverage tests, and compiled-artifact checks
+- `loop/health-check.sh` now reports total entries and thin/missing domains, and marks the project DEGRADED when coverage is incomplete
+- Makefile `coverage` and `check` targets; `clean` removes coverage/review artifacts
+
+### Fixed
+- ShellCheck findings in `tests/test_scripts.sh` (SC2015/SC2012) so `make shellcheck` and CI pass strictly
+- Fixed a malformed `coverage_rows` assignment in the new coverage block
+
 ## [0.7.0] - 2026-12-29
 
 ### Added

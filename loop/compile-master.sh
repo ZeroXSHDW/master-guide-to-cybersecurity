@@ -178,6 +178,59 @@ log "Compiling master guide content..."
   echo "_End of Master Guide to Cybersecurity — compiled $(ts)_"
 } > "$MASTER"
 
+# Coverage validation: flag domains with thin or missing source lists.
+COVERAGE="$PROJECT_DIR/compiled/coverage.md"
+total_titles=0
+weak_domains=""
+coverage_rows=""
+for domain in "${DOMAIN_ORDER[@]}"; do
+  src="$PROJECT_DIR/books/$domain/sources.md"
+  titles=0
+  if [ -f "$src" ]; then
+    titles=$(grep -c '\*\*Title:\*\*' "$src" 2>/dev/null || true)
+    # Some domains (e.g. cryptography) use bold titles without the **Title:** marker.
+    if [ "${titles:-0}" -lt 5 ]; then
+      alt=$(grep -cE '^\*+\s+\*\*' "$src" 2>/dev/null || true)
+      if [ "${alt:-0}" -gt "${titles:-0}" ]; then titles=$alt; fi
+    fi
+  fi
+  total_titles=$((total_titles + titles))
+  if [ "${titles:-0}" -lt 5 ]; then
+    weak_domains="${weak_domains}${domain} (${titles}) "
+  fi
+  coverage_rows="${coverage_rows}| $domain | ${titles} |$( [ "${titles:-0}" -lt 5 ] && echo ' ⚠️ thin' || echo '' ) |
+"
+done
+
+{
+  echo "# Coverage Report"
+  echo ""
+  echo "Generated at: $(ts)"
+  echo ""
+  echo "| Domain | Sources | Status |"
+  echo "|---|---|---|"
+  printf '%s' "$coverage_rows"
+  echo ""
+  echo "**Total validated entries:** ${total_titles}"
+  if [ -n "$weak_domains" ]; then
+    echo ""
+    echo "**⚠️ Thin/missing domains:** ${weak_domains}"
+  else
+    echo ""
+    echo "**All domains meet the minimum of 5 sources.**"
+  fi
+} > "$COVERAGE"
+
+echo "--- Coverage ---" >> "$BUILD_LOG"
+echo "Total entries: ${total_titles}" >> "$BUILD_LOG"
+if [ -n "$weak_domains" ]; then
+  echo "Weak domains: ${weak_domains}" >> "$BUILD_LOG"
+  log "  ⚠️  Thin/missing domains: ${weak_domains% }"
+else
+  log "  ✅ Coverage: all 18 domains meet the minimum of 5 sources (${total_titles} entries)"
+fi
+log "Coverage report: $COVERAGE"
+
 log "Master guide written to $MASTER"
 log "Index written to $INDEX"
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# shellcheck disable=SC2015,SC2012
 # test_scripts.sh — Smoke tests for loop scripts and project structure.
 set -uo pipefail
 

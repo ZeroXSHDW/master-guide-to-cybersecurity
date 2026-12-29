@@ -11,17 +11,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install ShellCheck
+        run: sudo apt-get update && sudo apt-get install -y shellcheck
       - name: Validate shell scripts
         run: |
-          sudo apt-get install -y shellcheck 2>/dev/null || true
-          for f in loop/*.sh; do
+          for f in loop/*.sh tests/*.sh; do
             echo "Checking $f..."
-            shellcheck "$f" || true
+            shellcheck "$f"
           done
+      - name: Validate Python syntax
+        run: |
+          python3 -m py_compile src/gather.py src/compile.py
+          echo "Python syntax: OK"
       - name: Validate JSON configs
         run: |
           python3 -c "import json; json.load(open('opencode-session.json')); print('opencode-session.json: OK')"
-      - name: Check compiled guide exists
+      - name: Smoke tests
+        run: bash tests/test_scripts.sh
+      - name: Coverage tests
+        run: bash tests/test_coverage.sh
+      - name: Check compiled artifacts
         run: |
           test -f compiled/master-guide.md && echo "master-guide.md: OK"
           test -f compiled/index.md && echo "index.md: OK"
+          test -f compiled/coverage.md && echo "coverage.md: OK"
+          test -f compiled/review-log.md && echo "review-log.md: OK"

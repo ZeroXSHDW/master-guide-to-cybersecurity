@@ -13,6 +13,8 @@ help:
 	@echo "  test     - Run smoke tests (21 checks)"
 	@echo "  py-check - Verify Python script syntax"
 	@echo "  shellcheck - Run ShellCheck on loop scripts"
+	@echo "  coverage - Run domain/compiled coverage tests"
+	@echo "  check    - Run all checks (tests, py-check, shellcheck, coverage)"
 	@echo "  status   - Show project status"
 
 gather:
@@ -39,13 +41,19 @@ test:
 	@bash tests/test_scripts.sh
 
 shellcheck:
-	@shellcheck loop/*.sh src/*.py 2>/dev/null || shellcheck loop/*.sh
+	@shellcheck loop/*.sh tests/*.sh
 
 py-check:
 	@python3 -m py_compile src/gather.py src/compile.py && echo "Python syntax OK"
 
+coverage:
+	@bash tests/test_coverage.sh
+
+check: test py-check shellcheck coverage
+	@echo "All checks passed ✅"
+
 clean:
-	@rm -f books/*/sources.md compiled/master-guide.md compiled/index.md compiled/build.log compiled/review-log.md
+	@rm -f books/*/sources.md compiled/master-guide.md compiled/index.md compiled/build.log compiled/coverage.md compiled/review-log.md
 	@echo "Cleaned compiled output and source files."
 
 status:
