@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T00:08:54Z
+Gathered at: 2026-12-29T00:14:10Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment**
-    *   **Type:** Government Standard/Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
-    *   **Description:** A comprehensive framework for conducting security assessments, including penetration testing, providing guidelines on scoping, testing procedures, and reporting results for federal agencies and private sectors.
+- **NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment**
+  - **Type:** Guide
+  - **Author/Org:** National Institute of Standards and Technology (NIST)
+  - **URL:** [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final)
+  - **Description:** The definitive guide to performing secure and ethical security testing, covering scope, authorization, and assessment techniques.
 
-*   **OWASP Testing Guide v4.2**
-    *   **Type:** Technical Guide
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A detailed manual for security testing of web applications and mobile applications, covering a wide range of vulnerabilities such as injection, broken authentication, and sensitive data exposure.
+- **OWASP Testing Guide v4.2**
+  - **Type:** Manual
+  - **Author/Org:** Open Web Application Security Project (OWASP)
+  - **URL:** [https://owasp.org/www-project-testing-guide/](https://owasp.org/www-project-testing-guide/)
+  - **Description:** A comprehensive resource for testing web applications and APIs, detailing vulnerabilities and corresponding test cases.
 
-*   **CIS Benchmarks: Common Configuration Standards**
-    *   **Type:** Configuration Standard
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/standards/benchmarks
-    *   **Description:** A set of best practice configuration benchmarks for operating systems (Windows, Linux), databases, and applications that serve as a baseline for hardening systems and reducing attack surface during assessments.
+- **MITRE ATT&CK Framework**
+  - **Type:** Knowledge Base
+  - **Author/Org:** MITRE Corporation
+  - **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+  - **Description:** A globally accessible source of information on the tactics and techniques of adversaries, used to understand and test defensive controls.
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base/Taxonomy
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A global knowledge base of techniques and tactics based on real-world observations of adversary behavior, widely used by defenders and red teams to structure penetration test reports and emulate real threat actors.
+- **CIS Critical Security Controls (CIS Controls)**
+  - **Type:** Best Practices
+  - **Author/Org:** Center for Internet Security (CIS)
+  - **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+  - **Description:** A prioritized set of defensive activities to address the most common attacks and mitigate the most damaging consequences of security incidents.
 
-*   **SANS Security 505: Cyber Deception, Social Engineering, and Phishing**
-    *   **Type:** Course Material/Summary
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Description:** While SANS courses are often paid, their white papers and summaries provide deep dives into social engineering and human factors in security testing, which are critical components of a full-scope penetration test.
+- **SANS PEN-200: Penetration Testing for the Ethical Hacker**
+  - **Type:** Training Course
+  - **Author/Org:** SANS Institute
+  - **URL:** [https://www.sans.org/cyber-security-courses/pen-200/](https://www.sans.org/cyber-security-courses/pen-200/)
+  - **Description:** An intensive, hands-on course covering penetration testing methodologies, tools, and reporting for web and network applications.
 
-*   **OWASP Top 10 Application Security Risks (2021 Version)**
-    *   **Type:** Risk List
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The top ten most critical web application security risks, serving as a foundational checklist for testers to prioritize their efforts in application security assessments.
+- **NIST Special Publication 800-53: Security and Privacy Controls**
+  - **Type:** Standard
+  - **Author/Org:** National Institute of Standards and Technology (NIST)
+  - **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+  - **Description:** The primary catalog of security and privacy controls used to protect information and information systems, essential for defining test scope.
 
-*   **NIST Special Publication 800-53 Rev. 5: Security and Privacy Controls**
-    *   **Type:** Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** While not a penetration testing tool itself, this catalog of security controls helps testers understand the baseline requirements they are verifying against during compliance-focused assessments.
+- **OWASP ASVS (Application Security Verification Standard)**
+  - **Type:** Standard
+  - **Author/Org:** Open Web Application Security Project (OWASP)
+  - **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+  - **Description:** An actionable and well-scoped baseline for security requirements and validation of software applications.
 
-*   **OWASP ZAP (Zed Attack Proxy) Documentation**
-    *   **Type:** Tool Documentation
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://www.zaproxy.org/docs/
-    *   **Description:** Official documentation for one of the most popular free web application security scanners, including usage guides for penetration testers to integrate automated scanning into their manual testing workflow.
+- **CIS Benchmarks**
+  - **Type:** Configuration Guide
+  - **Author/Org:** Center for Internet Security (CIS)
+  - **URL:** [https://www.cisecurity.org/benchmarks](https://www.cisecurity.org/benchmarks)
+  - **Description:** Detailed technical guidance on how to securely configure operating systems, applications, and hardware to reduce vulnerability footprint.
 
-*   **Microsoft Security Response Center (MSRC) Reporting Guidelines**
-    *   **Type:** Vendor Policy/Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://msrc.microsoft.com/create-report
-    *   **Description:** Official guidelines for reporting security vulnerabilities to Microsoft, essential for penetration testers who discover and need to responsibly disclose vulnerabilities in Microsoft products.
+- **Microsoft Penetration Testing Guide**
+  - **Type:** Vendor Documentation
+  - **Author/Org:** Microsoft
+  - **URL:** [https://learn.microsoft.com/en-us/security/benchmarking/pen-test](https://learn.microsoft.com/en-us/security/benchmarking/pen-test)
+  - **Description:** Microsoft's official guidance for planning, executing, and reporting on penetration tests for their ecosystem, including specific tools and methodologies.
 
-*   **CIS Controls v8 (formerly CIS Controls 8.0)**
-    *   **Type:** Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of actions and best practices to help organizations protect their most critical assets; useful for mapping penetration test findings to specific security improvements.
+- **SANS SEC-550: The Essentials of Hacking (Hands-On)**
+  - **Type:** Training Course
+  - **Author/Org:** SANS Institute
+  - **URL:** [https://www.sans.org/cyber-security-courses/sec-550/](https://www.sans.org/cyber-security-courses/sec-550/)
+  - **Description:** A hands-on course providing foundational skills in offensive security, including network scanning, exploitation, and post-exploitation techniques.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

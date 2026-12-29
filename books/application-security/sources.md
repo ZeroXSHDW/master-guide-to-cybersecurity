@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T00:08:27Z
+Gathered at: 2026-12-29T00:13:21Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-- **Title**: Application Security Verification Standard (ASVS) v5.0.3
-  **Type**: Standard/Framework
-  **Author/Org**: OWASP
-  **URL**: https://owasp.org/www-project-application-security-verification-standard/
-  **Description**: A comprehensive baseline for securely developing web applications, organized by security requirement level.
+Here are 10 publicly available cybersecurity resources focused on application security, featuring contributions from major industry standards bodies and organizations:
 
-- **Title**: NIST SP 800-53 Security and Privacy Controls
-  **Type**: Guidelines/Standard
-  **Author/Org**: NIST
-  **URL**: https://csrc.nist.gov/pubs/sp/800/53/r5/final
-  **Description**: Catalog of security and privacy controls for federal information systems, including specific application and data protection controls.
+*   **OWASP Application Security Verification Standard (ASVS)**
+    *   **Type:** Framework/Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+    *   **Description:** A comprehensive set of functional security requirements for web applications and API services, used to provide objective and verifiable criteria for security testing.
 
-- **Title**: MITRE ATT&CK (Application Layer)
-  **Type**: Knowledge Base
-  **Author/Org**: MITRE
-  **URL**: https://attack.mitre.org/
-  **Description**: Adversarial tactics, techniques, and procedures, including specific techniques targeting web applications and software vulnerabilities.
+*   **NIST SP 800-53 Security and Privacy Controls**
+    *   **Type:** Regulatory Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+    *   **Description:** A catalog of basic security and privacy controls for federal information systems that many organizations use as a baseline for securing their infrastructure and applications.
 
-- **Title**: CIS Benchmarks for Web Servers
-  **Type**: Benchmark
-  **Author/Org**: CIS
-  **URL**: https://benchmarks.cisecurity.org/tools-services/web/
-  **Description**: Configuration baselines for common web servers (IIS, Apache, Nginx) to reduce the attack surface of application hosting environments.
+*   **CIS Benchmarks for Application Security**
+    *   **Type:** Configuration Guidelines
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** A collection of recommended configuration settings for operating systems, network devices, cloud instances, and software to reduce the attack surface of applications.
 
-- **Title**: SANS Application Security Readiness (ASR)
-  **Type**: Framework/Guide
-  **Author/Org**: SANS
-  **URL**: https://www.sans.org/application-security/
-  **Description**: Resources and guides on application security testing, secure coding, and integration into CI/CD pipelines, including the ASR framework for identifying critical security flaws.
+*   **MITRE ATLAS (Adversarial Threat Landscape for AI Systems & Models)**
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://atlas.mitre.org/](https://atlas.mitre.org/)
+    *   **Description:** A knowledge base of techniques used by adversaries to disrupt or subvert machine learning systems, providing a taxonomy for AI and data security risks.
 
-- **Title**: NIST SP 800-218 Secure Software Development Framework (SSDF)
-  **Type**: Framework
-  **Author/Org**: NIST
-  **URL**: https://csrc.nist.gov/pubs/sp/800/218/final
-  **Description**: A set of practices for making secure software development part of the software development lifecycle, applicable to any size organization.
+*   **OWASP Testing Guide**
+    *   **Type:** Methodology/Documentation
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** A high-level approach to testing web application security, including specific test cases for each section and providing detailed instructions to security testers.
 
-- **Title**: OWASP Testing Guide v4.2
-  **Type**: Guide
-  **Author/Org**: OWASP
-  **URL**: https://owasp.org/www-project-web-security-testing-guide/
-  **Description**: A step-by-step guide for testing web applications for security vulnerabilities, suitable for manual and automated testing.
+*   **SANS Research Paper Series on Web Application Security**
+    *   **Type:** Technical Papers
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/)
+    *   **Description:** In-depth white papers and reports covering current threats, exploit mitigations, and secure coding practices for developers and security professionals.
 
-- **Title**: Microsoft Web Application Security
-  **Type**: Documentation/Best Practices
-  **Author/Org**: Microsoft
-  **URL**: https://learn.microsoft.com/en-us/aspnet/core/security/
-  **Description**: Official documentation for securing ASP.NET Core and other Microsoft web technologies, covering authentication, authorization, and data protection.
+*   **OWASP Top 10**
+    *   **Type:** List/Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A widely recognized standard artifact that helps identify and highlight the most critical security weaknesses in web applications.
 
-- **Title**: CIS Controls v8
-  **Type**: Control Framework
-  **Author/Org**: CIS
-  **URL**: https://www.cisecurity.org/controls
-  **Description**: A prioritized set of actions (controls) for any organization to take to prevent attacks and protect sensitive data, including application-level controls.
+*   **NIST SP 800-171 Security Requirements for Controlled Unclassified Information (CUI)**
+    *   **Type:** Regulatory Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final)
+    *   **Description:** Requirements and guidance for protecting the confidentiality of CUI when handled in non-federal systems and facilities, relevant for app data protection.
 
-- **Title**: NIST IR 8366 Improving Application Security Through Secure Coding
-  **Type**: Research/White Paper
-  **Author/Org**: NIST
-  **URL**: https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8366.pdf
-  **Description**: Discusses secure coding practices, the cost of fixing vulnerabilities, and the integration of security into the development process.
+*   **OWASP Cheat Sheet Series**
+    *   **Type:** Documentation/Guide
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://cheatsheetseries.owasp.org/](https://cheatsheetseries.owasp.org/)
+    *   **Description:** Concise, best-practice guides focused on specific topics like Access Control, Password Storage, and SQL Injection Prevention.
+
+*   **Cisco Application Center of Excellence (A-COE)**
+    *   **Type:** Framework/Documentation
+    *   **Author/Org:** Cisco
+    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/security/apex/](https://www.cisco.com/c/en/us/td/docs/security/apex/)
+    *   **Description:** Vendor documentation outlining Cisco's approach to securing application infrastructure, focusing on identity, access, and threat visibility at the application layer.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

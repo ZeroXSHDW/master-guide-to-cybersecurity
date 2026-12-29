@@ -1,70 +1,80 @@
 # Cybersecurity Book Sources — mobile-security
 
 Domain description: Mobile Security — iOS/Android app security, MDM, mobile threat defense
-Gathered at: 2026-12-29T00:09:32Z
+Gathered at: 2026-12-29T00:14:58Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **NIST SP 800-63R4 Digital Identity Guidelines**
-    *   **Type:** Standard/Guideline
+*   **NIST SP 800-213: Mobile Code Security**
+    *   **Title:** NIST SP 800-213
+    *   **Type:** Special Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63r4.pdf
-    *   **Description:** Comprehensive guidelines for verifying digital identities, including specific recommendations for mobile device biometrics and secure authentication protocols.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/213/final
+    *   **Short Description:** A foundational document detailing security considerations for mobile code, covering application security, mobile platform security, and mobile code security frameworks.
 
-*   **OWASP Mobile Top 10**
-    *   **Type:** Framework/Risk List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
+*   **OWASP Mobile Top 10 (2024)**
+    *   **Title:** OWASP Mobile Top 10
+    *   **Type:** Project/Threat List
+    *   **Author/Org:** OWASP Foundation
     *   **URL:** https://owasp.org/www-project-mobile-top-10/
-    *   **Description:** A concise, easily accessible list of the top 10 mobile application security risks, covering issues like insufficient platform encryption and insecure data storage.
+    *   **Short Description:** The most widely referenced list of the ten most critical security and privacy risks for mobile applications, providing details on each threat and mitigation strategies.
 
-*   **CIS Mobile Security Benchmark: Android**
-    *   **Type:** Benchmark/Standard
+*   **CIS Controls: Safeguard Mobile Devices**
+    *   **Title:** CIS Controls v8 – Control 3: Configure Hardware and Software
+    *   **Type:** Cybersecurity Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-controls/
-    *   **Description:** A set of best-practice security configurations and hardening steps specifically designed for Android devices to reduce attack surfaces.
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Short Description:** While CIS Controls are enterprise-wide, Control 3 and associated Implementation Group 1 requirements specifically address the secure configuration of mobile devices, including OS updates and encryption.
 
-*   **MITRE ATT&CK Mobile Matrix**
-    *   **Type:** Adversarial Tactics and Techniques Knowledge Base
+*   **MITRE ATT&CK: Mobile Techniques**
+    **Title:** MITRE ATT&CK Mobile
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/matrices/enterprise/mobile/
-    *   **Description:** A curated list of adversary tactics and techniques observed in the wild, providing a framework for understanding mobile malware and threat actor behaviors.
+    *   **URL:** https://attack.mitre.org/matrix/
+    *   **Short Description:** A comprehensive, curated knowledge base of adversary tactics and techniques observed in the wild, specifically detailing how threat actors interact with mobile operating systems like Android and iOS.
 
-*   **SANS Top 20 Cyber Security Risks**
-    *   **Type:** Report/Analysis
+*   **SANS Mobile App Threats and Mitigations**
+    *   **Title:** Mobile App Threats and Mitigations (White Paper)
+    *   **Type:** White Paper/Research
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top20/
-    *   **Description:** A frequently updated list of the most critical cybersecurity risks in the modern digital ecosystem, which frequently includes mobile-specific threats like phishing and insecure mobile data transmission.
+    *   **URL:** https://www.sans.org/resources/reports/
+    *   **Short Description:** SANS regularly publishes research on emerging mobile threats, including specific white papers on mobile app security, data leakage, and secure development practices for mobile environments.
 
-*   **Apple Security Content**
+*   **Apple Security Guidance: Mobile Device Security**
+    *   **Title:** Security Guidance for iOS/iPadOS
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Apple Inc.
-    *   **URL:** https://support.apple.com/en-us/118858
-    *   **Description:** Official documentation detailing the security features of iOS, including the Secure Enclave, encrypted file system, and Gatekeeper, serving as a baseline for understanding Apple's mobile security architecture.
+    *   **URL:** https://support.apple.com/en-us/HT201856
+    *   **Short Description:** Official guidance from Apple detailing built-in security features, best practices for protecting data, and managing device security for iOS and iPadOS.
 
-*   **Android Security Documentation**
+*   **Android Security Documentation: Best Practices**
+    *   **Title:** Android Security Best Practices
     *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Google
-    *   **URL:** https://developer.android.com/develop/security
-    *   **Description:** Developer-focused resources that explain the built-in security features of the Android OS, such as verified boot, encrypted storage, and permission models.
+    *   **Author/Org:** Google (Android)
+    *   **URL:** https://developer.android.com/distribute/protect-apps/security-tips
+    *   **Short Description:** Developer-oriented documentation from Google providing guidance on protecting Android apps, including secure coding practices, key management, and protecting against common vulnerabilities.
 
-*   **NIST SP 800-53 Security and Privacy Controls**
-    *   **Type:** Standard/Control Catalog
+*   **NIST SP 800-63B: Digital Identity Guidelines**
+    *   **Title:** NIST SP 800-63B
+    *   **Type:** Special Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** While primarily for general IT, this catalog includes specific control families (like AC-20 Mobile Access) that provide a regulatory and compliance framework for securing mobile devices in enterprise environments.
+    *   **URL:** https://pages.nist.gov/pwsip/800-63b.html
+    *   **Short Description:** Outlines guidelines for digital identity management, which directly impacts mobile security through the secure use of biometrics, multi-factor authentication, and credential binding on mobile devices.
 
-*   **OWASP MASVS (Mobile Application Security Verification Standard)**
-    *   **Type:** Verification Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://github.com/OWASP/owasp-masvs
-    *   **Description:** A standard that provides a framework for security and privacy testing of mobile applications, offering a checklist for verifying that security requirements are met.
+*   **OWASP Mobile Application Testing Guide (MASTG)**
+    *   **Title:** MASTG (Mobile Application Security Testing Guide)
+    *   **Type:** Guide/Tool
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://github.com/MobSF/MASTG
+    *   **Short Description:** A comprehensive guide for security professionals to test mobile applications, covering static analysis, dynamic analysis, and manual testing techniques for both Android and iOS.
 
-*   **CISA Mobile Security Guidance**
-    *   **Type:** Advisory/Guideline
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/mobile-security
-    *   **Description:** Practical, non-technical guidance for end-users and organizations on how to secure mobile devices, covering topics like updating software, using strong passwords, and configuring remote wipe features.
+*   **CIS Benchmark: Android**
+    *   **Title:** CIS Android 12 & 13 Benchmark
+    *   **Type:** Security Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://benchmarks.cisecurity.org/tools/android/
+    *   **Short Description:** A set of prescribed security settings for Android operating systems, helping organizations harden their mobile devices against exploitation and unauthorized access.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

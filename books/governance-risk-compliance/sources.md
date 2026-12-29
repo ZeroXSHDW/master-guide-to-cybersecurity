@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T00:09:11Z
+Gathered at: 2026-12-29T00:14:33Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-- **NIST Cybersecurity Framework (CSF)**  
-  - **Type:** Framework/Guidance  
-  - **Author/Org:** National Institute of Standards and Technology (NIST)  
-  - **URL:** https://www.nist.gov/cyberframework  
-  - **Description:** A voluntary framework for managing cybersecurity risk, providing a high-level set of requirements, recommendations, and processes for organizations to understand their information risk and improve security.
+- **NIST Cybersecurity Framework (CSF) 2.0**
+  - **Type:** Framework
+  - **Author/Org:** National Institute of Standards and Technology (NIST)
+  - **URL:** https://www.nist.gov/cyberframework
+  - **Description:** The standard framework for improving the security of critical infrastructure and enhancing risk management, structured around functions like Identify, Protect, Detect, Respond, and Recover.
 
-- **NIST SP 800-53: Security and Privacy Controls for Information Systems and Organizations**  
-  - **Type:** Catalog/Standard  
-  - **Author/Org:** National Institute of Standards and Technology (NIST)  
-  - **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5  
-  - **Description:** The official catalog of minimum security controls needed to secure U.S. government information systems and organizations, widely adopted as a baseline for private sector compliance.
+- **OWASP Top 10**
+  - **Type:** Standard/Document
+  - **Author/Org:** Open Web Application Security Project (OWASP)
+  - **URL:** https://owasp.org/www-project-top-ten/
+  - **Description:** A critical document for web application security that outlines the top ten most critical web security risks, serving as a baseline for secure development and compliance.
 
-- **OWASP Top 10**  
-  - **Type:** Reference/Guide  
-  - **Author/Org:** Open Web Application Security Project (OWASP)  
-  - **URL:** https://owasp.org/www-project-top-ten/  
-  - **Description:** A consensus list of the top ten web application security risks, serving as a standard for developers and assessors to understand and mitigate common vulnerabilities like injection and broken access control.
+- **CIS Controls v8**
+  - **Type:** Control Set/Standard
+  - **Author/Org:** Center for Internet Security (CIS)
+  - **URL:** https://www.cisecurity.org/cis-controls/
+  - **Description:** A prioritized set of cybersecurity actions designed to address the most common and impactful threats, structured in three implementation groups to help organizations manage risk and compliance.
 
-- **OWASP Testing Guide**  
-  - **Type:** Methodology/Guide  
-  - **Author/Org:** Open Web Application Security Project (OWASP)  
-  - **URL:** https://owasp.org/www-project-testing-guide/  
-  - **Description:** A comprehensive document detailing how to test specific applications and security concepts, providing practical guidance for penetration testers and security engineers.
+- **MITRE ATT&CK Framework**
+  - **Type:** Knowledge Base/Framework
+  - **Author/Org:** MITRE Corporation
+  - **URL:** https://attack.mitre.org/
+  - **Description:** A regularly updated knowledge base of adversary tactics and techniques based on real-world observations, used to operationalize defensive strategies and measure detection capabilities.
 
-- **Center for Internet Security (CIS) Benchmarks**  
-  - **Type:** Benchmark/Configuration Guide  
-  - **Author/Org:** Center for Internet Security (CIS)  
-  - **URL:** https://www.cis.org/benchmarks  
-  - **Description:** A collection of prescriptive security configuration standards for operating systems, cloud services, and software, designed to harden environments against known vulnerabilities.
+- **NIST SP 800-53 (Security and Privacy Controls)**
+  - **Type:** Standard
+  - **Author/Org:** National Institute of Standards and Technology (NIST)
+  - **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+  - **Description:** A comprehensive catalog of security and privacy controls that can be used to manage risks to organizational information and information systems, widely adopted in government and enterprise compliance.
 
-- **MITRE ATT&CK**  
-  - **Type:** Knowledge Base/Taxonomy  
-  - **Author/Org:** MITRE Corporation  
-  - **URL:** https://attack.mitre.org/  
-  - **Description:** A curated knowledge base of adversary tactics and techniques based on real-world observations, used to inform the development of security solutions and for red teaming or purple team exercises.
+- **SANS Top 20 Cybersecurity Threats**
+  - **Type:** Report/List
+  - **Author/Org:** Security Awareness Training (SANS)
+  - **URL:** https://www.sans.org/top-20-cybersecurity-threats/
+  - **Description:** A curated list of the most prevalent and damaging threats to information systems, providing insights into threat actor capabilities and necessary defensive measures.
 
-- **SANS Cyber Threat Intelligence (CTI) Playbooks**  
-  - **Type:** Playbook/Process Guide  
-  - **Author/Org:** SANS Institute  
-  - **URL:** https://www.sans.org/white-papers/ (Search for CTI Playbooks)  
-  - **Description:** Practical guides that translate threat intelligence into actionable steps for defenders, helping security teams respond to specific threat scenarios with defined processes and tools.
+- **OWASP Asvs 4.0 (Application Security Verification Standard)**
+  - **Type:** Standard
+  - **Author/Org:** Open Web Application Security Project (OWASP)
+  - **URL:** https://owasp.org/www-project-application-security-verification-standard/
+  - **Description:** Defines security functional requirements for web applications, used to assess security levels (1, 2, or 3) and verify that an application meets specific security objectives.
 
-- **AWS Well-Architected Framework**  
-  - **Type:** Framework/Guidance  
-  - **Author/Org:** Amazon Web Services (AWS)  
-  - **URL:** https://aws.amazon.com/architecture/well-architected/  
-  - **Description:** Official vendor documentation providing guidance on building and operating reliable, high-performing, cost-effective, and secure systems in the AWS cloud.
+- **CIS Benchmarks**
+  - **Type:** Configuration Guides
+  - **Author/Org:** Center for Internet Security (CIS)
+  - **URL:** https://www.cisecurity.org/cis-benchmarks/
+  - **Description:** Community-driven, best-practice guides for configuring key technologies (e.g., Windows, Linux, AWS, Kubernetes) to enhance security and ensure compliance with regulatory requirements.
 
-- **Microsoft Cybersecurity & Resilience Guide (CRG)**  
-  - **Type:** Guide/Framework  
-  - **Author/Org:** Microsoft  
-  - **URL:** https://www.microsoft.com/en-us/security/blog/2022/10/11/announcing-microsofts-cybersecurity-resilience-guide-crg-and-microsoft-security-compass-mssc/  
-  - **Description:** A resource from Microsoft that combines their security practices with customer requirements to help organizations build a cybersecurity program aligned with their specific risk profile and compliance needs.
+- **NIST SP 800-37 (Risk Management Framework - RMF)**
+  - **Type:** Standard/Process
+  - **Author/Org:** National Institute of Standards and Technology (NIST)
+  - **URL:** https://csrc.nist.gov/pubs/sp/800/37/r2/upd1/final
+  - **Description:** Describes a structured process for integrating security and privacy into information systems and business processes, often mandated for U.S. federal agencies but widely used for compliance.
 
-- **IBM Security Risk Analysis**  
-  - **Type:** Methodology/Tool  
-  - **Author/Org:** IBM  
-  - **URL:** https://www.ibm.com/security/risk-analysis  
-  - **Description:** Official vendor documentation and tools for conducting security risk assessments, helping organizations identify, quantify, and prioritize security risks to make informed decisions about control implementation.
+- **SANS Security Controls Catalog**
+  - **Type:** Tool/Resource
+  - **Author/Org:** Security Awareness Training (SANS)
+  - **URL:** https://www.sans.org/security-controls-catalog/
+  - **Description:** A searchable, comprehensive catalog of security controls that helps organizations build security programs, map to frameworks (like NIST or CIS), and identify gaps in their security posture.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

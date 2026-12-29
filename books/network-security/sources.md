@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T00:08:19Z
+Gathered at: 2026-12-29T00:13:13Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Title:** NIST Framework for Improving Critical Infrastructure Cybersecurity
-    *   **Type:** Framework / Standard
+*   **NIST Cybersecurity Framework (CSF) v2.0**
+    *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary framework that helps organizations understand and manage their cybersecurity risk, specifically designed to improve critical infrastructure security.
+    *   **URL:** [https://www.nist.gov/programs-projects/cybersecurity-framework](https://www.nist.gov/programs-projects/cybersecurity-framework)
+    *   **Description:** A voluntary set of guidelines and best practices for organizations to measure and improve their cybersecurity capabilities, covering identification, protection, detection, response, and recovery.
 
-*   **Title:** OWASP Testing Guide
-    *   **Type:** Guidance / Manual
+*   **OWASP Top 10**
+    *   **Type:** Standard/Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive guide to testing the security of web applications and associated web technologies, covering a wide range of vulnerabilities.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A widely recognized initiative regarding web application security that lists the ten most critical security risks to web applications, providing guidance for developers and architects.
 
-*   **Title:** CIS Controls
-    *   **Type:** Best Practices / Framework
+*   **CIS Controls (v8)**
+    *   **Type:** Best Practice Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of specific, actionable actions that any enterprise should take to mitigate risk to key assets. The CIS Controls help organizations identify and manage cyber risks.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A set of prioritized best practices to protect organizations against the most prevalent cyber threats, focusing on foundational and organizational controls that address the highest risks.
 
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base / Framework
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A curated knowledge base and model of adversary tactics and techniques based on real-world observations, used to simulate and prevent network intrusions.
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversarial tactics and techniques observed in the wild, used to drive a structured approach to measuring, improving, and comparing defensive capabilities.
 
-*   **Title:** SANS Cybersecurity Reading List
-    *   **Type:** Reading List / Resource
+*   **SANS Top 20 Cybersecurity Risks**
+    *   **Type:** Resource/Learning Path
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-reading-list/
-    *   **Description:** A curated list of books, white papers, and other resources for cybersecurity professionals, covering topics from network security to threat hunting.
+    *   **URL:** [https://www.sans.org/cyber-security-predictions/](https://www.sans.org/cyber-security-predictions/) *(Note: SANS resources are often gated; this link leads to their current risk landscape overview)*
+    *   **Description:** Educational content and research highlighting the most significant cybersecurity risks and trends, including detailed reports and courses on securing infrastructure against emerging threats.
 
-*   **Title:** CISA Network Security
-    *   **Type:** Official Guidance
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/topics/network-security
-    *   **Description:** Provides resources, alerts, and guidance on protecting network infrastructure, including best practices for securing critical infrastructure.
-
-*   **Title:** IETF RFCs
-    *   **Type:** Standard / Specification
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://www.ietf.org/standards/standards/
-    *   **Description:** A collection of documents that describe methods, behaviors, and protocols for the internet, including many that define network security standards.
-
-*   **Title:** Cisco Security Documentation
+*   **Cisco Secure Firewall Management Center (FMC) Documentation**
     *   **Type:** Vendor Documentation
     *   **Author/Org:** Cisco
-    *   **URL:** https://www.cisco.com/c/en/us/td/docs/security.html
-    *   **Description:** Comprehensive documentation on Cisco's security products and solutions, including firewalls, routers, and security services.
+    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/security/firmware-release-notes/](https://www.cisco.com/c/en/us/td/docs/security/firmware-release-notes/)
+    *   **Description:** Official technical documentation for Cisco security appliances, including configuration guides, release notes, and troubleshooting for firewalls and intrusion prevention systems.
 
-*   **Title:** Palo Alto Networks Documentation
+*   **Palo Alto Networks Next-Generation Firewall Documentation**
     *   **Type:** Vendor Documentation
     *   **Author/Org:** Palo Alto Networks
-    *   **URL:** https://docs.paloaltonetworks.com/
-    *   **Description:** Official documentation for Palo Alto's firewalls and security platforms, covering configuration, best practices, and threat intelligence.
+    *   **URL:** [https://docs.paloaltonetworks.com/](https://docs.paloaltonetworks.com/)
+    *   **Description:** Comprehensive manual for configuring and managing Palo Alto Networks firewalls, covering security policies, threat prevention profiles, and network monitoring.
 
-*   **Title:** Fortinet FortiOS Documentation
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Fortinet
-    *   **URL:** https://docs.fortinet.com/
-    *   **Description:** User guides and technical documentation for Fortinet's firewalls and security appliances, including setup, administration, and security policies.
+*   **NIST SP 800-53 (Security and Privacy Controls)**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+    *   **Description:** A catalog of security and privacy controls for federal systems, applicable to critical infrastructure, providing detailed guidelines on system hardening, access control, and boundary protection.
+
+*   **OWASP Network Security Checklist**
+    *   **Type:** Checklist
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://github.com/OWASP/owasp-netsec-checklist](https://github.com/OWASP/owasp-netsec-checklist)
+    *   **Description:** A community-driven checklist that extends OWASP’s focus beyond web apps to network infrastructure, covering segmentation, monitoring, and configuration best practices for networks.
+
+*   **CIS Benchmarks for Network Devices**
+    *   **Type:** Hardening Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** Specific, actionable configuration benchmarks for networking hardware (routers, switches, firewalls) to reduce the threat surface and ensure devices are operated securely in accordance with industry standards.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

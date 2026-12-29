@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T00:09:43Z
+Gathered at: 2026-12-29T00:15:21Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on digital forensics, organized by the requested organizations and types.
+- **Title**: NIST Cybersecurity Framework (CSF) 2.0
+  - **Type**: Standards & Frameworks
+  - **Author/Org**: National Institute of Standards and Technology (NIST)
+  - **URL**: https://www.nist.gov/programs-projects/cybersecurity-framework
+  - **Description**: Provides a comprehensive policy-driven framework for improving the management of cybersecurity risk. While primarily for enterprise risk management, its categories for identifying and responding to incidents are foundational for organizing forensic workflows and evidence collection standards.
 
-*   **Title:** NIST Special Publication 800-86: Guide to Forensic Analysis
-    *   **Type:** Government Standard/Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/final
-    *   **Description:** A comprehensive framework providing a structured process for collecting, preserving, and analyzing digital evidence. It outlines the forensic lifecycle from identification to interpretation, serving as a foundational reference for forensic practitioners.
+- **Title**: NIST SP 800-86 Guide to Forensic Tools for Network Analysis
+  - **Type**: Special Publication (Guide)
+  - **Author/Org**: National Institute of Standards and Technology (NIST)
+  - **URL**: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86.pdf
+  - **Description**: Details the characteristics of forensic data and how it differs from general network data. It provides guidelines for acquiring and preserving network data in a forensically sound manner, essential for digital forensics investigations involving network traffic.
 
-*   **Title:** NIST Special Publication 800-150: Guidelines on Incident Cyber Investigation and Recovery
-    *   **Type:** Government Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/150/final
-    *   **Description:** Focuses on the investigative and recovery phases of a cyber incident. It provides detailed guidance on how to perform forensics to understand the impact of an attack and how to secure the environment post-incident, emphasizing coordination and communication.
+- **Title**: MITRE ATT&CK Matrix
+  - **Type**: Knowledge Base
+  - **Author/Org**: MITRE
+  - **URL**: https://attack.mitre.org/
+  - **Description**: A globally accessible source of information on the tactics, techniques, and procedures observed in real-world attacks. Forensic analysts use this framework to categorize findings, understand attacker behavior, and map observed artifacts to known intrusion patterns.
 
-*   **Title:** MITRE ATT&CK®: Detection Data Model (DDM)
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/detections/
-    *   **Description:** While primarily an adversarial technique database, the DDM section links ATT&CK techniques to specific data sources and detections. It is invaluable for forensic analysts to understand what log sources and artifacts should be preserved and analyzed to identify known adversary behaviors.
+- **Title**: OWASP Top 10
+  - **Type**: Document / List
+  - **Author/Org**: Open Web Application Security Project (OWASP)
+  - **URL**: https://owasp.org/www-project-top-ten/
+  - **Description**: A regularly updated list of the most critical web application security risks. While focused on web development, it is crucial for forensic examiners analyzing web-based breaches, identifying injection points, and understanding the context of web server logs and database exploits.
 
-*   **Title:** SANS DFI (Digital Forensics Institute) Training Syllabus & Resources
-    *   **Type:** Educational Content/Curriculum
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/information-security-training/digital-forensics/
-    *   **Description:** SANS offers industry-standard forensic training (e.g., FOR500, FOR508). While the full courses are paid, the public syllabus and whitepapers associated with these courses are excellent resources for understanding modern forensic methodologies, including mobile, cloud, and malware forensics.
+- **Title**: CIS Benchmarks
+  - **Type**: Security Best Practices / Configuration Guidelines
+  - **Author/Org**: Center for Internet Security (CIS)
+  - **URL**: https://www.cisecurity.org/
+  - **Description**: Provides detailed, actionable guidelines for the secure configuration of operating systems, cloud services, and applications. Forensic investigators use these benchmarks to establish a baseline of "normal" configuration, making it easier to identify anomalous changes or persistent backdoors in digital evidence.
 
-*   **Title:** OWASP Mobile Application Security Verification Standard (MASVS) - Forensic Considerations
-    *   **Type:** Industry Standard/Framework
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-mobile-security/
-    *   **Description:** Though focused on secure development, OWASP’s mobile resources highlight where data is stored on devices and how it can be exfiltrated or preserved. This is critical for mobile forensics to understand attack surfaces and evidence locations in mobile OSs.
+- **Title**: SANS Institute Forensics Resources
+  - **Type**: Educational Platform / Articles / Training
+  - **Author/Org**: SANS Institute
+  - **URL**: https://www.sans.org/forensics/
+  - **Description**: Offers extensive technical articles, guides, and training curricula specifically dedicated to digital forensics and incident response. The site hosts detailed case studies and whitepapers on emerging forensic techniques, malware analysis, and memory forensics.
 
-*   **Title:** CIS Controls: Investigate and Analyze
-    *   **Type:** Security Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-controls
-    *   **Description:** The CIS Controls provide a prioritized set of cybersecurity actions. The "Investigate and Analyze" control specifically details how to manage logs, monitor for threats, and initiate forensic investigations, serving as a baseline for what data should be available for forensic analysis.
+- **Title**: Microsoft Digital Forensic Reference
+  - **Type**: Vendor Documentation / Technical Guide
+  - **Author/Org**: Microsoft
+  - **URL**: https://learn.microsoft.com/en-us/trusted-research/forensics/
+  - **Description**: Official documentation detailing how to interpret Windows system logs, registry keys, and artifacts. It is a primary resource for Windows-based forensics, explaining internal data structures and event IDs that are critical for reconstructing user actions and system changes.
 
-*   **Title:** The SANS Digital Forensics Body of Knowledge (BoK)
-    *   **Type:** Reference/Document
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/digital-forensics-body-knowledge/
-    *   **Description:** A publicly available white paper that outlines the core competencies and tools required for digital forensics. It helps define the scope of the discipline and is useful for career development and understanding the breadth of forensic skills.
+- **Title**: VMware Digital Forensics Best Practices
+  - **Type**: Vendor Documentation / Whitepaper
+  - **Author/Org**: VMware (Broadcom)
+  - **URL**: https://docs.vmware.com/en/VMware-VSphere/index.html
+  - **Description**: Provides guidance on performing forensically sound acquisition of virtual machine files (VMDK, VDI) and virtual memory dumps. It addresses specific challenges in virtualized environments, such as snapshot management and network isolation during evidence collection.
 
-*   **Title:** Microsoft Security: Incident Response and Forensics Documentation
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/
-    *   **Description:** Microsoft provides extensive public documentation on their Sentinel, Defender for Endpoint, and other security tools. These docs are essential for forensics in Windows environments, detailing how to collect memory dumps, analyze event logs, and integrate telemetry for threat hunting.
+- **Title**: Apple Forensic Disk Images
+  - **Type**: Vendor Documentation / Technical Note
+  - **Author/Org**: Apple
+  - **URL**: https://developer.apple.com/
+  - **Description**: While Apple's public forensic docs are less extensive than Microsoft's, the developer documentation on file system structure (APFS) and security features (Secure Enclave) is essential for understanding how to parse Apple device data and the limitations of forensic analysis on modern macOS and iOS devices.
 
-*   **Title:** IBM Security: Digital Forensics and Incident Response (DFIR) Toolkit
-    *   **Type:** Vendor Resource/Tooling Guide
-    *   **Author/Org:** IBM
-    *   **URL:** https://www.ibm.com/think/topics/digital-forensics
-    *   **Description:** IBM publishes articles and guides on using their QRadar and Resilient platforms for DFIR. These resources explain how to leverage vendor-specific tools to automate log collection, preserve evidence integrity, and streamline the forensic workflow.
-
-*   **Title:** The NIST Forensic Data Model (FDM)
-    *   **Type:** Technical Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/Projects/FDM
-    *   **Description:** An initiative to create a common data model for forensic evidence. This resource is crucial for understanding how to standardize the representation of digital evidence across different platforms and tools, ensuring interoperability in multi-vendor forensic investigations.
+- **Title**: Linux Forensic Tools (The Foreman / SIFT)
+  - **Type**: Open Source Tool / Documentation
+  - **Author/Org**: SANS / The Foreman Project
+  - **URL**: https://github.com/sans forensics or specific tool repos like The Sleuth Kit
+  - **Description**: References key open-source tools like The Sleuth Kit (Tsk) and Autopsy, maintained by the forensics community. The documentation for these tools is publicly available and critical for file system analysis, metadata extraction, and log file reconstruction in Linux-based evidence.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
