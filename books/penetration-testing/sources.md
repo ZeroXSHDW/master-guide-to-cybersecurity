@@ -1,61 +1,72 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T04:18:29Z
+Gathered at: 2026-12-29T04:28:06Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-115: Technical Guide to Information Security Testing and Assessment
-    *   **Type:** Official Standard
+Here are 10 publicly available cybersecurity resources for penetration testing, focusing on the requested organizations and standards:
+
+*   **Title:** NIST SP 800-115: Guide to Conducting Penetration Tests
+    *   **Type:** Federal Standard / Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/r1/upd1/final
-    *   **Description:** This document provides specific guidance on how to test and assess information system security controls, including penetration testing procedures, risk assessment, and remediation strategies.
-*   **Title:** OWASP Testing Guide v4.1
-    *   **Type:** Open Standard/Guide
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/115/upd3/final](https://csrc.nist.gov/pubs/sp/800/115/upd3/final)
+    *   **Description:** Provides comprehensive guidance on planning, conducting, and managing penetration tests, including rules of engagement, scope definition, and reporting standards.
+
+*   **Title:** OWASP Testing Guide v4
+    *   **Type:** Best Practice / Documentation
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive reference for testers performing manual and automated security tests on web applications, covering business logic vulnerabilities, authentication flaws, and injection attacks.
-*   **Title:** CIS Controls v8
-    *   **Type:** Framework/Control Set
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/cis-controls
-    *   **Description:** A prioritized set of actions for addressing common cyber security risks. While primarily a defensive framework, it provides the baseline configurations and hardening steps that pentesters use to identify misconfigurations and gaps in a target environment.
-*   **Title:** MITRE ATT&CK®
-    *   **Type:** Knowledge Base
+    *   **URL:** [https://owasp.org/www-project-testing/](https://owasp.org/www-project-testing/)
+    *   **Description:** A community-driven set of testing procedures and checklists for web application security assessments, covering common vulnerabilities like injection, XSS, and broken authentication.
+
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base / Framework
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations. It is used to organize offensive testing scenarios and map detection capabilities during red team exercises.
-*   **Title:** SANS Penetration Testing Methodology (PTM)
-    *   **Type:** Methodology/Training Material
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.edu/blog/sans-penetration-testing-methodology-ptm/
-    *   **Description:** SANS offers publicly accessible overviews and summaries of their proprietary PTM, which structures the engagement into phases like planning, pre-attack, attack, and post-attack reporting.
-*   **Title:** NIST SP 800-61 Rev. 2: Guide for Responding to and Post-Incident Recovery
-    *   **Type:** Official Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/upd1/final
-    *   **Description:** While focused on incident response, this guide details how to identify and contain intrusions, which is critical for the "post-exploitation" phase of penetration tests where testers must demonstrate data access or persistence without causing operational damage.
-*   **Title:** Metasploit Framework Documentation
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Rapid7
-    *   **URL:** https://docs.rapid7.com/metasploit/
-    *   **Description:** The official documentation for the Metasploit Framework, one of the most widely used open-source penetration testing tools. It provides detailed guides on modules, payloads, exploits, and post-exploitation features.
-*   **Title:** Nmap Documentation
-    *   **Type:** Vendor/Tool Documentation
-    *   **Author/Org:** Nmap Project
-    *   **URL:** https://nmap.org/book/
-    *   **Description:** The official "Nmap Network Scanning Guide" covers host discovery, port scanning, version detection, OS detection, and script scanning, forming the reconnaissance foundation for most network pentests.
-*   **Title:** OWASP Top 10 2021
-    *   **Type:** List/Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The current ranking of the most critical security risk factors for web applications. Pentesters use this as a checklist to ensure coverage of the most common vulnerabilities like Broken Access Control and Cryptographic Failures.
-*   **Title:** CIS Hardening Benchmarks (Sample: CIS Microsoft Windows 10 Baseline)
-    *   **Type:** Benchmark/Configuration Guide
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversarial tactics and techniques based on real-world observations, widely used by penetration testers to structure red team operations and map attack paths.
+
+*   **Title:** CIS Benchmarks (v8)
+    *   **Type:** Configuration Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/cis-benchmarks/
-    *   **Description:** CIS publishes free baseline configurations for operating systems, cloud services, and software. These documents serve as the "truth" for configuration auditing; any deviation from these hardening steps is a finding in a penetration test.
+    *   **URL:** [https://www.cisecurity.org/benchmarks](https://www.cisecurity.org/benchmarks)
+    *   **Description:** Prescriptive, actionable, tested, and validated security configuration benchmarks for common IT assets (Windows, Linux, Cloud, etc.), helping testers assess baseline security posture and misconfigurations.
+
+*   **Title:** SANS Top 25 Most Dangerous Software Errors
+    *   **Type:** Report / Reference
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/top-25-software-errors/](https://www.sans.org/top-25-software-errors/)
+    *   **Description:** A detailed guide identifying the most prevalent software vulnerabilities and providing mitigation strategies, useful for testers to understand root causes and prioritization of findings.
+
+*   **Title:** Burp Suite Professional Documentation
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** PortSwigger
+    *   **URL:** [https://portswigger.net/burp/documentation](https://portswigger.net/burp/documentation)
+    *   **Description:** Official guides for using Burp Suite, a leading web application security testing platform, detailing configuration, proxy setup, scanning, and manual exploitation techniques.
+
+*   **Title:** Nmap User’s Guide
+    *   **Type:** Tool Documentation
+    *   **Author/Org:** Nmap Project / official community documentation
+    *   **URL:** [https://nmap.org/book/man-nmap.html](https://nmap.org/book/man-nmap.html)
+    *   **Description:** Comprehensive manual for Nmap, the standard network discovery and security auditing tool, covering syntax, scripts (NSE), and advanced scanning techniques for penetration testers.
+
+*   **Title:** Metasploit Framework Community Documentation
+    *   **Type:** Tool Documentation
+    *   **Author/Org:** Rapid7 / Metasploit Community
+    *   **URL:** [https://docs.metasploit.com/](https://docs.metasploit.com/)
+    *   **Description:** Official documentation for the Metasploit Framework, including module usage, payload development, and post-exploitation techniques, essential for exploit delivery and privilege escalation in tests.
+
+*   **Title:** OWASP Web Security Testing Guide (WSTG)
+    *   **Type:** Testing Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://www.owasp.org/www-project-web-security-testing-guide/](https://www.owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** An open-source standard for testing web applications, providing detailed steps for verifying common security controls and identifying vulnerabilities in web-based systems.
+
+*   **Title:** Microsoft Security Baseline Recommendations (Azure)
+    *   **Type:** Vendor Guidance / Best Practices
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://learn.microsoft.com/en-us/security/compliance/](https://learn.microsoft.com/en-us/security/compliance/)
+    *   **Description:** Official Microsoft guidance on securing cloud workloads, including configuration baselines and security controls, helpful for penetration testers assessing cloud infrastructure security posture.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

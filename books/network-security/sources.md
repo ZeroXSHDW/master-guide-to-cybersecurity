@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T04:17:30Z
+Gathered at: 2026-12-29T04:26:38Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework/Standard
+*   **NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment**
+    *   **Type:** Framework/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/itl/executive-office-cybersecurity/cybersecurity-framework](https://www.nist.gov/itl/executive-office-cybersecurity/cybersecurity-framework)
-    *   **Description:** The primary US government framework for improving cybersecurity of critical infrastructure and organizations, focusing on identifying, protecting, detecting, responding, and recovering from threats.
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf)
+    *   **Description:** A comprehensive resource that provides guidelines for designing, implementing, and assessing the effectiveness of information security controls, including network security testing methods like scanning and penetration testing.
 
-*   **OWASP Top 10**
-    *   **Type:** Document/Resource
+*   **OWASP Top 10 - 2021**
+    *   **Type:** List/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/Project/top-ten/](https://owasp.org/Project/top-ten/)
-    *   **Description:** A widely recognized document that lists the most critical web application security risks, including injection, broken authentication, and sensitive data exposure, essential for developers and network security teams securing web endpoints.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** While primarily focused on web applications, it is essential for network security teams to understand the top architectural and logic vulnerabilities (such as Broken Access Control and Cryptographic Failures) that often extend to the network edge.
 
-*   **CIS Controls Version 8**
-    *   **Type:** Framework/Best Practices
+*   **CIS Controls v8**
+    *   **Type:** Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of 18 specific actions and 153 safeguards that organizations can implement to protect their systems against the most common attacks and vulnerabilities, including network access control and intrusion detection.
+    *   **Description:** A prioritized set of defensive actions for information security. Includes specific controls related to network infrastructure, such as "Configure Network Infrastructure Devices" and "Establish and Maintain Secure Network Connects."
 
-*   **MITRE ATT&CK Framework**
+*   **MITRE ATT&CK® Framework**
     *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** An extensively maintained knowledge base of adversary tactics and techniques observed in the wild, used by security professionals to formalize and operationalize the knowledge about adversary behavior for network defense and threat hunting.
+    *   **Description:** An adversary tactics and techniques knowledge base based on real-world observations. The "Initial Access" and "Lateral Movement" tactics are critical for understanding and detecting network-based intrusions.
 
-*   **SANS SEC501: Security Essentials Course**
-    *   **Type:** Educational Resource/Training
+*   **SANS 409A: Network Penetration Testing**
+    *   **Type:** Course/Training
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/info/security-essentials/](https://www.sans.org/info/security-essentials/)
-    *   **Description:** A comprehensive introductory course that covers the fundamentals of network security, including perimeter defense, access control, and incident response, suitable for security professionals entering the field.
+    *   **URL:** [https://www.sans.org/cyber-security-courses/network-penetration-testing-sec544/](https://www.sans.org/cyber-security-courses/network-penetration-testing-sec544/) *(Note: Course names change frequently; "Network Penetration Testing" is the relevant subject matter.)*
+    *   **Description:** Educational resources and courses that provide in-depth practical skills for assessing the security of network infrastructure, including firewalls, switches, and routing protocols.
 
-*   **IETF RFC 4086: Randomness Requirements for Security**
-    *   **Type:** Standard/Technical Specification
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** [https://www.rfc-editor.org/rfc/rfc4086.html](https://www.rfc-editor.org/rfc/rfc4086.html)
-    *   **Description:** An official vendor-independent technical document that provides guidelines on random number generation, which is critical for the security of encryption keys and protocols used in network security systems.
-
-*   **Cisco Secure Network Design Guide**
-    *   **Type:** Vendor Documentation/Best Practices
+*   **Cisco IOS Security Configuration Guide**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Cisco Systems
-    *   **URL:** [https://community.cisco.com/t5/security-blog/bd-p/211](https://community.cisco.com/t5/security-blog/bd-p/211)
-    *   **Description:** A collection of design principles and implementation guides from Cisco, the leading network vendor, detailing how to build resilient and secure network architectures using their proprietary and standard security features.
+    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security_guide/17-9/17-9-security.html](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security_guide/17-9/17-9-security.html)
+    *   **Description:** Official documentation detailing how to configure access control lists (ACLs), port security, and other security features on Cisco network devices, which form the backbone of many enterprise networks.
 
-*   **NIST SP 800-123: Guide for Applying TLS in Practice**
-    *   **Type:** Special Publication/Guide
+*   **NIST Special Publication 800-53: Security and Privacy Controls for Information Systems and Organizations**
+    *   **Type:** Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/123/final](https://csrc.nist.gov/pubs/sp/800/123/final)
-    *   **Description:** A detailed guide on the correct implementation and configuration of Transport Layer Security (TLS) for secure data transmission over networks, covering algorithm selection, key management, and deployment strategies.
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+    *   **Description:** Provides a catalog of security controls. The "Boundary Protection" and "System Communications Protection" families contain specific requirements for securing network interfaces and data in transit.
 
-*   **OWASP Network Project**
-    *   **Type:** Documentation/Resource
+*   **OWASP Network Security Cheat Sheet**
+    *   **Type:** Cheat Sheet/Resource
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-network/](https://owasp.org/www-project-network/)
-    *   **Description:** A dedicated OWASP project that provides resources, checklists, and best practices specifically focused on securing network infrastructure, including segmentation, monitoring, and vulnerability management.
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html)
+    *   **Description:** A concise resource for developers and security engineers that outlines common network security misconfigurations and best practices for securing network services.
 
-*   **CIS Benchmark for Microsoft Windows Server**
-    *   **Type:** Benchmark/Configuration Guide
+*   **CIS Benchmark for Linux (Network Configuration Sections)**
+    *   **Type:** Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/benchmarks/microsoft/windows](https://www.cisecurity.org/benchmarks/microsoft/windows)
-    *   **Description:** A detailed, community-driven benchmark that provides specific, actionable configuration settings for hardening Windows servers, which is crucial for securing the most common operating system in enterprise networks.
+    *   **URL:** [https://www.cisecurity.org/benchmarks/linux](https://www.cisecurity.org/benchmarks/linux)
+    *   **Description:** While a host benchmark, it includes critical network hardening steps such as disabling unused network protocols, configuring firewall rules (iptables/nftables), and securing network services.
+
+*   **Fortinet Security Fabric Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Fortinet
+    *   **URL:** [https://fortinet.github.io/docs/](https://fortinet.github.io/docs/)
+    *   **Description:** Comprehensive official documentation for Fortinet’s network security products (firewalls, switches, SD-WAN), covering best practices for configuring advanced threat protection and network segmentation.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

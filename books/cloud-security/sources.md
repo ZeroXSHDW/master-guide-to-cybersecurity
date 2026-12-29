@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — cloud-security
 
 Domain description: Cloud Security — AWS/Azure/GCP security, container security, Kubernetes, serverless
-Gathered at: 2026-12-29T04:17:52Z
+Gathered at: 2026-12-29T04:27:15Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-- **Title:** NIST Cloud Computing Handbook (SP 500-292)  
-  **Type:** White Paper / Handbook  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-292.pdf  
-  **Description:** A foundational NIST publication that defines cloud computing terminology, outlines cloud deployment and service models, and provides guidance on security and privacy considerations for cloud environments.
+*   **Title:** NIST Cloud Computing Technical Risk Management: Considerations for Government and Private Sector
+    *   **Type:** Whitepaper / Guidance Document
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nist.sp800-144.pdf
+    *   **Description:** A comprehensive framework for identifying, analyzing, and managing risks specific to cloud computing environments, tailored for both government and private sector adoption.
 
-- **Title:** CIS Cloud Benchmarks  
-  **Type:** Security Best Practices / Benchmarks  
-  **Author/Org:** Center for Internet Security (CIS)  
-  **URL:** https://www.cisecurity.org/cis-benchmarks/  
-  **Description:** A collection of prescriptive configuration guidance for securing various cloud platforms (including AWS, Azure, GCP, and Kubernetes). These benchmarks help organizations establish and maintain a secure baseline configuration.
+*   **Title:** OWASP Cloud Security Guidelines
+    *   **Type:** Best Practices / Standards
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://github.com/OWASP/owasp-cloud-10
+    *   **Description:** A collection of practical guidelines and checklists to help developers and architects secure cloud-native applications, covering areas like IAM, secrets management, and cloud infrastructure configuration.
 
-- **Title:** OWASP Cloud Computing Security Guide  
-  **Type:** Technical Guide  
-  **Author/Org:** Open Web Application Security Project (OWASP)  
-  **URL:** https://owasp.org/www-project-cloud-security-guide/  
-  **Description:** Provides practical advice and checklists for securing cloud applications and infrastructure. It covers common cloud security threats, secure coding practices for cloud environments, and deployment best practices.
+*   **Title:** CIS Benchmarks for Cloud Platforms (e.g., AWS, Azure, GCP)
+    *   **Type:** Hardening Standard / Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks
+    *   **Description:** Detailed, vendor-specific configuration baselines that define the security best practices for deploying and managing workloads on major public cloud platforms to minimize attack surface.
 
-- **Title:** MITRE ATT&CK Cloud Techniques  
-  **Type:** Knowledge Base / Threat Intelligence  
-  **Author/Org:** MITRE Corporation  
-  **URL:** https://attack.mitre.org/matrices/enterprise/cloud/  
-  **Description:** A global knowledge base of adversary tactics and techniques observed in the wild, specifically tailored to cloud environments (AWS, Azure, GCP). It helps defenders identify and detect threat activity in cloud infrastructure.
+*   **Title:** MITRE ATT&CK® for Cloud
+    *   **Type:** Knowledge Base / Adversary Modeling Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/techniques/cloud/
+    *   **Description:** A matrix-based knowledge base detailing the techniques and tactics used by real-world adversaries to conduct post-compromise operations in cloud environments, useful for threat intelligence and red-teaming.
 
-- **Title:** NIST Framework for Improving Critical Infrastructure Cybersecurity (Cybersecurity Framework - CSF)  
-  **Type:** Framework / Guidance  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://www.nist.gov/cyberframework  
-  **Description:** A voluntary framework that organizations can use to manage cybersecurity risk. While not cloud-specific, it is widely applied to cloud security programs to help identify, protect, detect, respond to, and recover from cyber threats.
+*   **Title:** SANS Cloud Security Fundamentals & Architecture
+    *   **Type:** Training / Course Material
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/information-security-training/courses/se-411-security-engineering-introduction-to-secure-cloud-design/
+    *   **Description:** An in-depth training resource that covers the fundamentals of cloud architecture, security controls, and design principles necessary to build and maintain secure cloud systems.
 
-- **Title:** SANS Cloud Security Reading List  
-  **Type:** Educational Resource / Articles  
-  **Author/Org:** SANS Institute  
-  **URL:** https://www.sans.org/cloud-security/  
-  **Description:** Offers a curated selection of articles, research papers, and expert insights on cloud security topics. SANS provides extensive content on cloud-native security, DevSecOps, and threat detection in cloud environments.
+*   **Title:** AWS Well-Architected Framework – Security Pillar
+    *   **Type:** Vendor Documentation / Framework
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/
+    *   **Description:** Official vendor guidance providing detailed workloads, best practices, and tools for ensuring security, data protection, and compliance within the AWS cloud environment.
 
-- **Title:** AWS Well-Architected Framework: Security Pillar  
-  **Type:** Best Practices / Framework  
-  **Author/Org:** Amazon Web Services (AWS)  
-  **URL:** https://aws.amazon.com/architecture/well-architected/security/  
-  **Description:** Detailed guidance on designing and operating secure workloads on AWS. It covers identity and access management, data protection, detective controls, incident response, and network security for cloud resources.
+*   **Title:** Microsoft Cloud Security & Compliance Resources
+    *   **Type:** Vendor Documentation / Compliance Guide
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/
+    *   **Description:** A centralized hub for Microsoft’s official security guidance, including zero trust principles, identity management, and compliance mapping for Azure and other Microsoft cloud services.
 
-- **Title:** Microsoft Azure Security Benchmark  
-  **Type:** Best Practices / Benchmark  
-  **Author/Org:** Microsoft  
-  **URL:** https://learn.microsoft.com/en-us/azure/security/benchmark/  
-  **Description:** A collection of Azure security configuration guidelines based on the CIS Benchmarks. It provides prescriptive settings for securing Azure resources and integrating with on-premises security policies.
+*   **Title:** NIST Special Publication 800-207: Zero Trust Architecture
+    *   **Type:** Guidance / Architecture Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/207/final
+    *   **Description:** A foundational document that outlines the principles and implementation strategies for Zero Trust Security, which is a critical model for securing modern, hybrid, and cloud-centric infrastructure.
 
-- **Title:** Google Cloud Security Whitepaper  
-  **Type:** White Paper / Documentation  
-  **Author/Org:** Google Cloud  
-  **URL:** https://cloud.google.com/whitepapers/security-whitepaper  
-  **Description:** Explains Google's approach to cloud security, including infrastructure hardening, data encryption, identity and access management, and shared responsibility model. It also details security features specific to GCP services.
+*   **Title:** CIS Controls v8: Mitigating Cloud Security Risks
+    *   **Type:** Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** A prioritized set of technical and process-based controls that organizations can implement to detect threats early and strengthen their cloud and overall security posture.
 
-- **Title:** NIST Secure Cloud Computing Handbook (SP 500-392)  
-  **Type:** Technical Report / Handbook  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://nvlpubs.nist.gov/nistpubs/SP/NIST.SP.500-392.pdf  
-  **Description:** An update to earlier cloud security guidance, this handbook provides a roadmap for securing cloud computing deployments. It addresses security requirements, risk assessment, and implementation strategies for various cloud service models.
+*   **Title:** Google Cloud Security Best Practices
+    *   **Type:** Vendor Documentation / Whitepaper
+    *   **Author/Org:** Google Cloud
+    *   **URL:** https://cloud.google.com/security/docs/overview
+    *   **Description:** Official documentation and resources from Google detailing their shared responsibility model, native security features, and recommended configurations for securing applications and data in Google Cloud.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

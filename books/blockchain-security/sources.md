@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T04:19:19Z
+Gathered at: 2026-12-29T04:29:45Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focusing on blockchain security, drawn from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
+*   **NIST Special Publication 800-207: Zero Trust Architecture (ZTA)**
+    *   **Type:** Government Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf
+    *   **Description:** While not exclusively for blockchain, this foundational document provides the framework for "never trust, always verify" security models. It is widely cited in academic and enterprise blockchain security architectures to define how to secure distributed systems by decoupling identity from network location.
 
-*   **Title:** NIST Post-Quantum Cryptography Standards  
-    **Type:** Official Standard/Document  
-    **Author/Org:** National Institute of Standards and Technology (NIST)  
-    **URL:** https://csrc.nist.gov/projects/post-quantum-cryptography  
-    **Description:** A definitive resource outlining NIST's selected algorithms for post-quantum cryptography, which is critical for blockchain systems transitioning to quantum-resistant security measures to protect private keys and signatures.
+*   **OWASP Smart Contract Threat and Mitigation List (SCC)**
+    *   **Type:** Best Practices / Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://genowap.github.io/owasp-scc/
+    *   **Description:** A comprehensive list of common vulnerabilities, threats, and mitigations specific to smart contracts on platforms like Ethereum. It categorizes risks such as integer overflows, reentrancy attacks, and access control flaws, serving as a primary checklist for smart contract development.
 
-*   **Title:** OWASP Smart Contract Top 10  
-    **Type:** Security Framework/Checklist  
-    **Author/Org:** Open Web Application Security Project (OWASP)  
-    **URL:** https://owasp.org/www-project-smart-contracts-top-10/  
-    **Description:** A concise guide highlighting the most critical security risks and vulnerabilities specific to smart contract development, including issues like reentrancy, access control, and economic assumptions.
+*   **CIS Benchmarks for Ethereum Smart Contracts**
+    *   **Type:** Configuration Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** The CIS Controls framework provides a prioritized set of actions for addressing common risks. For blockchain, these are often adapted to secure the *nodes* and *wallets* associated with Ethereum networks. CIS also publishes specific secure configuration baselines for operating systems that host blockchain nodes, reducing the attack surface of the underlying infrastructure.
 
-*   **Title:** CIS Benchmarks for Docker (Applicable to Node Management)  
-    **Type:** Security Benchmark  
-    **Author/Org:** Center for Internet Security (CIS)  
-    **URL:** https://www.cisecurity.org/cis-benchmarks/  
-    **Description:** While not blockchain-specific, these benchmarks are vital for securing the containerized environments (e.g., Docker/Podman) in which blockchain nodes and validators are commonly hosted, ensuring host-level security.
+*   **MITRE ATT&CK™ for Crypto and Ransomware**
+    *   **Type:** Threat Intelligence / Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** While primarily focused on traditional IT, MITRE has expanded its knowledge base to include tactics and techniques relevant to cryptocurrency and blockchain attacks (e.g., supply chain compromises, malicious DeFi exploits, and private key theft). It helps defenders map adversary behavior in crypto-centric environments.
 
-*   **Title:** MITRE ATT&CK Framework for Crypto-Assets  
-    **Type:** Adversary Tactic/Tech Database  
-    **Author/Org:** MITRE  
-    **URL:** https://attack.mitre.org/ (Search "Crypto-asset" in tactics)  
-    **Description:** Although MITRE ATT&CK primarily targets IT/OT environments, it includes relevant techniques for credential access and lateral movement that attackers use against blockchain infrastructure. For specific crypto-focused threats, MITRE also collaborates on frameworks to map threats against decentralized finance (DeFi) protocols.
+*   **SANS Web Application Security Checklist**
+    *   **Type:** Checklist / Guide
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/web-application-security-checklist/
+    *   **Description:** Although generic to web apps, this checklist is essential for securing the *front-end* and *API interfaces* of blockchain applications (dApps). It covers critical areas like input validation and session management that bridge traditional web security with blockchain logic.
 
-*   **Title:** SANS ICS/OT Security Resources (Applied to Blockchain Infrastructure)  
-    **Type:** Educational/Training Resources  
-    **Author/Org:** SANS Institute  
-    **URL:** https://www.sans.edu/cyber-security-trainings/  
-    **Description:** SANS offers courses and whitepapers on securing industrial control systems and distributed architectures. These resources provide advanced operational security principles applicable to securing the physical and network infrastructure underlying blockchain nodes.
+*   **Ethereum Smart Contract Security Checklist**
+    *   **Type:** Vendor/Community Documentation
+    *   **Author/Org:** Ethereum Foundation / community maintainers
+    *   **URL:** https://github.com/ethereum/solidity/blob/develop/docs/security-checklist.md
+    *   **Description:** A concise, code-focused checklist provided by the official Solidity documentation. It highlights common pitfalls in smart contract writing, such as unchecked return values and storage collisions, serving as a quick reference for developers during the coding phase.
 
-*   **Title:** Ethereum Foundation Security Documents  
-    **Type:** Vendor/Ecosystem Documentation  
-    **Author/Org:** Ethereum Foundation  
-    **URL:** https://ethereum.org/en/developers/docs/security/  
-    **Description:** Official documentation from one of the largest blockchain platforms, detailing common security pitfalls in Solidity, best practices for auditing smart contracts, and guidelines for securing wallet and key management.
+*   **Chainalysis Crypto Security White Paper**
+    *   **Type:** Vendor Report / White Paper
+    *   **Author/Org:** Chainalysis
+    *   **URL:** https://www.chainalysis.com/reports/
+    *   **Description:** Chainalysis publishes frequent threat intelligence reports that analyze real-world blockchain attacks, including hacks, rug pulls, and phishing campaigns. These documents provide data-driven insights into how adversaries exploit vulnerabilities in decentralized finance (DeFi) and cryptocurrency exchanges.
 
-*   **Title:** Solana Foundation Security Best Practices  
-    **Type:** Vendor Documentation  
-    **Author/Org:** Solana Foundation  
-    **URL:** https://docs.solana.com/  
-    **Description:** Official developer documentation that includes sections on runtime security, handling of transaction processing, and specific guidelines for writing secure programs (Smart Contracts) on the Solana runtime.
+*   **NIST SP 800-111: Security Technical Guide for Cryptographic Key Generation and Management**
+    *   **Type:** Government Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/111/upd1/final
+    *   **Description:** This publication is critical for blockchain security because it governs how cryptographic keys (private keys) should be generated, stored, and managed. Since blockchain security is fundamentally key-management security, NIST’s guidelines on key derivation functions and secure storage practices are directly applicable.
 
-*   **Title:** NIST Special Publication 800-204 (Quantum Key Distribution)  
-    **Type:** Technical Standard  
-    **Author/Org:** National Institute of Standards and Technology (NIST)  
-    **URL:** https://nvlpubs.nist.gov/nistpubs/Series/NIST.S.800-204/nist.s.800-204.pdf  
-    **Description:** Provides guidelines for the design and deployment of Quantum Key Distribution (QKD) systems, which are increasingly being integrated with blockchain architectures to enhance secure communication between nodes.
+*   **OWASP Blockchain Security Cheat Sheet**
+    *   **Type:** Best Practices / Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Blockchain_Security_Cheat_Sheet.html
+    *   **Description:** A practical, step-by-step guide that summarizes key security considerations for blockchain projects. It covers topics from node configuration and wallet security to smart contract audit processes and API security, providing a high-level roadmap for security teams.
 
-*   **Title:** Hyperledger Fabric Security Architecture  
-    **Type:** Vendor Documentation  
-    **Author/Org:** Hyperledger Foundation (Linux Foundation)  
-    **URL:** https://hyperledger.github.io/fabric-docs/  
-    **Description:** Detailed technical documentation covering the security model of Hyperledger Fabric, including identity management (MSP), access control policies, and secure communication between peer-to-peer networks in private blockchain deployments.
-
-*   **Title:** OWASP Blockchain Cheat Sheet  
-    **Type:** Security Cheat Sheet  
-    **Author/Org:** Open Web Application Security Project (OWASP)  
-    **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Blockchain_Security_Cheat_Sheet.html  
-    **Description:** A concise, actionable reference for developers and architects, covering key security considerations for blockchain applications, including data integrity, privacy (ZK-proofs), and integration with traditional web systems.
+*   **CIS Benchmark for Bitcoin Core Nodes**
+    *   **Type:** Configuration Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS) / Community contributors
+    *   **URL:** https://github.com/cis-benchmark/
+    *   **Description:** This benchmark provides recommended hardening configurations for Bitcoin Core nodes. It details how to secure the node’s networking parameters, disable unnecessary services, and manage file permissions to prevent unauthorized access to the node’s wallet or P2P network.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

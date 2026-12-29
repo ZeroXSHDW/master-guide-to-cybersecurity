@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T04:19:03Z
+Gathered at: 2026-12-29T04:29:17Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework/Standard
+*   **NIST SP 800-53 Rev. 5**
+    *   **Type:** Government Publication / Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary framework to help organizations understand, manage, and reduce their cybersecurity risk, organized around four functions: Govern, Identify, Protect, Detect, Respond, and Recover.
-
-*   **OWASP Top 10**
-    *   **Type:** Reference Document/Checklist
-    *   **Author/Org:** The OWASP Foundation
-    *   **URL:** https://owasp.org/Top10/
-    *   **Description:** An educational document that represents a broad consensus about the most critical security risks to web applications, serving as a baseline for secure coding and review practices.
-
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** The authoritative catalog of security and privacy controls for U.S. federal information systems, widely adopted as a baseline for enterprise GRC programs.
 *   **CIS Controls v8**
-    *   **Type:** Best Practice Benchmark
+    *   **Type:** Industry Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of defensive cyber hygiene actions, derived from existing security frameworks and standards, designed to help organizations prevent the most common cyber attacks.
-
+    *   **Description:** A prioritized, prescriptive set of 18 core actions and supporting practices to defend against the most common and impactful attacks.
+*   **OWASP Application Security Verification Standard (ASVS) 4.0.3**
+    *   **Type:** Industry Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** A comprehensive checklist for assessing the security functionality of web applications, used for verifying that security requirements have been met.
 *   **MITRE ATT&CK® Framework**
-    *   **Type:** Adversary Knowledge Base/Framework
+    *   **Type:** Knowledge Base / Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on observed adversary tactics and techniques on endpoints and cloud services, used to understand and measure adversary behavior.
-
+    *   **Description:** A publicly available knowledge base of adversary tactics and techniques based on real-world observations, essential for mapping detection capabilities and testing GRC coverage.
 *   **SANS Top 20**
-    *   **Type:** Best Practice Benchmark
+    *   **Type:** Risk Assessment Report
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/analyst-reports/the-sans-top-20/
-    *   **Description:** A list of the top 20 critical cybersecurity risks that an organization should address, originally derived from CIS Controls but refined by SANS analysts with specific remediation guidance.
-
-*   **NIST SP 800-53 Rev 5 (Security and Privacy Controls)**
-    *   **Type:** Regulation/Standard
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** A regularly updated list of the top 20 cyber threats, providing data-driven context for prioritizing governance and risk mitigation efforts.
+*   **NIST SP 800-37 Rev. 2 (Risk Management Framework)**
+    *   **Type:** Government Publication / Methodology
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
-    *   **Description:** A comprehensive set of security and privacy controls for federal systems and information that can be adapted for private sector use to satisfy legal, regulatory, policy, and business requirements.
-
-*   **ISO/IEC 27001:2022 (IT Security Management)**
-    *   **Type:** International Standard
-    *   **Author/Org:** International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC)
-    *   **URL:** https://www.iso.org/iso-27001-security.html
-    *   **Description:** The international standard for information security management systems (ISMS), providing a framework for setting up, implementing, maintaining, and continually improving an organization's security program.
-
-*   **PCI DSS 4.0 (Payment Card Industry Data Security Standard)**
-    *   **Type:** Compliance Standard
-    *   **Author/Org:** PCI Security Standards Council
-    *   **URL:** https://www.pcisecuritystandards.org/
-    *   **Description:** A set of security requirements for organizations that store, process, or transmit credit card information, mandated by major card brands to reduce fraud and data breaches.
-
-*   **GDPR (General Data Protection Regulation)**
-    *   **Type:** Legal Regulation
-    *   **Author/Org:** European Union (European Parliament and Council of the EU)
-    *   **URL:** https://eur-lex.europa.eu/eli/reg/2016/679/oj
-    *   **Description:** A comprehensive privacy and data protection law that applies to all organizations operating in the EU and outside, governing how personal data of EU residents is collected, processed, and stored.
-
-*   **Microsoft Security Compliance Analyzer**
-    *   **Type:** Tool/Assessment Resource
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://www.microsoft.com/en-us/security/assurance/compliance/compliance-assessments
-    *   **Description:** A free online tool that provides guidance on how to configure Microsoft cloud services to comply with various security benchmarks, including CIS, NIST, and ISO, through interactive checklists and remediation steps.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/37/r2/final
+    *   **Description:** The standard process for integrating risk management into the system development life cycle, guiding how to categorize, control, assess, authorize, and monitor systems.
+*   **OWASP Top 10**
+    *   **Type:** Industry Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A standard awareness document for developers and web app security, listing the ten most critical security risks to web applications.
+*   **CIS Benchmark Project**
+    *   **Type:** Hardening Guidelines
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks
+    *   **Description:** Security configuration guides for operating systems, network devices, and cloud platforms that provide a secure baseline for compliance and risk reduction.
+*   **NIST AI Risk Management Framework (AI RMF 1.0)**
+    *   **Type:** Government Publication / Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/itl/ai-risk-management-framework
+    *   **Description:** A voluntary framework that helps organizations identify, manage, and mitigate artificial intelligence risks, integrating AI governance into broader organizational risk management.
+*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
+    *   **Type:** Operational Dataset / Resource
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    *   **Description:** A curated list of vulnerabilities actively exploited in the wild, providing a critical priority list for patching and compliance adherence for federal agencies and a reference for others.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

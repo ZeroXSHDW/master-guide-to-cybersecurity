@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T04:18:47Z
+Gathered at: 2026-12-29T04:28:24Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
--   **Title:** NIST Cybersecurity Framework (CSF) Version 2.0
-    **Type:** Framework/Guide
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://www.nist.gov/cyberframework
-    **Description:** A comprehensive set of guidelines and voluntary standards to help organizations manage and reduce cybersecurity risk. It structures security practices into core functions: Govern, Identify, Protect, Detect, Respond, and Recover.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Official Guidance Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary, risk-based framework that helps organizations develop a clear cybersecurity strategy. It focuses on three functions: Govern, Identify, and Protect, and three actions: Detect, Respond, and Recover.
 
--   **Title:** OWASP Top 10:2021
-    **Type:** Reference Document
-    **Author/Org:** Open Web Application Security Project (OWASP)
-    **URL:** https://owasp.org/www-project-top-ten/
-    **Description:** An awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications, covering topics like broken access control, cryptographic failures, and injection.
+*   **OWASP Top 10**
+    *   **Type:** Educational Resource / Best Practices
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** An authoritative, regularly updated list of the ten most critical web application security risks. It provides guidance on mitigations for common vulnerabilities such as broken access control, injection, and cryptographic failures.
 
--   **Title:** CIS Controls v8 (Critical Security Controls)
-    **Type:** Framework/Standard
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://www.cisecurity.org/controls/
-    **Description:** A prioritized set of cyber-defense best practices designed to address the most likely attacks against an organization. It provides specific implementation guidance for organizations to defend their resources.
+*   **CIS Controls**
+    *   **Type:** Actionable Priorities / Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of 18 critical actions for managing cybersecurity risk and preventing the most common breaches. It serves as a "what to do" roadmap for organizations of any size.
 
--   **Title:** MITRE ATT&CK Framework
-    **Type:** Knowledge Base
-    **Author/Org:** MITRE
-    **URL:** https://attack.mitre.org/
-    **Description:** A curated knowledge base of adversary tactics and techniques based on real-world observations. It is used to inform the detection, mitigation, and response processes within an organization’s network.
+*   **MITRE ATT&CK®**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A freely available knowledge base of adversary tactics and techniques observed in the wild. It is used globally to evaluate and improve an organization’s threat-hunting and defensive security posture.
 
--   **Title:** NIST SP 800-53: Security and Privacy Controls
-    **Type:** Standard/Guide
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    **Description:** Defines a catalog of security and privacy controls for use in federal information systems. These controls serve as a baseline for organizations to configure, monitor, and assess the security of their systems.
+*   **SANS Top 25 Most Dangerous Software Errors**
+    *   **Type:** Research Report / Educational
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top-25-software-errors/
+    *   **Description:** A research-based prioritization of the most frequent and impactful software error categories. It helps security teams focus on the types of bugs that lead to the most severe security incidents.
 
--   **Title:** OWASP Web Security Testing Guide (WSTG)
-    **Type:** Methodology/Guide
-    **Author/Org:** Open Web Application Security Project (OWASP)
-    **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    **Description:** A community-developed body of knowledge that describes the different types of web application security testing. It provides test procedures and checklists for web application testers and developers.
+*   **Microsoft Security Response Center**
+    *   **Type:** Vendor Documentation / Threat Intelligence
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://www.microsoft.com/en-us/security
+    *   **Description:** Official documentation and threat intelligence from Microsoft, including details on recent vulnerabilities (Zero-Log), patch guidance, and best practices for securing Microsoft 365 and Windows environments.
 
--   **Title:** CIS Benchmark: Windows 11
-    **Type:** Configuration Benchmark
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://www.cisecurity.org/benchmarks/microsoft
-    **Description:** Provides detailed, step-by-step instructions for configuring a Windows operating system to increase security and reduce attack surface. Similar benchmarks are available for Linux, macOS, cloud platforms, and other technologies.
+*   **Cisco Talos Cyber Threat Intelligence**
+    *   **Type:** Threat Intelligence / Research
+    *   **Author/Org:** Cisco
+    *   **URL:** https://cloud.talosintelligence.com/
+    *   **Description:** A comprehensive hub for Cisco’s threat intelligence, featuring real-time updates on active threats, vulnerability analyses, and defensive recommendations based on global network monitoring.
 
--   **Title:** SANS Cyber Defense
-    **Type:** Professional Development/Course
-    **Author/Org:** SANS Institute
-    **URL:** https://www.sans.org/cyber-defense/
-    **Description:** Offers a structured curriculum and certifications focused on defensive security skills, including incident response, forensics, and security engineering. While a paid resource, it is a primary industry standard for advanced defensive training.
+*   **Qualys VMDR (Vulnerability Management)**
+    *   **Type:** Vendor Documentation / Best Practices
+    *   **Author/Org:** Qualys
+    *   **URL:** https://www.qualys.com/glossary/vulnerability-management/
+    *   **Description:** Provides official guidance on the vulnerability management lifecycle, including scanning strategies, patching priorities, and compliance frameworks, based on Qualys' platform expertise.
 
--   **Title:** Microsoft Defender for Endpoint Documentation
-    **Type:** Official Vendor Documentation
-    **Author/Org:** Microsoft
-    **URL:** https://learn.microsoft.com/en-us/defender-endpoint/
-    **Description:** Technical documentation for Microsoft’s endpoint protection platform, detailing threat detection capabilities, response automation, and integration for organizations using Windows environments and Microsoft 365.
+*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
+    *   **Type:** Official Guidance / Threat Intelligence
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    *   **Description:** A dynamic catalog listing vulnerabilities that are known to be actively exploited in the wild. It helps defenders prioritize patching efforts based on real-world threat activity.
 
--   **Title:** OWASP API Security Project
-    **Type:** Reference/Guide
-    **Author/Org:** Open Web Application Security Project (OWASP)
-    **URL:** https://owasp.org/API-Security/
-    **Description:** Focuses specifically on API security risks and top 10 API security issues. It provides guidance for developers and security teams to secure the design, development, and deployment of web APIs.
+*   **OWASP Testing Guide**
+    *   **Type:** Educational Resource / Methodology
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A detailed, community-maintained guide providing specific test cases, techniques, and tools for conducting comprehensive security testing of web applications and API endpoints.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

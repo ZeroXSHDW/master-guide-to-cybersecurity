@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — incident-response
 
 Domain description: Incident Response — IR playbooks, forensics, containment, eradication, recovery
-Gathered at: 2026-12-29T04:18:08Z
+Gathered at: 2026-12-29T04:27:41Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Incident Response Plan (SP 800-61 Rev. 2)**
-    *   **Type:** Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/sp/800-61r2/final](https://csrc.nist.gov/publications/sp/800-61r2/final)
-    *   **Description:** The primary NIST guide for developing, documenting, and maintaining an incident response capability, covering preparation, detection, analysis, containment, eradication, and recovery.
-
-*   **NIST Cybersecurity Framework (CSF) 2.0 - Respond Function**
+*   **NIST Cybersecurity Framework (CSF)**
     *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **Author/Org:** NIST
     *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** Provides a risk-based approach to managing cybersecurity, with the "Respond" function specifically detailing how to develop and execute policies, procedures, and training for incident response.
+    *   **Description:** A voluntary standard and guideline that enables all types of organizations, including small and medium entities, to build and demonstrate their cybersecurity program.
 
-*   **CIS Incident Response Guide**
-    *   **Type:** Best Practice Guide
+*   **CIS Controls**
+    *   **Type:** Implementation Guidelines
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/learn/what-is-incident-response](https://www.cisecurity.org/learn/what-is-incident-response)
-    *   **Description:** Offers foundational concepts and practical steps for building an IR team, defining roles, and establishing communication protocols, often supplemented by their specific CIS Controls for incident detection and response.
+    *   **URL:** [https://www.cisecurity.org/controls/](https://www.cisecurity.org/controls/)
+    *   **Description:** A prioritized, prescriptive set of cybersecurity actions to help organizations achieve the security outcomes they need. Several controls directly support incident response (IR) activities like system hardening and monitoring.
 
-*   **MITRE ATT&CK™ - Incident Response Playbook**
-    *   **Type:** Matrix/Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** While primarily an adversarial tactics and techniques knowledge base, MITRE provides resources and mappings that help security teams detect, track, and respond to attacks by understanding the specific techniques used in real-world incidents.
-
-*   **OWASP Incident Response Checklist**
-    *   **Type:** Checklist
+*   **OWASP Top Ten**
+    *   **Type:** Document
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Incident_Response_Cheatsheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Incident_Response_Cheatsheet.html)
-    *   **Description:** A focused cheat sheet designed for web application security teams, outlining specific steps for responding to web-based incidents, including preservation of evidence and communication with stakeholders.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** An authoritative document listing the ten most critical web application security risks. IR teams use it to understand and remediate common vulnerabilities after an incident.
 
-*   **SANS Incident Response Process**
-    *   **Type:** Training/Course Material
+*   **SANS Incident Handling Process**
+    *   **Type:** Methodology/Process
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.edu/cyber-security-courses/incident-response-process-gir/](https://www.sans.edu/cyber-security-courses/incident-response-process-gir/)
-    *   **Description:** Details the "GIR" (Global IR) methodology, a four-phase process (Preparation, Containment, Eradication, Recovery) that SANS teaches through its incident response certification courses.
+    *   **URL:** [https://www.sans.org/blog/sans-incident-handling-process/](https://www.sans.org/blog/sans-incident-handling-process/)
+    *   **Description:** A popular model for IR that outlines the four key stages: Preparation, Identification, Containment, and Recovery. It helps organizations formalize their response procedures.
 
-*   **Microsoft Azure Security Center: Incident Response**
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A knowledge base of adversary tactics and techniques collected from real-world observations of attacker behavior. IR teams use it to structure their detection, response, and threat intelligence efforts.
+
+*   **NIST SP 800-61r2: Guide for Responding to Computer Security Incidents**
+    *   **Type:** Standard
+    *   **Author/Org:** NIST
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf)
+    *   **Description:** The definitive guide for responding to computer security incidents, detailing the process, considerations for response, and planning for the future. It's a core document for any IR program.
+
+*   **Microsoft Defender for Endpoint: Response Playbooks**
     *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/azure/security-center/security-center-incident-response](https://learn.microsoft.com/en-us/azure/security-center/security-center-incident-response)
-    *   **Description:** Official documentation on how to use Azure Security Center’s detection engine and automated response features to identify, investigate, and remediate security incidents within Azure environments.
+    *   **URL:** [https://learn.microsoft.com/en-us/defender-for-endpoint/rescue-microsoft-defender-for-endpoint-rescue-mode](https://learn.microsoft.com/en-us/defender-for-endpoint/rescue-microsoft-defender-for-endpoint-rescue-mode)
+    *   **Description:** Official vendor documentation providing in-depth guidance on how to use the rescue mode and other features of the Defender platform to respond to and contain threats on managed endpoints.
 
-*   **AWS Incident Response Best Practices**
-    *   **Type:** Blog/Whitepaper
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://aws.amazon.com/blogs/security/incident-response-best-practices/](https://aws.amazon.com/blogs/security/incident-response-best-practices/)
-    *   **Description:** An official AWS resource outlining a structured approach to IR in cloud environments, emphasizing isolation of resources, logging, and leveraging AWS-native tools for detection and recovery.
+*   **CIS Benchmark Project (Incident Response)**
+    *   **Type:** Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/benchmarks/](https://www.cisecurity.org/benchmarks/)
+    *   **Description:** Configuration guidelines for securing a variety of platforms (e.g., AWS, Azure, Linux, Windows). Strong, consistent baselines are crucial for identifying anomalies that may signal an incident.
 
-*   **Cisco ThousandEyes: Incident Response**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco
-    *   **URL:** [https://documentation.cisco.com/en-us/application/software/1000-eyes-461/1000-eyes-461.html](https://documentation.cisco.com/en-us/application/software/1000-eyes-461/1000-eyes-461.html)
-    *   **Description:** Provides guidance on using Cisco’s digital experience analytics platform to monitor, diagnose, and respond to performance and security incidents affecting network and application availability.
+*   **OWASP Cheat Sheet Series: Incident Response**
+    *   **Type:** Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Incident_Response_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Incident_Response_Cheat_Sheet.html)
+    *   **Description:** A concise, practical document that summarizes key principles and steps for handling security incidents, suitable for quick reference by IR team members.
 
-*   **Google Cloud Security: Incident Response**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Google Cloud
-    *   **URL:** [https://cloud.google.com/architecture/overview-incident-response](https://cloud.google.com/architecture/overview-incident-response)
-    *   **Description:** Official Google Cloud resource detailing how to establish an IR program for GCP, including the use of Cloud Audit Logs, Security Command Center, and automated remediation scripts for incident handling.
+*   **SANS Cyber Readiness Institute (CRI)**
+    *   **Type:** Self-Assessment Tool
+    *   **Author/Org:** SANS
+    *   **URL:** [https://cyberreadiness.sans.org/](https://cyberreadiness.sans.org/)
+    *   **Description:** A free, interactive tool that helps organizations assess their cyber risk exposure across the four key areas of security, privacy, people, and processes, and generates a tailored roadmap for improvement.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
