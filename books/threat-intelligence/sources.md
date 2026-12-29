@@ -1,23 +1,72 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T08:45:42Z
+Gathered at: 2026-12-29T09:12:43Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for threat intelligence:
+Here are 10 highly regarded, publicly available cybersecurity resources for threat intelligence and risk mitigation:
 
-* **MITRE ATT&CK** | Framework | MITRE | [https://attack.mitre.org/](https://attack.mitre.org/) | A globally accessible knowledge base of adversary tactics and techniques based on real-world observations.
-* **National Vulnerability Database (NVD)** | Vulnerability Database | NIST | [https://nvd.nist.gov/](https://nvd.nist.gov/) | The U.S. government repository of standards-based vulnerability management data, synchronized with the CVE list.
-* **OWASP Top 10** | Web Security Standards | OWASP | [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/) | A consensus-based list of the most critical security risks to web applications.
-* **SANS Internet Storm Center (ISC)** | Real-time Threat Feed | SANS Institute | [https://isc.sans.org/](https://isc.sans.org/) | Provides real-time monitoring of internet security trends and daily "Multi-Source Intelligence" summaries.
-* **CIS Benchmarks** | Configuration Hardening Guides | CIS | [https://www.cisecurity.org/benchmarks](https://www.cisecurity.org/benchmarks) | Best practices for secure configuration of IT systems, software, and networks to mitigate known threats.
-* **CISA Known Exploited Vulnerabilities (KEV) Catalog** | Vulnerability Intelligence | CISA | [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | A catalog of vulnerabilities that are currently being exploited in the wild, helping organizations prioritize patching.
-* **Mandiant Threat Intelligence** | Intelligence Reports | Mandiant (Google Cloud) | [https://www.mandiant.com/resources/reports](https://www.mandiant.com/resources/reports) | High-level deep dives into advanced persistent threat (APT) groups and nation-state actor behaviors.
-* **Microsoft Security Blog** | Industry Analysis | Microsoft | [https://www.microsoft.com/en-us/security/blog/](https://www.microsoft.com/en-us/security/blog/) | Detailed technical analysis of emerging threats, zero-day vulnerabilities, and defense strategies observed in the wild.
-* **FBI Internet Crime Complaint Center (IC3) Reports** | Cybercrime Statistics | FBI | [https://www.ic3.gov/](https://www.ic3.gov/) | Annual reports detailing trends in cybercrime, fraud, and large-scale digital attacks targeting organizations and individuals.
-* **VirusTotal** | Threat Intelligence Aggregator | Google/Chronicle | [https://www.virustotal.com/](https://www.virustotal.com/) | An aggregator of antivirus engines and domain blacklists that allows for the analysis of files and URLs against multiple threat signatures.
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations.
+
+*   **NIST National Vulnerability Database (NVD)**
+    *   **Type:** Vulnerability Database
+    *   **Author/Org:** NIST (U.S. Dept. of Commerce)
+    *   **URL:** [https://nvd.nist.gov/](https://nvd.nist.gov/)
+    *   **Description:** The U.S. government repository of standards-based vulnerability management data, synchronizing with the CVE list.
+
+*   **OWASP Top 10**
+    *   **Type:** Guide / Standard
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A regularly updated report outlining the most critical security risks to web applications.
+
+*   **CIS Critical Security Controls**
+    *   **Type:** Best Practices / Benchmarks
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A prioritized set of actions that form a defense-in-depth set of strategies to mitigate the most common cyber attacks.
+
+*   **SANS Internet Storm Center (ISC)**
+    *   **Type:** Threat Monitoring / Blog
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://isc.sans.edu/](https://isc.sans.edu/)
+    *   **Description:** A community-driven site providing daily threat intelligence, handler dairies, and global "storm" alerts for emerging threats.
+
+*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
+    *   **Type:** Vulnerability Catalog
+    *   **Author/Org:** Cybersecurity & Infrastructure Security Agency (CISA)
+    *   **URL:** [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+    *   **Description:** A list of CVEs that have been actively exploited in the wild, used to prioritize patching efforts.
+
+*   **Microsoft Security Response Center (MSRC)**
+    *   **Type:** Vendor Security Portal
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://msrc.microsoft.com/](https://msrc.microsoft.com/)
+    *   **Description:** The central hub for Microsoft security updates, vulnerability advisories, and technical guidance for the Windows ecosystem.
+
+*   **Cisco Talos Intelligence Group**
+    *   **Type:** Threat Intelligence Blog/Database
+    *   **Author/Org:** Cisco
+    *   **URL:** [https://blog.talosintelligence.com/](https://blog.talosintelligence.com/)
+    *   **Description:** One of the world's largest commercial threat intelligence teams providing research on malware, botnets, and vulnerabilities.
+
+*   **NIST Cybersecurity Framework (CSF)**
+    *   **Type:** Strategic Framework
+    *   **Author/Org:** NIST
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** A set of guidelines to help organizations manage and reduce cybersecurity risk through Identify, Protect, Detect, Respond, and Recover functions.
+
+*   **CrowdStrike Global Threat Report**
+    *   **Type:** Annual Intelligence Report
+    *   **Author/Org:** CrowdStrike
+    *   **URL:** [https://www.crowdstrike.com/global-threat-report/](https://www.crowdstrike.com/global-threat-report/)
+    *   **Description:** Comprehensive annual analysis of adversary trends, eCrime movements, and state-sponsored threat actor activity.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

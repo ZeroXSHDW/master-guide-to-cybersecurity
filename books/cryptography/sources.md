@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T07:30:44Z
+Gathered at: 2026-12-29T09:01:16Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on **cryptography**, sourced from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
+Here are 10 publicly available cybersecurity resources for cryptography:
 
-*   **NIST Cryptographic Standards and Guidelines**
-    *   **Type:** Standards & Publications
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** [https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines)
-    *   **Description:** The primary repository for U.S. federal cryptographic standards, including FIPS publications for AES, SHA, RSA, and Post-Quantum Cryptography (PQC).
+* **NIST Special Publication 800-131A: Transitions: Recommendation for the Transition of the Federal Government to the Use of FIPS-Public Domain Cryptographic Specifications for Digital Signature Applications** 
+  Type: Technical guide
+  Author/Org: National Institute of Standards and Technology (NIST)
+  URL: https://csrc.nist.gov/publications/detail/sp/800-131a/final
+  Description: Provides guidance on transitioning to NIST-approved cryptographic algorithms for digital signatures.
 
-*   **NIST SP 800-57 Part 1: Recommendation for Key Management**
-    *   **Type:** Special Publication / Guideline
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final)
-    *   **Description:** Comprehensive guidance on the generation, distribution, storage, usage, and destruction of cryptographic keys throughout their lifecycle.
+* **OWASP Cryptography Cheat Sheet**
+  Type: Cheat sheet
+  Author/Org: Open Web Application Security Project (OWASP)
+  URL: https://cheatsheetseries.owasp.org/cheatsheets/Cryptography_Cheat_Sheet.html
+  Description: A concise guide to cryptographic best practices for web applications.
 
-*   **OWASP Cryptographic Storage Cheat Sheet**
-    *   **Type:** Cheat Sheet / Best Practices Guide
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-    *   **Description:** Practical recommendations for developers on how to securely store data using cryptography, covering algorithm selection, key management, and hashing.
+* **CIS Controls v8.0: Cryptographic Controls**
+  Type: Security controls
+  Author/Org: Center for Internet Security (CIS)
+  URL: https://www.cisecurity.org/wgpec-cyber-security-controls/
+  Description: Part of the CIS Critical Security Controls, these guidelines cover cryptographic controls for an organization's security posture.
 
-*   **OWASP Key Management Cheat Sheet**
-    *   **Type:** Cheat Sheet / Best Practices Guide
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
-    *   **Description:** A concise guide detailing best practices for generating, handling, rotating, and protecting cryptographic keys in software applications.
+* **MITRE Corporation: Cryptographic Algorithm Validation (CAV) Project**
+  Type: Validation project
+  Author/Org: The MITRE Corporation
+  URL: https://csrc.nist.gov/Projects/Cryptographic-Algorithm-Validation-Project
+  Description: A collaborative effort to validate cryptographic algorithms against NIST standards.
 
-*   **CIS Controls v8 – Control 3: Data Protection**
-    *   **Type:** Security Framework / Control Standard
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls/v8-0](https://www.cisecurity.org/controls/v8-0)
-    *   **Description:** Outlines organizational safeguards for data protection, specifically requiring the use of encryption for sensitive data at rest and in transit.
+* **SANS Cryptography Whitepaper**
+  Type: Whitepaper
+  Author/Org: SANS Institute
+  URL: https://www.sans.org/security-awareness-training/cryptography-whitepaper
+  Description: An introduction to cryptography, covering key concepts, algorithms, and best practices.
 
-*   **MITRE ATT&CK – Encrypted Channel (T1573)**
-    *   **Type:** Threat Intelligence / Adversarial Tactic
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/techniques/T1573/](https://attack.mitre.org/techniques/T1573/)
-    *   **Description:** Documents how adversaries abuse cryptographic protocols to encrypt command-and-control (C2) traffic, evading network detection and analysis.
+* **Microsoft Cryptography Documentation**
+  Type: Technical documentation
+  Author/Org: Microsoft Corporation
+  URL: https://docs.microsoft.com/en-us/dotnet/standard/security/cryptography
+  Description: Microsoft's official documentation on cryptography, including .NET Framework and .NET Core classes and APIs.
 
-*   **MITRE ATT&CK – Data Encrypted for Impact (T1486)**
-    *   **Type:** Threat Intelligence / Adversarial Tactic
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/techniques/T1486/](https://attack.mitre.org/techniques/T1486/)
-    *   **Description:** Details how threat actors weaponize cryptography during ransomware attacks to encrypt victim files and deny access to data.
+* **Google Cloud Security: Cryptography**
+  Type: Technical guide
+  Author/Org: Google Cloud
+  URL: https://cloud.google.com/security/cryptography
+  Description: Google Cloud's cryptography guide, covering key management, encryption, and digital signatures.
 
-*   **SANS Reading Room: Cryptography Papers**
-    *   **Type:** Research Archive / Whitepapers
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/) *(Search/Filter by "Cryptography")*
-    *   **Description:** A vast collection of peer-reviewed whitepapers and student research papers covering applied cryptography, protocol vulnerabilities, and implementation flaws.
+* **Amazon Web Services (AWS) Cryptography**
+  Type: Technical guide
+  Author/Org: Amazon Web Services (AWS)
+  URL: https://docs.aws.amazon.com/security/latest/cryptography/
+  Description: AWS's cryptography documentation, including guidance on key management, encryption, and more.
 
-*   **AWS KMS Developer Guide (Cryptography Concepts)**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html](https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html)
-    *   **Description:** Explains core cryptographic concepts—including symmetric/asymmetric keys, envelope encryption, and Hardware Security Modules (HSMs)—as implemented within AWS Key Management Service.
+* **OpenSSL Documentation**
+  Type: Technical documentation
+  Author/Org: The OpenSSL Project
+  URL: https://www.openssl.org/docs/
+  Description: The official documentation for the OpenSSL cryptographic library, covering usage, configuration, and more.
 
-*   **Microsoft Azure Key Vault Cryptography Documentation**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys](https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys)
-    *   **Description:** Provides architectural guidance and technical details on managing cryptographic keys, secrets, and certificates securely within the Azure cloud ecosystem.
+* **NIST Special Publication 800-38G: Recommendation for the Triple Data Encryption Algorithm (TDEA) Block Cipher**
+  Type: Technical guide
+  Author/Org: National Institute of Standards and Technology (NIST)
+  URL: https://csrc.nist.gov/publications/detail/sp/800-38g/final
+  Description: A recommendation for the use of the Triple Data Encryption Algorithm (TDEA) block cipher.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

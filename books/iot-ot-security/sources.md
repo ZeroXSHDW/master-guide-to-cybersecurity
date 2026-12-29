@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — iot-ot-security
 
 Domain description: IoT / OT Security — embedded security, SCADA, ICS, industrial control systems
-Gathered at: 2026-12-29T07:57:06Z
+Gathered at: 2026-12-29T09:07:02Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on **IoT/OT security**, drawn from the organizations you specified:
+Here are 10 publicly available, high-authority resources for IoT and OT security, focusing on the organizations requested.
 
-*   **NIST SP 800-82 Rev. 3: Guide to Operational Technology (OT) Security**
-    *   **Type:** Special Publication / Guideline
+*   **1. NIST SP 800-82 Rev. 3: Guide to Operational Technology (OT) Security**
+    *   **Type:** Framework/Guideline
     *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/82/r3/final
-    *   **Description:** A comprehensive guide detailing how to secure **Operational Technology (OT)** systems, including ICS and SCADA, while addressing their unique performance, reliability, and safety requirements.
+    *   **URL:** [csrc.nist.gov](https://csrc.nist.gov/pubs/sp/800/82/r3/final)
+    *   **Description:** The definitive guide for securing OT systems, covering industrial control systems (ICS), SCADA, and distributed control systems, including risk management and security controls.
 
-*   **NIST IR 8259 Series: Foundational Cybersecurity Activities for IoT Device Manufacturers**
-    *   **Type:** Internal Report / Framework
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/pubs/ir/8259/final
-    *   **Description:** Provides a baseline of recommended cybersecurity capabilities that **IoT device manufacturers** should build into their products to mitigate common risks.
+*   **2. OWASP IoT Top 10**
+    *   **Type:** Vulnerability Assessment Framework
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [owasp.org](https://owasp.org/www-project-iot-top-10/)
+    *   **Description:** A project aimed at identifying the most critical security risks for IoT devices, helping manufacturers and developers build more secure hardware and firmware.
 
-*   **OWASP Internet of Things Top 10**
-    *   **Type:** Awareness Document / Checklist
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-internet-of-things/
-    *   **Description:** Highlights the top 10 most critical web and network security vulnerabilities found in **IoT applications and devices**, serving as a starting point for developers and testers.
-
-*   **OWASP Industrial Internet of Things (IIoT) Security**
-    *   **Type:** Wiki / Resource Hub
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-industrial-internet-of-things-security-guide/
-    *   **Description:** A dedicated project focusing on the intersection of IT and OT, providing guidelines, threat models, and testing methodologies specific to **Industrial IoT (IIoT)** environments.
-
-*   **CIS Controls for ICS / OT (Companion Guide v8)**
-    *   **Type:** Best Practice Framework
+*   **3. CIS Controls for ICS**
+    *   **Type:** Best Practices/Implementation Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/v8/resources
-    *   **Description:** An adaptation of the standard **CIS Controls** tailored specifically for Industrial Control Systems (ICS) and OT environments, helping organizations prioritize defensive actions.
+    *   **URL:** [cisecurity.org](https://www.cisecurity.org/controls/ics)
+    *   **Description:** An implementation guide that maps the CIS Critical Security Controls to industrial environments, focusing on prioritizing actions to defend against common OT cyber attacks.
 
-*   **MITRE ATT&CK® for ICS**
-    *   **Type:** Threat Knowledge Base / Matrix
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/matrices/ics/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations targeting **Industrial Control Systems**. It maps out how threat actors operate within OT networks.
+*   **4. MITRE ATT&CK for ICS**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [attack.mitre.org](https://attack.mitre.org/matrices/ics/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics, techniques, and procedures (TTPs) observed in attacks against industrial control systems.
 
-*   **SANS ICS Security Resources & Reading Room**
-    *   **Type:** Whitepapers / Research Library
+*   **5. SANS: Securing Industrial Control Systems (ICS) Whitepapers**
+    *   **Type:** Research/Whitepapers
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/ics/
-    *   **Description:** A vast collection of peer-reviewed whitepapers, research documents, and practical guides written by industry experts covering various aspects of **ICS and OT security**, incident response, and architecture.
+    *   **URL:** [sans.org/ics](https://www.sans.org/ics/)
+    *   **Description:** An extensive library of technical whitepapers, research, and analysis focusing on the convergence of IT and OT, incident response, and active defense for industrial networks.
 
-*   **Rockwell Automation: Industrial Network Security Guidelines**
-    *   **Type:** Official Vendor Documentation / Reference Architecture
-    *   **Author/Org:** Rockwell Automation
-    *   **URL:** https://literature.rockwellautomation.com/idc/groups/literature/documents/wp/cp-wp001_-en-p.pdf
-    *   **Description:** An official vendor whitepaper outlining defense-in-depth strategies, **Converged Plantwide Ethernet (CPwE)** architectures, and best practices for securing industrial automation networks.
+*   **6. NIST IR 8259A: IoT Device Cybersecurity Capability Core Baseline**
+    *   **Type:** Technical Standard
+    *   **Author/Org:** NIST
+    *   **URL:** [nvlpubs.nist.gov](https://nvlpubs.nist.gov/nistpubs/ir/2020/NIST.IR.8259A.pdf)
+    *   **Description:** Defines the core cybersecurity capabilities that should be built into IoT devices by default, such as device identification, configuration, and data protection.
 
-*   **Siemens: Charter of Trust for Cybersecurity**
-    *   **Type:** Industry Initiative / Framework Documentation
-    *   **Author/Org:** Siemens (and partners)
-    *   **URL:** https://new.siemens.com/global/en/company/topic-areas/cybersecurity.html
-    *   **Description:** Documentation surrounding an initiative founded by Siemens to establish binding rules and standards for **IoT and OT cybersecurity** across the entire supply chain, promoting security-by-design.
+*   **7. Siemens: Operational Guidelines for Industrial Security**
+    *   **Type:** Vendor Documentation/Best Practice
+    *   **Author/Org:** Siemens
+    *   **URL:** [siemens.com/cert](https://new.siemens.com/global/en/company/topic-areas/cybersecurity/industrial-security.html)
+    *   **Description:** Practical guidance from a leading OT vendor on implementing defense-in-depth strategies, network segmentation, and secure remote access within industrial environments.
 
-*   **Schneider Electric: Cybersecurity Portal & Whitepapers**
-    *   **Type:** Official Vendor Documentation / Product Security
-    *   **Author/Org:** Schneider Electric
-    *   **URL:** https://www.se.com/us/en/work/support/cyber-security/
-    *   **Description:** The official cybersecurity hub providing access to security notifications, hardening guides, and architectural whitepapers designed to protect **OT and energy management IoT systems**.
+*   **8. Cisco IoT Security Architecture**
+    *   **Type:** Technical Architecture/Guide
+    *   **Author/Org:** Cisco
+    *   **URL:** [cisco.com/go/iotsecurity](https://www.cisco.com/c/en/us/solutions/internet-of-things/iot-security.html)
+    *   **Description:** Provides architectural blueprints for securing IoT across the edge, fog, and cloud, emphasizing visibility, segmentation, and threat intelligence.
+
+*   **9. OWASP Firmware Security Testing Methodology (FSTM)**
+    *   **Type:** Testing Framework
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [owasp.org](https://owasp.org/www-project-firmware-security-testing-methodology/)
+    *   **Description:** A comprehensive guide for testing the security of embedded device firmware, covering everything from analysis and extraction to post-exploitation.
+
+*   **10. CISA: Known Exploited Vulnerabilities (KEV) Catalog**
+    *   **Type:** Vulnerability Database
+    *   **Author/Org:** Cybersecurity & Infrastructure Security Agency (CISA)
+    *   **URL:** [cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+    *   **Description:** While not exclusive to IoT/OT, this is a critical resource for prioritizing patching of vulnerabilities that are actively exploited in the wild, including many common industrial and IoT device CVEs.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

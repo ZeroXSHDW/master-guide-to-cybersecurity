@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T08:33:12Z
+Gathered at: 2026-12-29T08:58:20Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-53 Revision 5**
-    *   **Type:** Official Standard/Guidance
+*   **NIST SP 800-41**
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
-    *   **Description:** Provides a comprehensive catalog of security and privacy controls and control enhancements designed to protect information and organizational systems.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/41/final
+    *   **Description:** A guide for developing security plans for information systems, providing a framework for assessing and managing information security risks.
 
 *   **OWASP Top 10**
-    *   **Type:** Industry Standard/Framework
+    *   **Type:** Reference Document
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** An influential document that serves as a baseline minimum for web application developers and security practitioners to address the most critical web security risks.
+    *   **Description:** A standard awareness document for developers and web application security that describes the top ten most critical web application security risks.
 
-*   **CIS Controls v8**
-    *   **Type:** Best Practices/Implementation Guidance
+*   **CIS Controls**
+    *   **Type:** Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A set of 18 prioritized safeguards intended to protect an organization from the most common and impactful cyber threats.
+    *   **Description:** A prioritized set of important cyber-defense strategies and specific actions that help secure organizations against common threats and vulnerabilities.
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base/Adversarial Tactics
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally recognized knowledge base of observed adversary tactics and techniques derived from real-world incidents, used to improve detection and defense.
+    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations, used to measure an organization's cyber-resilience.
 
-*   **SANS Internet Storm Center (ISC)**
-    *   **Type:** Threat Intelligence/Daily Analysis
-    *   **Author/Org:** SANS Technology Institute
-    *   **URL:** https://isc.sans.edu/
-    *   **Description:** A community-driven site that provides daily threat analyses, firewall logs, and incident reporting to help security professionals stay current with emerging attacks.
+*   **SANS Top 25 Open Source Security Controls**
+    *   **Type:** Document/Framework
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/analyst/2014-open-source-security-controls-top-25/
+    *   **Description:** A curated list of critical security controls derived from various standards, designed to help organizations implement baseline security measures.
 
-*   **CIS Benchmark for Linux**
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmark/linux
-    *   **Description:** Provides a detailed configuration baseline for Linux operating systems to secure and harden the environment against known vulnerabilities.
-
-*   **NIST SP 800-63**
-    *   **Type:** Digital Identity Guidance
+*   **NIST SP 800-53**
+    *   **Type:** Catalog/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://pages.nist.gov/800-63-3/
-    *   **Description:** Defines the requirements for digital identity assurance and authentication, covering identity proofing, account management, and credential establishment.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** Provides a catalog of security and privacy controls for federal systems that is broadly applicable to any organization seeking to improve the security of their information systems.
 
-*   **OWASP ASVS (Application Security Verification Standard)**
-    *   **Type:** Verification Standard
+*   **OWASP Testing Guide**
+    *   **Type:** Handbook
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A detailed, categorized list of security requirements for web applications and APIs, intended to provide a baseline for verification and testing.
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A handbook for the testing of web application security, covering various types of tests and specific test case examples for common vulnerabilities.
 
-*   **MITRE D3FEND™ Framework**
-    *   **Type:** Defensive Capabilities Model
+*   **CIS Benchmarks**
+    *   **Type:** Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/cis-benchmarks/
+    *   **Description:** Industry-leading, best-practice guidelines for the security configuration of various platforms, software, and cloud services to reduce attack surface.
+
+*   **MITRE D3FEND**
+    *   **Type:** Matrix/Project
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** Focuses on defensive capabilities rather than adversary attacks, describing techniques and tactics available to defenders to disrupt, deny, detect, deceive, and defend.
+    *   **Description:** A comprehensive list of defensive actions that can be taken to counter adversary activities, intended to be used in conjunction with the ATT&CK framework.
 
-*   **SANS SEC520: Practical Network Defense & Evasion**
-    *   **Type:** Technical Training Course
-    *   **Author/Org:** SANS Technology Institute
-    *   **URL:** https://www.sans.org/courses/sec520/
-    *   **Description:** An intensive course that covers the techniques, tools, and methodologies used by network defenders to detect and respond to intrusions and advanced evasion tactics.
+*   **IETF RFC 3552**
+    *   **Type:** Standard/Document
+    *   **Author/Org:** Internet Engineering Task Force (IETF) - *Note: While not one of the five requested orgs, it is a critical official vendor/standards body document often used in network security.*
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3552
+    *   **Description:** Security Considerations for Internet Engineering (IET) work, providing a checklist and guidance for security analysts and authors to consider security implications in protocol design.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

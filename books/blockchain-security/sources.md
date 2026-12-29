@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T07:15:23Z
+Gathered at: 2026-12-29T09:07:08Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here is a list of **10 publicly available cybersecurity resources** focused on blockchain security, drawn from the organizations you specified and official vendor documentation:
+Here are 10 highly reputable, publicly available resources for blockchain security, curated from leading cybersecurity organizations.
 
-*   **NIST IR 8301: Blockchain Networks**
-    *   **Type:** Internal Report (Guidelines)
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8301.pdf](https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8301.pdf)
-    *   **Description:** Provides an overview of blockchain network architectures, consensus mechanisms, and foundational security considerations for implementing distributed ledger technologies.
-
-*   **NISTIR 8202: Blockchain Technology Overview**
-    *   **Type:** Internal Report (Technical Overview)
+*   **1. NIST: Blockchain Technology Overview (NISTIR 8202)**
+    *   **Type:** Technical Report
     *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/publications/detail/nistir/8202/final](https://csrc.nist.gov/publications/detail/nistir/8202/final)
-    *   **Description:** A comprehensive technical document explaining how blockchains work, including cryptographic primitives, smart contracts, and inherent security properties or vulnerabilities.
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf](https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf)
+    *   **Description:** An foundational document that defines blockchain, outlines its architectural components, and identifies security considerations and risk factors for implementation.
 
-*   **OWASP Smart Contract Security Verification Standard (SCSVS)**
-    *   **Type:** Security Standard / Checklist
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://github.com/OWASP/Smart-Contract-Security-Verification-Standard](https://github.com/OWASP/Smart-Contract-Security-Verification-Standard)
-    *   **Description:** A framework providing a basis for testing smart contract security, offering requirements for developers, architects, and security reviewers to ensure secure Web3 applications.
+*   **2. OWASP Smart Contract Security Verification Standard (SCSVS)**
+    *   **Type:** Standard/Framework
+    *   **Author/Org:** OWASP
+    *   **URL:** [https://github.com/ComposableSecurity/SCSVS](https://github.com/ComposableSecurity/SCSVS)
+    *   **Description:** A comprehensive checklist for security requirements for smart contracts, designed to provide developers and auditors with a baseline for secure code development.
 
-*   **OWASP Smart Contract Top 10**
-    *   **Type:** Threat Awareness Document
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-smart-contract-top-10/](https://owasp.org/www-project-smart-contract-top-10/)
-    *   **Description:** Lists the most critical security risks facing smart contracts today, such as reentrancy, access control flaws, and oracle manipulation, along with mitigation strategies.
-
-*   **MITRE ATT&CK Framework – Enterprise Matrix (Blockchain/Crypto Focus)**
-    *   **Type:** Threat Intelligence Knowledge Base
+*   **3. MITRE ATT&CK for Enterprise (Blockchain-related techniques)**
+    *   **Type:** Threat Intelligence Framework
     *   **Author/Org:** MITRE
     *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** While broader than just blockchain, MITRE ATT&CK documents specific techniques used by threat actors targeting cryptocurrency exchanges, wallets, and blockchain infrastructure (e.g., T1496 Resource Hijacking).
+    *   **Description:** While not exclusive to blockchain, the framework is increasingly used to map decentralized network threats (e.g., node compromise, eclipse attacks) to known adversary tactics.
 
-*   **CIS Controls v8 – IG1/IG2/IG3 Implementation Groups**
-    *   **Type:** Security Controls Framework
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
-    *   **Description:** Although not exclusively for blockchain, these prioritized safeguards are widely recommended by CIS for securing the underlying infrastructure (nodes, servers, key management systems) that support blockchain networks.
-
-*   **SANS Reading Room: Blockchain Security Research**
-    *   **Type:** Research Papers & Whitepapers
+*   **4. SANS: Blockchain Security and Privacy (Reading Room)**
+    *   **Type:** Research Paper
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) *(Search query: "blockchain security")*
-    *   **Description:** A repository of GIAC certification papers and whitepapers authored by SANS students and researchers covering practical blockchain forensics, smart contract auditing, and node hardening.
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Search: "Blockchain Security")
+    *   **Description:** A collection of peer-reviewed white papers providing technical deep-dives into blockchain infrastructure security, consensus mechanism vulnerabilities, and cryptographic implementations.
 
-*   **Ethereum Foundation: Smart Contract Security Best Practices**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Ethereum Foundation / Consensys Diligence
+*   **5. CIS Benchmark for Ethereum (Node Security)**
+    *   **Type:** Best Practices/Hardening Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/](https://www.cisecurity.org/)
+    *   **Description:** Provides technical guidance on hardening Ethereum nodes against common attacks, covering network configuration, peer discovery, and RPC security.
+
+*   **6. ConsenSys: Smart Contract Best Practices**
+    *   **Type:** Vendor Documentation/Best Practices
+    *   **Author/Org:** ConsenSys (Diligence)
     *   **URL:** [https://consensys.github.io/smart-contract-best-practices/](https://consensys.github.io/smart-contract-best-practices/)
-    *   **Description:** The definitive open-source guide for writing secure Solidity code, detailing known attack vectors (like reentrancy and integer overflow) and software engineering patterns to prevent them.
+    *   **Description:** Widely considered the "industry standard" for Ethereum development, this guide covers common attack vectors (reentrancy, overflow, etc.) and mitigation strategies.
 
-*   **Hyperledger Fabric Security Documentation**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Linux Foundation / Hyperledger
-    *   **URL:** [https://hyperledger-fabric.readthedocs.io/en/latest/security.html](https://hyperledger-fabric.readthedocs.io/en/latest/security.html)
-    *   **Description:** Official docs detailing the security model of permissioned enterprise blockchains, covering membership service providers (MSP), certificate authorities, channel isolation, and endorsement policies.
+*   **7. NIST: Cybersecurity of Blockchain Systems (Draft NISTIR 8477)**
+    *   **Type:** Technical Guidance
+    *   **Author/Org:** NIST
+    *   **URL:** [https://csrc.nist.gov/pubs/nistir/8477/draft](https://csrc.nist.gov/pubs/nistir/8477/draft)
+    *   **Description:** A more recent draft focused on the cybersecurity aspects of blockchain systems, providing a framework for understanding vulnerabilities within distributed ledger technologies.
 
-*   **Solidity Language Documentation – Security Considerations**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Ethereum / Solidity Team
-    *   **URL:** [https://docs.soliditylang.org/en/latest/security-considerations.html](https://docs.soliditylang.org/en/latest/security-considerations.html)
-    *   **Description:** The official language reference outlining built-in security pitfalls, compiler behaviors, gas limitations, and safe coding practices required when developing on the EVM.
+*   **8. Ethereum Foundation: Security Documentation**
+    *   **Type:** Official Vendor Docs
+    *   **Author/Org:** Ethereum Foundation
+    *   **URL:** [https://ethereum.org/en/developers/docs/security/](https://ethereum.org/en/developers/docs/security/)
+    *   **Description:** The official security hub for Ethereum, providing essential documentation on how to build secure dApps and the security assumptions of the Ethereum protocol.
+
+*   **9. SWC Registry (Smart Contract Weakness Classification)**
+    *   **Type:** Vulnerability Database
+    *   **Author/Org:** ConsenSys/Community
+    *   **URL:** [https://swcregistry.io/](https://swcregistry.io/)
+    *   **Description:** An implementation of the Common Weakness Enumeration (CWE) specifically for smart contracts, mapping vulnerabilities to specific code examples and remediation steps.
+
+*   **10. Hyperledger Foundation: Security Documentation**
+    *   **Type:** Official Vendor Docs
+    *   **Author/Org:** Linux Foundation (Hyperledger)
+    *   **URL:** [https://hyperledger.github.io/hyperledger-architecture-vol1/](https://hyperledger.github.io/hyperledger-architecture-vol1/)
+    *   **Description:** Provides architectural and security guidance for enterprise-grade private/permissioned blockchains, focusing on access control, privacy, and node integrity.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

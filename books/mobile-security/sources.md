@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — mobile-security
 
 Domain description: Mobile Security — iOS/Android app security, MDM, mobile threat defense
-Gathered at: 2026-12-29T08:20:50Z
+Gathered at: 2026-12-29T09:07:23Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** Mobile Application Testing Cheat Sheet
-    *   **Type:** Cheat Sheet / Guidance Document
+Here are 10 highly regarded, publicly available resources for mobile security, curated from leading industry organizations.
+
+*   **OWASP Mobile Application Security (MAS)**
+    *   **Type:** Documentation/Framework
     *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Testing_Cheat_Sheet.html
-    *   **Description:** Provides a structured approach to testing mobile applications for common vulnerabilities, including sensitive data storage, network security, and platform-specific risks.
+    *   **URL:** [https://mas.owasp.org/](https://mas.owasp.org/)
+    *   **Description:** The industry-standard resource for mobile app security, providing a comprehensive set of requirements, testing guides, and reverse engineering benchmarks for iOS and Android.
 
-*   **Title:** OWASP Mobile Application Security Verification Standard (MASVS)
-    *   **Type:** Standard / Compliance Framework
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-mobile-security-verification-standard/
-    *   **Description:** A comprehensive standard that defines security requirements for mobile applications, used to verify that an app meets baseline security criteria during development and auditing.
+*   **NIST SP 800-164: Guidelines on Cell Phone and PDA Security**
+    *   **Type:** Technical Guideline
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/164/final](https://csrc.nist.gov/pubs/sp/800/164/final)
+    *   **Description:** Provides foundational guidance for federal agencies and organizations on securing mobile devices, managing risk, and implementing effective security policies.
 
-*   **Title:** OWASP Mobile Security Testing Guide (MSTG)
-    *   **Type:** Technical Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://github.com/OWASP/owasp-mstg
-    *   **Description:** An advanced, step-by-step guide for security professionals to identify vulnerabilities in mobile apps, covering static analysis, dynamic analysis, and network traffic inspection.
+*   **MITRE ATT&CK for Mobile**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/matrices/mobile/](https://attack.mitre.org/matrices/mobile/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, specifically mapped to mobile platforms (iOS and Android).
 
-*   **Title:** NIST Special Publication 800-53 Rev. 5 (Security and Privacy Controls)
-    *   **Type:** Federal Standard / Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** While not mobile-specific, this framework provides the foundational security controls (e.g., boundary protection, access control) that must be adapted to mobile environments to ensure data confidentiality and integrity.
+*   **CIS Apple iOS Benchmarks**
+    *   **Type:** Security Configuration Benchmark
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/benchmark/apple_ios](https://www.cisecurity.org/benchmark/apple_ios)
+    *   **Description:** Best-practice security configuration guides for securing Apple iOS devices, used by enterprises to harden mobile endpoints against common threats.
 
-*   **Title:** CIS Mobile Security Benchmark
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/
-    *   **Description:** Offers recommended hardening configurations for mobile operating systems (Android and iOS) to mitigate common threats, providing a baseline for secure device deployment in enterprise environments.
+*   **Android Security Documentation (Official)**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Google (Android Open Source Project)
+    *   **URL:** [https://source.android.com/docs/security](https://source.android.com/docs/security)
+    *   **Description:** The official source for Android security architecture, platform-level security features, and implementation details for developers and security professionals.
 
-*   **Title:** MITRE ATT&CK Mobile Matrix
-    *   **Type:** Threat Knowledge Base / Tactic & Technique
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/datasets/mobile/
-    *   **Description:** Maps adversary techniques specific to mobile platforms (Android/iOS) into tactics such as Reconnaissance, Initial Access, and Lateral Movement, helping defenders understand how mobile threats operate.
+*   **Apple Platform Security Guide**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Apple
+    *   **URL:** [https://support.apple.com/guide/security/welcome/web](https://support.apple.com/guide/security/welcome/web)
+    *   **Description:** A deep-dive document detailing the security architecture of iOS, iPadOS, and macOS, including hardware security, encryption, and system integrity controls.
 
-*   **Title:** SANS Mobile Security Course / Resources
-    *   **Type:** Educational Content / Whitepaper
+*   **SANS Mobile Device Security Policy Template**
+    *   **Type:** Policy Template
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/information-security/
-    *   **Description:** Provides training and whitepapers focusing on mobile threat intelligence, forensic analysis of mobile devices, and secure mobile application development practices.
+    *   **URL:** [https://www.sans.org/security-resources/policies/](https://www.sans.org/security-resources/policies/)
+    *   **Description:** A ready-to-use policy template designed to help organizations establish legal and operational guardrails for the use of mobile devices in a business environment.
 
-*   **Title:** Apple Security Content Cryptography & Keychain Programming Guide
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Apple Inc.
-    *   **URL:** https://developer.apple.com/documentation/
-    *   **Description:** Official documentation detailing how to securely store secrets, use the Secure Enclave, and implement cryptographic primitives on iOS/iPadOS to prevent data extraction and tampering.
+*   **OWASP Mobile Top 10**
+    *   **Type:** Awareness/Risk Assessment
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-mobile-top-10/](https://owasp.org/www-project-mobile-top-10/)
+    *   **Description:** A categorized list of the ten most critical security risks facing mobile applications, essential for developers and QA teams to prioritize remediation efforts.
 
-*   **Title:** Android Security Best Practices
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Google
-    *   **URL:** https://developer.android.com/security
-    *   **Description:** Google’s official guidelines for building secure Android apps, covering data protection, secure storage, permission management, and mitigating known vulnerabilities like Intent hijacking.
+*   **NIST SP 800-124 Rev. 2: Guidelines for Managing the Security of Mobile Devices in the Enterprise**
+    *   **Type:** Technical Guideline
+    *   **Author/Org:** NIST
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/124/r2/final](https://csrc.nist.gov/pubs/sp/800/124/r2/final)
+    *   **Description:** Provides practical advice on managing and securing mobile devices, focusing on the protection of organizational data across various ownership models (BYOD, COPE).
 
-*   **Title:** NIST SP 800-171 (Protecting Controlled Unclassified Information)
-    *   **Type:** Federal Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/171/r1/final
-    *   **Description:** Defines the minimum security requirements for handling unclassified information, which is critical for mobile devices used in government or defense sectors to prevent data leakage.
+*   **CIS Android Benchmarks**
+    *   **Type:** Security Configuration Benchmark
+    *   **Author/Org:** CIS
+    *   **URL:** [https://www.cisecurity.org/benchmark/google_android](https://www.cisecurity.org/benchmark/google_android)
+    *   **Description:** A consensus-driven set of security configurations for hardening Android devices, covering essential settings to reduce the attack surface for enterprise environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
