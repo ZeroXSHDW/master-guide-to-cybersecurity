@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — mobile-security
 
 Domain description: Mobile Security — iOS/Android app security, MDM, mobile threat defense
-Gathered at: 2026-12-29T04:29:53Z
+Gathered at: 2026-12-29T04:46:25Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-249: Mobile Device Security
-    *   **Type:** Federal Standard / Guide
+Here are 10 publicly available cybersecurity resources focused on **mobile security**, drawn from the organizations you specified:
+
+*   **OWASP Mobile Application Security (MAS)**
+    *   **Type:** Project / Standard & Testing Guide
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://mas.owasp.org/
+    *   **Description:** The industry standard for mobile app security, providing a comprehensive security model (**MASVS**) and a detailed testing guide (**MASTG**) covering both Android and iOS platforms.
+
+*   **NIST SP 800-124 Rev. 2: Guidelines on Managing the Security of Mobile Devices in the Enterprise**
+    *   **Type:** Special Publication / Guideline
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/249/final](https://csrc.nist.gov/pubs/sp/800/249/final)
-    *   **Description:** A guide on securing mobile devices and the associated risks, providing recommendations for organizational mobile device security policies and practices.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-124/rev-2/final
+    *   **Description:** Provides recommendations for central management, securing, and monitoring of **enterprise mobile devices**, including policies for BYOD and corporate-owned devices.
 
-*   **Title:** OWASP Mobile Security Testing Guide (MSTG)
-    *   **Type:** Testing Framework / Guide
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** [https://github.com/OWASP/owasp-mstg](https://github.com/OWASP/owasp-mstg)
-    *   **Description:** A comprehensive resource that helps security teams and mobile app developers secure their applications by providing testing checklists for Android and iOS.
-
-*   **Title:** CIS Mobile Device Baseline
-    *   **Type:** Security Configuration Benchmark
+*   **CIS Controls – Mobile Device Security (Control 3)**
+    *   **Type:** Best Practice Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/benchmark/mobile-device/](https://www.cisecurity.org/benchmark/mobile-device/)
-    *   **Description:** Provides detailed security configuration guidance for mobile operating systems (such as Android and iOS) to reduce attack surfaces and comply with security standards.
+    *   **URL:** https://www.cisecurity.org/controls/v8
+    *   **Description:** Part of the **CIS Controls v8**, this specific control outlines actionable steps to secure mobile devices accessing enterprise data, including MDM usage and endpoint protection.
 
-*   **Title:** MITRE ATT&CK® Mobile
-    *   **Type:** Adversarial Tactics, Techniques, and Common Knowledge
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/mobile/](https://attack.mitre.org/mobile/)
-    *   **Description:** A knowledge base of adversary tactics and techniques observed on mobile platforms, derived from real-world cases and threat intelligence.
+*   **MITRE ATT&CK® Matrix for Mobile**
+    *   **Type:** Threat Intelligence Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/matrices/mobile/
+    *   **Description:** A globally accessible knowledge base of adversary **tactics and techniques** specifically observed against mobile platforms (Android and iOS), used for threat modeling and detection engineering.
 
-*   **Title:** SANS Whitepaper: Mobile Security
-    *   **Type:** Technical Whitepaper
+*   **SANS Reading Room – Mobile Device Security**
+    *   **Type:** Whitepapers / Research Repository
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) *(Search for "Mobile Security" within the directory)*
-    *   **Description:** Offers in-depth technical analysis, threat research, and defensive strategies specific to mobile environments, often covering malware, supply chain, and network threats.
+    *   **URL:** https://www.sans.org/reading-room/ (Search category: "Mobile")
+    *   **Description:** A vast collection of peer-reviewed whitepapers written by SANS students and researchers covering various aspects of **mobile penetration testing**, forensics, and risk management.
 
-*   **Title:** Apple Security Research and Rewards
-    *   **Type:** Vendor Documentation / Program
+*   **Android Security Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Google / Android Open Source Project
+    *   **URL:** https://source.android.com/docs/security
+    *   **Description:** The official technical documentation detailing the **Android security model**, including the application sandbox, hardware-backed keystore, verified boot, and platform-level mitigations.
+
+*   **Apple Platform Security Guide**
+    *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Apple Inc.
-    *   **URL:** [https://www.apple.com/secure-software/security-research-and-rewards/](https://www.apple.com/secure-software/security-research-and-rewards/)
-    *   **Description:** Official documentation detailing Apple's security features, known vulnerabilities, and their vulnerability disclosure program for iOS and other Apple platforms.
+    *   **URL:** https://support.apple.com/guide/security/welcome/web
+    *   **Description:** Comprehensive documentation explaining the built-in security features of **iOS and iPadOS**, covering hardware security, system security, encryption, and app security mechanisms.
 
-*   **Title:** Android Security Bulletins
-    *   **Type:** Vendor Documentation / Release Notes
-    *   **Author/Org:** Google
-    *   **URL:** [https://security.googleblog.com/](https://security.googleblog.com/) and [https://source.android.com/security/bulletin](https://source.android.com/security/bulletin)
-    *   **Description:** Regular security updates and bulletins from Google that disclose vulnerabilities in the Android operating system and provide patch details.
+*   **OWASP Mobile Top 10 Risks**
+    *   **Type:** Awareness Document / Checklist
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-mobile-top-10/
+    *   **Description:** A high-level awareness document listing the most critical **security risks** facing mobile applications, serving as a starting point for developers and security teams.
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Framework
+*   **NIST SP 800-164: Guidelines on Hardware-Rooted Security for Mobile Devices**
+    *   **Type:** Special Publication / Guideline
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** While not mobile-specific, this framework provides a voluntary set of guidelines, best practices, and procedures to manage cybersecurity risk, applicable to mobile device fleets within an organization.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-164/final
+    *   **Description:** Focuses on how **hardware-rooted security** features (like Trusted Execution Environments) can be leveraged to protect sensitive data and operations on mobile devices.
 
-*   **Title:** OWASP Mobile Top 10
-    *   **Type:** Risk List / Awareness
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Top%20Ten.html](https://cheatsheetseries.owasp.org/cheatsheets/Top%20Ten.html) (See Mobile section) or [https://owasp.org/www-project-mobile-top-10/](https://owasp.org/www-project-mobile-top-10/)
-    *   **Description:** A high-level document describing the top ten most critical mobile application security risks, serving as a baseline for developers and testers.
-
-*   **Title:** CIS Controls v8
-    *   **Type:** Framework / Control Set
+*   **CIS Benchmark for Mobile Platforms (iOS / Android)**
+    *   **Type:** Configuration Baseline / Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of cybersecurity actions that organizations can take to protect against threats; many controls directly address mobile device management, data in transit, and endpoint security.
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks
+    *   **Description:** Consensus-based, step-by-step configuration guides for securely setting up **Apple iOS** and **Android** devices, widely used by IT administrators to harden mobile endpoints.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

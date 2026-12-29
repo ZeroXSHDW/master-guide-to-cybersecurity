@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T04:26:38Z
+Gathered at: 2026-12-29T04:37:04Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment**
-    *   **Type:** Framework/Guide
+*   **NIST SP 800-115: Guide to Network Security Testing and Assessment**
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf)
-    *   **Description:** A comprehensive resource that provides guidelines for designing, implementing, and assessing the effectiveness of information security controls, including network security testing methods like scanning and penetration testing.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
+    *   **Description:** Provides guidance on network security testing, including vulnerability assessment, penetration testing, and monitoring, specifically tailored for enterprise networks.
 
-*   **OWASP Top 10 - 2021**
-    *   **Type:** List/Standard
+*   **OWASP Web Security Testing Guide**
+    *   **Type:** Testing Methodology
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** While primarily focused on web applications, it is essential for network security teams to understand the top architectural and logic vulnerabilities (such as Broken Access Control and Cryptographic Failures) that often extend to the network edge.
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** While primarily focused on web applications, this guide provides essential context for securing the network perimeter and underlying infrastructure that supports web services.
 
-*   **CIS Controls v8**
-    *   **Type:** Framework
+*   **CIS Benchmarks: Network Security**
+    *   **Type:** Hardening Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of defensive actions for information security. Includes specific controls related to network infrastructure, such as "Configure Network Infrastructure Devices" and "Establish and Maintain Secure Network Connects."
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
+    *   **Description:** Offers detailed configuration baselines for network devices and firewalls to reduce the attack surface and ensure secure operational standards.
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base/Framework
+*   **MITRE ATT&CK: Network Defense**
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** An adversary tactics and techniques knowledge base based on real-world observations. The "Initial Access" and "Lateral Movement" tactics are critical for understanding and detecting network-based intrusions.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A matrix of adversary tactics and techniques derived from real-world observations, useful for identifying specific network-based intrusion methods and developing detection strategies.
 
-*   **SANS 409A: Network Penetration Testing**
-    *   **Type:** Course/Training
+*   **SANS Networking Security Series**
+    *   **Type:** Training Course
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-courses/network-penetration-testing-sec544/](https://www.sans.org/cyber-security-courses/network-penetration-testing-sec544/) *(Note: Course names change frequently; "Network Penetration Testing" is the relevant subject matter.)*
-    *   **Description:** Educational resources and courses that provide in-depth practical skills for assessing the security of network infrastructure, including firewalls, switches, and routing protocols.
+    *   **URL:** https://www.sans.org/cyber-security-courses/network-security/
+    *   **Description:** In-depth training modules covering network security architecture, defense-in-depth strategies, and incident response for network breaches.
 
-*   **Cisco IOS Security Configuration Guide**
+*   **Cisco Secure Networking Documentation**
     *   **Type:** Vendor Documentation
     *   **Author/Org:** Cisco Systems
-    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security_guide/17-9/17-9-security.html](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security_guide/17-9/17-9-security.html)
-    *   **Description:** Official documentation detailing how to configure access control lists (ACLs), port security, and other security features on Cisco network devices, which form the backbone of many enterprise networks.
+    *   **URL:** https://www.cisco.com/en/us/secure/networking/
+    *   **Description:** Official technical guides and configuration examples for implementing secure networking practices, including firewalls, access control, and encrypted communications on Cisco infrastructure.
 
-*   **NIST Special Publication 800-53: Security and Privacy Controls for Information Systems and Organizations**
-    *   **Type:** Standard
+*   **NIST SP 800-53: Security and Privacy Controls**
+    *   **Type:** Control Catalog
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** Provides a catalog of security controls. The "Boundary Protection" and "System Communications Protection" families contain specific requirements for securing network interfaces and data in transit.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** While a general security catalog, specific control families (such as CM-7 and AC-3) provide the foundational policies and procedures required for securing network boundaries and access.
 
 *   **OWASP Network Security Cheat Sheet**
-    *   **Type:** Cheat Sheet/Resource
+    *   **Type:** Cheat Sheet
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html)
-    *   **Description:** A concise resource for developers and security engineers that outlines common network security misconfigurations and best practices for securing network services.
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html
+    *   **Description:** A concise reference for applying network security controls to web applications, focusing on securing client-side and server-side network interactions.
 
-*   **CIS Benchmark for Linux (Network Configuration Sections)**
-    *   **Type:** Benchmark
+*   **CIS Controls v8: Secure Internet Usage**
+    *   **Type:** Best Practice Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/benchmarks/linux](https://www.cisecurity.org/benchmarks/linux)
-    *   **Description:** While a host benchmark, it includes critical network hardening steps such as disabling unused network protocols, configuring firewall rules (iptables/nftables), and securing network services.
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** The CIS Critical Security Controls provide a prioritized framework for managing cyber-risk, with specific controls dedicated to securing network infrastructure and internet-facing systems.
 
-*   **Fortinet Security Fabric Documentation**
+*   **Microsoft Windows Network Security Documentation**
     *   **Type:** Vendor Documentation
-    *   **Author/Org:** Fortinet
-    *   **URL:** [https://fortinet.github.io/docs/](https://fortinet.github.io/docs/)
-    *   **Description:** Comprehensive official documentation for Fortinet’s network security products (firewalls, switches, SD-WAN), covering best practices for configuring advanced threat protection and network segmentation.
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/windows-server/security/
+    *   **Description:** Official documentation for configuring network security within Windows environments, including firewall management, Secure Boot, and network access protection.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

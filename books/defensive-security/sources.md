@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T04:28:24Z
+Gathered at: 2026-12-29T04:42:40Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
+Here are 10 publicly available cybersecurity resources focused on **defensive security**:
+
 *   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Official Guidance Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
     *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** A voluntary, risk-based framework that helps organizations develop a clear cybersecurity strategy. It focuses on three functions: Govern, Identify, and Protect, and three actions: Detect, Respond, and Recover.
+    *   **Description:** A widely adopted framework providing a taxonomy of high-level cybersecurity outcomes to help organizations manage and reduce cybersecurity risks through core functions like Identify, Protect, Detect, Respond, and Recover.
+
+*   **NIST SP 800-53 Rev. 5**
+    *   **Type:** Special Publication / Guidelines
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** Provides a comprehensive catalog of security and privacy controls for information systems to protect organizational operations, assets, and individuals from diverse threats.
 
 *   **OWASP Top 10**
-    *   **Type:** Educational Resource / Best Practices
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **Type:** Awareness Document / Standard
+    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** An authoritative, regularly updated list of the ten most critical web application security risks. It provides guidance on mitigations for common vulnerabilities such as broken access control, injection, and cryptographic failures.
+    *   **Description:** A standard awareness document representing the most critical security risks to web applications, serving as a foundational guide for developers and defenders to secure their code.
 
-*   **CIS Controls**
-    *   **Type:** Actionable Priorities / Best Practices
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of 18 critical actions for managing cybersecurity risk and preventing the most common breaches. It serves as a "what to do" roadmap for organizations of any size.
-
-*   **MITRE ATT&CK®**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A freely available knowledge base of adversary tactics and techniques observed in the wild. It is used globally to evaluate and improve an organization’s threat-hunting and defensive security posture.
-
-*   **SANS Top 25 Most Dangerous Software Errors**
-    *   **Type:** Research Report / Educational
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-25-software-errors/
-    *   **Description:** A research-based prioritization of the most frequent and impactful software error categories. It helps security teams focus on the types of bugs that lead to the most severe security incidents.
-
-*   **Microsoft Security Response Center**
-    *   **Type:** Vendor Documentation / Threat Intelligence
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://www.microsoft.com/en-us/security
-    *   **Description:** Official documentation and threat intelligence from Microsoft, including details on recent vulnerabilities (Zero-Log), patch guidance, and best practices for securing Microsoft 365 and Windows environments.
-
-*   **Cisco Talos Cyber Threat Intelligence**
-    *   **Type:** Threat Intelligence / Research
-    *   **Author/Org:** Cisco
-    *   **URL:** https://cloud.talosintelligence.com/
-    *   **Description:** A comprehensive hub for Cisco’s threat intelligence, featuring real-time updates on active threats, vulnerability analyses, and defensive recommendations based on global network monitoring.
-
-*   **Qualys VMDR (Vulnerability Management)**
-    *   **Type:** Vendor Documentation / Best Practices
-    *   **Author/Org:** Qualys
-    *   **URL:** https://www.qualys.com/glossary/vulnerability-management/
-    *   **Description:** Provides official guidance on the vulnerability management lifecycle, including scanning strategies, patching priorities, and compliance frameworks, based on Qualys' platform expertise.
-
-*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
-    *   **Type:** Official Guidance / Threat Intelligence
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-    *   **Description:** A dynamic catalog listing vulnerabilities that are known to be actively exploited in the wild. It helps defenders prioritize patching efforts based on real-world threat activity.
-
-*   **OWASP Testing Guide**
-    *   **Type:** Educational Resource / Methodology
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+*   **OWASP Testing Guide (WSTG)**
+    *   **Type:** Guide / Methodology
+    *   **Author/Org:** OWASP
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A detailed, community-maintained guide providing specific test cases, techniques, and tools for conducting comprehensive security testing of web applications and API endpoints.
+    *   **Description:** A comprehensive guide detailing how to test web applications for security vulnerabilities, heavily used by defensive teams to validate application security posture and implement better protections.
+
+*   **CIS Controls v8**
+    *   **Type:** Best Practices / Framework
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** https://www.cisecurity.org/controls/v8
+    *   **Description:** A prioritized set of actions to protect organizations from known cyber attack vectors. It helps defenders focus on the most effective safeguards to prevent the most pervasive attacks.
+
+*   **CIS Benchmarks**
+    *   **Type:** Configuration Guidelines
+    *   **Author/Org:** CIS
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks
+    *   **Description:** Vendor-agnostic, consensus-based configuration guidelines for securely setting up operating systems, middleware, software, and cloud environments to minimize attack surfaces.
+
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Threat Model
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Defensive teams use it to map out threat behaviors, build detection rules, and assess security gaps.
+
+*   **MITRE D3FEND**
+    *   **Type:** Knowledge Graph / Ontology
+    *   **Author/Org:** MITRE
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** A knowledge graph specifically designed for defensive cybersecurity countermeasures. It provides a standardized vocabulary to model, describe, and analyze defensive techniques mapped against offensive tactics.
+
+*   **SANS Reading Room**
+    *   **Type:** Research Papers / Whitepapers
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/reading-room/
+    *   **Description:** A vast, free repository of technical whitepapers and research documents written by security practitioners covering incident response, digital forensics, network defense, and vulnerability management.
+
+*   **Microsoft Security Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/
+    *   **Description:** Comprehensive official documentation covering zero trust architecture, Microsoft Defender configurations, Azure security best practices, and identity protection strategies for enterprise defenders.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
