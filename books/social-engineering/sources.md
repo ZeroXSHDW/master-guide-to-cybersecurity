@@ -1,72 +1,63 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T00:31:58Z
+Gathered at: 2026-12-29T00:59:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on social engineering from the requested organizations.
+Here are 10 publicly available cybersecurity resources focused on social engineering, featuring trusted organizations and vendors:
 
-*   **NIST SP 800-63B, Digital Identity Guidelines: Authentication and Lifecycle Management**
-    *   **Type:** Standard/Guideline
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/63/b/final](https://csrc.nist.gov/pubs/sp/800/63/b/final)
-    *   **Description:** Provides authoritative guidance on identity proofing, authentication, and continuous authentication. While not exclusively about social engineering, it defines the rigorous controls required to mitigate account takeover attacks that often exploit social engineering techniques.
-
-*   **OWASP Top 10 (2021) - Access Control and Security Misconfiguration**
-    *   **Type:** Framework/Top 10 List
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A critical resource for understanding how web application vulnerabilities like broken access control can be exploited. Social engineers often use these vulnerabilities to bypass technical controls and gain unauthorized access.
-
-*   **CIS Controls: Control 14 - Network Monitoring and Defense**
-    *   **Type:** Control Implementation Guide
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** Details sub-controls for detecting and responding to anomalous network traffic. This is essential for identifying social engineering attacks that lead to data exfiltration or command-and-control (C2) communication over the network.
-
-*   **MITRE ATT&CK Technique: Phishing (T1566)**
-    *   **Type:** Knowledge Base/Technique Page
+*   **Title:** NIST Special Publication 800-63B: Digital Identity Guidelines
+    *   **Type:** NIST Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-63b/final
+    *   **Description:** While a broad identity standard, this publication extensively details the threat models and mitigations for social engineering attacks (such as phishing and impersonation) used to bypass authentication protocols.
+*   **Title:** OWASP Social Engineering Guide
+    *   **Type:** Framework / Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** Provides specific guidance on how to secure web applications and users against social engineering vectors, including credential phishing, man-in-the-middle attacks, and session hijacking.
+*   **Title:** CIS Controls 8.0 – Control 12: Manage User Accounts
+    *   **Type:** Security Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** This control specifically focuses on preventing unauthorized access, which inherently includes mitigating social engineering attacks that aim to trick users into disclosing credentials or allowing attackers to compromise accounts.
+*   **Title:** MITRE ATT&CK – T1566: Phishing
+    *   **Type:** Adversarial Tactic / Technique
     *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/techniques/T1566/](https://attack.mitre.org/techniques/T1566/)
-    *   **Description:** The definitive reference on Phishing, the primary vector for initial access in social engineering. It breaks down sub-techniques like Spearphishing Attachment, Link, and Payload, and maps them to real-world adversary usage.
-
-*   **SANS Cybersecurity Workforce Framework**
-    *   **Type:** Framework/Standard
+    *   **URL:** https://attack.mitre.org/techniques/T1566/
+    *   **Description:** A comprehensive resource detailing the various methods attackers use for phishing, including Spearphishing Link, Attachment, and File, along with associated mitigation strategies.
+*   **Title:** SANS SEC505: Securing Web Applications
+    *   **Type:** Training / Course
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-framework/](https://www.sans.org/cyber-security-framework/)
-    *   **Description:** While broader than just social engineering, this framework is crucial for defining the "Security Awareness" and "Incident Response" roles. It helps organizations build the human-centric capabilities necessary to resist and respond to social engineering attacks.
-
-*   **CISA Cybersecurity Best Practices: Phishing**
-    *   **Type:** Best Practices Guide
-    *   **Author/Org:** CISA (Cybersecurity and Infrastructure Security Agency) - *Note: CISA is the US federal agency that operates NIST. While you requested NIST, CISA's public resources are a direct complement and are highly relevant.*
-    *   **URL:** [https://www.cisa.gov/subject/phishing](https://www.cisa.gov/subject/phishing)
-    *   **Description:** A user-friendly resource from a U.S. government agency that provides clear, actionable guidance on recognizing and reporting phishing attempts, which are the most common form of social engineering.
-
-*   **OWASP Cheat Sheet Series: Session Management Cheat Sheet**
-    *   **Type:** Cheat Sheet
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
-    *   **Description:** Social engineers often target session tokens and authentication cookies. This sheet explains the technical controls for secure session management, which is vital for mitigating account hijacking after an initial social engineering success.
-
-*   **MITRE ATT&CK Matrix for SaaS**
-    *   **Type:** Knowledge Base/Matrix
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/matrices/SAAS/](https://attack.mitre.org/matrices/SAAS/)
-    *   **Description:** Maps adversary techniques specific to Software-as-a-Service environments. It highlights how social engineering is used to compromise SaaS applications (like OAuth consent phishing), which is a growing attack vector distinct from traditional web or network attacks.
-
-*   **CIS Controls: Control 5 - Secure Configuration of Enterprise Assets and Software**
-    *   **Type:** Control Implementation Guide
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** Focuses on hardening systems and reducing attack surface. A properly secured and updated environment is more resilient to the consequences of social engineering, as it limits the damage an attacker can do even if they successfully deceive a user.
-
-*   **SANS Read & Play: Social Engineering**
-    *   **Type:** Learning Resource/Webcast Series
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-summit/agenda/](https://www.sans.org/cyber-security-summit/agenda/) (Search for "Social Engineering")
-    *   **Description:** SANS frequently publishes free webcasts and "Read & Play" materials on their Cyber Security Summit. These resources often feature industry experts dissecting real-world social engineering case studies and providing practical defense strategies.
+    *   **URL:** https://www.sans.org/cyber-security-training/courses/sec505-securing-web-applications/
+    *   **Description:** This training course covers various web security vulnerabilities, including social engineering techniques like cross-site request forgery (CSRF) and session fixation that rely on deceiving the user.
+*   **Title:** Microsoft Security Documentation – Preventing Phishing Attacks
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/operations/prevent-phishing-attacks
+    *   **Description:** Provides practical steps for IT administrators to configure Microsoft Defender for Office 365 to detect and block phishing emails, including social engineering variants like spoofing and brand-impersonation.
+*   **Title:** Palo Alto Networks – Understanding and Mitigating Social Engineering
+    *   **Type:** Blog / Whitepaper
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** https://security.paloaltonetworks.com/understanding-and-mitigating-social-engineering
+    *   **Description:** Explains the psychology behind social engineering attacks and provides a multi-layered defense strategy using Palo Alto Networks' security platforms to detect and prevent these threats.
+*   **Title:** CrowdStrike – The State of Phishing: 2023 Phishing Report
+    *   **Type:** Report
+    *   **Author/Org:** CrowdStrike
+    *   **URL:** https://www.crowdstrike.com/resources/reports/the-state-of-phishing-2023-report/
+    *   **Description:** Analyzes the current landscape of phishing attacks, highlighting how social engineering tactics are evolving to evade detection, and offers insights into the most common attack vectors.
+*   **Title:** Fortinet – Security Research: Social Engineering Attacks
+    *   **Type:** Security Research
+    *   **Author/Org:** Fortinet
+    *   **URL:** https://www.fortinet.com/blog/fortiguard/understanding-social-engineering-attacks.html
+    *   **Description:** Details how Fortinet's FortiGuard Labs analyzes social engineering campaigns, including the use of AI to craft convincing phishing messages, and how to protect against them.
+*   **Title:** IBM Security – The Psychology of Social Engineering
+    *   **Type:** Article / Whitepaper
+    *   **Author/Org:** IBM
+    *   **URL:** https://www.ibm.com/think/topics/social-engineering
+    *   **Description:** Explores the psychological principles attackers exploit in social engineering, such as urgency, authority, and reciprocity, and outlines corporate training programs to build user resilience against these tactics.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

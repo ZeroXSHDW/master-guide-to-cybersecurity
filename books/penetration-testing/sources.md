@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T00:41:21Z
+Gathered at: 2026-12-29T00:56:23Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-115: Technical Guide to Information Security Testing and Assessment
-    *   **Type:** Standard/Guide
+*   **Title:** NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment
+    *   **Type:** Official Government Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/r1/upd1/final
-    *   **Description:** The primary US government standard defining the scope, methodology, and controls for conducting information security testing and assessments, including penetration testing.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-115/revision/final
+    *   **Description:** Provides a comprehensive framework for security testing, including penetration testing standards, to ensure consistent and effective evaluation of information systems.
 
-*   **Title:** OWASP Testing Guide
-    *   **Type:** Methodology/Guide
+*   **Title:** OWASP Top 10: A Risk-Based Classification of Web Application Security Risks
+    *   **Type:** Industry Standard/Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A comprehensive resource for web application security testing that outlines the goals, objectives, and specific test cases for various web security risks.
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The preeminent risk-based technical content list of the most critical web application security risks, serving as a baseline for web penetration testing.
 
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base/Matrix
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible matrix of adversary tactics and techniques, widely used by penetration testers to structure their testing activities and map findings to real-world attack patterns.
-
-*   **Title:** CIS Benchmarks
-    *   **Type:** Configuration Guidelines
+*   **Title:** CIS Controls v8
+    *   **Type:** Implementation Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
-    *   **Description:** Rigorous and tested security configuration baselines for operating systems, cloud platforms, and applications, used to identify and remediate security misconfigurations.
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** A set of concrete, actionable cybersecurity controls used as a foundation for building a defense-in-depth approach to cybersecurity, useful for mapping test results to business objectives.
 
-*   **Title:** SANS Penetration Testing Course (SEC504) Overview
-    *   **Type:** Educational Resource/Documentation
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/penetration-testing/
-    *   **Description:** Official documentation and overview for the industry-standard "Penetration Testing, Analysis, and Response" course, detailing core concepts, tools, and methodologies used in professional engagements.
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base/Taxonomy
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations, widely used by red teams to structure penetration test reports and map test activities to known threats.
 
-*   **Title:** Burp Suite User Guide
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** PortSwigger
-    *   **URL:** https://portswigger.net/burp/documentation/burpsuite/pro/
-    *   **Description:** The official manual for Burp Suite Pro, detailing the usage of its proxy, scanner, and advanced plugins, which are essential tools for web application penetration testing.
+*   **Title:** SANS Whitepaper: Best Practices for Penetration Testing
+    *   **Type:** Whitepaper
+    *   **Author/Org:** SANS Research
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** Provides expert guidance on the methodology, scope, and execution of penetration tests, covering both technical procedures and administrative best practices.
 
-*   **Title:** Nmap Scripting Engine (NSE) Documentation
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Nmap Project
-    *   **URL:** https://nmap.org/book/nse.html
-    *   **Description:** Detailed reference for Nmap's scripting engine, covering how to use and write custom scripts for automated network discovery, service enumeration, and vulnerability scanning.
+*   **Title:** Microsoft Security Operations Guide
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/
+    *   **Description:** Official documentation detailing Microsoft's security features, including guidance on threat hunting and defensive controls, which helps testers understand the environment they are testing against.
 
-*   **Title:** Metasploit Framework Documentation
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Rapid7
-    *   **URL:** https://docs.rapid7.com/metasploit/
-    *   **Description:** The official user guide for the Metasploit Framework, providing instructions on using its console and web interface for exploit development and penetration testing operations.
+*   **Title:** IBM Security Intelligence Report
+    *   **Type:** Report
+    *   **Author/Org:** IBM Security
+    *   **URL:** https://www.ibm.com/security/daily-threat-report
+    *   **Description:** Provides insights into prevalent threat vectors and vulnerability exploitation trends, helping penetration testers prioritize findings based on current threat landscape intelligence.
 
-*   **Title:** OWASP Web Security Testing Guide - Chapter 15: Mobile Application Testing
-    *   **Type:** Guide Section
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/v42/en/15.html
-    *   **Description:** A specific chapter of the OWASP WSTG dedicated to the unique challenges and techniques of testing mobile applications, including API testing and platform-specific issues.
+*   **Title:** CVE (Common Vulnerabilities and Exposures) Dictionary
+    *   **Type:** Database
+    *   **Author/Org:** MITRE (Managed by CNA)
+    *   **URL:** https://cve.mitre.org/
+    *   **Description:** The standard for publicly disclosed Common Vulnerabilities and Exposures, essential for referencing specific vulnerabilities discovered during a penetration test.
 
 *   **Title:** NIST SP 800-53: Security and Privacy Controls
-    *   **Type:** Control Catalog
+    *   **Type:** Official Government Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** A catalog of security and privacy controls that penetration testers can use to map identified vulnerabilities and misconfigurations to specific organizational security requirements.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/revision/5
+    *   **Description:** A catalog of security controls for information systems, often used to validate that penetration test findings align with regulatory and compliance requirements.
+
+*   **Title:** Apache Security Advisory
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** The Apache Software Foundation
+    *   **URL:** https://www.apache.org/security/
+    *   **Description:** Official security bulletins and advisories for Apache projects, critical for assessing the security posture of servers and web applications during penetration tests.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
