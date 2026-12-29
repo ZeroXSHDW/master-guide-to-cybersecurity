@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T01:50:52Z
+Gathered at: 2026-12-29T02:14:31Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST SP 800-115: Technical Guide to Information System Security Testing and Assessment
-    *   **Type:** Standard/Guide
+*   **Title:** NIST Framework (CSF)
+    *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-115.pdf
-    *   **Description:** A comprehensive framework for conducting security assessments, including vulnerability scans, penetration tests, and threat assessments, specifically tailored for network and information system security.
+    *   **URL:** https://www.nist.gov/itl/executive-order-13636-improving-cybersecurity/nist-cybersecurity-framework
+    *   **Description:** A voluntary framework that provides a high-level policy view of cybersecurity risk management and is widely used as a baseline for assessing and improving network security posture.
 
-*   **Title:** OWASP Top 10: 2021
-    *   **Type:** Industry Consensus List
+*   **Title:** OWASP Web Security Testing Guide (WSTG)
+    *   **Type:** Guideline
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/en/
-    *   **Description:** While focused on web applications, it includes critical network-layer and input validation vulnerabilities (like Broken Access Control and Cryptographic Failures) that are essential for network security engineers to understand and mitigate.
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A comprehensive resource for performing security tests on web applications and APIs, detailing methodologies and tools to identify vulnerabilities that can impact network integrity.
 
-*   **Title:** CIS Benchmark: Cisco IOS / IOS XE
-    *   **Type:** Security Configuration Benchmark
+*   **Title:** CIS Network Security Controls (NCC)
+    *   **Type:** Control Set
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/cisco_ios/
-    *   **Description:** A detailed set of best-practice configurations for Cisco IOS devices to reduce vulnerability exposure and secure network infrastructure components against common attacks.
+    *   **URL:** https://www.cis.org/benchmarks
+    *   **Description:** A prioritized set of 218 security measures (controls) to help organizations build a robust cybersecurity program, focusing specifically on network infrastructure and device configuration.
 
-*   **Title:** MITRE ATT&CK® Framework
-    *   **Type:** Knowledge Base/Tactic & Technique Library
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics, techniques, and observable behaviors used by adversaries to compromise networks, useful for threat modeling and detection engineering.
+    *   **Description:** An organized knowledge base of adversary tactics and techniques based on real-world observations, useful for understanding how attackers move through networks to target and exploit systems.
 
-*   **Title:** SANS Cybersecurity Skills Framework
-    *   **Type:** Framework/Reference
+*   **Title:** SANS Cybersecurity Curriculum & Tools
+    *   **Type:** Education/Tooling
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cybersecurity-skills-framework/
-    *   **Description:** Defines critical cybersecurity capabilities and roles, providing a structured approach for organizations to build and evaluate their network security workforce and skill sets.
+    *   **URL:** https://www.sans.edu/
+    *   **Description:** Offers structured learning paths, hands-on labs, and access to specialized software for network monitoring and incident response, serving as a hub for advanced security professional development.
 
-*   **Title:** IETF RFC 793: Transmission Control Protocol
-    *   **Type:** Internet Standard/Protocol Documentation
-    *   **Author/Org:** Internet Engineering Task Force (IETF) / Official Vendor Docs
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc793
-    *   **Description:** The foundational document for TCP, providing essential technical details necessary for deep packet inspection, firewall rule creation, and network protocol analysis.
-
-*   **Title:** Cisco Security Advisories and Product Documentation
-    *   **Type:** Vendor Documentation/Advisories
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/site/us/en/products/security/index.html
-    *   **Description:** Official vendor resources including security advisories, software releases, and configuration guides for Cisco networking and security appliances, crucial for patch management and vulnerability response.
-
-*   **Title:** NIST SP 800-53 Revision 5: Security and Privacy Controls
-    *   **Type:** Standard/Control Catalog
+*   **Title:** NIST SP 800-53: Security and Privacy Controls
+    *   **Type:** Specification
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** A catalog of security and privacy controls for federal information systems, including specific network protection, system boundary protection, and data boundary controls.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A catalog of security and privacy controls for federal systems, providing detailed guidelines on implementing specific network access controls, auditing, and boundary protection measures.
 
-*   **Title:** OWASP ASVS: Application Security Verification Standard
-    *   **Type:** Standard
+*   **Title:** OWASP Top 10
+    *   **Type:** List
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** Provides a baseline of security requirements for web applications that integrates with network security by defining how applications should secure their communication channels and data handling.
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** A regularly updated, highly regarded document detailing the ten most critical web application security risks, helping developers and security teams prioritize network and application-level defenses.
 
-*   **Title:** CIS Benchmark: Linux
-    *   **Type:** Security Configuration Benchmark
+*   **Title:** CIS Hardening Guides for Routers and Switches
+    *   **Type:** Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/linux/
-    *   **Description:** Hardening guidelines for Linux operating systems, which are frequently used for network appliances, firewalls, and server infrastructure, helping to secure the host layer of network security.
+    *   **URL:** https://www.cis.org/resources/cis-benchmarks
+    *   **Description:** Specific configuration templates and best practices for hardening network devices from major vendors, ensuring that the underlying infrastructure maintains secure default settings.
+
+*   **Title:** Cisco Security Documentation
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** https://www.cisco.com/c/dam/en/us/td/docs/security.html
+    *   **Description:** Official technical manuals, configuration guides, and threat reports for Cisco’s network security appliances and platforms, essential for deploying enterprise-grade network segmentation and monitoring.
+
+*   **Title:** NIST Special Publication 800-204: Threat and Vulnerability Management for Network Security
+    *   **Type:** Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-204/2023-04-21
+    *   **Description:** A specialized NIST document focusing on the systematic identification and mitigation of threats and vulnerabilities within network environments, complementing the broader NIST framework.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -88,8 +88,8 @@ class CompileCoverageTests(unittest.TestCase):
             lines = []
             for i in range(10):
                 lines.append(f"*   **Resource {i}**\n")
-                lines.append(f"    *   **Type:** Guide\n")
-                lines.append(f"    *   **Author/Org:** Example Org\n")
+                lines.append("    *   **Type:** Guide\n")
+                lines.append("    *   **Author/Org:** Example Org\n")
                 lines.append(f"    *   **URL:** https://example.com/{i}\n")
                 lines.append(f"    *   **Description:** Test resource {i}\n")
             with open(path, "w") as f:

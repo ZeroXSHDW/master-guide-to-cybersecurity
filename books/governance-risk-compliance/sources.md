@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T01:55:12Z
+Gathered at: 2026-12-29T02:15:53Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for governance, risk, and compliance (GRC), focusing on the requested frameworks and organizations:
-
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+*   **NIST Cybersecurity Framework (CSF) 2.0**
     *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/programs-projects/cybersecurity-framework](https://www.nist.gov/programs-projects/cybersecurity-framework)
-    *   **Description:** A voluntary framework to improve cybersecurity for organizations of all sizes and in all sectors, providing high-level guidance on managing cybersecurity risk.
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary framework of cybersecurity best practices designed to improve security, reduce cybersecurity risk, and provide a common approach for managing and mitigating cyber risks.
 
-*   **Title:** NIST Privacy Framework 1.0
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/privacy-framework](https://www.nist.gov/privacy-framework)
-    *   **Description:** Provides a voluntary approach to managing privacy risk, helping organizations build trust in their products, services, and infrastructure while respecting individuals’ rights to privacy.
-
-*   **Title:** CIS Controls v8
-    *   **Type:** Best Practices Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** An information technology and cybersecurity framework and set of actionable security controls that can be implemented in a prioritized order to achieve optimal protection against the most common security breaches.
-
-*   **Title:** OWASP Top 10
-    *   **Type:** Standard/Guidance
+*   **OWASP Top 10**
+    *   **Type:** Document/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A widely recognized standard and checklist representing a consensus about the most critical security risks to web applications, essential for compliance with secure coding standards.
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** An authoritative, consensus-driven listing of the most critical web application security risks, serving as a baseline for security assessments and development standards.
 
-*   **Title:** MITRE ATT&CK®
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible source of information on adversary tactics and techniques, used to help organizations identify the threats they are facing, improve detection, and drive compliance with threat intelligence standards.
-
-*   **Title:** SANS GRC Frameworks Whitepaper
-    *   **Type:** Whitepaper
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Search for "GRC" to find specific titles like "The Role of GRC in Modern Cybersecurity")
-    *   **Description:** SANS provides numerous public whitepapers detailing the intersection of technical security and business governance, offering insights on aligning risk management with regulatory requirements.
-
-*   **Title:** ISO/IEC 27001:2022 (Control Descriptions)
-    *   **Type:** Standard (Public Guidance)
-    *   **Author/Org:** ISO/IEC JTC 1/SC 27
-    *   **URL:** [https://www.iso.org/standard/82893.html](https://www.iso.org/standard/82893.html) (Public info; detailed control mappings often found in CISA's "GRC Handbook")
-    *   **Description:** While the full standard is paid, CISA and other agencies publish public handbooks mapping NIST 800-53 to ISO 27001 controls, which is critical for cross-framework compliance.
-
-*   **Title:** CIS Benchmark for Docker (Example Vendor/Tool Benchmark)
-    *   **Type:** Benchmark
+*   **CIS Controls Version 8**
+    *   **Type:** Framework/Controls
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** CIS provides free, downloadable benchmarks for common platforms (like Docker, Kubernetes, AWS) that define a secure baseline configuration, supporting compliance with infrastructure security policies.
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A set of specific, prioritized information security actions that help organizations reduce their risk exposure and improve their overall security posture through practical implementation guidance.
 
-*   **Title:** SANS Cybersecurity & GRC Glossary
-    *   **Type:** Reference
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-glossary/](https://www.sans.org/cyber-glossary/)
-    *   **Description:** A comprehensive public resource defining key GRC and cybersecurity terms, helping teams align language across technical and business stakeholders for better audit readiness.
-
-*   **Title:** MITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems)
-    *   **Type:** Knowledge Base
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base/Framework
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://atlas.mitre.org/](https://atlas.mitre.org/)
-    *   **Description:** A matrix of tactics and techniques that adversaries may use to exploit AI/ML systems, increasingly relevant for governance of emerging technologies and compliance with AI risk management standards.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to describe and operationalize the threat landscape for detection and response.
+
+*   **SANS Cyber Kill Chain**
+    *   **Type:** Model/Methodology
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-kill-chain/
+    *   **Description:** A conceptual framework that describes the stages of cyber operations from initial reconnaissance through to goal accomplishment, allowing defenders to identify and disrupt attacks at various stages.
+
+*   **NIST SP 800-53 (Security and Privacy Controls)**
+    *   **Type:** Guide/Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
+    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems, providing a foundation for developing and implementing security programs across diverse environments.
+
+*   **CIS Benchmarks**
+    *   **Type:** Configuration Guidelines
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks
+    *   **Description:** Security configuration guidelines for common technologies, platforms, and operating systems that help reduce the attack surface and improve the security posture of deployed systems.
+
+*   **OWASP ASVS (Application Security Verification Standard)**
+    *   **Type:** Standard/Verification
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://github.com/OWASP/ASVS
+    *   **Description:** A comprehensive and prescriptive security standard and checklist for building and verifying the security of web applications, designed to help developers, architects, and auditors verify application security.
+
+*   **MITRE D3FEND**
+    *   **Type:** Knowledge Base/Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** A matrix of techniques used to defend against adversary behavior, helping defenders design and implement security controls by mapping defenses to specific offensive tactics and techniques.
+
+*   **Microsoft Secure Baseline Documentation**
+    *   **Type:** Vendor Documentation/Configuration
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/defender-cloud/secure-baseline
+    *   **Description:** Official guidance from Microsoft that defines a specific set of security settings intended to secure Windows environments by default, aligning with industry best practices for threat protection and data integrity.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

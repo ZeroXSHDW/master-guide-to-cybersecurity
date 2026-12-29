@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T01:55:51Z
+Gathered at: 2026-12-29T02:16:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-- **Title:** NIST Special Publication 800-207: Zero Trust Architecture  
-  **Type:** Framework/Standard  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf  
-  **Description:** While not blockchain-specific, this foundational NIST document provides principles for zero trust security models that are critical for securing decentralized applications (dApps) and blockchain infrastructure by assuming breach and verifying all access requests.
+Here are 10 publicly available cybersecurity resources for blockchain security, focusing on the requested organizations and official vendor documentation.
 
-- **Title:** OWASP Web Security Testing Guide  
-  **Type:** Guide/Framework  
-  **Author/Org:** Open Web Application Security Project (OWASP)  
-  **URL:** https://owasp.org/www-project-web-security-testing-guide/  
-  **Description:** Although focused on web applications, many blockchain projects use frontend web interfaces or RPC endpoints. This guide helps testers identify common vulnerabilities in the user-facing layers of blockchain ecosystems.
+*   **Title:** NIST SP 800-151: Application of the Secure Development Lifecycle (SDL) to Secure Cryptographic Module Development
+    *   **Type:** Standard/Guideline
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-151/final
+    *   **Short Description:** While not exclusively for blockchain, this NIST publication provides critical guidance on secure development lifecycles for cryptographic modules, which is foundational for securing blockchain nodes, wallets, and consensus mechanisms.
 
-- **Title:** CIS Controls v8  
-  **Type:** Baseline/Standard  
-  **Author/Org:** Center for Internet Security (CIS)  
-  **URL:** https://www.cisecurity.org/controls  
-  **Description:** Provides prioritized cyber defense actions that can be adapted to secure the node operators, development environments, and key management systems associated with blockchain projects.
+*   **Title:** OWASP Blockchain Security Project
+    *   **Type:** Documentation/Project Page
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-blockchain-security/
+    *   **Short Description:** The official OWASP resource hub for blockchain security. It includes links to the OWASP Smart Contract Top 10 vulnerabilities, cheat sheets, and guidelines for securing decentralized applications (dApps).
 
-- **Title:** MITRE ATT&CK® Framework  
-  **Type:** Knowledge Base/Adversarial Tactics  
-  **Author/Org:** MITRE Corporation  
-  **URL:** https://attack.mitre.org/  
-  **Description:** Offers a matrix of adversary tactics and techniques. Security teams can use this to model threats against blockchain infrastructure, such as supply chain attacks on smart contracts or social engineering against key holders.
+*   **Title:** OWASP Smart Contract Top 10
+    *   **Type:** List/Best Practice
+    *   **Author/Org:** OWASP Smart Contract Security Initiative
+    *   **URL:** https://owasp.org/www-project-smart-contract-security/
+    *   **Short Description:** A curated list of the ten most critical security risks and vulnerabilities associated with smart contracts, including Reentrancy, Arbitrary Jump, and Integer Overflow/Underflow, providing mitigation strategies for developers.
 
-- **Title:** SANS SEC555: Blockchain Security  
-  **Type:** Training Course  
-  **Author/Org:** SANS Institute  
-  **URL:** https://www.sans.org/cyber-security-courses/blockchain-security/  
-  **Description:** A specialized course covering the cryptographic foundations, consensus mechanisms, and security vulnerabilities specific to blockchain and distributed ledger technologies, including smart contract auditing.
+*   **Title:** CIS Benchmarks: Kubernetes (Relevant for Blockchain Node Management)
+    *   **Type:** Benchmark/Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks
+    *   **Short Description:** Many blockchain infrastructure components (like mining pools, node operators, or dApps) run on Kubernetes. CIS provides hardening benchmarks for Kubernetes, which indirectly secures the blockchain ecosystem's infrastructure layer.
 
-- **Title:** Ethereum Smart Contract Best Practices  
-  **Type:** Documentation  
-  **Author/Org:** Ethereum Foundation  
-  **URL:** https://docs.ethereum.org/en/smart-contracts/how-to-contract-best-practices/  
-  **Description:** Official vendor documentation providing guidelines on writing secure smart contracts, covering common pitfalls like reentrancy, integer overflows, and improper external calls.
+*   **Title:** MITRE ATT&CK™ Crypto: Ransomware and Cryptocurrency
+    *   **Type:** Framework/Mitigation Guide
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Short Description:** MITRE ATT&CK includes techniques related to cryptocurrency use in ransomware and financial theft. It helps security teams understand how blockchain technologies are misused by threat actors and provides mappings to detect and mitigate these specific attack vectors.
 
-- **Title:** Hyperledger Fabric Security Model  
-  **Type:** Documentation  
-  **Author/Org:** The Linux Foundation / Hyperledger Project  
-  **URL:** https://hyperledger.github.io/fabric/docs/concepts/security/  
-  **Description:** Official documentation detailing the cryptographic security model for the Hyperledger Fabric permissioned blockchain, including identity management, TLS, and access control.
+*   **Title:** SANS Blockchain Security: Key Challenges and Opportunities
+    *   **Type:** White Paper/Article Series
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/blockchain/
+    *   **Short Description:** SANS provides extensive educational content, webinars, and white papers on blockchain security, covering topics such as consensus algorithm vulnerabilities, smart contract auditing, and the intersection of traditional IT security with distributed ledgers.
 
-- **Title:** NIST Special Publication 800-57 Part 1: Recommendation for Key Management  
-  **Type:** Recommendation/Standard  
-  **Author/Org:** National Institute of Standards and Technology (NIST)  
-  **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1.pdf  
-  **Description:** Crucial for blockchain security as it provides guidelines for the generation, distribution, storage, and destruction of cryptographic keys, which are the cornerstone of blockchain asset ownership.
+*   **Title:** Ethereum Security Guidelines
+    *   **Type:** Official Documentation
+    *   **Author/Org:** Ethereum Foundation
+    *   **URL:** https://ethereum.org/en/developers/docs/security/
+    *   **Short Description:** Official guidelines for Ethereum developers covering common vulnerabilities, safe development practices, and audit recommendations for smart contracts on the Ethereum blockchain.
 
-- **Title:** OWASP Blockchain Web Application Security  
-  **Type:** Project/Report  
-  **Author/Org:** Open Web Application Security Project (OWASP)  
-  **URL:** https://owasp.org/www-project-blockchain/  
-  **Description:** An OWASP project dedicated to identifying and addressing security threats specific to blockchain web applications, including front-end vulnerabilities and API security issues.
+*   **Title:** Solana Security Guide
+    *   **Type:** Official Documentation
+    *   **Author/Org:** Solana Foundation
+    *   **URL:** https://docs.solana.com/security
+    *   **Short Description:** Provides specific security best practices, threat modeling advice, and incident response protocols for developers building on the Solana blockchain, addressing unique architectural risks.
 
-- **Title:** Cisco Digital Trust Principles  
-  **Type:** Whitepaper/Principles  
-  **Author/Org:** Cisco  
-  **URL:** https://www.cisco.com/c/dam/en/us/td/docs/security/digital-trust/cisco-digital-trust-principles.pdf  
-  **Description:** A vendor document outlining Cisco's approach to building trust in digital identities, which aligns with blockchain's use case for decentralized identity and trustless transaction verification.
+*   **Title:** Chainalysis Blockchain Security Report
+    *   **Type:** Research Report/Analysis
+    *   **Author/Org:** Chainalysis
+    *   **URL:** https://www.chainalysis.com/reports/
+    *   **Short Description:** While a vendor, Chainalysis is a leading blockchain intelligence provider. Their publicly available reports often analyze security incidents, exploit patterns, and compliance challenges across major blockchains, offering data-driven insights into emerging threats.
+
+*   **Title:** Web3 Security Whitepaper
+    *   **Type:** Vendor Technical Guide
+    *   **Author/Org:** CertiK (Vendor) / or similar auditing firms like QuantStamp
+    *   **URL:** https://www.certik.com/whitepapers (Example; specific links may vary)
+    *   **Short Description:** Leading blockchain security auditing firms publish detailed whitepapers on common smart contract exploits, zero-knowledge proof vulnerabilities, and DeFi protocol risks. These provide deep technical dives into mitigation strategies beyond general best practices.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
