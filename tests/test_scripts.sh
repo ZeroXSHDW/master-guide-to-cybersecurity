@@ -33,6 +33,19 @@ for script in gather-books.sh compile-master.sh loop-runner.sh start-opencode.sh
 done
 
 echo ""
+echo "=== Python Script Syntax ==="
+if python3 -m py_compile "$PROJECT_DIR/src/gather.py" "$PROJECT_DIR/src/compile.py" 2>/dev/null; then
+  pass "src/gather.py and src/compile.py compile"
+else
+  fail "Python script syntax error"
+fi
+
+echo ""
+echo "=== Python Logic Constants ==="
+grep -q 'MAX_RETRIES = 5' "$PROJECT_DIR/src/gather.py" && pass "gather.py uses 5 retries" || fail "gather.py retry count unexpected"
+grep -q 'REVIEW_THRESHOLD = 12000' "$PROJECT_DIR/src/compile.py" && pass "compile.py uses 12000-char review threshold" || fail "compile.py review threshold unexpected"
+
+echo ""
 echo "=== JSON Validation ==="
 python3 -c "import json; json.load(open('$PROJECT_DIR/opencode-session.json'))" 2>/dev/null && pass "opencode-session.json valid JSON" || fail "opencode-session.json invalid JSON"
 

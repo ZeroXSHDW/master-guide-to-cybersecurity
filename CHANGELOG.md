@@ -8,6 +8,7 @@ All notable changes to the Master Guide to Cybersecurity project.
 - Python implementations (`src/gather.py`, `src/compile.py`) with parity to the bash loop: 5 retries, source-list validation, non-destructive placeholders, size-aware review, `compiled/review-log.md`, and `REVIEW_TIMEOUT`
 - Makefile targets: `py-check`, `test`, and `shellcheck`; `clean` now removes `compiled/review-log.md`
 - Robust handling of `RemoteDisconnected`/connection errors in Python chat clients
+- Default FreeLLMAPI base URL corrected to the working `127.0.0.1:3002/v1`; smoke tests now cover Python syntax and loop constants
 
 ### Fixed
 - `gather.py` crashed on `RemoteDisconnected` instead of retrying; now catches `http.client.HTTPException` and connection/timeout errors

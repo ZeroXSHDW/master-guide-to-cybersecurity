@@ -12,7 +12,7 @@
 #
 # Env (sourced from loop/freellmapi.env if present):
 #   FREELLM_API_KEY       FreeLLMAPI API key
-#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3001/v1)
+#   FREELLM_API_BASE_URL  FreeLLMAPI base URL (default http://127.0.0.1:3002/v1)
 #   GITHUB_REPO           GitHub repo (default ZeroXSHDW/master-guide-to-cybersecurity)
 #   GITHUB_BRANCH         GitHub branch (default main)
 set -uo pipefail
@@ -27,7 +27,7 @@ if [ -f "$ENV_FILE" ]; then
   set +a
 fi
 
-API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3001/v1}"
+API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 INTERVAL="${LOOP_INTERVAL:-300}"
 MAX_ITER="${LOOP_MAX_ITERATIONS:--1}"

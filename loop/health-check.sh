@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# shellcheck disable=SC1090,SC1091,SC2012
 # health-check.sh — Health check for the cybersecurity master guide project.
 #
 # Verifies: FreeLLMAPI availability, project structure, git status, compiled guide.
@@ -14,10 +15,13 @@ JSON_MODE=0
 [ "${1:-}" = "--json" ] && JSON_MODE=1
 
 if [ -f "$ENV_FILE" ]; then
-  set -a; source "$ENV_FILE"; set +a
+  set -a
+  # shellcheck source=loop/freellmapi.env
+  source "$ENV_FILE"
+  set +a
 fi
 
-API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3001/v1}"
+API_BASE="${FREELLM_API_BASE_URL:-http://127.0.0.1:3002/v1}"
 API_KEY="${FREELLM_API_KEY:-}"
 
 # Check FreeLLMAPI
@@ -27,6 +31,7 @@ if curl -sf "$API_BASE/models" -H "Authorization: Bearer $API_KEY" >/dev/null 2>
 fi
 
 # Check project structure
+# shellcheck disable=SC2012
 source_count=$(ls "$PROJECT_DIR"/books/*/sources.md 2>/dev/null | wc -l)
 compiled_exists="no"
 [ -f "$PROJECT_DIR/compiled/master-guide.md" ] && compiled_exists="yes"
