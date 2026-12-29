@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — zero-trust
 
 Domain description: Zero Trust Architecture — identity-centric perimeter, microsegmentation, continuous verification
-Gathered at: 2026-12-29T02:52:25Z
+Gathered at: 2026-12-29T03:03:01Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** SP 800-207: Zero Trust Architecture
-    *   **Type:** Special Publication (NIST)
+Here are 10 publicly available cybersecurity resources focused on zero-trust, including details on their type, author, and relevance:
+
+*   **NIST SP 800-207: Zero Trust Architecture**
+    *   **Type:** Government Standard/White Paper
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-207/final
-    *   **Description:** The foundational document that defines the principles, components, and requirements for Zero Trust Architecture (ZTA), serving as the primary reference for implementing ZT in the U.S. federal government and private sector.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf
+    *   **Description:** The foundational U.S. government framework for zero-trust architecture, defining principles, concepts, and components for building and implementing zero-trust strategies in enterprise environments.
 
-*   **Title:** Application Security Verification Standard (ASVS) 5.0
-    *   **Type:** Standard
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** Provides a detailed list of best practices and requirements for developing secure web applications, which is a critical component of Zero Trust’s “verify explicitly” and “least privilege” principles regarding application boundaries.
-
-*   **Title:** CIS Controls: Implementing Zero Trust Principles
-    *   **Type:** Implementation Guide/Documentation
+*   **CIS Zero Trust Implementation Guide**
+    *   **Type:** Industry Best Practice Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** The CIS Controls provide a prioritized framework for security outcomes. While not a single "Zero Trust" document, the CIS Zero Trust White Paper and Control 4 (Secure Data) and Control 5 (Account Management) are essential for operationalizing ZT concepts. *Note: CIS often publishes specific ZT guidance on their blog/whitepaper hub.*
+    *   **URL:** https://www.cisecurity.org/zero-trust
+    *   **Description:** A practical, step-by-step guide for organizations to adopt a zero-trust security model, focusing on user, device, and network segmentation to minimize lateral movement by attackers.
 
-*   **Title:** MITRE ATT&CK® Enterprise Matrix
-    *   **Type:** Framework/Tactic
+*   **OWASP Zero Trust Web Application Design (ZTWAD)**
+    *   **Type:** Application Security Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-zero-trust-web-application-design/
+    *   **Description:** Focuses specifically on applying zero-trust principles to web application development, providing guidance on securing microservices, APIs, and data access within web architectures.
+
+*   **MITRE ATT&CK® Matrix for Enterprise**
+    *   **Type:** Threat Intelligence/Tactic Framework
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/matrices/enterprise/
-    *   **Description:** While primarily a threat model, it is crucial for Zero Trust "continuous verification" and monitoring. It helps organizations understand how adversaries move laterally (a key risk ZT mitigates) and where network segmentation and identity controls should be applied.
+    *   **Description:** While not exclusive to zero-trust, this framework is essential for understanding how attackers operate (TTPs). It helps organizations identify gaps in their zero-trust implementations by mapping defenses against known adversary techniques.
 
-*   **Title:** SANS Reading Room: Zero Trust Networking
-    *   **Type:** Training/Reading Room Articles
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-room/whitepapers/zero-trust/
-    *   **Description:** Offers expert-authored whitepapers and briefs on implementing Zero Trust, covering topics like micro-segmentation, identity-based access, and the evolution from perimeter-based security to ZT.
+*   **SANS Institute: Zero Trust Security**
+    *   **Type:** Educational Content/Research Papers
+    *   **Author/Org:** SANS Technology Institute
+    *   **URL:** https://www.sans.org/info-papers/?category=zero-trust
+    *   **Description:** A collection of white papers, webinars, and articles discussing the evolution of zero-trust, case studies, and the technical challenges of moving from perimeter-based to identity-centric security models.
 
-*   **Title:** Cloud Security White Paper: Zero Trust in the Cloud
-    *   **Type:** Vendor Documentation/White Paper
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/azure/architecture/framework/zero-trust/
-    *   **Description:** Microsoft’s official guidance on applying Zero Trust principles to Azure services, detailing how to implement identity, device, workload, and network controls in cloud environments.
-
-*   **Title:** AWS Zero Trust Security
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://aws.amazon.com/security/zero-trust-security/
-    *   **Description:** AWS’s public resources explaining how their services (like IAM, VPC, and WAF) support Zero Trust principles, focusing on least privilege, multi-factor authentication, and continuous verification.
-
-*   **Title:** Google Cloud: Zero Trust Architecture
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Google Cloud
-    *   **URL:** https://cloud.google.com/learn/zero-trust
-    *   **Description:** Google’s overview of their Zero Trust implementation strategy, covering Identity-Aware Proxy (IAP), network segmentation, and workload identity, providing a practical vendor-specific perspective.
-
-*   **Title:** Fortinet: Zero Trust Security Framework
-    *   **Type:** Vendor Documentation/White Paper
-    *   **Author/Org:** Fortinet
-    *   **URL:** https://www.fortinet.com/guides/zero-trust-security.html
-    *   **Description:** A comprehensive guide from Fortinet on building a Zero Trust network, emphasizing their "Zero Trust Network Access" (ZTNA) and Secure Access Service Edge (SASE) products as enablers.
-
-*   **Title:** NIST SP 800-123: Guidelines for Managing Security and Privacy in Public Cloud Computing
-    *   **Type:** Special Publication
+*   **NIST Secure Cloud Computing (NISTCC) - Zero Trust Component**
+    *   **Type:** Implementation Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-123/final
-    *   **Description:** While not exclusively a ZT document, this NIST publication provides critical context for applying Zero Trust principles in cloud environments, detailing security controls and trust models necessary for cloud-based ZT architectures.
+    *   **URL:** https://csrc.nist.gov/publications/sp/800-204
+    *   **Description:** Part of the NIST Secure Cloud Computing project, this resource specifically addresses how to apply zero-trust principles within cloud service boundaries, ensuring secure access and workload isolation in multi-tenant environments.
+
+*   **Google Cloud Security Model (Zero Trust)**
+    *   **Type:** Vendor Official Documentation
+    *   **Author/Org:** Google Cloud
+    *   **URL:** https://cloud.google.com/security/concepts/zero-trust
+    *   **Description:** Explains Google’s internal approach to zero trust (BeyondCorp), detailing how they use continuous verification, strong identity, and strict least-privilege access policies to secure their own cloud services and customers.
+
+*   **AWS Security Verification and Isolation (Zero Trust)**
+    *   **Type:** Vendor Official Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/whitepapers/latest/security-compliance-in-aws/zero-trust.html
+    *   **Description:** Provides architectural patterns for implementing zero trust in AWS environments, focusing on using AWS Identity and Access Management (IAM), VPCs, and service mesh technologies to enforce strict access controls.
+
+*   **Microsoft Zero Trust Strategy**
+    *   **Type:** Vendor Official Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/zero-trust/
+    *   **Description:** A comprehensive set of guidelines and white papers from Microsoft detailing their zero-trust maturity model, covering identity, endpoint, applications, infrastructure, data, and cloud services.
+
+*   **Forrester Zero Trust Maturity Model**
+    *   **Type:** Industry Model/Research
+    *   **Author/Org:** Forrester Research
+    *   **URL:** https://www.forrester.com/blogs/zero-trust-maturity-model/ (Note: Forrester often requires a free registration for full articles, but the blog post outlines the model)
+    *   **Description:** Defines five levels of zero-trust maturity (from "Perimeter-Based" to "Zero Trust") helping organizations assess their current state and plan a roadmap for adoption based on identity, device, and network controls.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T02:50:47Z
+Gathered at: 2026-12-29T03:00:39Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
 *   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Framework/Standard
+    *   **Type:** Official Government Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/itl/cssl/frameworks
-    *   **Description:** A voluntary, risk-based standard that provides a comprehensive set of actions to help organizations manage and reduce cybersecurity risks.
+    *   **URL:** https://www.nist.gov/cyberframework
+    *   **Description:** A voluntary, flexible, and extensible policy to improve cybersecurity. It provides a common language and set of metrics for describing, managing, and improving risk.
 
-*   **Title:** OWASP Top 10 (2021)
-    *   **Type:** List/Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** An initiative sponsored by OWASP that serves as an industry-standard baseline for web application security awareness, outlining the most critical security risks.
-
-*   **Title:** CIS Benchmarks
-    *   **Type:** Configuration Guides/Standards
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/cis-benchmarks
-    *   **Description:** A series of technical hardening standards for operating systems, databases, and cloud infrastructure that help organizations reduce their attack surface and protect critical data.
-
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used to develop and assess cybersecurity defensive strategies.
-
-*   **Title:** SANS Top 20 Application Holes
-    *   **Type:** List/Guide
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top-20-sec-weaknesses/
-    *   **Description:** A collaborative effort between the SANS Institute and the Cloud Native Computing Foundation (CNCF) to identify and rank the most critical application security weaknesses.
-
-*   **Title:** NIST Special Publication 800-53 (Rev 5)
-    *   **Type:** Security Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev/5/final
-    *   **Description:** A comprehensive set of security and privacy controls for federal systems and information that can be adopted to protect an organization's information systems.
-
-*   **Title:** OWASP Web Application Security Verification Standard (WAS V4.0)
-    *   **Type:** Standard/Checklist
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-application-security-verification-standard/
-    *   **Description:** An information security standard that helps security professionals verify the security of web applications using defined requirements and verification techniques.
+*   **Title:** OWASP Top 10:2021
+    *   **Type:** Industry Standard / List
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** An awareness document for the web application security community. It lists the top ten most critical web application security risks, including Injection, Broken Authentication, and Cryptographic Failures.
 
 *   **Title:** CIS Controls v8
-    *   **Type:** Cybersecurity Control Set
+    *   **Type:** Security Control Implementation Grouping
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/cis-controls
-    *   **Description:** The most widely used cybersecurity control set in the world, organized into 18 groups of 269 actions to protect against common threats.
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** The 18 control families for the CIS Controls v8 serve as a set of prescriptive cybersecurity tasks, or controls, that organizations should perform to secure their environments. It is often used as a starting point for security implementation.
 
-*   **Title:** MITRE D3FEND
-    *   **Type:** Framework
+*   **Title:** MITRE ATT&CK® Framework
+    *   **Type:** Knowledge Base / TTP Catalog
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A structured list of defensive cyber capabilities and functions, providing a framework for developing and describing defensive security products and services.
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on the observed behaviors of adversaries in the real-world. It provides a structured understanding of attack patterns and techniques, useful for mapping defensive capabilities.
 
-*   **Title:** Microsoft Security Documentation
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft Corporation
+*   **Title:** NIST SP 800-53
+    *   **Type:** Security and Privacy Controls Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** A comprehensive set of security and privacy controls for information systems and organizations. It is the primary standard used by U.S. federal agencies and is widely adopted by private sectors for risk management.
+
+*   **Title:** CIS Hardening Benchmarks
+    *   **Type:** Configuration Guides
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks/
+    *   **Description:** Provides free, consensus-based configuration baselines for reducing the attack surface of operating systems, network infrastructure, and applications. These benchmarks detail specific settings to minimize vulnerability.
+
+*   **Title:** SANS Top 25 Security Risks
+    *   **Type:** Risk Report / List
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top25/
+    *   **Description:** An annual survey and list identifying the most important security risks facing organizations. It helps security teams prioritize their efforts on the most critical and exploitable vulnerabilities.
+
+*   **Title:** NIST SP 800-171
+    *   **Type:** Federal Regulation / Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r2.pdf
+    *   **Description:** A guide for the protection of Controlled Unclassified Information (CUI). It is mandatory for U.S. Department of Defense contractors and is often used as a baseline for data protection in other sectors.
+
+*   **Title:** Cloud Security Global Initiative (CSG)
+    *   **Type:** Industry Best Practices
+    *   **Author/Org:** Cloud Security Alliance (CSA)
+    *   **URL:** https://cloudsecurityalliance.org/resources/reports/cloud-security-global-initiative
+    *   **Description:** An international effort that brings together cloud and IT leaders from the public and private sectors to develop and maintain best practices for cloud security. It includes the CSA Cloud Controls Matrix (CCM).
+
+*   **Title:** Microsoft Security Guidance
+    *   **Type:** Vendor Documentation / Guides
+    *   **Author/Org:** Microsoft
     *   **URL:** https://learn.microsoft.com/en-us/security/
-    *   **Description:** Comprehensive official documentation covering security features, best practices, and guidance for securing Windows, Azure, and Microsoft 365 environments.
+    *   **Description:** Official documentation providing detailed guidance on implementing security features, best practices, and compliance for Microsoft products and services, including Azure, Windows, and Office 365.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

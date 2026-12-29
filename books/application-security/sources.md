@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T02:49:35Z
+Gathered at: 2026-12-29T02:59:34Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-218: Security Guidance for Building Zero Trust Systems**
-    *   **Type:** Standard/Guide
+Here are 10 publicly available cybersecurity resources focused on application security:
+
+*   **NIST SP 800-93: Guidelines for Secure Software Development and Application Security**
+    *   **Type:** Guideline/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/218/final
-    *   **Description:** Provides a comprehensive framework for Zero Trust Architecture, detailing principles, design, and implementation strategies to improve application and network security posture.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/93/final
+    *   **Description:** This document provides security-related considerations for software development and application security, including risk management and secure design principles. It is a foundational reference for integrating security into the software development lifecycle (SDLC).
 
-*   **OWASP Application Security Verification Standard (ASVS) v4.0.3**
-    *   **Type:** Standard
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A benchmark for evaluating the security quality of web application technology that forms a set of requirements for software verification and validation of security features.
+*   **OWASP Top 10 Application Security Risks (2021)**
+    *   **Type:** Framework/List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The OWASP Top 10 is a standard awareness document representing a general consensus about the critical security risks related to web application security. It covers injection, broken authentication, and sensitive data exposure, among others, serving as a baseline for risk assessment.
 
-*   **CIS Controls v8: Mitigating Cybersecurity Risks**
-    *   **Type:** Control Framework
+*   **CIS Critical Security Controls (CIS Controls) v8**
+    *   **Type:** Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of actions that help mitigate the most common attacks; includes specific controls for application management, configuration, and patching relevant to app security.
+    *   **Description:** While broader than just application security, the CIS Controls include specific protections for securing application development, deployment, and management (e.g., controls 8 and 9). This framework helps organizations prioritize their efforts to protect against common threats.
 
-*   **MITRE ATT&CK Framework: Mobile and Application Security**
-    *   **Type:** Adversary Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques observed in the wild, which helps security teams understand and detect application-layer attacks and post-exploitation.
+*   **MITRE ATT&CK: Web Technologies (Matrix)**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/matrices/enterprise/
+    *   **Description:** MITRE ATT&CK provides a global knowledge base of techniques observed in the wild, which helps organizations map potential attacks to their application security controls. The "Web Application" specific matrix details common tactics and techniques used to exploit web apps (e.g., Web Shell Access, Cross-Site Scripting).
 
-*   **SANS Top 25 Web Application Security Risks**
-    *   **Type:** List/Resource
-    *   **Author/Org:** SANS Research
-    *   **URL:** https://www.sans.org/top-25-software-errors/
-    *   **Description:** A curated list of the 25 most dangerous software errors, including detailed explanations, prevention strategies, and mitigation techniques for application developers and security professionals.
+*   **SANS Secure Coding Guidelines: C/C++**
+    *   **Type:** Reference/Standard
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.edu/white-papers/secure-coding-guidelines.php
+    *   **Description:** SANS provides detailed coding guidelines to prevent common security vulnerabilities in C/C++ applications, such as buffer overflows and memory corruption. These guidelines are often used to train developers on writing secure code from the start.
 
-*   **NIST SP 800-53 Rev. 5: Security and Privacy Controls**
+*   **OWASP ASVS (Application Security Verification Standard)**
     *   **Type:** Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** The ASVS provides a comprehensive list of requirements for secure web application design and development. It is used to verify the security of applications and is a key tool for defining security testing strategies and compliance levels (L1, L2, L3).
+
+*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
+    *   **Type:** Catalog/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
-    *   **Description:** A catalog of security and privacy controls for federal information systems and organizations, including specific families for application and data protection.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** This publication lists a set of security and privacy controls for federal information systems and applications. It includes specific controls related to application security, such as data in transit, data at rest, and boundary protection, which are essential for securing enterprise applications.
 
-*   **OWASP Testing Guide v4.2**
-    *   **Type:** Guide
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** Provides a detailed reference for manual and automated security testing of web applications, covering everything from reconnaissance to cryptographic failures and business logic flaws.
-
-*   **CIS Benchmarks for Web Applications (e.g., OWASP Foundation, IIS, Nginx)**
-    *   **Type:** Benchmark
+*   **CIS Docker Benchmark**
+    *   **Type:** Benchmark/Standard
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Specific hardening benchmarks for web servers and frameworks (like Nginx, Apache, IIS) that guide administrators in securely configuring the environments hosting applications.
+    *   **URL:** https://www.cisecurity.org/benchmark/docker
+    *   **Description:** As containerization becomes a core part of application deployment, this benchmark provides best practices for securing Docker containers and hosts. It helps ensure that the application runtime environment does not introduce unnecessary vulnerabilities.
 
-*   **Microsoft Secure Development Lifecycle (SDL) Documentation**
-    *   **Type:** Official Vendor Docs/Guide
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/previous-versions/tn-archive/aa394229(v=msdn.10)
-    *   **Description:** While Microsoft has evolved its practices, these legacy and current Azure Security Benchmarks provide official guidance on integrating security checks, code reviews, and threat modeling into the development pipeline.
+*   **OWASP API Security Project**
+    *   **Type:** Project/Documentation
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-api-security/
+    *   **Description:** This project focuses on the security of Application Programming Interfaces (APIs). It includes the OWASP Top 10 for APIs, which highlights critical risks such as broken object-level authorization and excessive data exposure, which are distinct from traditional web app risks.
 
-*   **OWASP Top 10 2021**
-    *   **Type:** List
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/
-    *   **Description:** The most widely recognized list of the top 10 most critical web application security risks, including Broken Access Control, Cryptographic Failures, and Injection attacks, serving as a primary reference for application security.
+*   **AWS Security Best Practices: Application Security**
+    *   **Type:** Vendor Documentation/Whitepaper
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://aws.amazon.com/whitepapers/security-best-practices/
+    *   **Description:** AWS provides a shared responsibility model and specific whitepapers detailing how to secure applications running on their cloud infrastructure. This includes guidance on IAM, network security, and application-level encryption, offering a cloud-native perspective on appsec.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

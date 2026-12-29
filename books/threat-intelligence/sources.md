@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T02:52:33Z
+Gathered at: 2026-12-29T03:03:09Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **MITRE ATT&CK®**
-    *   **Type:** Framework / Knowledge Base
+Here are 10 publicly available cybersecurity resources for threat intelligence, focusing on the requested organizations and types:
+
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge base / Framework
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A knowledge base of adversary tactics and techniques based on real-world observations, widely used to guide threat-informed defenses and detection engineering.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, widely used for threat intelligence, detection engineering, and red teaming.
 
-*   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Guidance / Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** Voluntary framework providing a policy-centric and risk-informed approach to managing cybersecurity risk, including threat identification and impact analysis.
-
-*   **OWASP Top 10**
-    *   **Type:** Document / Standard
+*   **OWASP Threat Modeling Guide**
+    *   **Type:** Guide / Documentation
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Critical list of the top ten most critical web application security risks, including injection, broken authentication, and security misconfiguration.
+    *   **URL:** https://owasp.org/www-community/Threat_Modeling_Guide
+    *   **Description:** An open-source resource providing methodologies and tools for identifying security threats and risks in web applications and systems, essential for proactive threat intelligence.
 
-*   **CIS Controls**
-    *   **Type:** Implementation Standard
+*   **CIS Controls (Implementation Overview)**
+    *   **Type:** Framework / Best Practices
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** Prioritized set of cyber defense best practices designed to protect the assets most targeted by threats, including specific implementation groups and benchmarks.
+    *   **Description:** A prioritized set of 18 actions (formerly 20) to address the most critical cybersecurity risks; helps organizations establish baselines that reduce the attack surface targeted by threats.
 
-*   **SANS Cybersecurity Knowledge Base (CCKB)**
-    *   **Type:** Reference / Training Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-room/white-papers/
-    *   **Description:** Extensive library of free white papers, technical briefs, and insights covering incident response, threat hunting, and digital forensics.
-
-*   **Microsoft Defender Threat Intelligence**
-    *   **Type:** Vendor Threat Intelligence Platform
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://www.microsoft.com/en-us/security/defender/threat-intelligence
-    *   **Description:** Official vendor documentation and tooling for monitoring, analyzing, and predicting the evolution of adversary groups and threat campaigns using Microsoft data.
-
-*   **CrowdStrike Threat Graph**
-    *   **Type:** Vendor Threat Intelligence Platform
-    *   **Author/Org:** CrowdStrike
-    *   **URL:** https://www.crowdstrike.com/en-us/products/threat-graph/
-    *   **Description:** Global threat detection network and intelligence platform providing real-time visibility into adversary behavior, malware families, and exploitation attempts.
-
-*   **Palo Alto Networks Unit 42 Intelligence**
-    *   **Type:** Threat Research / Advisory
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** https://unit42.paloaltonetworks.com/research/
-    *   **Description:** Premier threat research blog and intelligence feed detailing emerging threats, vulnerability exploitation, and in-depth malware analysis.
-
-*   **TLP (Traffic Light Protocol)**
-    *   **Type:** Standard / Protocol
-    *   **Author/Org:** FIRST.org (Incorporated into NIST and CIS resources)
-    *   **URL:** https://www.first.org/tlp/
-    *   **Description:** A protocol used to define the sharing and handling of sensitive information, ensuring that threat intelligence data is disseminated according to specific trust levels (Red, Amber, Green, White).
-
-*   **NIST Computer Security Resource Center (CSRC)**
-    *   **Type:** Technical Report / Guidance
+*   **NIST SP 800-53: Security and Privacy Controls**
+    *   **Type:** Standard / Control Catalog
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/
-    *   **Description:** Repository for NIST publications including SP 800 series documents on intrusion detection, risk management, and secure software development practices.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
+    *   **Description:** A comprehensive catalog of security and privacy controls used by U.S. federal agencies and widely adopted by the private sector; includes controls specific to incident response and threat management.
+
+*   **NIST SP 800-115: Guide to Malware Incident Prevention and Handling**
+    *   **Type:** Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115
+    *   **Description:** Provides guidance on preparing, preventing, and responding to malware incidents, including intelligence gathering and containment procedures.
+
+*   **SANS Reading Room: Threat Intelligence Articles**
+    *   **Type:** Article Collection / Educational Content
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/reading-room/
+    *   **Description:** A collection of expert-written white papers and articles covering specific threat trends, APT groups, and threat intelligence best practices for security professionals.
+
+*   **Microsoft Defender XDR Threat Intelligence**
+    *   **Type:** Vendor Documentation / Blog
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://www.microsoft.com/en-us/security/blog/category/threat-intelligence/
+    *   **Description:** Official Microsoft blog and documentation providing deep dives into emerging threats, malware analysis, and global threat landscape insights from their security operations teams.
+
+*   **IBM X-Force Red Team Reports**
+    *   **Type:** Report / White Paper
+    *   **Author/Org:** IBM Security
+    *   **URL:** https://www.ibm.com/security/reports.html
+    *   **Description:** Published threat intelligence reports detailing attacker methodologies, emerging vulnerabilities, and global threat trends based on IBM’s red team operations and data.
+
+*   **Cisco Talos Threat Intelligence Blog**
+    *   **Type:** Vendor Blog / Resource
+    *   **Author/Org:** Cisco
+    *   **URL:** https://blog.talosintelligence.com/
+    *   **Description:** Cisco’s security intelligence division providing real-time analysis of global threats, malware campaigns, and vulnerability exploitation trends.
+
+*   **OWASP Top 10**
+    *   **Type:** List / Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** A widely recognized baseline awareness document for web application security risks; understanding these common vulnerabilities helps in identifying targeted threat patterns.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

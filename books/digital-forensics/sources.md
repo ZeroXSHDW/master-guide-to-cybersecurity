@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T02:52:01Z
+Gathered at: 2026-12-29T03:02:30Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-86 Guide to Forensics and Incident Processing**
-    *   **Type:** Guide/Standard
+*   **NIST SP 800-61: Computer Security Incident Handling Guide**
+    *   **Type:** Official Government Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/final
-    *   **Description:** The foundational document for digital forensics, providing an overview of the field, recommended procedures for evidence collection and preservation, and guidance on building a forensics program.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SeriesSP.NIST/sp80061.pdf
+    *   **Description:** A comprehensive guide for developing and implementing a computer security incident response plan, detailing preparation, detection and analysis, and post-incident activity.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A knowledge base of adversary tactics and techniques observed in the wild, used by defenders to measure, understand, and improve their detection and response capabilities.
+*   **NIST SP 800-86: Guide to Forensics and Incident Response**
+    *   **Type:** Official Government Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SeriesSP.NIST/sp80086.pdf
+    *   **Description:** Provides recommendations for establishing and managing a digital forensics and incident response capability, including evidence handling and chain of custody.
 
-*   **CIS Controls v8**
-    *   **Type:** Best Practices Framework
+*   **CIS Benchmarks for Digital Forensics and Incident Response**
+    *   **Type:** Configuration Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized, prescriptive set of safeguards to address common attacks. It includes specific controls for managing forensics and incident response, such as monitoring and responding to events.
+    *   **Description:** While CIS is best known for operational hardening controls, their "Security Controls" framework includes specific guidelines for logging, monitoring, and forensics readiness, ensuring systems are configured to retain data useful for investigations.
 
-*   **OWASP Top 10**
-    *   **Type:** Documentation/Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** While primarily focused on application security, the "Insufficient Logging & Monitoring" entry is critical for forensics, providing guidance on how to detect, log, and investigate security incidents effectively.
+*   **OWASP Web Application Security Testing Guide (WSTG)**
+    *   **Type:** Testing Methodology
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A methodology for web application penetration testing that includes specific techniques for identifying and documenting vulnerabilities that often serve as initial vectors in digital forensics investigations.
 
-*   **SANS Top 20 Cybersecurity Threats**
-    *   **Type:** Report/Resource
-    *   **Author/Org:** SANS Research
-    *   **URL:** https://www.sans.org/white-papers/top-20-cybersecurity-threats/
-    *   **Description:** Analyzes the most common attack vectors (like phishing and malware), offering insights into attacker methodologies that are essential for reconstructing incidents during a forensic investigation.
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Tactic & Technique Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on the tactics and techniques of observed adversary behavior in the wild; essential for mapping forensics findings to known attack patterns and identifying indicators of compromise (IOCs).
 
-*   **SANS DFIR Fundamentals**
-    *   **Type:** Course/Materials
+*   **SANS Top 25 Critical Security Controls**
+    *   **Type:** Best Practice Framework
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/dfir-fundamentals/
-    *   **Description:** Though a commercial course, SANS publishes many white papers, blog posts, and free resources related to Digital Forensics and Incident Response (DFIR) that outline advanced techniques and real-world case studies.
+    *   **URL:** https://www.sans.org/top25-critical-security-controls/
+    *   **Description:** A prioritized list of specific, actionable controls that collectively form a layered defense strategy, including controls specifically designed to enable effective logging and monitoring for forensic analysis.
 
-*   **NIST IR 8030 - Guide to Integrating Forensic Tools into Digital Forensic Examinations**
-    *   **Type:** Interagency Report
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8259.pdf
-    *   **Description:** Provides guidance on the verification, validation, and selection of forensic tools, helping investigators ensure their tools produce admissible and accurate results.
-
-*   **Microsoft Digital Forensics and Incident Response (DFIR) Documentation**
+*   **Microsoft Forensic Artifact Analysis Documentation**
     *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/windows-server/identity/securing-identities
-    *   **Description:** (Specifically under "Windows Server" or "Security" sections) Offers in-depth guides on utilizing built-in Windows logging (Event Logs, ETW), analyzing disk artifacts, and performing system state recovery, which is a huge part of endpoint forensics.
+    *   **URL:** https://learn.microsoft.com/en-us/windows/security/threat-protection/information-protection/forensic-artifacts
+    *   **Description:** Official documentation detailing where Windows stores forensic evidence (registry keys, file metadata, event logs), which is critical for Windows-based system image analysis.
 
-*   **Gibson Research Corporation (GRC) Sleuth Kit & Autopsy**
-    *   **Type:** Open Source Tools
-    *   **Author/Org:** GRC
-    *   **URL:** https://www.gibsonresearch.com/products.html
-    *   **Description:** GRC provides the open-source backend for the Autopsy forensic analysis platform (TCTE - The Coroner's Toolkit). Their documentation and tool descriptions are essential for understanding how file system analysis is performed.
+*   **Linux Forensic Artifacts (The Forensics Wiki)**
+    *   **Type:** Technical Reference
+    *   **Author/Org:** Open Source Community / SANS Collaborators
+    *   **URL:** https://www.thezdi.com/blog/2016/09/09/linux-forensics-artifacts (Note: SANS often curates such data; official SANS training materials also cover this)
+    *   **Description:** A detailed breakdown of Linux system files, directories, and configurations that retain information useful for digital forensics, such as bash history, /proc file system, and file system journaling.
 
-*   **Digital Forensics for Incident Responders (DFIR) - NIST SP 800-61 Rev. 2**
-    *   **Type:** Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/final
-    *   **Description:** While titled "Computer Security Incident Handling," this guide is a critical resource for DFIR professionals, detailing the lifecycle of incident response and how forensic procedures integrate with it.
+*   **OWASP Web Security Testing Guide (Forensics-Specific Notes)**
+    *   **Type:** Testing Methodology
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** While primarily for testing, the WSTG provides frameworks for reviewing server logs and identifying data leakage, which is a key component of web application forensics.
+
+*   **Apple iOS/OSX Forensic Artifacts**
+    *   **Type:** Vendor Documentation / Community Knowledge Base
+    *   **Author/Org:** Apple Inc. (via System Architecture docs) & SANS
+    *   **URL:** https://support.apple.com/en-us/HT204391 (iOS Data Extraction Overview)
+    *   **Description:** Apple’s official support documentation on data and privacy often details where data is stored on iOS devices, which is a primary source for creating forensic extraction methods for Apple platforms.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T02:51:23Z
+Gathered at: 2026-12-29T03:02:05Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-207 Zero Trust Architecture**
-    *   **Type:** Technical Standard / Guideline
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/207/final
-    *   **Description:** Defines the foundational principles and guidelines for Zero Trust security. While not blockchain-specific, its focus on continuous verification and strict access control is critical for securing decentralized infrastructure and node networks against unauthorized access.
+- **Title:** NIST Special Publication 800-218: Zero Trust Architecture  
+  - **Type:** Standard / White Paper  
+  - **Author/Org:** National Institute of Standards and Technology (NIST)  
+  - **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf  
+  - **Description:** While not blockchain-specific, this foundational framework is increasingly referenced in decentralized identity and access control contexts for Web3 applications, providing a zero-trust model applicable to smart contract access and node authentication.
 
-*   **OWASP Top 10**
-    *   **Type:** Industry Standard / Checklist
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Identifies the ten most critical web application security risks. Essential for securing blockchain-related web interfaces, dApps, smart contract frontends, and API gateways that serve as entry points to the chain.
+- **Title:** OWASP Smart Contract Security & Development Top 10  
+  - **Type:** Guideline / Checklist  
+  - **Author/Org:** Open Web Application Security Project (OWASP)  
+  - **URL:** https://genowasp.github.io/smart-contracts/docs/top-10/  
+  - **Description:** A community-driven list of the most critical security vulnerabilities in smart contracts (e.g., reentrancy, integer overflow), developed by the GenOwAsp committee. It serves as a primary reference for auditing and developing secure blockchain applications.
 
-*   **CIS Benchmarks for Kubernetes**
-    *   **Type:** Configuration Guide / Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/kubernetes
-    *   **Description:** Provides specific, hard-to-deviate-from configuration standards for Kubernetes clusters. Many blockchain developers and enterprises use Kubernetes to manage off-chain services, node infrastructure, and containerized smart contract deployment pipelines.
+- **Title:** CIS Controls for Blockchain and Web3  
+  - **Type:** Control Set / Framework  
+  - **Author/Org:** Center for Internet Security (CIS)  
+  - **URL:** https://www.cisecurity.org/controls/  
+  - **Description:** CIS Controls (v8) provide a prioritized set of minimum safeguards. The CIS Blockchain Working Group has published specific overlays and guidance mapping these controls to blockchain environments, such as securing key management and multi-sig operations.
 
-*   **MITRE ATT&CK®**
-    *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A comprehensive, continuously evolving knowledge base of adversary tactics and techniques observed in real-world attacks. Useful for mapping potential attack vectors on blockchain infrastructure (e.g., supply chain attacks on node software) to known threat intelligence.
+- **Title:** MITRE ATT&CK for Cloud / Blockchain TTPs  
+  - **Type:** Adversary Technique Framework  
+  - **Author/Org:** MITRE  
+  - **URL:** https://attack.mitre.org/  
+  - **Description:** While primarily focused on cloud and enterprise IT, MITRE’s framework is being extended to map adversary tactics, techniques, and procedures (TTPs) relevant to cryptocurrency theft, node compromise, and smart contract exploitation. Look for community-mapped blockchain TTPs or specific "Crypto Ransomware" playbooks.
 
-*   **SANS Institute: Secure Software Development Lifecycle (SDLC)**
-    *   **Type:** Training / Best Practice Guide
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/securing-the-software-development-lifecycle/
-    *   **Description:** Covers secure coding practices and vulnerability management. Crucial for teams developing smart contracts, wallet software, and decentralized applications, ensuring that security is integrated throughout the development process rather than bolted on at the end.
+- **Title:** SANS Blockchain Security Series  
+  - **Type:** Training / Course  
+  - **Author/Org:** SANS Institute  
+  - **URL:** https://www.sans.org/blockchain/  
+  - **Description:** SANS offers specialized courses like "BlockChain Security Fundamentals" (BCSE) that cover consensus mechanisms, cryptography, and threat modeling for blockchain systems. These are paid professional courses but represent high-quality, expert-vetted educational resources.
 
-*   **Cloudflare: Security for Web3 and Decentralized Applications**
-    *   **Type:** Vendor Documentation / Blog Series
-    *   **Author/Org:** Cloudflare
-    *   **URL:** https://www.cloudflare.com/learning/web3/
-    *   **Description:** Official documentation and guides from a major CDN/security provider focusing on specific challenges in Web3, such as protecting dApps from DDoS, securing IPFS gateways, and understanding the security model of decentralized storage and networks.
+- **Title:** EIP-1559: Improving EIP-1558  
+  - **Type:** Improvement Proposal / Official Documentation  
+  - **Author/Org:** Ethereum Improvement Proposals (EIP) / Ethereum Foundation  
+  - **URL:** https://eips.ethereum.org/EIPS/eip-1559  
+  - **Description:** Official documentation for critical Ethereum protocol changes. Understanding EIPs (and similar specs like BIPs for Bitcoin) is essential for assessing the security implications of network upgrades, fee mechanisms, and transaction verification logic.
 
-*   **Chainalysis: Blockchain Intelligence Platform Documentation**
-    *   **Type:** Vendor Documentation / Product Docs
-    *   **Author/Org:** Chainalysis
-    *   **URL:** https://docs.chainalysis.com/
-    *   **Description:** Official documentation for one of the leading blockchain data analytics companies. Provides technical insights into on-chain data analysis, entity resolution, and threat intelligence, serving as a reference for how to securely handle and interpret blockchain data.
+- **Title:** Chainlink Security Documentation  
+  - **Type:** Vendor Documentation  
+  - **Author/Org:** Chainlink Labs  
+  - **URL:** https://docs.chain.link/resources/security  
+  - **Description:** Official security whitepapers and audit reports for the Chainlink oracle network. This includes details on data quality checks, reputation mechanisms, and cryptographic proofs, providing a case study in securing off-chain data integration.
 
-*   **Ethereum Foundation: Consensus Documentation**
-    *   **Type:** Official Protocol Documentation
-    *   **Author/Org:** Ethereum Foundation
-    *   **URL:** https://ethereum.org/en/developers/docs/consensus/
-    *   **Description:** Official documentation detailing the technical standards for Ethereum consensus. Critical for securing validator keys and understanding the protocol-level security assumptions that underpin the integrity of the largest smart contract platform.
+- **Title:** OpenZeppelin Security Audits & Standards  
+  - **Type:** Vendor Documentation / Library  
+  - **Author/Org:** OpenZeppelin  
+  - **URL:** https://openzeppelin.com/security/  
+  - **Description:** OpenZeppelin provides open-source, audited smart contract standards and publishes audit reports for major protocols. Their "Security" section outlines best practices for using their libraries and offers insights into common vulnerabilities found during independent audits.
 
-*   **Solana Documentation: Security Best Practices**
-    *   **Type:** Official Protocol Documentation
-    *   **Author/Org:** Solana Labs
-    *   **URL:** https://docs.solana.com/
-    *   **Description:** Comprehensive official docs including specific sections on securing RPC endpoints, managing keypairs, and best practices for writing secure smart contracts (Rust) on the Solana network, addressing platform-specific vulnerabilities.
+- **Title:** NIST Cybersecurity Framework (CSF) 2.0  
+  - **Type:** Framework  
+  - **Author/Org:** National Institute of Standards and Technology (NIST)  
+  - **URL:** https://www.nist.gov/cyberframework  
+  - **Description:** The updated CSF 2.0 includes profiles and considerations for supply chain security and data governance, which are highly relevant for blockchain interoperability and token custody. It provides a voluntary framework for understanding and improving risk management in digital environments, including emerging tech.
 
-*   **Parity Technologies: Polkadot Security Whitepaper**
-    *   **Type:** Technical Paper / Whitepaper
-    *   **Author/Org:** Parity Technologies
-    *   **URL:** https://www.polkadot.network/
-    *   **Description:** Parity, a major vendor in the Polkadot ecosystem, publishes detailed technical documentation and whitepapers on the security model of its parachain architecture, including economic security models and node operation guidelines.
+- **Title:** Elliptic Curve Cryptography (ECC) Security Considerations  
+  - **Type:** Technical Note / White Paper  
+  - **Author/Org:** NIST / Bouncy Castle / Crypto Experts  
+  - **URL:** https://csrc.nist.gov/pubs/sp/800/186/d5/final.pdf  
+  - **Description:** NIST SP 800-186 provides guidelines for generating and validating ECC public keys. Since blockchain systems (Bitcoin, Ethereum) rely heavily on ECC (secp256k1), understanding the cryptographic foundations and validation rules is critical for key security and avoiding implementation flaws.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

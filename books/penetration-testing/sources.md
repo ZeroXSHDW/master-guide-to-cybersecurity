@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T02:50:39Z
+Gathered at: 2026-12-29T03:00:26Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-115**
-    *   **Type:** Guide
+*   **NIST SP 800-115**
+    *   **Type:** Technical Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
-    *   **Description:** This document provides comprehensive guidance on conducting technical security tests, including penetration testing and vulnerability assessments, detailing phases from planning to reporting.
+    *   **Description:** Provides a detailed methodology for assessing the security controls within a system. It outlines how to select controls, gather information, and document findings, serving as the foundational standard for US government compliance assessments.
 
-*   **OWASP Web Security Testing Standard (WSTG)**
-    *   **Type:** Standard/Guide
+*   **OWASP Testing Guide**
+    *   **Type:** Methodology Document
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** The WSTG offers a standard process for assessing the security of web applications, covering reconnaissance, authentication, authorization, input validation, and error handling tests.
+    *   **Description:** A comprehensive, process-based guide that explains how to carry out security testing of a web application. It covers risk assessment, threat modeling, and specific testing techniques for known vulnerabilities.
 
-*   **CIS Critical Security Controls (CSC)**
-    *   **Type:** Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** While primarily a defensive framework, the 18 controls provide a benchmark for assessing system security posture, helping penetration testers identify high-impact misconfigurations and verify remediation effectiveness.
-
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base / Framework
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible repository of adversary tactics and techniques based on real-world observations, used by penetration testers to map offensive strategies and assess defender detection capabilities.
+    *   **Description:** A globally accessible matrix of techniques and tactics based on real-world observations of adversary behavior. It is the industry standard for describing the techniques observed in intrusions to inform and enhance detection capabilities.
 
-*   **SANS Institute Penetration Testing Methodology**
-    *   **Type:** Methodology/Training
+*   **CIS Benchmarks**
+    *   **Type:** Security Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cis.org/cis-benchmarks
+    *   **Description:** A collection of prescriptive sets of settings that can be employed to enhance the security posture of a particular asset or asset set. These benchmarks are widely used to configure systems securely before or after a test.
+
+*   **SANS Cybersecurity Career Guide**
+    *   **Type:** Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/information-security/penetration-testing/
-    *   **Description:** SANS provides structured methodologies (such as those found in their PCAP/OSCP-aligned courses) that outline the lifecycle of a penetration test, from scoping and reconnaissance to exploitation and reporting.
+    *   **URL:** https://www.sans.org/cyber-security-careers/
+    *   **Description:** While primarily a career guide, it links to SANS’ extensive free webcasts, whitepapers, and training materials that cover penetration testing methodologies, red teaming, and blue teaming tactics.
 
-*   **Metasploit Framework Documentation**
-    *   **Type:** Tool Documentation
-    *   **Author/Org:** Rapid7 (formerly Core Security)
-    *   **URL:** https://docs.rapid7.com/metasploit/
-    *   **Description:** Official documentation for the Metasploit framework, one of the most widely used penetration testing tools, covering module usage, exploitation techniques, and post-exploitation modules.
+*   **NIST SP 800-53 (Security and Privacy Controls)**
+    *   **Type:** Standards & Guidelines
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** Catalogs security and privacy controls that are appropriate for federal systems but widely adopted by the private sector. It provides the baseline controls that a penetration test must validate against during a compliance audit.
 
-*   **Nmap Reference Guide**
-    *   **Type:** Tool Documentation
-    *   **Author/Org:** Nmap Project (run by Insecure.NL)
-    *   **URL:** https://nmap.org/book/
-    *   **Description:** The official user's guide for Nmap, detailing network discovery and security auditing techniques, including host discovery, port scanning, service version detection, and OS fingerprinting.
+*   **OWASP Top 10**
+    *   **Type:** Document / List
+    *   **Author/Org:** Open Web Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The most authoritative document on the most critical web application security risks. It serves as a baseline for what a penetration tester should look for in web applications and mobile apps.
 
-*   **Burp Suite Official Documentation**
-    *   **Type:** Tool Documentation
-    *   **Author/Org:** PortSwigger
-    *   **URL:** https://portswigger.net/burp/documentation
-    *   **Description:** Comprehensive guides for using Burp Suite, a leading platform for performing security assessments of web applications, including manual testing workflows and automated scanner usage.
+*   **SANS PEN-200 / SANS Security Awareness Training**
+    *   **Type:** Training / Documentation
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/information-security-training/
+    *   **Description:** SANS provides various training levels (e.g., PCAP, OSCP-style) and documentation on ethical hacking, including "Security Awareness" and "Penetration Testing" courses which are publicly accessible in part via their resource library.
 
-*   **OWASP Testing Guide for REST APIs**
-    *   **Type:** Guide
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/02-Information_Gathering/1-Testing_for_Insecure_Design.html (See also specific API testing sections in WSTG or the dedicated API Security Project)
-    *   **Description:** Specific sections within OWASP resources focused on identifying vulnerabilities in RESTful APIs, such as broken object level authorization, excessive data exposure, and mass assignment.
-
-*   **Microsoft Cybersecurity and Penetration Testing Resources**
-    *   **Type:** Vendor Documentation/Tools
+*   **Microsoft Security Documentation (Defender for Endpoint / Azure)**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
     *   **URL:** https://learn.microsoft.com/en-us/security/
-    *   **Description:** Microsoft provides official documentation on their security tools (e.g., Defender, Purview) and guidance on securing their platforms, which is essential for testing Active Directory, Azure, and other Microsoft-centric environments.
+    *   **Description:** Official documentation for Microsoft’s security products. Penetration testers often use this to understand how to detect or evade (in a testing context) EDR solutions, as well as to configure test environments in Azure.
+
+*   **CIS Hardening Guides for Linux & Windows**
+    *   **Type:** Configuration Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cis.org/benchmarks
+    *   **Description:** Specific guides detailing how to harden popular operating systems. Penetration testers use these to know the "secure" state of a system, identifying deviations that may be exploitable in their tests.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T02:49:27Z
+Gathered at: 2026-12-29T02:59:01Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type**: Framework
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: [https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
-    *   **Description**: The primary U.S. government framework for managing cybersecurity risk, providing a flexible, voluntary standard to help organizations describe their risk management activities and improve their cybersecurity posture.
+-   **Title:** NIST Cybersecurity Framework (CSF)
+    -   **Type:** Framework/Guide
+    -   **Author/Org:** National Institute of Standards and Technology (NIST)
+    -   **URL:** https://www.nist.gov/cyberframework
+    -   **Description:** A voluntary set of standards and guidelines to prevent, detect, and respond to cyber events. It is widely used to improve an organization's cybersecurity posture and manage risks.
 
-*   **OWASP Web Security Testing Guide**
-    *   **Type**: Handbook
-    *   **Author/Org**: Open Web Application Security Project (OWASP)
-    *   **URL**: [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
-    *   **Description**: A comprehensive resource for security testers to perform a complete security assessment of web applications, covering testing methodology, tools, and specific vulnerability classes like SQL injection and XSS.
+-   **Title:** OWASP Top Ten
+    -   **Type:** Standard/List
+    -   **Author/Org:** Open Web Application Security Project (OWASP)
+    -   **URL:** https://owasp.org/www-project-top-ten/
+    -   **Description:** An industry-wide reference for the most critical web application security risks. While focused on web apps, the concepts (like Injection and Broken Authentication) are foundational for understanding broader network and application security threats.
 
-*   **CIS Benchmarks for Operating Systems and Applications**
-    *   **Type**: Configuration Guidelines
-    *   **Author/Org**: Center for Internet Security (CIS)
-    *   **URL**: [https://www.cisecurity.org/benchmarks/](https://www.cisecurity.org/benchmarks/)
-    *   **Description**: A collection of prescriptive sets of settings for specific platforms (e.g., Windows, Linux, AWS, Kubernetes) to ensure they are deployed in a secure, low-risk, defensible state.
+-   **Title:** CIS Controls
+    -   **Type:** Best Practices Framework
+    -   **Author/Org:** Center for Internet Security (CIS)
+    -   **URL:** https://www.cisecurity.org/controls
+    -   **Description:** A set of specific, actionable security actions that organizations can take to protect their assets and data. The current version (v8) emphasizes a "Secure by Default" posture and provides prioritized controls for network and endpoint security.
 
-*   **MITRE ATT&CK Matrix**
-    *   **Type**: Knowledge Base / Taxonomy
-    *   **Author/Org**: MITRE Corporation
-    *   **URL**: [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description**: A globally-accessible knowledge base of adversary tactics and techniques based on real-world observations, widely used for threat modeling, red team planning, and blue team detection engineering.
+-   **Title:** MITRE ATT&CK
+    -   **Type:** Knowledge Base
+    -   **Author/Org:** MITRE Corporation
+    -   **URL:** https://attack.mitre.org/
+    -   **Description:** A globally-accessible knowledge base of observed adversary tactics and techniques based on real-world data. It helps organizations improve their detection and response capabilities for network intrusions and lateral movement.
 
-*   **SANS Network Security Essentials Handbook**
-    *   **Type**: Educational Resource / Course Material
-    *   **Author/Org**: SANS Institute
-    *   **URL**: [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Search for specific white papers or course summaries)
-    *   **Description**: While full courses are paid, SANS publishes numerous white papers, lecture slides, and introductory guides on network security fundamentals, packet analysis, and intrusion detection.
+-   **Title:** NIST SP 800-41 (Implementing Computer Forensic Examinations)
+    -   **Type:** Special Publication
+    -   **Author/Org:** NIST
+    -   **URL:** https://csrc.nist.gov/publications/detail/sp/800-41/final
+    -   **Description:** Provides a detailed process for acquiring digital evidence from storage media in computer forensics. While focused on forensics, it outlines critical network logging and evidence preservation procedures essential for incident response.
 
-*   **RFC 7282: Security Considerations for the Internet of Things (IoT)**
-    *   **Type**: Technical Standard / RFC
-    *   **Author/Org**: Internet Engineering Task Force (IETF)
-    *   **URL**: [https://datatracker.ietf.org/doc/html/rfc7282](https://datatracker.ietf.org/doc/html/rfc7282)
-    *   **Description**: An informational document that provides a survey of security and privacy issues in IoT systems and suggests approaches to address them, useful for understanding embedded device network security.
+-   **Title:** SANS Cybersecurity Skills Taxonomy
+    -   **Type:** Framework/Taxonomy
+    -   **Author/Org:** SANS Institute
+    -   **URL:** https://www.sans.org/white-papers/cybersecurity-skills-taxonomy/
+    -   **Description:** A framework that categorizes cybersecurity skills and tasks. It helps organizations identify skill gaps, build training programs, and structure network security teams around specific capabilities like intrusion detection and incident handling.
 
-*   **OWASP Top 10 (2021)**
-    *   **Type**: List / Standard
-    *   **Author/Org**: Open Web Application Security Project (OWASP)
-    *   **URL**: [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description**: The industry-standard list of the most critical web application security risks, including Broken Access Control, Cryptographic Failures, and Injection. Essential for securing the applications that traverse networks.
+-   **Title:** Cisco Secure Network Architecture Design Guide
+    -   **Type:** Technical Documentation
+    -   **Author/Org:** Cisco
+    -   **URL:** https://www.cisco.com/c/en/us/products/security/nexus-design-guide/index.html
+    -   **Description:** Official vendor documentation that provides best practices for designing secure network topologies using Cisco hardware. It covers segmentation, access control, and monitoring strategies for enterprise networks.
 
-*   **NIST SP 800-115: Guide to Conducting Network Security Assessments**
-    *   **Type**: Special Publication / Guide
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final)
-    *   **Description**: Provides procedures and practices for network security assessments, including planning, scoping, and executing active and passive tests to evaluate the security of networked systems.
+-   **Title:** NIST SP 800-53 (Security and Privacy Controls)
+    -   **Type:** Special Publication
+    -   **Author/Org:** NIST
+    -   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/r5
+    -   **Description:** A comprehensive catalog of security controls and families tailored for federal information systems. It includes specific network security controls (e.g., Network Boundary Protection, Access Control) that serve as a baseline for robust security implementation.
 
-*   **CIS Controls (Version 8)**
-    *   **Type**: Framework / Implementation Guidance
-    *   **Author/Org**: Center for Internet Security (CIS)
-    *   **URL**: [https://www.cisecurity.org/controls/](https://www.cisecurity.org/controls/)
-    *   **Description**: A prioritized set of defensive actions derived from the CIS Benchmarks, providing 18 groups of controls to help organizations implement critical cybersecurity defenses quickly and efficiently.
+-   **Title:** OWASP Web Security Testing Guide
+    -   **Type:** Methodology/Guide
+    -   **Author/Org:** OWASP
+    -   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    -   **Description:** Although focused on web, this guide provides a structured methodology for security testing that can be adapted for internal network services. It helps security teams understand how to test for vulnerabilities in exposed network endpoints.
 
-*   **Microsoft Security Baselines (Azure/Windows)**
-    *   **Type**: Vendor Documentation / Guide
-    *   **Author/Org**: Microsoft
-    *   **URL**: [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
-    *   **Description**: Official documentation providing detailed guidance on hardening Microsoft products, including Windows security baselines and Azure best practices for network traffic filtering and identity protection.
+-   **Title:** Palo Alto Networks Next-Generation Firewall User Guide
+    -   **Type:** Vendor Documentation
+    -   **Author/Org:** Palo Alto Networks
+    -   **URL:** https://docs.paloaltonetworks.com/firewall-ngfw/ (Specific guide sections on policy configuration)
+    -   **Description:** Official documentation detailing the configuration and management of Next-Generation Firewalls. It offers specific examples of how to implement network segmentation, application control, and threat prevention rules.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — incident-response
 
 Domain description: Incident Response — IR playbooks, forensics, containment, eradication, recovery
-Gathered at: 2026-12-29T02:50:23Z
+Gathered at: 2026-12-29T03:00:07Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    **Type:** Framework/Guide
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** [https://www.nist.gov/publications/cybersecurity-framework-csf-20](https://www.nist.gov/publications/cybersecurity-framework-csf-20)
-    **Description:** A voluntary framework to help organizations manage and communicate cybersecurity risk, including specific functions for detecting and responding to incidents.
+* **NIST Incident Response Guide (NIST SP 800-61)**
+    *   **Type:** Government Framework/Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
+    *   **Description:** The foundational guide for establishing an incident response capability. It details processes for preparation, detection and analysis, containment, and post-incident activity, widely adopted as a baseline for IR planning.
 
-*   **Title:** SP 800-61 Rev. 2: Computer Security Incident Handling Guide
-    **Type:** Publication/Guide
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** [https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final)
-    **Description:** Provides detailed guidance on incident handling, from preparation and detection to analysis, containment, and post-incident activities.
+* **MITRE ATT&CK**
+    *   **Type:** Threat Knowledge Base
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A curated knowledge base of adversary tactics and techniques observed in the wild. Essential for mapping incident findings to known attack patterns and understanding the "who" and "how" behind compromises.
 
-*   **Title:** Incident Response Playbooks
-    **Type:** Technical Resource
-    **Author/Org:** MITRE
-    **URL:** [https://www.mitre.org/resources/incident-response-playbooks](https://www.mitre.org/resources/incident-response-playbooks)
-    **Description:** Offers structured playbooks for various incident types, detailing steps for detection, triage, and remediation to standardize response processes.
+* **OWASP Incident Response Framework**
+    *   **Type:** Framework/Best Practice
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-incident-response/
+    *   **Description:** Provides specific guidance for web application incident response, including checklists, tool recommendations, and case studies. Focuses heavily on application-layer vulnerabilities and data exposure.
 
-*   **Title:** SANS Incident Response Playbook
-    **Type:** Online Course/Resource
-    **Author/Org:** SANS Institute
-    **URL:** [https://www.sans.org/white-papers/sans-institute-incident-response-playbook/](https://www.sans.org/white-papers/sans-institute-incident-response-playbook/)
-    **Description:** A whitepaper and associated educational resources that outline a practical, step-by-step approach to incident response for security teams.
+* **CIS Controls: Incident Response (Control 5 & 6)**
+    *   **Type:** Security Control Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** While CIS Controls are primarily proactive, Controls 5 (Account Management) and 6 (Access Control Management) include reactive procedures. More critically, the CIS Incident Response Checklist (available separately via CIS) provides step-by-step reactive workflows based on their control framework.
 
-*   **Title:** CIS Incident Response and Recovery Controls
-    **Type:** Benchmark/Standard
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    **Description:** Part of the CIS Controls v8, providing specific implementation guidance for incident response and recovery, including planning, communication, and evidence collection.
+* **SANS Incident Response Process Model**
+    *   **Type:** Methodology/Training Material
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/incident-response-process-model/
+    *   **Description:** Describes the classic SANS IR lifecycle (Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned). SANS also offers extensive public blogs and white papers detailing tool usage and forensic analysis techniques for each phase.
 
-*   **Title:** OWASP Incident Response Checklist
-    **Type:** Checklist/Guide
-    **Author/Org:** OWASP
-    **URL:** [https://owasp.org/www-project-incident-response-checklist/](https://owasp.org/www-project-incident-response-checklist/)
-    **Description:** A resource focused on web application security incidents, helping teams track key steps from initial detection through to post-incident review and disclosure.
+* **Microsoft Defender Incident Response Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/defender-cloud-apps/incident-response
+    *   **Description:** Official guidance for using Microsoft Defender tools to investigate and respond to incidents. Includes specific playbooks for detecting and remediating threats across cloud workloads and endpoints.
 
-*   **Title:** Microsoft Digital Forensics and Incident Response (DFIR) Tools
-    **Type:** Vendor Documentation/Tools
-    **Author/Org:** Microsoft
-    **URL:** [https://learn.microsoft.com/en-us/security/digitalforensics/](https://learn.microsoft.com/en-us/security/digitalforensics/)
-    **Description:** Official documentation and tools (like DFIR-ToolKit) for investigating and responding to security incidents on Windows and Microsoft 365 environments.
+* **AWS Incident Response Playbook**
+    *   **Type:** Vendor Documentation/Playbook
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/incident-response.html
+    *   **Description:** Part of the AWS Well-Architected Framework. Provides a structured approach to identifying, containing, and recovering from security incidents in AWS environments, including specific AWS services and logging strategies.
 
-*   **Title:** CrowdStrike Incident Response Services and Documentation
-    **Type:** Vendor Documentation/Service
-    **Author/Org:** CrowdStrike
-    **URL:** [https://www.crowdstrike.com/services/incident-response/](https://www.crowdstrike.com/services/incident-response/)
-    **Description:** Documentation outlining CrowdStrike’s approach to incident response, including their managed services and integration with Falcon platform for threat hunting and containment.
+* **Google Security Operations Incident Response Guidance**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Google
+    *   **URL:** https://cloud.google.com/docs/security/incident-response
+    *   **Description:** Offers high-level and detailed guidance for responding to security incidents within Google Cloud Platform (GCP), leveraging Google Security Operations (formerly Chronicle) and other native tools for detection and response.
 
-*   **Title:** Palo Alto Networks Incident Response Documentation
-    **Type:** Vendor Documentation
-    **Author/Org:** Palo Alto Networks
-    **URL:** [https://docs.paloaltonetworks.com/incident-response/](https://docs.paloaltonetworks.com/incident-response/)
-    **Description:** Technical guides and best practices for using Palo Alto Networks security products to detect, contain, and mitigate security incidents across the network.
+* **CrowdStrike Falcon Incident Response**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** CrowdStrike
+    *   **URL:** https://docs.crowdstrike.com/falcon-cloud/
+    *   **Description:** Technical documentation for using the CrowdStrike Falcon platform to detect, triage, and respond to endpoint threats. Includes automated response actions and investigation workflows specific to their agent-based detection.
 
-*   **Title:** Splunk Security Incident Response
-    **Type:** Vendor Documentation/Platform
-    **Author/Org:** Splunk
-    **URL:** [https://docs.splunk.com/Documentation/SIP/](https://docs.splunk.com/Documentation/SIP/)
-    **Description:** Documentation for the Splunk Incidence Response platform, focusing on workflows, dashboards, and playbooks for managing security incidents using telemetry data.
+* **Palo Alto Networks Unit 42 Threat Report & IR Guidance**
+    *   **Type:** Threat Intelligence/Security Report
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** https://unit42.paloaltonetworks.com/
+    *   **Description:** While primarily a threat intel source, Unit 42 publishes regular incident case studies and "Threat Reports" that detail how specific APTs operate. These are invaluable for understanding context during the "Identification" and "Analysis" phases of IR for common threats.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

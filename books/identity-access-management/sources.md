@@ -1,63 +1,70 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T02:50:58Z
+Gathered at: 2026-12-29T03:01:19Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on Identity and Access Management (IAM), featuring standards and documentation from NIST, OWASP, CIS, MITRE, SANS, and major vendors.
+*   **NIST SP 800-63 Digital Identity Guidelines**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-63/rev-4/final
+    *   **Description:** The comprehensive framework defining digital identity proofing, identification, authentication, and continuous authentication assurance levels, serving as the primary baseline for identity access management (IAM) security.
 
-*   **Title:** NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management
-    **Type:** Federal Standard
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B.pdf
-    **Short Description:** Defines requirements for digital identity systems, including authentication methods (passwords, MFA, biometrics) and risk-based authentication (RBA) for federal agencies and private sectors.
-*   **Title:** OWASP ASVS (Application Security Verification Standard) - V4.0
-    **Type:** Security Standard
-    **Author/Org:** OWASP (Open Web Application Security Project)
-    **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    **Short Description:** Provides functional and data-driven testable security requirements for web applications and API-based systems, with specific sections dedicated to access control, session management, and identity management.
-*   **Title:** CIS Controls v8: Control 5 - Account Management
-    **Type:** Implementation Benchmark
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://www.cisecurity.org/controls
-    **Short Description:** Details specific steps for inventorying, configuring, and managing user accounts, including service accounts, admin accounts, and guest accounts, to reduce attack surface.
-*   **Title:** CIS Benchmark: Active Directory Hardening
-    **Type:** Hardening Benchmark
-    **Author/Org:** Center for Internet Security (CIS)
-    **URL:** https://www.cisecurity.org/benchmarks/active-directory
-    **Short Description:** A comprehensive set of security recommendations for securing Microsoft Active Directory environments, which form the backbone of many enterprise IAM systems, covering authentication policies and replication security.
-*   **Title:** MITRE ATT&CK: Credential Access Techniques
-    **Type:** Knowledge Base
-    **Author/Org:** MITRE Corporation
-    **URL:** https://attack.mitre.org/techniques/credential-access/
-    **Short Description:** Catalogs adversarial tactics and techniques used to steal credentials or compromise identities (e.g., Pass-the-Hash, Brute Force), providing context for why IAM controls must be continuously tested and monitored.
-*   **Title:** SANS ICS/SCADA Security Guidelines: Identity and Access
-    **Type:** Whitepaper/Guideline
-    **Author/Org:** SANS Institute
-    **URL:** https://www.sans.org/white-papers/
-    **Short Description:** Offers specialized IAM guidance for Industrial Control Systems, emphasizing the need for separate identities, strict least privilege, and monitoring in OT environments compared to IT.
-*   **Title:** Microsoft Azure: Manage Identity and Access with Microsoft Entra ID
-    **Type:** Vendor Documentation
-    **Author/Org:** Microsoft
-    **URL:** https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra-id
-    **Short Description:** Official documentation for Microsoft Entra ID (formerly Azure AD), covering core concepts of identity lifecycle management, conditional access policies, and MFA enforcement in cloud environments.
-*   **Title:** AWS Identity and Access Management (IAM) User Guide
-    **Type:** Vendor Documentation
-    **Author/Org:** Amazon Web Services (AWS)
-    **URL:** https://docs.aws.amazon.com/iam/
-    **Short Description:** Detailed guide on managing access to AWS resources, focusing on least privilege principles, permission boundaries, IAM roles, and security best practices for cloud infrastructure.
-*   **Title:** Okta Developer Documentation: Identity Platform
-    **Type:** Vendor Documentation
-    **Author/Org:** Okta
-    **URL:** https://developer.okta.com/
-    **Short Description:** Resources for integrating Identity as a Platform (IaaP), including API references for managing users, groups, and applications, as well as guidelines for secure password policies and MFA configuration.
-*   **Title:** NIST SP 800-122: Guide to Identity and Credential Management
-    **Type:** Federal Standard
-    **Author/Org:** National Institute of Standards and Technology (NIST)
-    **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-122.pdf
-    **Short Description:** Provides a framework for identity and credential management, covering the creation, maintenance, revocation, and verification of credentials across various organizational contexts.
+*   **OWASP Top 10**
+    *   **Type:** Project Documentation
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** While focused on web application security, it includes critical identity-related vulnerabilities such as "Broken Access Control" and "Identification and Authentication Failures," which are essential for securing application-level IAM integrations.
+
+*   **CIS Controls for Enterprise and Cloud**
+    *   **Type:** Implementation Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** A prioritized set of actions and best practices to manage and mitigate cyber risk. Control 5 (Account Management) specifically provides detailed guidance on managing user identities, access rights, and credential hygiene.
+
+*   **MITRE ATT&CK: Credential Access**
+    *   **Type:** Threat Intelligence Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/tactics/TA0006/
+    *   **Description:** Documents the techniques attackers use to steal user or system credentials (e.g., Brute Force, Valid Accounts, Stealing Web Session Cookies), helping security teams defend identity boundaries and detect IAM compromise.
+
+*   **SANS IAM 401: Identity and Access Management Fundamentals**
+    *   **Type:** Course/Skillset
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-courses/iam-fundamentals-identity-and-access-management/
+    *   **Description:** A professional development resource that covers the architecture, lifecycle management, and enforcement mechanisms of enterprise IAM, providing foundational knowledge for security professionals.
+
+*   **Microsoft Azure Active Directory Identity Protection Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/entra/identity-platform/identity-protection
+    *   **Description:** Official vendor documentation for Microsoft's cloud identity solution, detailing how to monitor for sign-in risks, compromised credentials, and malicious activities to protect corporate identity.
+
+*   **Okta Identity Governance and Administration (IGA) Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Okta
+    *   **URL:** https://developer.okta.com/docs/guides/iga-get-started/
+    *   **Description:** Technical resources for implementing identity governance, covering user lifecycle management, access certification, and automated provisioning/deprovisioning rules within a major identity platform.
+
+*   **NIST SP 800-122 Guide to Application of Security Controls for Mobile Devices**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/122/final
+    *   **Description:** Although focused on mobile devices, it provides critical guidance on managing device authentication and user credentials in a Bring-Your-Own-Device (BYOD) context, which is a key facet of modern IAM.
+
+*   **CIS Microsoft 365 Benchmarks**
+    *   **Type:** Security Baseline
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://benchmarks.cisecurity.org/tools/services/ms365/
+    *   **Description:** Specific hardening and configuration guidelines for Microsoft 365, with a heavy focus on identity security, including conditional access policies, multi-factor authentication (MFA) enforcement, and external account visibility.
+
+*   **AWS IAM User Guide**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
+    *   **Description:** The official reference for managing access to AWS services, detailing the creation of users, groups, roles, and policies, which is foundational for any cloud-native identity and access management strategy.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

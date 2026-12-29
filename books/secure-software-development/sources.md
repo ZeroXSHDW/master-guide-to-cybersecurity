@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T02:52:17Z
+Gathered at: 2026-12-29T03:02:38Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-63 Digital Identity Guidelines**
-    *   **Type:** Federal Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/63
-    *   **Description:** Provides guidelines for identity proofing, identity issuance, and identity management, which are critical components of secure software development and authentication design.
+```markdown
+- **Title:** NIST SP 800-53 Rev. 5 (Security and Privacy Controls)  
+  **Type:** Standard/Specification  
+  **Author/Org:** National Institute of Standards and Technology (NIST)  
+  **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/final](https://csrc.nist.gov/pubs/sp/800/53/r5/final)  
+  **Description:** A comprehensive catalog of security controls for federal information systems, including specific controls for secure development environments, code integrity, and vulnerability management.
 
-*   **OWASP Top 10**
-    *   **Type:** Industry Standard / Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A widely recognized standard for top application security risks that can be used to raise awareness to make application developers and web application security more secure.
+- **Title:** OWASP Secure Coding Guide  
+  **Type:** Best Practices Documentation  
+  **Author/Org:** Open Web Application Security Project (OWASP)  
+  **URL:** [https://owasp.org/www-project-secure-coding-guide/](https://owasp.org/www-project-secure-coding-guide/)  
+  **Description:** An open-source coding standard that helps developers identify and mitigate common security vulnerabilities during the software development process, focusing on high-risk coding patterns.
 
-*   **CIS Controls**
-    *   **Type:** Security Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of the specific technical actions required to achieve a strong security state. It is a foundational framework for securing software and IT environments.
+- **Title:** CIS Benchmarks for Secure Development  
+  **Type:** Benchmark/Standard  
+  **Author/Org:** Center for Internet Security (CIS)  
+  **URL:** [https://www.cisecurity.org/](https://www.cisecurity.org/)  
+  **Description:** CIS provides actionable standards for securing development environments, CI/CD pipelines, and developer workstations. Their benchmarks help organizations establish a secure baseline for their software delivery lifecycle.
 
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. It helps software developers understand threat landscapes for secure design and code review.
+- **Title:** MITRE ATT&CK Matrix for Software Development  
+  **Type:** Knowledge Base/Framework  
+  **Author/Org:** MITRE Corporation  
+  **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)  
+  **Description:** While primarily focused on adversary tactics, the MITRE ATT&CK framework is increasingly used to inform secure development by understanding how attackers exploit vulnerable code and deployment pipelines.
 
-*   **SANS Institute: Secure Coding Standards**
-    *   **Type:** Professional Development / Documentation
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/secure-coding-standards/
-    *   **Description:** Offers resources and white papers detailing secure coding standards for various languages, helping developers write safer code from the start.
+- **Title:** SANS Secure SDLC Guide  
+  **Type:** Educational Resource/Guide  
+  **Author/Org:** SANS Institute  
+  **URL:** [https://www.sans.edu/info/securesdrc/](https://www.sans.edu/info/securesdrc/)  
+  **Description:** Offers structured guidance on integrating security into each phase of the Software Development Life Cycle (SDLC), from requirements to deployment, with emphasis on risk assessment and secure coding practices.
 
-*   **NIST SP 800-53 Security and Privacy Controls**
-    *   **Type:** Federal Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53
-    *   **Description:** A catalog of security and privacy controls used to protect the confidentiality, integrity, and availability of information. It is essential for compliance and secure architecture.
+- **Title:** NIST SP 800-218 (Zero Trust Architecture)  
+  **Type:** Standard/Guide  
+  **Author/Org:** National Institute of Standards and Technology (NIST)  
+  **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf)  
+  **Description:** Outlines a framework for moving toward a zero trust model, which is critical for securing software development platforms and ensuring that trust is not implicitly assumed within internal networks.
 
-*   **OWASP ASVS (Application Security Verification Standard)**
-    *   **Type:** Industry Standard / Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** An international consensus standard for secure application development that can be used as a basis to test and verify applications. It provides a clear path to secure software.
+- **Title:** OWASP Application Security Verification Standard (ASVS)  
+  **Type:** Standard  
+  **Author/Org:** Open Web Application Security Project (OWASP)  
+  **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)  
+  **Description:** Provides a structured way to verify that the security requirements for an application have been met, serving as a checklist for developers and testers to ensure secure functionality.
 
-*   **CIS Benchmarks**
-    *   **Type:** Configuration Guidelines
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-benchmarks
-    *   **Description:** A collection of best practices and configuration guidelines for securing operating systems, cloud platforms, and network devices, which directly impacts the security of the environment where software runs.
+- **Title:** CIS Controls v8 (Implementing Controls for Secure Development)  
+  **Type:** Framework/Control Set  
+  **Author/Org:** Center for Internet Security (CIS)  
+  **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)  
+  **Description:** A prioritized set of actions that help protect organizations’ networks and systems. Specific controls address secure coding, configuration management, and vulnerability management in development contexts.
 
-*   **MITRE CWE (Common Weakness Enumeration)**
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://cwe.mitre.org/
-    *   **Description:** A standard list of software weaknesses, which is an extremely valuable resource for developers and researchers in the security community to classify and understand common vulnerabilities.
+- **Title:** MITRE CWE (Common Weakness Enumeration)  
+  **Type:** Knowledge Base  
+  **Author/Org:** MITRE Corporation  
+  **URL:** [https://cwe.mitre.org/](https://cwe.mitre.org/)  
+  **Description:** A catalog of common software security weaknesses, organized by type. It helps developers understand root causes of vulnerabilities and is used to guide secure coding and code review processes.
 
-*   **OWASP Secure Coding Practices Abstract Framework**
-    *   **Type:** Documentation / Guideline
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-secure-coding-practices-abstract-framework/
-    *   **Description:** A language-neutral and implementation-neutral set of secure coding practices that can be used to guide secure software development across any technology stack.
+- **Title:** SANS Secure Software Development Lifecycle (Secure SDLC) Tool Kit  
+  **Type:** Tool/Resources  
+  **Author/Org:** SANS Institute  
+  **URL:** [https://www.sans.edu/information-security/guides/secure-sdlc/](https://www.sans.edu/information-security/guides/secure-sdlc/)  
+  **Description:** Provides a collection of resources, templates, and checklists to help security teams integrate secure practices into existing development workflows without disrupting productivity.
+```
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
