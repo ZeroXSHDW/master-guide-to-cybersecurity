@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T06:51:43Z
+Gathered at: 2026-12-29T07:34:38Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on **Identity and Access Management (IAM)**, drawn from the organizations you specified:
+- **Title:** NIST Digital Identity Guidelines: SP 800-63-3  
+  **Type:** Standards publication  
+  **Author/Org:** National Institute of Standards and Technology (NIST)  
+  **URL:** https://csrc.nist.gov/pubs/sp/800/63/3/final  
+  **Description:** Defines digital identity assurance requirements covering identity proofing, authentication, and federation for federal agencies and other organizations.
 
-*   **NIST Special Publication 800-63: Digital Identity Guidelines**
-    *   **Type:** Standard / Guideline
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** [https://pages.nist.gov/800-63-4/](https://pages.nist.gov/800-63-4/)
-    *   **Description:** The foundational framework for digital identity, covering identity proofing, authentication, and federation lifecycle management.
+- **Title:** NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations  
+  **Type:** Security control catalog  
+  **Author/Org:** National Institute of Standards and Technology (NIST)  
+  **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final  
+  **Description:** Provides the Access Control control family, including least privilege, separation of duties, account management, and remote-access controls.
 
-*   **NIST Special Publication 800-207: Zero Trust Architecture**
-    *   **Type:** Standard / Guideline
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-207/final](https://csrc.nist.gov/publications/detail/sp/800-207/final)
-    *   **Description:** Defines the Zero Trust model where **identity** is the primary security perimeter, replacing traditional network-based access controls.
+- **Title:** OWASP Identity Management Cheat Sheet  
+  **Type:** Security guidance  
+  **Author/Org:** OWASP Foundation  
+  **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Identity_Management_Cheat_Sheet.html  
+  **Description:** Recommends practices for identity lifecycle management, account provisioning, authorization, authentication, and secure data handling.
 
-*   **OWASP Authentication Cheat Sheet**
-    *   **Type:** Best Practice Guide
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
-    *   **Description:** Provides concise, actionable recommendations for implementing secure authentication mechanisms in web applications.
+- **Title:** OWASP Authentication Cheat Sheet  
+  **Type:** Security guidance  
+  **Author/Org:** OWASP Foundation  
+  **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html  
+  **Description:** Explains how to select, implement, and secure authentication mechanisms, including MFA and authentication-factor protections.
 
-*   **OWASP Session Management Cheat Sheet**
-    *   **Type:** Best Practice Guide
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
-    *   **Description:** Covers best practices for generating, maintaining, and terminating user sessions securely to prevent hijacking and fixation attacks.
+- **Title:** OWASP Application Security Verification Standard (ASVS)  
+  **Type:** Verification framework  
+  **Author/Org:** OWASP Foundation  
+  **URL:** https://owasp.org/www-project-application-security-verification-standard/  
+  **Description:** Defines verifiable application-security requirements, including authentication, session management, authorization, and access-control verification.
 
-*   **CIS Controls v8 – Control 5: Account Management & Control 6: Access Management**
-    *   **Type:** Security Framework
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls/v8](https://www.cisecurity.org/controls/v8)
-    *   **Description:** Two critical controls specifically dedicated to the inventory, monitoring, and restriction of user accounts and access privileges.
+- **Title:** CIS Controls v8  
+  **Type:** Cybersecurity controls framework  
+  **Author/Org:** Center for Internet Security (CIS)  
+  **URL:** https://www.cisecurity.org/controls/cis-controls-8  
+  **Description:** Establishes prioritized safeguards for managing digital identities, controlling access, securing accounts, and limiting unauthorized access.
 
-*   **CIS Microsoft Azure Foundations Benchmark (Identity Section)**
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** CIS
-    *   **URL:** [https://www.cisecurity.org/benchmark/azure](https://www.cisecurity.org/benchmark/azure)
-    *   **Description:** Offers specific, consensus-based configuration recommendations for securing **Microsoft Entra ID** (formerly Azure AD) and IAM settings.
+- **Title:** MITRE ATT&CK Technique T1078: Valid Accounts  
+  **Type:** Adversary behavior catalog  
+  **Author/Org:** MITRE Corporation  
+  **URL:** https://attack.mitre.org/techniques/T1078/  
+  **Description:** Describes adversary techniques involving valid credentials and accounts; useful for threat modeling identity-based attacks and detection engineering.
 
-*   **MITRE ATT&CK: Valid Accounts (T1078)**
-    *   **Type:** Threat Intelligence / Adversary Tactic
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/techniques/T1078/](https://attack.mitre.org/techniques/T1078/)
-    *   **Description:** Documents how adversaries abuse legitimate credentials for initial access, persistence, and privilege escalation, helping defenders map IAM threats.
+- **Title:** Identity and Access Management  
+  **Type:** White paper  
+  **Author/Org:** SANS Institute  
+  **URL:** https://www.sans.org/white-papers/identity-and-access-management  
+  **Description:** Provides an overview of IAM risks, governance considerations, and practical controls for protecting identities and access privileges.
 
-*   **MITRE D3FEND: Credential Hardening & Access Control**
-    *   **Type:** Defensive Knowledge Graph
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://d3fend.mitre.org/](https://d3fend.mitre.org/)
-    *   **Description:** A counterpart to ATT&CK that catalogs defensive techniques specifically for protecting credentials, enforcing least privilege, and hardening IAM.
+- **Title:** Microsoft Entra ID Documentation  
+  **Type:** Official cloud-platform documentation  
+  **Author/Org:** Microsoft  
+  **URL:** https://learn.microsoft.com/en-us/entra/fundamentals/whatis-entra-id  
+  **Description:** Official guidance for Microsoft’s cloud identity and access-management service, including directory objects, authentication, governance, and conditional access.
 
-*   **SANS Reading Room: Identity and Access Management Papers**
-    *   **Type:** Research / Whitepapers
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/) *(Search "Identity Access Management")*
-    *   **Description:** A repository of peer-reviewed GIAC certification papers and articles written by practitioners covering real-world IAM implementation and auditing.
-
-*   **Microsoft Identity Platform Documentation**
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/entra/identity-platform/](https://learn.microsoft.com/en-us/entra/identity-platform/)
-    *   **Description:** Comprehensive official guides for developers and admins on implementing authentication, authorization, and token management using **Microsoft Entra**.
+- **Title:** Okta Identity Concepts and API Documentation  
+  **Type:** Official vendor documentation  
+  **Author/Org:** Okta  
+  **URL:** https://developer.okta.com/docs/concepts/identity/  
+  **Description:** Explains Okta’s identity model, users, groups, applications, and API-based administration for implementing IAM workflows and integrations.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

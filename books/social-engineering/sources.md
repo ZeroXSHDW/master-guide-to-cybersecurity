@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T06:34:34Z
+Gathered at: 2026-12-29T07:38:38Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
 Here are 10 publicly available cybersecurity resources focused on **social engineering**, drawn from the organizations you specified:
 
-*   **NIST SP 800-61 Rev. 2 – Computer Security Incident Handling Guide**
-    *   **Type:** Special Publication / Guideline
+*   **NIST SP 800-63-3 – Digital Identity Guidelines**
+    *   **Type:** Special Publication / Standard
     *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
-    *   **Description:** Provides comprehensive guidelines for handling security incidents, including those initiated by social engineering attacks like phishing and pretexting.
+    *   **URL:** https://pages.nist.gov/800-63-3/
+    *   **Description:** Provides guidelines for identity proofing and authentication, including mitigating social engineering attacks that target identity verification processes.
 
-*   **NIST SP 800-53 Rev. 5 – Security and Privacy Controls for Information Systems**
-    *   **Type:** Control Framework
+*   **NIST SP 800-61 Rev. 2 – Computer Security Incident Handling Guide**
+    *   **Type:** Special Publication / Guide
     *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** Contains specific control families (such as **AT - Awareness and Training**) designed to mitigate human-targeted threats and reduce susceptibility to social engineering.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
+    *   **Description:** Outlines incident response procedures, explicitly covering how to detect, handle, and recover from social engineering incidents like phishing.
 
-*   **OWASP Testing Guide – Testing for Phishing & Social Engineering**
-    *   **Type:** Web Application Testing Methodology
-    *   **Author/Org:** OWASP (Open Worldwide Application Security Project)
+*   **OWASP Testing Guide – Client-Side Testing (Social Engineering)**
+    *   **Type:** Testing Methodology / Guide
+    *   **Author/Org:** OWASP Foundation
     *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** Outlines methodologies for testing application-layer vulnerabilities that can be exploited via social engineering, including credential harvesting and phishing vectors.
+    *   **Description:** A comprehensive web security testing framework that includes specific methodologies for assessing an organization's susceptibility to social engineering tactics.
 
-*   **OWASP Top 10 – A07:2021 Identification and Authentication Failures**
-    *   **Type:** Awareness Document
-    *   **Author/Org:** OWASP
-    *   **URL:** https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/
-    *   **Description:** Highlights how weak authentication processes enable social engineering attacks, recommending controls like **MFA** to prevent unauthorized access via manipulated credentials.
+*   **OWASP Phishing Cheat Sheet**
+    *   **Type:** Cheat Sheet / Best Practices
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Phishing_Cheat_Sheet.html
+    *   **Description:** Offers actionable guidance for developers and security teams on preventing and defending against phishing, a primary vector for social engineering.
 
-*   **CIS Controls v8 – Control 14: Security Awareness and Skills Training**
-    *   **Type:** Best Practices Framework
+*   **CIS Controls v8 – Control 14 (Security Awareness and Skills Training)**
+    *   **Type:** Security Framework / Controls
     *   **Author/Org:** CIS (Center for Internet Security)
     *   **URL:** https://www.cisecurity.org/controls/v8
-    *   **Description:** Focuses on training employees to recognize and respond to social engineering tactics, ensuring staff act as a primary line of defense against manipulation.
+    *   **Description:** Details best practices for training employees to recognize and report social engineering attempts, serving as a foundational defense layer.
 
-*   **CIS Controls v8 – Control 17: Data Protection (Email & Web Browser Protections)**
-    *   **Type:** Best Practices Framework
+*   **CIS Controls v8 – Control 17 (Phishing Protection)**
+    *   **Type:** Security Framework / Controls
     *   **Author/Org:** CIS
     *   **URL:** https://www.cisecurity.org/controls/v8
-    *   **Description:** Details technical safeguards to block common social engineering delivery mechanisms, such as malicious email attachments, spoofed domains, and drive-by downloads.
+    *   **Description:** Focuses specifically on technical and administrative safeguards required to block phishing emails and malicious links used in social engineering campaigns.
 
-*   **MITRE ATT&CK – Technique T1566: Phishing**
-    *   **Type:** Threat Intelligence Knowledge Base
+*   **MITRE ATT&CK – Technique T1566 (Phishing)**
+    *   **Type:** Threat Intelligence Framework / Knowledge Base
     *   **Author/Org:** MITRE
     *   **URL:** https://attack.mitre.org/techniques/T1566/
-    *   **Description:** Maps out the various sub-techniques of phishing (Spearphishing Attachment, Link, Service) used by adversaries as primary social engineering initial access vectors.
+    *   **Description:** Documents adversary tactics involving phishing (spearphishing attachments, links, services) as a method of initial access through social engineering.
 
-*   **MITRE ATT&CK – Technique T1534: Internal Spearphishing**
-    *   **Type:** Threat Intelligence Knowledge Base
+*   **MITRE ATT&CK – Technique T1598 (Phishing for Information)**
+    *   **Type:** Threat Intelligence Framework / Knowledge Base
     *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/techniques/T1534/
-    *   **Description:** Documents lateral movement techniques where attackers use social engineering against other users within the same compromised organization to escalate privileges.
+    *   **URL:** https://attack.mitre.org/techniques/T1598/
+    *   **Description:** Covers techniques where adversaries use social engineering not for direct access, but to elicit sensitive information from targets prior to an attack.
 
 *   **SANS Reading Room – Social Engineering Papers**
-    *   **Type:** Research Archive / Whitepapers
+    *   **Type:** Research Repository / Whitepapers
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/reading-room/ (Search query: "Social Engineering")
-    *   **Description:** A vast collection of peer-reviewed GIAC certification papers analyzing real-world social engineering case studies, psychological triggers, and defensive strategies.
+    *   **URL:** https://www.sans.org/reading-room/
+    *   **Description:** A vast collection of peer-reviewed whitepapers and research documents written by SANS students and professionals covering various social engineering vectors and defenses.
 
-*   **Microsoft Learn – Anti-phishing policies in Microsoft Defender for Office 365**
+*   **Microsoft Learn – Anti-phishing protection in Defender for Office 365**
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-policies-about
-    *   **Description:** Provides configuration guidance for protecting enterprise environments against impersonation and social engineering emails using vendor-specific threat intelligence and spoof detection.
+    *   **URL:** https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-protection-about
+    *   **Description:** Official documentation detailing how Microsoft's enterprise tools detect impersonation, spoofing, and social engineering payloads in email communications.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

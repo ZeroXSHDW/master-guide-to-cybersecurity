@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T07:17:43Z
+Gathered at: 2026-12-29T07:38:46Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-61: Computer Security Incident Handling Guide**
-    *   **Type:** Government Standard / Guide
+*   **NIST Special Publication 800-86: Guide to Forensic Support for Cyber Incident Response**
+    *   **Type:** Government Standard/Report
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev/final
-    *   **Description:** A comprehensive framework for identifying, responding to, and recovering from cybersecurity incidents, including specific guidance on forensic preservation and analysis during incident response.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86r2.pdf
+    *   **Description:** A foundational document providing guidance on the legal, operational, and technical aspects of collecting and preserving digital evidence during incident response.
 
-*   **OWASP Forensic Testing & Analysis Guide**
-    *   **Type:** Industry Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-forensic-testing/
-    *   **Description:** Provides methodologies and checklists for conducting forensic analysis on web applications, focusing on log collection, evidence preservation, and reconstruction of attack vectors.
-
-*   **CIS Incident Response Guide**
-    *   **Type:** Best Practices Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/incident-response
-    *   **Description:** Offers structured processes for incident response, including forensics-specific steps for isolating compromised systems, collecting volatile data, and maintaining chain of custody.
-
-*   **MITRE ATT&CK Framework (Forensic Artifacts)**
-    *   **Type:** Knowledge Base
+*   **MITRE ATT&CK: Adversarial Tactics, Techniques, and Common Knowledge**
+    *   **Type:** Threat Intelligence Framework
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** While primarily a threat knowledge base, it maps adversary techniques to specific forensic artifacts and indicators of compromise (IOCs), helping investigators understand what evidence to look for on disk and memory.
+    *   **Description:** A curated knowledge base of adversary tactics and techniques based on real-world observations, essential for mapping forensic findings to threat actor behavior.
 
-*   **SANS Digital Forensics, Incident Response & Computer Security (DFIR) Resources**
-    *   **Type:** Training & Research
+*   **CIS Controls: v8 Control 14 - Perform Vulnerability Scanning and Management**
+    *   **Type:** Implementation Group/Control
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/cis-benchmark-controls/
+    *   **Description:** While focused on prevention, CIS Controls provide a structured framework for identifying assets and vulnerabilities, which is a critical precursor to forensic analysis.
+
+*   **OWASP Forensics & Incident Response Cheat Sheet**
+    *   **Type:** Cheat Sheet / Reference Guide
+    *   **Author/Org:** The Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Incident_Handling_Cheat_Sheet.html
+    *   **Description:** Provides high-level steps and best practices for handling web application security incidents, including log analysis and evidence collection.
+
+*   **SANS Forensic Analysis of Web Server Logs (GI 321 Course Material)**
+    *   **Type:** Training/Study Guide
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/forensics/
-    *   **Description:** Access to whitepapers, research summaries, and course materials focused on advanced digital forensics techniques, malware analysis, and network forensics from industry experts.
+    *   **URL:** https://www.sans.org/information-security-training/cyber-forensics-investigation/
+    *   **Description:** Detailed educational resources on examining web server logs to detect attacks, identify intrusion points, and reconstruct user sessions.
 
-*   **Microsoft Forensic Toolkit (MFT)**
-    *   **Type:** Vendor Documentation / Tool
-    *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/sysinternals/downloads/forensic-collection-toolkit
-    *   **Description:** Official documentation and tools for capturing system state, including memory dumps and disk images, designed for use in legal and corporate forensic investigations.
-
-*   **Ubuntu Digital Forensics and Incident Response (UFIDIR)**
-    *   **Type:** Distribution / Vendor-Neutral Resource
-    *   **Author/Org:** Canonical / UFIDIR Community
-    *   **URL:** https://www.ubuntu.com/desktop/digital-forensics-incident-response
-    *   **Description:** A live boot environment equipped with pre-installed open-source forensics tools (like Autopsy, SleuthKit, and Wireshark) for secure, write-blocked evidence acquisition and analysis.
-
-*   **EnCase Forensic (OpenText) Documentation**
+*   **Microsoft Defender for Identity: Documentation**
     *   **Type:** Vendor Documentation
-    *   **Author/Org:** OpenText
-    *   **URL:** https://docs.opentext.com/en/olc/en-US/12.2/enterprise-forensics/en-encase-forensic
-    *   **Description:** Detailed technical guides on using EnCase, a leading forensic platform, for evidence intake, hash verification, logical extraction, and report generation in court-admissible formats.
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/defender-cloud-identity-attack-portal/
+    *   **Description:** Official docs on detecting and responding to advanced threats in Active Directory, useful for identity-based forensic investigations.
 
-*   **FBI Cybercrime Division - Forensic Best Practices**
-    *   **Type:** Government Resource
-    *   **Author/Org:** Federal Bureau of Investigation (FBI)
-    *   **URL:** https://www.fbi.gov/file-repository/186435
-    *   **Description:** A guide focused on preserving digital evidence for law enforcement, covering legal standards for admissibility, write-blocker usage, and proper documentation of forensic procedures.
+*   **Veloxity (Open Source Forensic Tool)**
+    *   **Type:** Software Tool / Documentation
+    *   **Author/Org:** Open-Source Community (Originally by NIST/NIAP)
+    *   **URL:** https://github.com/guardicore/veloxity
+    *   **Description:** A forensic tool for collecting, storing, and querying security data from multiple sources, facilitating streamlined investigation workflows.
 
-*   **IETF RFC 3227: Digital Forensic Evidence Collection and Analysis**
-    *   **Type:** Internet Standard
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3227
-    *   **Description:** An early but foundational document outlining principles for collecting and analyzing digital forensic evidence, emphasizing the need for standardized procedures to ensure data integrity and legal validity.
+*   **Plaso: A tool for processing artifacts**
+    *   **Type:** Software Tool / Documentation
+    *   **Author/Org:** Open-Source Community (Log2Timeline Project)
+    *   **URL:** https://github.com/log2timeline/plaso
+    *   **Description:** A tool for processing forensic artifacts (logs, file systems, etc.) from multiple platforms, producing a timeline of events for analysis.
+
+*   **TheDFIR Report: 2023 Data Breach and Incident Report**
+    *   **Type:** Industry Report
+    *   **Author/Org:** TheDFIR Report / Cyber Defense Institute
+    *   **URL:** https://www.cyberdefenseinstitute.org/tdir/
+    *   **Description:** Aggregates data from global incident responders to provide trends, common attack vectors, and lessons learned for the forensic community.
+
+*   **Linux Forensics: The Art and Science of Evidence Collection**
+    *   **Type:** Book/Reference
+    *   **Author/Org:** Rolf Nelson, Robert E. Wright, Bruce A. Porcel (via Syngress/O'Reilly)
+    *   **URL:** https://www.oreilly.com/library/view/linux-forensics-the/9780321547430/ (Search for O'Reilly or print ISBN)
+    *   **Description:** A comprehensive guide to the unique aspects of investigating Linux systems, covering memory forensics, file system analysis, and log auditing.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

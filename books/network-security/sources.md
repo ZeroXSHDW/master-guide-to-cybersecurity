@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T07:06:50Z
+Gathered at: 2026-12-29T07:28:15Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-115: Guide to Network Security Test, Assessment and Improvement**
-    *   **Type:** NIST Special Publication (Guide)
+*   **NIST SP 800-53 Rev 5 (Security and Privacy Controls)**
+    *   **Type:** Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf
-    *   **Description:** A comprehensive resource providing guidance on how to test and assess network security, including methodologies for active tests and passive analysis to identify vulnerabilities and misconfigurations.
-
-*   **OWASP Top 10**
-    *   **Type:** Industry Framework/Standard
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** While primarily focused on web application security, this widely recognized list of critical web application security risks is essential for network security teams protecting web services and APIs within their infrastructure.
-
-*   **CIS Benchmark: Internet Protocol Security (IPS) Configuration**
-    *   **Type:** Configuration Benchmark
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** A comprehensive catalog of security and privacy controls and control enhancements for federal information systems and organizations, including specific controls for network protection.
+*   **OWASP Top 10 (2021)**
+    *   **Type:** Best Practice
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** While primarily focused on web application security, this resource outlines the ten most critical web application security risks, which are often front and center in network security architectures.
+*   **CIS Controls v8**
+    *   **Type:** Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/benchmarks
-    *   **Description:** CIS provides detailed benchmarks for securing various technologies, including network devices. These documents offer prescriptive best practices for hardening network equipment to reduce attack surface.
-
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible matrix of adversary tactics and techniques based on real-world observations, frequently used to guide network detection and response strategies by mapping known threats to network activity.
-
-*   **SANS Top 20 Internet Security Risks**
-    *   **Type:** Industry Report/Assessment Framework
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/
-    *   **Description:** SANS regularly publishes assessments of critical security risks. While specific top-20 lists may rotate or be part of paid services, SANS white papers and free resources provide deep dives into prevalent network security threats and mitigation strategies.
-
-*   **NIST SP 800-48: Guide to Network Security for Federal Networks**
-    *   **Type:** NIST Special Publication (Guide)
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/48/final
-    *   **Description:** This guide outlines principles and practices for securing federal government networks, offering valuable insights into network architecture, segmentation, and security policy that apply to broader enterprise environments.
-
-*   **OWASP Web Security Testing Guide (WSTG)**
-    *   **Type:** Testing Methodology
-    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** An extensive resource for manually and automatically testing network-connected applications, helping security teams identify flaws in network-bound services and web interfaces.
-
-*   **CIS Security Controls**
-    *   **Type:** Control Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cis.org/controls
-    *   **Description:** A prioritized set of specific technical actions that organizations can take to protect their information systems. Control 13 (Network Protection) specifically focuses on network security measures.
-
-*   **MITRE D3FEND**
+    *   **URL:** https://www.cisa.gov/controls
+    *   **Description:** The CIS Critical Security Controls provide a prioritized set of actions to protect organizations' most critical systems and data, with specific controls dedicated to network monitoring, hardening, and segmentation.
+*   **MITRE ATT&CK Framework**
     *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A knowledge base of defense techniques and processes that can be used to counter offensive techniques in the MITRE ATT&CK matrix, specifically useful for designing network-based defensive measures.
-
-*   **Cisco Secure Network Architecture Documentation**
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A crowdsourced knowledge base of adversarial tactics, techniques, and capabilities based on real-world observations, useful for understanding how attackers move through and exploit network infrastructure.
+*   **SANS Top 20 Critical Security Controls**
+    *   **Type:** Best Practice
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-controls/
+    *   **Description:** A practical, prioritized set of security controls and actions to protect organizations' most critical systems and data, many of which are directly applicable to network security management.
+*   **Microsoft Windows Server Networking Documentation**
     *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** https://www.cisco.com/en/US/td/dyn/doc_type/white_papers_list.html
-    *   **Description:** Cisco’s official white papers and architecture guides provide detailed overviews of secure network design, including segmentation, access control, and threat prevention, serving as practical vendor-specific references.
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/windows-server/networking/
+    *   **Description:** Official documentation for configuring and securing network services, components, and protocols within Windows Server environments, including firewall and remote access configurations.
+*   **Cisco Network Security Documentation**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Cisco
+    *   **URL:** https://www.cisco.com/go/security
+    *   **Description:** Official technical documentation, configuration guides, and best practices for securing Cisco networking devices, covering topics like ACLs, NAC, and intrusion prevention systems.
+*   **NIST SP 800-131 (Transitions from Legacy Cryptographic Algorithms)**
+    *   **Type:** Guidance
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131r2.pdf
+    *   **Description:** Provides guidance for the transition from legacy cryptographic algorithms, which is essential for maintaining secure network communications and protecting data in transit.
+*   **OWASP Network Security Cheat Sheet**
+    *   **Type:** Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html
+    *   **Description:** A quick-reference guide that covers key concepts and best practices for securing network infrastructure, including segmentation, zero-trust principles, and device hardening.
+*   **CIS Benchmark for Network Firewalls**
+    *   **Type:** Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** Provides specific, auditable configuration recommendations for hardening common network firewall products to reduce their attack surface and enhance security.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
