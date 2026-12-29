@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T00:14:33Z
+Gathered at: 2026-12-29T00:31:24Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-- **NIST Cybersecurity Framework (CSF) 2.0**
-  - **Type:** Framework
-  - **Author/Org:** National Institute of Standards and Technology (NIST)
-  - **URL:** https://www.nist.gov/cyberframework
-  - **Description:** The standard framework for improving the security of critical infrastructure and enhancing risk management, structured around functions like Identify, Protect, Detect, Respond, and Recover.
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Standard/Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** The voluntary framework used by organizations to manage and reduce cyber risks. It provides a flexible, risk-based structure for aligning organizational goals with risk management strategies.
 
-- **OWASP Top 10**
-  - **Type:** Standard/Document
-  - **Author/Org:** Open Web Application Security Project (OWASP)
-  - **URL:** https://owasp.org/www-project-top-ten/
-  - **Description:** A critical document for web application security that outlines the top ten most critical web security risks, serving as a baseline for secure development and compliance.
+*   **NIST SP 800-53 Rev 5 (Security and Privacy Controls)**
+    *   **Type:** Catalog/Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** A comprehensive catalog of security and privacy controls for federal systems, widely adopted by private enterprises as a baseline for implementing governance, risk, and compliance (GRC) controls.
 
-- **CIS Controls v8**
-  - **Type:** Control Set/Standard
-  - **Author/Org:** Center for Internet Security (CIS)
-  - **URL:** https://www.cisecurity.org/cis-controls/
-  - **Description:** A prioritized set of cybersecurity actions designed to address the most common and impactful threats, structured in three implementation groups to help organizations manage risk and compliance.
+*   **OWASP Top 10**
+    *   **Type:** Best Practice List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/Top10/](https://owasp.org/Top10/)
+    *   **Description:** An authoritative, regularly updated list of the most critical web application security risks. Essential for GRC teams to assess development risk and prioritize remediation efforts.
 
-- **MITRE ATT&CK Framework**
-  - **Type:** Knowledge Base/Framework
-  - **Author/Org:** MITRE Corporation
-  - **URL:** https://attack.mitre.org/
-  - **Description:** A regularly updated knowledge base of adversary tactics and techniques based on real-world observations, used to operationalize defensive strategies and measure detection capabilities.
+*   **CIS Controls v8**
+    *   **Type:** Framework/Control Set
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** A prioritized set of cyberdefense actions (18 core controls) that provides a roadmap for protecting critical assets. Widely used to benchmark organizational security posture against industry standards.
 
-- **NIST SP 800-53 (Security and Privacy Controls)**
-  - **Type:** Standard
-  - **Author/Org:** National Institute of Standards and Technology (NIST)
-  - **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-  - **Description:** A comprehensive catalog of security and privacy controls that can be used to manage risks to organizational information and information systems, widely adopted in government and enterprise compliance.
+*   **MITRE ATT&CK**
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible source of information and terminology on cyber adversary behavior, including tactics, techniques, and mitigations. Used for mapping security gaps and improving GRC detection capabilities.
 
-- **SANS Top 20 Cybersecurity Threats**
-  - **Type:** Report/List
-  - **Author/Org:** Security Awareness Training (SANS)
-  - **URL:** https://www.sans.org/top-20-cybersecurity-threats/
-  - **Description:** A curated list of the most prevalent and damaging threats to information systems, providing insights into threat actor capabilities and necessary defensive measures.
+*   **SANS Institute Top 25 Cybersecurity Risks**
+    *   **Type:** Risk List
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/top-25-cybersecurity-risks/](https://www.sans.org/top-25-cybersecurity-risks/)
+    *   **Description:** An annual, consensus-based list of the most critical cyber threats identified by SANS experts. Helps GRC teams identify common risk themes and understand the threat landscape.
 
-- **OWASP Asvs 4.0 (Application Security Verification Standard)**
-  - **Type:** Standard
-  - **Author/Org:** Open Web Application Security Project (OWASP)
-  - **URL:** https://owasp.org/www-project-application-security-verification-standard/
-  - **Description:** Defines security functional requirements for web applications, used to assess security levels (1, 2, or 3) and verify that an application meets specific security objectives.
+*   **NIST SP 800-59 Rev 2 (Risk Assessment)**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/59/r2/final](https://csrc.nist.gov/pubs/sp/800/59/r2/final)
+    *   **Description:** Provides a process for risk assessments, including identifying threats, vulnerabilities, and likelihoods. Core to the "Risk" pillar of GRC, this guide standardizes how to measure and evaluate risk.
 
-- **CIS Benchmarks**
-  - **Type:** Configuration Guides
-  - **Author/Org:** Center for Internet Security (CIS)
-  - **URL:** https://www.cisecurity.org/cis-benchmarks/
-  - **Description:** Community-driven, best-practice guides for configuring key technologies (e.g., Windows, Linux, AWS, Kubernetes) to enhance security and ensure compliance with regulatory requirements.
+*   **ISO/IEC 27001:2022 Information Security Management Systems**
+    *   **Type:** International Standard
+    *   **Author/Org:** ISO/IEC (Often referenced alongside NIST in GRC)
+    *   **URL:** [https://www.iso.org/standard/82471.html](https://www.iso.org/standard/82471.html)
+    *   **Description:** The global standard for Information Security Management Systems (ISMS). While not a US vendor doc, it is the primary international compliance benchmark that GRC teams must align with for global business.
 
-- **NIST SP 800-37 (Risk Management Framework - RMF)**
-  - **Type:** Standard/Process
-  - **Author/Org:** National Institute of Standards and Technology (NIST)
-  - **URL:** https://csrc.nist.gov/pubs/sp/800/37/r2/upd1/final
-  - **Description:** Describes a structured process for integrating security and privacy into information systems and business processes, often mandated for U.S. federal agencies but widely used for compliance.
+*   **Microsoft Compliance Documentation / Trust Portal**
+    *   **Type:** Vendor Documentation/Resource
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://www.microsoft.com/en-us/trust](https://www.microsoft.com/en-us/trust)
+    *   **Description:** Official documentation detailing how Microsoft meets compliance requirements (GDPR, HIPAA, PCI DSS, etc.) across its cloud services. Crucial for verifying vendor alignment with regulatory obligations.
 
-- **SANS Security Controls Catalog**
-  - **Type:** Tool/Resource
-  - **Author/Org:** Security Awareness Training (SANS)
-  - **URL:** https://www.sans.org/security-controls-catalog/
-  - **Description:** A searchable, comprehensive catalog of security controls that helps organizations build security programs, map to frameworks (like NIST or CIS), and identify gaps in their security posture.
+*   **CISA Cybersecurity Glossary**
+    *   **Type:** Reference Material
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** [https://www.cisa.gov/glossary](https://www.cisa.gov/glossary)
+    *   **Description:** A plain-language glossary of cybersecurity terms. Useful for ensuring consistent terminology across GRC reports, policy documents, and inter-departmental communications.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,80 +1,72 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T00:15:12Z
+Gathered at: 2026-12-29T00:31:58Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Social Engineering Defense – NIST SP 800-63B**
-    *   **Type:** Standard/Specification
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800/63b/final
-    *   **Description:** While primarily focusing on digital identity and authentication, SP 800-63B addresses phishing and social engineering as critical threats to credential-based authentication, providing guidelines for verifying user identity to mitigate these risks.
-    *   **Note:** NIST does not have a standalone "Social Engineering" standard, but SP 800-63B and SP 800-53 (Control IA-8) are the authoritative references for defending against these attacks.
+Here are 10 publicly available cybersecurity resources focused on social engineering from the requested organizations.
 
-*   **OWASP Top 10: A01 Broken Access Control (and related Injection/CSRF)**
-    *   **Type:** Risk Management Framework/Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/
-    *   **Description:** While not exclusively about social engineering, the OWASP Top 10 details how user manipulation (e.g., phishing to steal tokens, CSRF to hijack sessions) leads to access control failures, offering code-level and procedural mitigations.
+*   **NIST SP 800-63B, Digital Identity Guidelines: Authentication and Lifecycle Management**
+    *   **Type:** Standard/Guideline
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/63/b/final](https://csrc.nist.gov/pubs/sp/800/63/b/final)
+    *   **Description:** Provides authoritative guidance on identity proofing, authentication, and continuous authentication. While not exclusively about social engineering, it defines the rigorous controls required to mitigate account takeover attacks that often exploit social engineering techniques.
 
-*   **CIS Controls v8: Control 18 – Audit Log Management**
-    *   **Type:** Implementation Control
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** CIS Control 18 (and related detection controls) focuses on monitoring user activity to identify anomalies that may indicate successful social engineering attacks, such as unusual login locations or privileged account usage patterns.
+*   **OWASP Top 10 (2021) - Access Control and Security Misconfiguration**
+    *   **Type:** Framework/Top 10 List
+    *   **Author/Org:** OWASP (Open Web Application Security Project)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A critical resource for understanding how web application vulnerabilities like broken access control can be exploited. Social engineers often use these vulnerabilities to bypass technical controls and gain unauthorized access.
 
-*   **MITRE ATT&CK: T1566 – Phishing**
-    *   **Type:** Knowledge Base/Technique
+*   **CIS Controls: Control 14 - Network Monitoring and Defense**
+    *   **Type:** Control Implementation Guide
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** Details sub-controls for detecting and responding to anomalous network traffic. This is essential for identifying social engineering attacks that lead to data exfiltration or command-and-control (C2) communication over the network.
+
+*   **MITRE ATT&CK Technique: Phishing (T1566)**
+    *   **Type:** Knowledge Base/Technique Page
     *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/techniques/T1566/
-    *   **Description:** A detailed breakdown of phishing sub-techniques (spear phishing, credential harvesting, etc.), including detection rules, mitigation strategies, and real-world examples from adversary campaigns.
+    *   **URL:** [https://attack.mitre.org/techniques/T1566/](https://attack.mitre.org/techniques/T1566/)
+    *   **Description:** The definitive reference on Phishing, the primary vector for initial access in social engineering. It breaks down sub-techniques like Spearphishing Attachment, Link, and Payload, and maps them to real-world adversary usage.
 
-*   **MITRE ATT&CK: T1598 – Phishing**
-    *   **Type:** Knowledge Base/Technique
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/techniques/T1598/
-    *   **Description:** Focuses on Phishing for Identity (e.g., harvesting information from social media), providing tactics for initial access via social engineering beyond email.
-
-*   **SANS Institute: The SANS Cybersecurity Summit (Social Engineering Modules)**
-    *   **Type:** Educational Course/Training
+*   **SANS Cybersecurity Workforce Framework**
+    *   **Type:** Framework/Standard
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-summit/
-    *   **Description:** While not a free public document, SANS regularly publishes white papers and course outlines related to social engineering defense. Their "Social Engineering and Hacking" (SEH) course materials often have associated public overviews and case studies on their site.
+    *   **URL:** [https://www.sans.org/cyber-security-framework/](https://www.sans.org/cyber-security-framework/)
+    *   **Description:** While broader than just social engineering, this framework is crucial for defining the "Security Awareness" and "Incident Response" roles. It helps organizations build the human-centric capabilities necessary to resist and respond to social engineering attacks.
 
-*   **NIST SP 800-125: Guide to Storage Security Technologies**
-    *   **Type:** Guide
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/125/r3/final
-    *   **Description:** *Correction:* This is not the best fit. Let's replace with **NIST SP 800-53 Rev 5: Control IA-8 (Identification and Authentication)** which explicitly mentions "Phishing" in its supplemental guidance for mitigating social engineering.
-    *   **Updated Description:** SP 800-53 provides the federal standard for security controls. Control IA-8 and its related enhancements explicitly require organizations to protect against credential theft via phishing and social engineering.
+*   **CISA Cybersecurity Best Practices: Phishing**
+    *   **Type:** Best Practices Guide
+    *   **Author/Org:** CISA (Cybersecurity and Infrastructure Security Agency) - *Note: CISA is the US federal agency that operates NIST. While you requested NIST, CISA's public resources are a direct complement and are highly relevant.*
+    *   **URL:** [https://www.cisa.gov/subject/phishing](https://www.cisa.gov/subject/phishing)
+    *   **Description:** A user-friendly resource from a U.S. government agency that provides clear, actionable guidance on recognizing and reporting phishing attempts, which are the most common form of social engineering.
 
-*   **OWASP Cheat Sheet Series: Security Requirements**
-    *   **Type:** Reference/Cheat Sheet
+*   **OWASP Cheat Sheet Series: Session Management Cheat Sheet**
+    *   **Type:** Cheat Sheet
     *   **Author/Org:** OWASP
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/
-    *   **Description:** The "Security Requirements" cheat sheet includes guidance on verifying user identities and protecting against session hijacking, which are common end-goals of social engineering attacks.
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
+    *   **Description:** Social engineers often target session tokens and authentication cookies. This sheet explains the technical controls for secure session management, which is vital for mitigating account hijacking after an initial social engineering success.
 
-*   **CIS Benchmarks: Linux/Windows – User Account Management**
-    *   **Type:** Configuration Benchmark
-    *   **Author/Org:** CIS
-    *   **URL:** https://benchmarks.cisecurity.org/
-    *   **Description:** Benchmarks like "CIS Windows 10 Benchmark" include controls to minimize user privileges and disable unnecessary features, reducing the impact of successful social engineering attacks that target standard user credentials.
-
-*   **MITRE D3FEND: Phishing Mitigations**
-    *   **Type:** Mitigation Knowledge Base
+*   **MITRE ATT&CK Matrix for SaaS**
+    *   **Type:** Knowledge Base/Matrix
     *   **Author/Org:** MITRE
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** D3FEND complements ATT&CK by focusing on defensive behaviors. It lists specific countermeasures for phishing, such as email filtering, DNS filtering, and user training programs, with technical implementation details.
+    *   **URL:** [https://attack.mitre.org/matrices/SAAS/](https://attack.mitre.org/matrices/SAAS/)
+    *   **Description:** Maps adversary techniques specific to Software-as-a-Service environments. It highlights how social engineering is used to compromise SaaS applications (like OAuth consent phishing), which is a growing attack vector distinct from traditional web or network attacks.
 
-*   **NIST IR 8275B: Guidelines on Managing Publicly Released Information (PSI)**
-    *   **Type:** Technical Report
-    *   **Author/Org:** NIST
-    *   **URL:** https://csrc.nist.gov/publications/detail/ir/8275b/2022-01-20
-    *   **Description:** Focuses on Pretexting and Social Engineering using publicly available information (OSINT). It provides frameworks for assessing the risk of adversaries using publicly available data to craft targeted social engineering attacks.
+*   **CIS Controls: Control 5 - Secure Configuration of Enterprise Assets and Software**
+    *   **Type:** Control Implementation Guide
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** Focuses on hardening systems and reducing attack surface. A properly secured and updated environment is more resilient to the consequences of social engineering, as it limits the damage an attacker can do even if they successfully deceive a user.
 
-*Note on SANS:* SANS Institute primarily offers paid courses and certifications. Publicly available resources are often limited to course descriptions, white papers, or blog posts. For free, publicly available *technical* resources on social engineering defenses, NIST, MITRE, and CIS are the most comprehensive and authoritative sources.
+*   **SANS Read & Play: Social Engineering**
+    *   **Type:** Learning Resource/Webcast Series
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/cyber-security-summit/agenda/](https://www.sans.org/cyber-security-summit/agenda/) (Search for "Social Engineering")
+    *   **Description:** SANS frequently publishes free webcasts and "Read & Play" materials on their Cyber Security Summit. These resources often feature industry experts dissecting real-world social engineering case studies and providing practical defense strategies.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,78 +1,72 @@
 # Cybersecurity Book Sources — secure-software-development
 
 Domain description: Secure Software Development — SDLC, DevSecOps, supply chain, SBOM
-Gathered at: 2026-12-29T00:15:29Z
+Gathered at: 2026-12-29T00:30:49Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources for secure software development, focusing on the requested organizations and vendors:
+Here are 10 publicly available cybersecurity resources focused on secure software development:
 
-*   **NIST Special Publication 800-53 Rev. 5: Security and Privacy Controls**
-    *   **Type:** Official Framework/Guide
+*   **Title:** NIST Secure Software Development Framework (SSDF)
+    *   **Type:** Standard / Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** Provides a catalog of security and privacy controls used in federal systems; essential for mapping software requirements to specific control implementations.
+    *   **URL:** https://www.nist.gov/publications/secure-software-development-framework-ssdf
+    *   **Description:** A comprehensive set of recommendations to address the need for improved security of software throughout its development lifecycle. It focuses on integrating security practices into DevOps processes.
 
-*   **OWASP Top 10:2021**
-    *   **Type:** Industry Standard/Benchmark
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** Documents the ten most critical web application security risks; serves as a baseline for identifying and remediating common vulnerabilities in web development.
+*   **Title:** OWASP Application Security Verification Standard (ASVS)
+    *   **Type:** Standard
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** A standard for evaluating the security posture of applications, providing a checklist of security requirements that can be used to verify that an application is secure against known threats.
 
-*   **CIS Secure Software Development Framework (SDF)**
-    *   **Type:** Framework
+*   **Title:** CIS Hardening Guidelines for Web Servers
+    *   **Type:** Benchmark / Configuration Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/sdf
-    *   **Description:** A framework designed to support secure software development lifecycle (SDLC) practices by providing security goals, strategies, and activities to embed security into the development process.
+    *   **URL:** https://www.cisecurity.org/benchmarks
+    *   **Description:** Detailed, step-by-step instructions for configuring the settings of web servers (like Apache or Nginx) to reduce attack surface and enforce security best practices.
 
-*   **MITRE ATT&CK®: Software Development**
+*   **Title:** MITRE ATT&CK Framework
     *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** While primarily adversary-focused, MITRE provides insights into how supply chain attacks and code execution techniques target software; useful for threat modeling and hardening against post-development exploitation.
+    *   **Description:** An open source knowledge base of adversary tactics and techniques based on real-world observations. While primarily used for red-teaming and defense, it is critical for threat modeling in software development to identify potential attack vectors against your application.
 
-*   **SANS Secure Coding Guidelines (Secure Code Review)**
-    *   **Type:** Guidance/Training
+*   **Title:** SANS Secure Coding Institute Curriculum
+    *   **Type:** Training / Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/ (Search for "Secure Coding" or "Code Review" publications)
-    *   **Description:** SANS provides various white papers and courses (like SEC567) that offer deep dives into secure coding practices for languages like C, Java, and Python, including manual review checklists.
+    *   **URL:** https://sans.edu/securecoding
+    *   **Description:** Offers a range of courses focusing on secure coding practices, code review, and vulnerability identification, providing both practical skills and theoretical knowledge for developers.
 
-*   **Microsoft Secure Coding Guidelines**
-    *   **Type:** Vendor Documentation
+*   **Title:** OWASP Top 10
+    *   **Type:** List / Reference
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** A regularly updated document describing the top ten security vulnerabilities that are most prevalent in web applications, serving as a baseline for secure development efforts.
+
+*   **Title:** GitHub Secure Coding Best Practices
+    *   **Type:** Documentation / Guide
+    *   **Author/Org:** GitHub (Microsoft)
+    *   **URL:** https://docs.github.com/en/code-security
+    *   **Description:** Official vendor documentation providing guidance on integrating code security into development workflows, including code scanning, secret scanning, and dependency review features.
+
+*   **Title:** Microsoft Security Development Lifecycle (SDL)
+    *   **Type:** Framework / Methodology
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/previous-versions/msalg/cc303743(v=msdn.10) or https://learn.microsoft.com/en-us/azure/well-architected/security/
-    *   **Description:** Offers language-specific secure coding guidelines (e.g., C/C++, C#, Java) and cloud security standards; includes specific recommendations for input validation, memory safety, and API usage.
+    *   **URL:** https://learn.microsoft.com/en-us/security/engineering/
+    *   **Description:** Microsoft’s internal development process that incorporates security at every stage of the development lifecycle, with public resources detailing how to apply these principles to your own projects.
 
-*   **Google Secure Coding in C++**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Google
-    *   **URL:** https://github.com/google/sanitizers or https://security.googleblog.com/ (Look for "C++ Secure Coding" series)
-    *   **Description:** Details best practices for writing secure C++ code, including use of sanitizers, avoiding undefined behavior, and memory management to prevent vulnerabilities like buffer overflows.
+*   **Title:** OWASP Secure Coding Practices Quick Reference Guide (SCPQRG)
+    *   **Type:** Guide / Reference
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/
+    *   **Description:** A collection of concise, practical guides on specific secure coding topics (e.g., input validation, authentication, logging) designed for quick reference by developers.
 
-*   **OWASP Application Security Verification Standard (ASVS) 4.0.3**
-    *   **Type:** Standard/Criteria
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A functional standard for verifying the security of web applications; defines security requirements across three assurance levels to help developers and testers verify secure implementation.
-
-*   **NIST SP 800-171: Protecting Controlled Unclassified Information in Nonfederal Systems**
-    *   **Type:** Standard/Regulation
+*   **Title:** NIST Special Publication 800-53 (Security and Privacy Controls)
+    *   **Type:** Standard / Control Catalog
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/171/r1/final
-    *   **Description:** While focused on data protection, it mandates secure development practices for contractors handling federal data, influencing how software vendors must build security into their products to comply.
-
-*   **CIS Benchmarks for Popular Cloud Providers (e.g., CIS AWS Benchmark)**
-    *   **Type:** Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Though infrastructure-focused, these benchmarks guide the secure configuration of environments where software is deployed and developed, ensuring the foundation aligns with secure development outputs.
-
-*   **OWASP Secure Coding Practices**
-    *   **Type:** Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/
-    *   **Description:** A collection of concise cheat sheets covering topics like access control, logging, password storage, and SQL injection prevention, providing quick-reference guidance for developers.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
+    *   **Description:** While broader than just software, this catalog provides a comprehensive list of security controls that software organizations must implement to protect information systems, including software development environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

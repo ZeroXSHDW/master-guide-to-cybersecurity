@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T00:13:21Z
+Gathered at: 2026-12-29T00:30:06Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on application security, featuring contributions from major industry standards bodies and organizations:
-
 *   **OWASP Application Security Verification Standard (ASVS)**
-    *   **Type:** Framework/Standard
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
-    *   **Description:** A comprehensive set of functional security requirements for web applications and API services, used to provide objective and verifiable criteria for security testing.
-
-*   **NIST SP 800-53 Security and Privacy Controls**
-    *   **Type:** Regulatory Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** A catalog of basic security and privacy controls for federal information systems that many organizations use as a baseline for securing their infrastructure and applications.
-
-*   **CIS Benchmarks for Application Security**
-    *   **Type:** Configuration Guidelines
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** A collection of recommended configuration settings for operating systems, network devices, cloud instances, and software to reduce the attack surface of applications.
-
-*   **MITRE ATLAS (Adversarial Threat Landscape for AI Systems & Models)**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://atlas.mitre.org/](https://atlas.mitre.org/)
-    *   **Description:** A knowledge base of techniques used by adversaries to disrupt or subvert machine learning systems, providing a taxonomy for AI and data security risks.
+    *   **Type:** Standard/Framework
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
+    *   **Description:** A comprehensive standard for software security requirements and testing, categorizing security controls by level (L1, L2, L3) to provide a baseline for application security assessment.
 
 *   **OWASP Testing Guide**
-    *   **Type:** Methodology/Documentation
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
-    *   **Description:** A high-level approach to testing web application security, including specific test cases for each section and providing detailed instructions to security testers.
+    *   **Type:** Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
+    *   **Description:** A detailed resource for security testers covering manual and automated testing techniques for a wide variety of common and advanced web application vulnerabilities.
 
-*   **SANS Research Paper Series on Web Application Security**
-    *   **Type:** Technical Papers
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/)
-    *   **Description:** In-depth white papers and reports covering current threats, exploit mitigations, and secure coding practices for developers and security professionals.
-
-*   **OWASP Top 10**
-    *   **Type:** List/Standard
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A widely recognized standard artifact that helps identify and highlight the most critical security weaknesses in web applications.
-
-*   **NIST SP 800-171 Security Requirements for Controlled Unclassified Information (CUI)**
-    *   **Type:** Regulatory Standard
+*   **NIST SP 800-53, Security and Privacy Controls**
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final)
-    *   **Description:** Requirements and guidance for protecting the confidentiality of CUI when handled in non-federal systems and facilities, relevant for app data protection.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5
+    *   **Description:** While a general federal security control catalog, it provides extensive guidance on security controls for systems, including specific families relevant to application security such as access control, boundary protection, and audit.
 
-*   **OWASP Cheat Sheet Series**
-    *   **Type:** Documentation/Guide
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://cheatsheetseries.owasp.org/](https://cheatsheetseries.owasp.org/)
-    *   **Description:** Concise, best-practice guides focused on specific topics like Access Control, Password Storage, and SQL Injection Prevention.
+*   **NIST SP 800-218, Guide to AI Risk Management Framework**
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/ai/nist-ai-100-4.pdf
+    *   **Description:** Provides a risk management framework specifically for artificial intelligence, increasingly relevant to application security as AI components are integrated into software development and deployment pipelines.
 
-*   **Cisco Application Center of Excellence (A-COE)**
-    *   **Type:** Framework/Documentation
-    *   **Author/Org:** Cisco
-    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/security/apex/](https://www.cisco.com/c/en/us/td/docs/security/apex/)
-    *   **Description:** Vendor documentation outlining Cisco's approach to securing application infrastructure, focusing on identity, access, and threat visibility at the application layer.
+*   **MITRE ATT&CK® Application Security**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible source of information on observed adversary tactics and techniques, including those relevant to cloud infrastructure and application layer attacks, used to assess defensive coverage and improve security posture.
+
+*   **CIS Controls - Control 1: Inventory and Control of Assets**
+    *   **Type:** Best Practice
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** Part of the CIS Controls framework which emphasizes asset discovery and management, a foundational step for securing applications by ensuring visibility into all software components and dependencies.
+
+*   **SANS Application Security Testing Methodology**
+    *   **Type:** Methodology/Training Resource
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-courses/application-security-testing/
+    *   **Description:** Offers professional training and resources focused on systematic approaches to security testing, including static analysis, dynamic analysis, and code review, aimed at identifying vulnerabilities in application code.
+
+*   **CWE (Common Weakness Enumeration)**
+    *   **Type:** Standard/Taxonomy
+    *   **Author/Org:** MITRE / CERT/CC
+    *   **URL:** https://cwe.mitre.org/
+    *   **Description:** A comprehensive, hierarchical list of software security weaknesses, used to consistently categorize vulnerabilities found during application security assessments and code reviews.
+
+*   **OWASP Dependency-Check**
+    *   **Type:** Tool/Documentation
+    *   **Author/Org:** OWASP
+    *   **URL:** https://owasp.org/www-project-dependency-check/
+    *   **Description:** An open-source tool that scans project dependencies for publically disclosed vulnerabilities, providing documentation on how to integrate it into the build pipeline to manage third-party risk.
+
+*   **Microsoft Secure Application Development Lifecycle (SDL)**
+    *   **Type:** Best Practice/Documentation
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/engineering/
+    *   **Description:** Official vendor documentation outlining Microsoft's approach to integrating security into the software development process, including design patterns, threat modeling, and verification activities.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T00:13:37Z
+Gathered at: 2026-12-29T00:30:21Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-131A: Transitioning to the Post-Quantum Cryptography (PQC) Era**
-    *   **Type**: Government Standard/Whitepaper
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: [https://csrc.nist.gov/pubs/sp/800/131a/r2/upd1/final](https://csrc.nist.gov/pubs/sp/800/131a/r2/upd1/final)
-    *   **Description**: Provides guidance on transitioning to PQC algorithms and lists NIST's final selected PQC algorithms (e.g., CRYSTALS-Kyber, CRYSTALS-Dilithium) along with recommended usage scenarios and timelines.
-
-*   **NIST FIPS 186-5: Digital Signature Standard (DSS)**
-    *   **Type**: Federal Information Processing Standard
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: [https://doi.org/10.6028/NIST.FIPS.186-5](https://doi.org/10.6028/NIST.FIPS.186-5)
-    *   **Description**: The current federal standard for digital signatures, detailing the requirements for RSA, DSA, and ECDSA algorithms, and providing guidelines for their implementation and validation.
-
-*   **OWASP Cryptographic Guidelines 1.1**
-    *   **Type**: Best Practices Framework
-    *   **Author/Org**: Open Web Application Security Project (OWASP)
-    *   **URL**: [https://owasp.org/www-pdf/owasp-cryptographic-guidelines.pdf](https://owasp.org/www-pdf/owasp-cryptographic-guidelines.pdf)
-    *   **Description**: A comprehensive resource focused on web application cryptography, covering secure key management, TLS configuration, data encryption, and algorithm selection to prevent common cryptographic vulnerabilities.
-
-*   **CIS Controls Benchmark 4: Implement Audit Logging (Cryptographic Components)**
-    *   **Type**: Security Control Benchmark
-    *   **Author/Org**: Center for Internet Security (CIS)
-    *   **URL**: [https://www.cisecurity.org/controls/cis-benchmarks](https://www.cisecurity.org/controls/cis-benchmarks)
-    *   **Description**: While broader in scope, CIS Benchmarks provide specific cryptographic configurations for Windows, Linux, and cloud platforms, ensuring that hashing, signing, and encryption settings adhere to security best practices.
-
-*   **MITRE ATT&CK Technique T1557: Foothold (Cryptographic Issues)**
-    *   **Type**: Adversary Tactics and Techniques
-    *   **Author/Org**: MITRE Corporation
-    *   **URL**: [https://attack.mitre.org/techniques/T1557/](https://attack.mitre.org/techniques/T1557/)
-    *   **Description**: Documents how adversaries exploit cryptographic weaknesses, such as weak hashes or improper certificate validation, to establish footholds or maintain persistence in compromised systems.
-
-*   **SANS Cybersecurity Cryptography 101**
-    *   **Type**: Technical Article/Guide
-    *   **Author/Org**: SANS Institute
-    *   **URL**: [https://www.sans.org/cyber-security-cryptography/](https://www.sans.org/cyber-security-cryptography/)
-    *   **Description**: An introductory resource explaining the fundamental concepts of encryption, decryption, hashing, and key management, designed to help security professionals understand the "why" and "how" of cryptographic primitives.
-
-*   **NIST SP 800-57 Part 1: Recommendation for Key Management**
-    *   **Type**: Special Publication
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: [https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final](https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final)
-    *   **Description**: A detailed standard outlining key generation, distribution, storage, and lifecycle management for symmetric, asymmetric, and PQC keys, providing a rigorous framework for secure key handling.
-
-*   **Cloudflare Blog: How to Configure TLS/SSL Security**
-    *   **Type**: Technical Documentation/Guide
-    *   **Author/Org**: Cloudflare
-    *   **URL**: [https://developers.cloudflare.com/certificates/](https://developers.cloudflare.com/certificates/)
-    *   **Description**: Official vendor documentation providing step-by-step instructions for configuring SSL/TLS certificates, cipher suites, and HSTS headers on web servers to ensure secure communication in transit.
-
-*   **NIST SP 800-63B: Digital Identity Guidelines**
-    *   **Type**: Special Publication
-    *   **Author/Org**: National Institute of Standards and Technology (NIST)
-    *   **URL**: [https://csrc.nist.gov/pubs/sp/800/63b/final](https://csrc.nist.gov/pubs/sp/800/63b/final)
-    *   **Description**: Defines the framework for authenticating users, with specific sections on cryptographic authentication methods, including the acceptable use of asymmetric signatures and symmetric keys for digital identities.
-
-*   **FortiFortiGate Cryptography Configuration Guide**
-    *   **Type**: Vendor Documentation
-    *   **Author/Org**: Fortinet
-    *   **URL**: [https://community.fortinet.com/t5/fortigate/ct-p/fortigate](https://community.fortinet.com/t5/fortigate/ct-p/fortigate) (Specific crypto config docs often linked in the knowledge base)
-    *   **Description**: Official vendor documentation detailing how to enable IPSec, SSL VPN, and TLS inspection on FortiGate firewalls, including recommended algorithms and certificate authority integration.
+*   **NIST SP 800-57 Part 1**
+    *   **Type:** NIST Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf
+    *   **Description:** This document provides guidance on key management, including key generation, distribution, storage, and lifecycle, which are fundamental to secure cryptographic implementation.
+*   **OWASP Cryptographic Storage Cheat Sheet**
+    *   **Type:** Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetproject.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet
+    *   **Description:** Offers best practices for storing cryptographic keys and sensitive data securely, covering hardware security modules (HSMs) and key management strategies.
+*   **CIS Controls - Control 4.3: Manage Keys**
+    *   **Type:** Implementation Guidance
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** Part of the CIS Controls framework, this specific control provides actionable steps for managing cryptographic keys to protect information systems from unauthorized access.
+*   **MITRE ATT&CK - T1557: Adversary-in-the-Middle**
+    *   **Type:** Threat Intelligence
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/techniques/T1557/
+    *   **Description:** Details techniques adversaries use to intercept and manipulate communications, highlighting the importance of strong cryptographic authentication and integrity checks in network defenses.
+*   **SANS Institute: Cryptographic Protocols and Their Security Risks**
+    *   **Type:** Article/Briefing
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/information-security-readiness/
+    *   **Description:** SANS provides numerous whitepapers and briefings on the vulnerabilities associated with legacy and modern cryptographic protocols, helping security teams assess and mitigate risks.
+*   **NIST SP 800-131A - Transitioning the Security Community to Post-Quantum Cryptography**
+    *   **Type:** NIST Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar1.pdf
+    *   **Description:** Provides recommendations for transitioning from current public-key cryptosystems to post-quantum cryptographic algorithms to secure communications against quantum computing threats.
+*   **OWASP Secure Coding Practices: Cryptography**
+    *   **Type:** Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetproject.org/cheatsheets/secure-coding-cheatsheet
+    *   **Description:** Guides developers on securely implementing cryptographic functions in application code, including proper use of randomness, padding, and algorithm selection.
+*   **CIS Benchmark Tool for Cryptographic Algorithms**
+    *   **Type:** Tool/Resource
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://benchmarks.cisecurity.org/
+    *   **Description:** CIS provides benchmark tools that help administrators configure systems to use approved, strong cryptographic algorithms and disable weak or broken ones.
+*   **MITRE CISA: Cryptographic Algorithm Recommendations**
+    *   **Type:** Advisory
+    *   **Author/Org:** MITRE / CISA
+    *   **URL:** https://www.cisa.gov/topics/cyber-technical-recommendations
+    *   **Description:** Joint recommendations from MITRE and CISA on the use of modern cryptographic algorithms, emphasizing the deprecation of SHA-1 and RC4 in favor of SHA-256/384 and AES.
+*   **NIST PQC Standardization - FIPS 203, 204, 205**
+    *   **Type:** Federal Information Processing Standard (FIPS)
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/fips/203/final
+    *   **Description:** Official standards for post-quantum cryptographic algorithms (ML-KEM, ML-DSA, SLH-DSA), providing the mathematical definitions and implementation guidelines for quantum-resistant cryptography.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

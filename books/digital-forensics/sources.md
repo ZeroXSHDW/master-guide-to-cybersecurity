@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T00:15:21Z
+Gathered at: 2026-12-29T00:30:42Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-- **Title**: NIST Cybersecurity Framework (CSF) 2.0
-  - **Type**: Standards & Frameworks
-  - **Author/Org**: National Institute of Standards and Technology (NIST)
-  - **URL**: https://www.nist.gov/programs-projects/cybersecurity-framework
-  - **Description**: Provides a comprehensive policy-driven framework for improving the management of cybersecurity risk. While primarily for enterprise risk management, its categories for identifying and responding to incidents are foundational for organizing forensic workflows and evidence collection standards.
+*   **NIST Cybersecurity Framework (CSF)**
+    *   **Type:** Framework / Guidance Document
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/csf/self-assessment-tool/1-0
+    *   **Description:** A voluntary framework to help organizations understand, manage, and reduce cybersecurity risk. While broad, it is foundational for establishing the baseline security posture that forensic investigations often evaluate.
 
-- **Title**: NIST SP 800-86 Guide to Forensic Tools for Network Analysis
-  - **Type**: Special Publication (Guide)
-  - **Author/Org**: National Institute of Standards and Technology (NIST)
-  - **URL**: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-86.pdf
-  - **Description**: Details the characteristics of forensic data and how it differs from general network data. It provides guidelines for acquiring and preserving network data in a forensically sound manner, essential for digital forensics investigations involving network traffic.
+*   **NIST Special Publication 800-61: Computer Security Incident Handling Guide**
+    *   **Type:** Standard / Best Practice
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/61/r2/final
+    *   **Description:** Provides a detailed overview of the principles, policies, and guidelines for developing an incident response capability. It covers preparation, detection and analysis, containment, eradication, recovery, and post-incident activity, directly supporting forensic workflow.
 
-- **Title**: MITRE ATT&CK Matrix
-  - **Type**: Knowledge Base
-  - **Author/Org**: MITRE
-  - **URL**: https://attack.mitre.org/
-  - **Description**: A globally accessible source of information on the tactics, techniques, and procedures observed in real-world attacks. Forensic analysts use this framework to categorize findings, understand attacker behavior, and map observed artifacts to known intrusion patterns.
+*   **OWASP Top 10: Web Application Security**
+    *   **Type:** List / Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/Top10/
+    *   **Description:** While primarily focused on application security, the Top 10 is a critical resource for digital forensics experts investigating web application breaches, as it defines the most critical risks and provides context for interpreting logs and artifacts related to common attack vectors.
 
-- **Title**: OWASP Top 10
-  - **Type**: Document / List
-  - **Author/Org**: Open Web Application Security Project (OWASP)
-  - **URL**: https://owasp.org/www-project-top-ten/
-  - **Description**: A regularly updated list of the most critical web application security risks. While focused on web development, it is crucial for forensic examiners analyzing web-based breaches, identifying injection points, and understanding the context of web server logs and database exploits.
+*   **MITRE ATT&CK®**
+    *   **Type:** Knowledge Base / Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Forensic analysts use ATT&CK to map observed artifacts to known adversary behaviors, improving hypothesis generation and detection logic.
 
-- **Title**: CIS Benchmarks
-  - **Type**: Security Best Practices / Configuration Guidelines
-  - **Author/Org**: Center for Internet Security (CIS)
-  - **URL**: https://www.cisecurity.org/
-  - **Description**: Provides detailed, actionable guidelines for the secure configuration of operating systems, cloud services, and applications. Forensic investigators use these benchmarks to establish a baseline of "normal" configuration, making it easier to identify anomalous changes or persistent backdoors in digital evidence.
+*   **CIS Benchmarks: Security Configuration for Operating Systems**
+    *   **Type:** Configuration Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/cis-benchmarks/
+    *   **Description:** Detailed configuration and assessment benchmarks for various operating systems, applications, and cloud services. Forensic investigators use these to determine if a system was misconfigured prior to an incident, helping to distinguish between user error and targeted attack.
 
-- **Title**: SANS Institute Forensics Resources
-  - **Type**: Educational Platform / Articles / Training
-  - **Author/Org**: SANS Institute
-  - **URL**: https://www.sans.org/forensics/
-  - **Description**: Offers extensive technical articles, guides, and training curricula specifically dedicated to digital forensics and incident response. The site hosts detailed case studies and whitepapers on emerging forensic techniques, malware analysis, and memory forensics.
+*   **SANS DFIR (Digital Forensics and Incident Response) Resources**
+    *   **Type:** Training / Whitepapers / Research
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-resources/digital-forensics-and-incident-response/
+    *   **Description:** SANS offers a wide array of publicly available whitepapers, research papers, and training outlines focused on advanced forensic techniques, memory analysis, malware reverse engineering, and incident response strategies.
 
-- **Title**: Microsoft Digital Forensic Reference
-  - **Type**: Vendor Documentation / Technical Guide
-  - **Author/Org**: Microsoft
-  - **URL**: https://learn.microsoft.com/en-us/trusted-research/forensics/
-  - **Description**: Official documentation detailing how to interpret Windows system logs, registry keys, and artifacts. It is a primary resource for Windows-based forensics, explaining internal data structures and event IDs that are critical for reconstructing user actions and system changes.
+*   **NIST SP 800-92: Guide to Cyber Event Recovery**
+    **Type:** Guide / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/92/final
+    *   **Description:** Provides guidance on how to effectively recover a cyber-enabled device from a compromised or damaged state. It covers the process of identifying the cause of compromise and restoring functionality while ensuring forensic evidence is preserved where necessary.
 
-- **Title**: VMware Digital Forensics Best Practices
-  - **Type**: Vendor Documentation / Whitepaper
-  - **Author/Org**: VMware (Broadcom)
-  - **URL**: https://docs.vmware.com/en/VMware-VSphere/index.html
-  - **Description**: Provides guidance on performing forensically sound acquisition of virtual machine files (VMDK, VDI) and virtual memory dumps. It addresses specific challenges in virtualized environments, such as snapshot management and network isolation during evidence collection.
+*   **Microsoft Digital Forensics and Incident Response (DFIR) Tools**
+    *   **Type:** Vendor Documentation / Tools
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/purview/dfir-tools
+    *   **Description:** Official documentation and links to Microsoft's own forensic tools, such as the Forensic Disk Imaging and Analysis Tool, and integration with Windows Defender Offline and Event ID analysis for Windows-based forensic investigations.
 
-- **Title**: Apple Forensic Disk Images
-  - **Type**: Vendor Documentation / Technical Note
-  - **Author/Org**: Apple
-  - **URL**: https://developer.apple.com/
-  - **Description**: While Apple's public forensic docs are less extensive than Microsoft's, the developer documentation on file system structure (APFS) and security features (Secure Enclave) is essential for understanding how to parse Apple device data and the limitations of forensic analysis on modern macOS and iOS devices.
+*   **Elastic Observability Documentation: Security & Forensics**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Elastic
+    *   **URL:** https://www.elastic.co/docs/reference/observability/security
+    *   **Description:** Details how to use Elastic Security to collect, store, and analyze logs, metrics, and traces for forensic purposes. It includes guides on setting up detection rules and visualizing forensic data streams.
 
-- **Title**: Linux Forensic Tools (The Foreman / SIFT)
-  - **Type**: Open Source Tool / Documentation
-  - **Author/Org**: SANS / The Foreman Project
-  - **URL**: https://github.com/sans forensics or specific tool repos like The Sleuth Kit
-  - **Description**: References key open-source tools like The Sleuth Kit (Tsk) and Autopsy, maintained by the forensics community. The documentation for these tools is publicly available and critical for file system analysis, metadata extraction, and log file reconstruction in Linux-based evidence.
+*   **Linux Audit & Log Files Documentation (Syslog/Journald)**
+    *   **Type:** Vendor/OSS Documentation
+    *   **Author/Org:** Linux Kernel Organization / GNU Project
+    *   **URL:** https://www.kernel.org/doc/html/latest/admin-guide/audit.html
+    *   **Description:** Comprehensive reference for the Linux audit subsystem and standard log files (`/var/log/audit/audit.log`, `journalctl`). Essential for forensic analysts performing log analysis and system call tracking on Linux-based systems.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — incident-response
 
 Domain description: Incident Response — IR playbooks, forensics, containment, eradication, recovery
-Gathered at: 2026-12-29T00:13:55Z
+Gathered at: 2026-12-29T00:30:41Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework/Guidance
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/publications/cybersecurity-framework-20-csf-20
-    *   **Description:** Comprehensive framework that provides a policy and process structure to characterize and manage cybersecurity risk; includes specific incident response categories and practices.
-
-*   **NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide**
-    *   **Type:** Special Publication (Guide)
+*   **Title:** NIST Incident Response Guide (SP 800-61 Rev. 2)
+    *   **Type:** Official Guidance Document
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev/2/final
-    *   **Description:** The primary NIST reference for incident handling, covering preparation, detection, analysis, containment, eradication, and recovery phases.
+    *   **Description:** A foundational framework for developing an incident response plan and performing incident response activities, covering preparation, detection and analysis, containment, eradication, recovery, and post-incident activities.
 
-*   **MITRE ATT&CK**
-    *   **Type:** Knowledge Base
+*   **Title:** MITRE ATT&CK®
+    *   **Type:** Adversary Tactic and Technique Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An internationally recognized source of information and a model on the tactics and techniques of cyber adversaries, used extensively for threat detection and incident response validation.
+    *   **Description:** An open-source knowledge base of adversary tactics and techniques observed in the wild, used to model incident response activities, detect malicious behavior, and improve defensive strategies.
 
-*   **CIS Controls v8**
-    *   **Type:** Standard/Control Set
+*   **Title:** CIS Controls (v8)
+    *   **Type:** Cybersecurity Best Practice Framework
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of actions to address the most prevalent cyber threats; Control 7 (Continuous Data Backup) and Control 15 (Incident Response Plan and Process) are critical for IR.
+    *   **URL:** https://www.cis.org/controls
+    *   **Description:** A set of prescriptive and prioritized actions to address cybersecurity risks, with specific controls dedicated to incident detection, containment, and recovery processes.
 
-*   **OWASP Incident Response Guide**
-    *   **Type:** Guide/Best Practice
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-incident-response-guide/
-    *   **Description:** Focuses specifically on web application security incidents, providing steps for reporting, handling, and learning from web-based security breaches.
-
-*   **SANS Incident Response Playbooks**
-    *   **Type:** Playbooks/Reference
+*   **Title:** SANS Incident Response Team (IRT) Resources
+    *   **Type:** Educational and Operational Resource Hub
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/information-security-playbooks/
-    *   **Description:** Actionable, step-by-step playbooks covering various attack vectors (e.g., ransomware, data exfiltration) to standardize team responses during incidents.
+    *   **URL:** https://www.sans.org/info-reading/series/incident-response/
+    *   **Description:** A collection of white papers, checklists, and training materials focused on building and managing effective incident response teams, including role definitions and workflow templates.
 
-*   **Microsoft Security Incident Response**
+*   **Title:** OWASP Cheat Sheet Series: Incident Response
+    *   **Type:** Security Cheat Sheet
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Incident_Response_Cheat_Sheet.html
+    *   **Description:** A concise, community-driven guide providing best practices for handling security incidents, with a specific focus on web application vulnerabilities and data breaches.
+
+*   **Title:** Microsoft Security Operations Manager (SOAR) Documentation
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/insider/insider-threat-detection
-    *   **Description:** Official Microsoft documentation providing guidance on detecting, responding to, and recovering from security incidents within Azure and on-premises environments.
+    *   **URL:** https://learn.microsoft.com/en-us/azure/security-center/soar
+    *   **Description:** Official technical documentation for automating incident response playbooks, integrating threat intelligence, and managing security cases using Microsoft’s cloud-native security operations platform.
 
-*   **AWS Incident Response and Recovery**
+*   **Title:** IBM Resilient (Security Orchestration, Automation, and Response)
     *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://docs.aws.amazon.com/whitepapers/latest/incident-response-and-recovery-incident-response-and-recovery.html
-    *   **Description:** Official AWS guidance on establishing incident response plans, including detection, containment, and communication strategies for cloud-based environments.
+    *   **Author/Org:** IBM
+    *   **URL:** https://www.ibm.com/docs/en/resilient/4.8.0?topic=overview-about-resilient-platform
+    *   **Description:** Documentation for IBM’s SOAR platform, detailing how to configure playbooks, integrate with ITSM tools, and automate incident response workflows for enterprise environments.
 
-*   **Cloudflare Incident Response Blog & Resources**
-    *   **Type:** Vendor Blog/Resource Hub
-    *   **Author/Org:** Cloudflare
-    *   **URL:** https://blog.cloudflare.com/tag/incident-response/
-    *   **Description:** Practical insights, case studies, and technical deep-dives on responding to DDoS attacks, web application breaches, and edge security incidents.
+*   **Title:** Rapid7 InsightIDR Documentation
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** CrowdStrike (acquired Rapid7)
+    *   **URL:** https://community.rapid7.com/s/article/InsightIDR-Documentation
+    *   **Description:** Guides for deploying and managing an identity-driven threat detection and response platform, focusing on user behavior analytics and rapid threat hunting.
 
-*   **Cisco Security Incident Response**
-    *   **Type:** Official Vendor Documentation/Portal
-    *   **Author/Org:** Cisco
-    *   **URL:** https://securityhub.cisco.com/
-    *   **Description:** Central hub for Cisco security advisories, detailed incident response procedures for Cisco products, and tools for managing security events across network infrastructure.
+*   **Title:** Palo Alto Networks Cortex XSOAR Documentation
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** https://docs.crowdstrike.com/cortex-xsoar
+    *   **Description:** Comprehensive reference for configuring automated playbooks, integrating third-party data sources, and managing case lifecycle in a cloud-native SOAR platform.
+
+*   **Title:** CISA Incident Response Reporting and Response Guidelines
+    *   **Type:** Government Advisory
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/incident-response
+    *   **Description:** Official U.S. government guidance on reporting cybersecurity incidents to federal authorities, sharing threat indicators, and coordinating response efforts across public and private sectors.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

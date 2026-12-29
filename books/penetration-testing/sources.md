@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T00:14:10Z
+Gathered at: 2026-12-29T00:30:56Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-- **NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment**
-  - **Type:** Guide
+- **NIST Cybersecurity Framework (CSF) 2.0**
+  - **Type:** Framework
   - **Author/Org:** National Institute of Standards and Technology (NIST)
-  - **URL:** [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final)
-  - **Description:** The definitive guide to performing secure and ethical security testing, covering scope, authorization, and assessment techniques.
+  - **URL:** https://www.nist.gov/cyberframework
+  - **Description:** A voluntary framework that helps organizations manage and reduce cybersecurity risk, providing a high-level approach to identifying, protecting, detecting, responding to, and recovering from cyber events.
 
-- **OWASP Testing Guide v4.2**
-  - **Type:** Manual
+- **OWASP Top 10**
+  - **Type:** Document/Standard
   - **Author/Org:** Open Web Application Security Project (OWASP)
-  - **URL:** [https://owasp.org/www-project-testing-guide/](https://owasp.org/www-project-testing-guide/)
-  - **Description:** A comprehensive resource for testing web applications and APIs, detailing vulnerabilities and corresponding test cases.
+  - **URL:** https://owasp.org/www-project-top-ten/
+  - **Description:** The most widely recognized list of the ten most critical web application security risks, serving as a baseline for developing safe web applications and a primary reference for application penetration testing.
+
+- **CIS Controls (v8)**
+  - **Type:** Best Practices Framework
+  - **Author/Org:** Center for Internet Security (CIS)
+  - **URL:** https://www.cisecurity.org/controls
+  - **Description:** A prioritized set of key actions for reducing the attack surface of organizations, protecting against common attack vectors, and detecting/monitoring compromised systems, useful for benchmarking security configurations during assessments.
 
 - **MITRE ATT&CK Framework**
   - **Type:** Knowledge Base
   - **Author/Org:** MITRE Corporation
-  - **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-  - **Description:** A globally accessible source of information on the tactics and techniques of adversaries, used to understand and test defensive controls.
+  - **URL:** https://attack.mitre.org/
+  - **Description:** A globally accessible source of information on observed adversary tactics and techniques in real-world cyber intrusions, widely used by testers to model their testing scenarios against real-world threat actor behaviors.
 
-- **CIS Critical Security Controls (CIS Controls)**
-  - **Type:** Best Practices
-  - **Author/Org:** Center for Internet Security (CIS)
-  - **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-  - **Description:** A prioritized set of defensive activities to address the most common attacks and mitigate the most damaging consequences of security incidents.
-
-- **SANS PEN-200: Penetration Testing for the Ethical Hacker**
-  - **Type:** Training Course
+- **SANS Cybersecurity Reading List (Pentesting Section)**
+  - **Type:** Educational Resource
   - **Author/Org:** SANS Institute
-  - **URL:** [https://www.sans.org/cyber-security-courses/pen-200/](https://www.sans.org/cyber-security-courses/pen-200/)
-  - **Description:** An intensive, hands-on course covering penetration testing methodologies, tools, and reporting for web and network applications.
+  - **URL:** https://www.sans.org/cyber-security-reading-list/
+  - **Description:** A curated list of essential cybersecurity materials recommended by SANS experts, including specific sections on penetration testing methodologies, tools, and best practices for professional development.
 
-- **NIST Special Publication 800-53: Security and Privacy Controls**
-  - **Type:** Standard
+- **NIST SP 800-115: Technical Guide to Information Security Testing and Assessment**
+  - **Type:** Publication
   - **Author/Org:** National Institute of Standards and Technology (NIST)
-  - **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-  - **Description:** The primary catalog of security and privacy controls used to protect information and information systems, essential for defining test scope.
+  - **URL:** https://csrc.nist.gov/publications/detail/sp/800-115/final
+  - **Description:** The authoritative NIST guide on security testing and assessment, providing detailed guidance on test planning, test case development, and conducting black-box and white-box security tests.
 
-- **OWASP ASVS (Application Security Verification Standard)**
-  - **Type:** Standard
+- **OWASP Testing Guide v4.2**
+  - **Type:** Methodology Guide
   - **Author/Org:** Open Web Application Security Project (OWASP)
-  - **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
-  - **Description:** An actionable and well-scoped baseline for security requirements and validation of software applications.
+  - **URL:** https://owasp.org/www-project-web-security-testing-guide/
+  - **Description:** A detailed companion to the OWASP Testing Standard, outlining the specific steps, tools, and techniques required to test for each of the identified security risks during a web application penetration test.
 
-- **CIS Benchmarks**
-  - **Type:** Configuration Guide
+- **CIS Hardening Baselines**
+  - **Type:** Configuration Guidelines
   - **Author/Org:** Center for Internet Security (CIS)
-  - **URL:** [https://www.cisecurity.org/benchmarks](https://www.cisecurity.org/benchmarks)
-  - **Description:** Detailed technical guidance on how to securely configure operating systems, applications, and hardware to reduce vulnerability footprint.
+  - **URL:** https://www.cis.org/cis-security-benchmarks
+  - **Description:** Free, consensus-based security best practices for reducing the attack surface of operating systems, databases, networks, and applications, frequently used by penetration testers to verify default or misconfigured settings.
 
-- **Microsoft Penetration Testing Guide**
-  - **Type:** Vendor Documentation
-  - **Author/Org:** Microsoft
-  - **URL:** [https://learn.microsoft.com/en-us/security/benchmarking/pen-test](https://learn.microsoft.com/en-us/security/benchmarking/pen-test)
-  - **Description:** Microsoft's official guidance for planning, executing, and reporting on penetration tests for their ecosystem, including specific tools and methodologies.
-
-- **SANS SEC-550: The Essentials of Hacking (Hands-On)**
-  - **Type:** Training Course
+- **SANS Top 20 Cybersecurity Threats**
+  - **Type:** Threat Intelligence
   - **Author/Org:** SANS Institute
-  - **URL:** [https://www.sans.org/cyber-security-courses/sec-550/](https://www.sans.org/cyber-security-courses/sec-550/)
-  - **Description:** A hands-on course providing foundational skills in offensive security, including network scanning, exploitation, and post-exploitation techniques.
+  - **URL:** https://www.sans.org/top-20-technologies-threats/
+  - **Description:** An annual analysis of the top 20 most critical and relevant cybersecurity threats, helping testers understand the most active attack vectors and vulnerabilities currently exploited in the wild.
+
+- **Microsoft Security Baseline Settings (Endpoint)**
+  - **Type:** Official Vendor Documentation
+  - **Author/Org:** Microsoft
+  - **URL:** https://learn.microsoft.com/en-us/windows/security/
+  - **Description:** Official Microsoft documentation detailing recommended security configurations for Windows operating systems and Azure services, used by testers to identify deviations from secure defaults in Microsoft-centric environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

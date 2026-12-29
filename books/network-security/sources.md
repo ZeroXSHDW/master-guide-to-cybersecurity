@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T00:13:13Z
+Gathered at: 2026-12-29T00:29:59Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **NIST Cybersecurity Framework (CSF) v2.0**
+*   **Title:** NIST Cybersecurity Framework (CSF)
     *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://www.nist.gov/programs-projects/cybersecurity-framework](https://www.nist.gov/programs-projects/cybersecurity-framework)
-    *   **Description:** A voluntary set of guidelines and best practices for organizations to measure and improve their cybersecurity capabilities, covering identification, protection, detection, response, and recovery.
+    *   **URL:** [https://www.nist.gov/projects/cybersecurity-framework](https://www.nist.gov/projects/cybersecurity-framework)
+    *   **Description:** A voluntary framework that provides guidance to organizations of all sectors and sizes to manage and reduce cybersecurity risk.
 
-*   **OWASP Top 10**
-    *   **Type:** Standard/Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A widely recognized initiative regarding web application security that lists the ten most critical security risks to web applications, providing guidance for developers and architects.
-
-*   **CIS Controls (v8)**
-    *   **Type:** Best Practice Framework
+*   **Title:** CIS Controls (v8)
+    *   **Type:** Best Practices / Implementation Guide
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A set of prioritized best practices to protect organizations against the most prevalent cyber threats, focusing on foundational and organizational controls that address the highest risks.
+    *   **Description:** A prioritized set of specific cybersecurity actions and behaviors designed to protect critical assets from the most prevalent threats.
 
-*   **MITRE ATT&CK® Framework**
+*   **Title:** MITRE ATT&CK
     *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE
     *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversarial tactics and techniques observed in the wild, used to drive a structured approach to measuring, improving, and comparing defensive capabilities.
+    *   **Description:** A globally accessible source of information on the tactics, techniques, and behaviors of real-world adversaries that informs organizations' threat models and defensive strategies.
 
-*   **SANS Top 20 Cybersecurity Risks**
-    *   **Type:** Resource/Learning Path
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-predictions/](https://www.sans.org/cyber-security-predictions/) *(Note: SANS resources are often gated; this link leads to their current risk landscape overview)*
-    *   **Description:** Educational content and research highlighting the most significant cybersecurity risks and trends, including detailed reports and courses on securing infrastructure against emerging threats.
-
-*   **Cisco Secure Firewall Management Center (FMC) Documentation**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco
-    *   **URL:** [https://www.cisco.com/c/en/us/td/docs/security/firmware-release-notes/](https://www.cisco.com/c/en/us/td/docs/security/firmware-release-notes/)
-    *   **Description:** Official technical documentation for Cisco security appliances, including configuration guides, release notes, and troubleshooting for firewalls and intrusion prevention systems.
-
-*   **Palo Alto Networks Next-Generation Firewall Documentation**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** [https://docs.paloaltonetworks.com/](https://docs.paloaltonetworks.com/)
-    *   **Description:** Comprehensive manual for configuring and managing Palo Alto Networks firewalls, covering security policies, threat prevention profiles, and network monitoring.
-
-*   **NIST SP 800-53 (Security and Privacy Controls)**
-    *   **Type:** Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** A catalog of security and privacy controls for federal systems, applicable to critical infrastructure, providing detailed guidelines on system hardening, access control, and boundary protection.
-
-*   **OWASP Network Security Checklist**
-    *   **Type:** Checklist
+*   **Title:** OWASP Top 10
+    *   **Type:** Industry Standard / List
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** [https://github.com/OWASP/owasp-netsec-checklist](https://github.com/OWASP/owasp-netsec-checklist)
-    *   **Description:** A community-driven checklist that extends OWASP’s focus beyond web apps to network infrastructure, covering segmentation, monitoring, and configuration best practices for networks.
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** While primarily focused on web applications, it is a critical resource for network security teams to understand the most critical web application security risks that can affect backend and network infrastructure.
 
-*   **CIS Benchmarks for Network Devices**
-    *   **Type:** Hardening Benchmark
+*   **Title:** SANS Top 20 Internet Security Threats
+    *   **Type:** Report / Best Practices
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/top-20/](https://www.sans.org/top-20/)
+    *   **Description:** A continuously updated list of the most prevalent and damaging threats facing organizations today, along with recommended defensive strategies and mitigation techniques.
+
+*   **Title:** NIST SP 800-41
+    *   **Type:** Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-41/2022-04-06](https://csrc.nist.gov/publications/detail/sp/800-41/2022-04-06)
+    *   **Description:** A guide for network incident preparation, detection, and response, providing a comprehensive framework for organizations to handle cybersecurity incidents effectively.
+
+*   **Title:** Cloud Security Architecture and Design Guidance
+    *   **Type:** Guide / Documentation
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** Specific, actionable configuration benchmarks for networking hardware (routers, switches, firewalls) to reduce the threat surface and ensure devices are operated securely in accordance with industry standards.
+    *   **URL:** [https://www.cisecurity.org/benchmark/](https://www.cisecurity.org/benchmark/)
+    *   **Description:** CIS Benchmarks for cloud platforms (AWS, Azure, GCP) that provide security configuration guidelines, essential for securing modern hybrid network environments.
+
+*   **Title:** Network Security: Designing and Building Secure Network Perimeters
+    *   **Type:** Course / Educational Resource
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/info/courses/securing-network-architecture-and-design-s404/](https://www.sans.org/info/courses/securing-network-architecture-and-design-s404/)
+    *   **Description:** A resource for professionals looking to understand how to design and implement secure network perimeters, including details on firewalls, IDS/IPS, and VPN technologies.
+
+*   **Title:** OWASP Proactive Controls for Web Applications
+    *   **Type:** Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-proactive-controls/](https://owasp.org/www-project-proactive-controls/)
+    *   **Description:** Provides a set of recommended practices for web application developers and security professionals to implement from the beginning of the development process, securing the network endpoints hosting these apps.
+
+*   **Title:** NIST SP 800-182
+    *   **Type:** Special Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-182.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-182.pdf)
+    *   **Description:** An initial version of a framework for the protection of critical cybersecurity assets, providing guidance on identifying and managing cybersecurity risks in network environments.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
