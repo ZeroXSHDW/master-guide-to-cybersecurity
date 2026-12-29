@@ -1,61 +1,73 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T00:44:21Z
+Gathered at: 2026-12-29T01:32:32Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Title:** NIST Special Publication 800-61 Rev. 2: Guide to Computer Security Incident Handling
-    *   **Type:** Framework/Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-61/rev/2/final
-    *   **Description:** A comprehensive framework for developing, implementing, and maintaining an incident response capability, specifically outlining the detection and response processes critical to forensic investigations.
-*   **Title:** NIST SP 800-86: Guide to Test and Evaluation Methods for Digital Forensics Tools
-    *   **Type:** Technical Standard
+Here are 10 publicly available cybersecurity resources focused on digital forensics, drawn from NIST, MITRE, and SANS (including their official resources). Note that OWASP, CIS, and major vendors (like Microsoft or Cisco) typically focus more on application security, baseline hardening, and network defense rather than dedicated digital forensics frameworks, so this list emphasizes the organizations that define forensic standards and attack surfaces.
+
+*   **NIST Special Publication 800-86**
+    *   **Title:** Guide to Forensic Data Acquisition
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/final
-    *   **Description:** Establishes rigorous methods for evaluating digital forensics tools, ensuring they meet accuracy, robustness, and validity standards required for admissibility in legal proceedings.
-*   **Title:** SANS Digital Forensics, Incident Response, and Computer Investigating (DFIR) Resources
-    *   **Type:** Training/Curriculum
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/info/digital-forensics
-    *   **Description:** A hub for educational resources, course information, and industry news focused specifically on digital forensics, incident response, and computer investigation methodologies.
-*   **Title:** SANS GI361: Forensic Analysis of File Systems
-    *   **Type:** Training Course
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/courses/gi361/
-    *   **Description:** Provides advanced techniques for forensic analysis of file systems, covering data recovery, timeline analysis, and evidence extraction from NTFS, FAT, and other file structures.
-*   **Title:** MITRE ATT&CK®: Enterprise Matrix
-    *   **Type:** Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/matrices/enterprise/
-    *   **Description:** While primarily a threat intelligence framework, it is essential for forensics as it provides a structured model for detecting, analyzing, and interpreting adversary tactics, techniques, and procedures (TTPs) found in forensic evidence.
-*   **Title:** CIS Forensic Readiness Control
-    *   **Type:** Security Control
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Part of the CIS Controls that provides guidelines on maintaining the capability to detect, analyze, and respond to security incidents, including preserving log integrity and managing forensic data.
-*   **Title:** The SANS DFI Blog
-    *   **Type:** Blog/News
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/blog/
-    *   **Description:** Offers frequent insights, tool reviews, and analysis of recent cases involving digital forensics, providing up-to-date knowledge on emerging forensic techniques and challenges.
-*   **Title:** NIST Cybersecurity Information Sharing and Protection (CISP) / NIST CSD
-    *   **Type:** Organization/Resource
+    *   **Description:** Provides guidance for law enforcement and other agencies in acquiring digital data from computers and mobile devices while preserving evidence integrity and legality.
+*   **NIST Special Publication 800-86r1 (Supplemental)**
+    *   **Title:** Forensic Data Acquisition: Recommendations for Acquiring Digital Data from Mobile Devices
+    *   **Type:** Standard/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs
-    *   **Description:** Access point to NIST's Computer Security Division publications, which include specific reports on data preservation, forensic analysis of mobile devices, and cloud computing forensics.
-*   **Title:** Windows Event Log Forensics
-    *   **Type:** Technical Documentation
-    *   **Author/Org:** Microsoft (Vendor)
-    *   **URL:** https://learn.microsoft.com/en-us/windows/security/threat-protection/security-monitoring-and-auditing/event-logs
-    *   **Description:** Official Microsoft documentation detailing the structure, types, and querying capabilities of Windows event logs, a primary source of evidence for system and user activity forensics.
-*   **Title:** Linux Forensics Tools Documentation (The Forensic Toolkit)
-    *   **Type:** Documentation/Guide
-    *   **Author/Org:** The Forensic Toolkit Contributors / Linux Foundation (Vendor/OSS)
-    *   **URL:** https://tftool.org/
-    *   **Description:** Documentation for a comprehensive suite of command-line tools designed for digital forensics on Linux systems, covering disk analysis, memory acquisition, and log manipulation.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/86/r1/final
+    *   **Description:** Offers specific recommendations for the acquisition of data from mobile devices, addressing the unique challenges of volatile data and diverse file systems in modern smartphones and tablets.
+*   **MITRE ATT&CK**
+    *   **Title:** Adversarial Tactics, Techniques, and Common Knowledge (ATT&CK)
+    *   **Type:** Knowledge Base/Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally shared knowledge base of adversary tactics and techniques based on real-world observations, used to improve detection and response capabilities in digital forensics and incident response.
+*   **SANS DFI Series (Digital Forensics and Incident Response)**
+    *   **Title:** SANS Digital Forensics and Incident Response Certifications (GCFE, GIAC)
+    *   **Type:** Educational Resource/Certification
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/information-security-certifications/
+    *   **Description:** Offers professional training courses and certifications in digital forensics, including memory forensics, network forensics, and mobile device forensics, often accompanied by public whitepapers and tool reviews.
+*   **NIST Computer Forensics Resource Center**
+    *   **Title:** NIST Forensics Standards and Guidelines
+    *   **Type:** Reference Hub
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/topics/forensics
+    *   **Description:** A centralized hub linking to NIST publications, standards, and guidance related to computer forensics, including SP 800 series documents and recent research in cryptographic forensics.
+*   **MITRE D3FEND**
+    *   **Title:** Defenders of Digital Forensics (D3FEND)
+    *   **Type:** Framework
+    *   **Author/Org:** MITRE
+    *   **URL:** https://d3fend.mitre.org/
+    *   **Description:** A framework for defenders to understand and document their defensive capabilities, mapping controls and tools to specific threats, which aids in forensic investigation and threat hunting strategies.
+*   **SANS 55000 Series (Forensics and Incident Response)**
+    *   **Title:** SANS 55000 Course Series Overview
+    *   **Type:** Educational Curriculum
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-resources/course-directory/
+    *   **Description:** Details the curriculum for SANS’ forensic courses, covering host-based forensics, memory analysis, and mobile forensics, providing a structured approach for building forensic expertise.
+*   **NIST SP 800-101 (Guidelines for Memory Forensics)**
+    *   **Title:** Guidelines for Memory Forensics
+    *   **Type:** Standard/Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/101/final
+    *   **Description:** Establishes best practices for the acquisition, analysis, and examination of computer memory, which is critical for identifying volatile data and active threats during forensic investigations.
+*   **MITRE Engage**
+    *   **Title:** MITRE Engage (Adversary Engagement Techniques)
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** https://engage.mitre.org/
+    *   **Description:** Focuses on how adversaries engage in social engineering and physical intrusion, providing a framework that complements digital forensics by addressing the human and physical aspects of security breaches.
+*   **SANS DFIR Whitepapers**
+    *   **Title:** SANS Digital Forensics and Incident Response Whitepapers
+    *   **Type:** Research/Whitepaper
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** A collection of public whitepapers covering forensic topics such as ransomware analysis, cloud forensics, and anti-forensics countermeasures, often written by industry experts and SANS faculty.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

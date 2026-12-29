@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T00:42:31Z
+Gathered at: 2026-12-29T01:30:28Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Title:** NIST Cybersecurity Framework (CSF)
-    *   **Type:** Framework/Standard
+*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+    *   **Type:** Framework
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** https://www.nist.gov/programs-projects/cybersecurity-framework
-    *   **Description:** A voluntary framework for improving cybersecurity through structured processes to manage and reduce risk. It is widely used for aligning security strategies with business objectives.
+    *   **Description:** A voluntary set of guidelines and recommendations for organizations to understand, manage, and reduce their cyber risk. Version 2.0 includes six functions: Govern, Identify, Protect, Detect, Respond, and Recover.
 
-*   **Title:** NIST Special Publication 800-53
-    *   **Type:** Standard/Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-    *   **Description:** Provides a catalog of security and privacy controls and control enhancements for federal information systems. It is a primary source for compliance mapping in U.S. public sector and many private organizations.
-
-*   **Title:** OWASP Top 10
-    *   **Type:** Best Practices/Document
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
+*   **Title:** OWASP Top 10:2021
+    *   **Type:** List/Guide
+    *   **Author/Org:** OWASP Foundation
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The consensus-based list of the most critical web application security risks. It serves as a foundational resource for risk-based application security governance and developer education.
+    *   **Description:** A regularly updated list of the most critical web application security risks, designed to be the industry standard list for what matters in web application security. It is widely used for compliance and risk assessment.
 
-*   **Title:** CIS Controls (V8)
-    *   **Type:** Implementation Guidance/Framework
+*   **Title:** CIS Controls v8
+    *   **Type:** Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** The 18 Essential Practice Controls are the first step in a security program. They are prioritized to address the highest-priority threats and provide actionable technical and administrative safeguards.
+    *   **Description:** A prioritized set of actions that collectively comprise a comprehensive cyber defense program. The controls are organized into 18 "Groups of Related Actions" and are often used as a baseline for operational security and compliance.
 
 *   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base/Framework
+    *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics and techniques used by adversaries in the wild. It supports risk modeling, threat hunting, and the development of detection and compliance baselines.
+    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations. It is primarily used for threat intelligence, red teaming, and mapping detections, but is increasingly used in compliance to demonstrate awareness of threat landscapes.
 
-*   **Title:** SANS Cybersecurity 201: Security, Privacy, and Risk
-    *   **Type:** Training Course/Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-programs/cyber-security-201-security-privacy-and-risk/
-    *   **Description:** A comprehensive course covering security, privacy, and risk concepts. While primarily a training offering, the associated syllabi and published papers provide deep insights into GRC principles.
-
-*   **Title:** NIST SP 800-37
-    *   **Type:** Guidance Document
+*   **Title:** NIST SP 800-53 Rev. 5
+    *   **Type:** Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-37/rev-2/final
-    *   **Description:** Focuses on the Risk Management Framework (RMF) for security and privacy in federal information systems. It details the six steps required to assess and manage risk throughout the system lifecycle.
-
-*   **Title:** CIS Benchmarks
-    *   **Type:** Configuration Guides
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** Detailed, step-by-step guides for configuring specific operating systems, applications, and cloud services (e.g., Windows, Linux, AWS, Azure). They are critical for maintaining a hardened and compliant security posture.
-
-*   **Title:** AWS Well-Architected Framework: Security Pillar
-    *   **Type:** Vendor Documentation/Guidance
-    *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** https://aws.amazon.com/architecture/well-architected/
-    *   **Description:** Provides detailed best practices and assessment tools for designing and operating reliable, high-performing, cost-efficient, and secure systems in the AWS cloud.
-
-*   **Title:** ISO/IEC 27001 (NIST Mapping)
-    *   **Type:** Standard Mapping/Resource
-    *   **Author/Org:** ISO/IEC / NIST
     *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/final
-    *   **Description:** While ISO 27001 is the standard, NIST SP 800-53 Appendix D provides a mapping of ISO controls to NIST controls. This resource is essential for organizations pursuing international GRC compliance alongside U.S. standards.
+    *   **Description:** The primary guide for federal agencies in the United States for selecting and tailoring security and privacy controls for information systems and organizations. It is a cornerstone for FedRAMP and many corporate compliance programs.
+
+*   **Title:** SANS Top 20 Cybersecurity Controls
+    *   **Type:** Framework
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/white-papers/55107/sans-top-20-cyber-security-controls/
+    *   **Description:** A curated list of the most critical controls to protect against cyber threats. It maps to NIST CSF and CIS Controls and is often used to prioritize security efforts in a resource-constrained environment.
+
+*   **Title:** NIST SP 800-171 Rev. 2
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/171/r2/final
+    *   **Description:** Prescribes 110 security requirements for the protection of controlled unclassified information (CUI) and is mandatory for DoD contractors. It is a key compliance standard for the supply chain.
+
+*   **Title:** CIS Benchmark for Linux
+    *   **Type:** Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/benchmarks/linux
+    *   **Description:** A collection of detailed configuration recommendations for hardening various versions of Linux operating systems. These benchmarks are frequently used as the basis for compliance assessments and automated compliance checks.
+
+*   **Title:** Microsoft Security Benchmark (MSB)
+    *   **Type:** Guide
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://learn.microsoft.com/en-us/security/benchmark/
+    *   **Description:** A set of security configuration recommendations for Microsoft products, including Azure, Windows, and Office 365. It provides guidance on how to secure Microsoft services and is often used by organizations heavily invested in the Microsoft ecosystem.
+
+*   **Title:** NIST SP 800-66
+    *   **Type:** Guide
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/66/final
+    *   **Description:** Provides guidance on how to implement and assess controls to meet the requirements of the HIPAA Security Rule. It is essential for compliance in the healthcare sector in the United States.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T01:20:01Z
+Gathered at: 2026-12-29T01:27:00Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-*   **Title:** FIPS 140-3 Security Requirements for Cryptographic Modules
-    *   **Type:** Standard/Specification
+*   **Title:** NIST SP 800-57 Part 1: Recommendation for Key Management
+    *   **Type:** Federal Standard / Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/fips/140/3/final
-    *   **Description:** Defines the security requirements for cryptographic modules, covering physical protection, key management, and self-tests. It is the primary standard used to validate cryptographic hardware and software implementations.
-
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final
+    *   **Description:** Provides guidance on the generation, distribution, and storage of keys, a fundamental component of cryptographic key management.
+*   **Title:** NIST SP 800-131A Part 1: Transitioning the Use of Cryptographic Algorithms and Key Lengths
+    *   **Type:** Federal Standard / Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/131a/r1/ipd
+    *   **Description:** Outlines the migration path for legacy cryptographic algorithms (e.g., SHA-1, RSA 1024) to stronger standards, including timelines and alternative algorithms.
 *   **Title:** OWASP Cryptographic Storage Cheat Sheet
-    *   **Type:** Cheat Sheet/Guideline
+    *   **Type:** Cheat Sheet / Guideline
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
-    *   **Description:** Provides practical guidance on storing credentials, API keys, and other sensitive data securely, including best practices for using salted hashes and key derivation functions.
-
-*   **Title:** CIS Crypto Control Benchmark
-    *   **Type:** Benchmark/Control
+    *   **Description:** A concise resource detailing how to securely store cryptographic keys, secrets, and certificates, covering hardware security modules (HSMs) and key management best practices.
+*   **Title:** OWASP Cryptography Cheatsheet
+    *   **Type:** Cheat Sheet / Guideline
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptography_Cheat_Sheet.html
+    *   **Description:** Provides a list of accepted and deprecated cryptographic algorithms and modes, along with recommendations for their use in web applications.
+*   **Title:** CIS Controls: Protect the Organization (Implementation Group 1 & 2)
+    *   **Type:** Control Framework / Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/crypto-control/
-    *   **Description:** A dedicated control within the CIS Controls framework that outlines how to encrypt data in storage and in transit, including key management and encryption algorithm selection.
-
-*   **Title:** MITRE ATT&CK – Cryptography and Security
-    *   **Type:** Knowledge Base/Matrix
-    *   **Author/Org:** MITRE
-    *   **URL:** https://attack.mitre.org/techniques/T1556/
-    *   **Description:** Details adversary tactics and techniques related to cryptographic manipulation, such as exploiting weak crypto implementations or intercepting TLS traffic (TLS-Interception).
-
-*   **Title:** SANS Institute Cryptography Course Materials
-    *   **Type:** Educational Resource
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Description:** While not exclusively for cryptography, CIS Controls provide a risk-based prioritization of 18 foundational security controls, several of which specifically address key management, encryption of data at rest/in transit, and secure algorithm usage.
+*   **Title:** MITRE ATT&CK: Cryptographic Mining Technique
+    *   **Type:** Adversary Technique
+    *   **Author/Org:** The MITRE Corporation
+    *   **URL:** https://attack.mitre.org/techniques/T1527/
+    *   **Description:** Details the tactic where adversaries encrypt files to render them inoperable (ransomware), providing detection logic, examples, and mitigations related to cryptographic abuse.
+*   **Title:** NIST SP 800-107: Recommendation for the Use of Trusted Platform Modules (TPM)
+    *   **Type:** Federal Standard / Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/107/final
+    *   **Description:** Offers guidelines on the implementation and usage of TPMs for secure cryptographic processing, including key generation and storage in trusted hardware.
+*   **Title:** SANS Top 20 Cryptography Risks
+    *   **Type:** Article / Whitepaper
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-courses/cryptography/
-    *   **Description:** Overview of SANS’ specialized courses on practical cryptography, covering symmetric/asymmetric algorithms, PKI, and real-world implementation pitfalls. (Note: Detailed content often requires registration/purchase).
-
-*   **Title:** NIST SP 800-57 Part 1: Recommendation for Key Management
-    *   **Type:** Special Publication
+    *   **URL:** https://www.sans.org/white-papers/top-20-cryptography-risks/
+    *   **Description:** A periodic summary of the most significant cryptographic threats and implementation errors, offering expert analysis on mitigations and industry trends.
+*   **Title:** NIST FIPS 186-5: Digital Signature Standard (DSS)
+    *   **Type:** Federal Standard / Publication
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/upd1/final
-    *   **Description:** Provides comprehensive recommendations for the cryptographic key lifecycle, including key generation, distribution, storage, rotation, and destruction.
-
-*   **Title:** Mozilla PKI & CA Operation Best Practices
-    *   **Type:** Technical Documentation
-    *   **Author/Org:** Mozilla
-    *   **URL:** https://wiki.mozilla.org/CA/Ops
-    *   **Description:** Documents the operational procedures and security policies used by Mozilla’s internal CA and PKI infrastructure, offering deep insights into real-world certificate management.
-
-*   **Title:** OpenSSL Security Advisories and Documentation
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** The OpenSSL Project
-    *   **URL:** https://www.openssl.org/news/secadv/
-    *   **Description:** Lists critical security vulnerabilities (SECADV) affecting OpenSSL, along with links to detailed man pages and coding guidelines for secure use of the library.
-
-*   **Title:** Cloud Security Provider Cryptographic Guidelines (AWS/GCP/Azure)
-    *   **Type:** Official Vendor Documentation
-    *   **Author/Org:** AWS / Google Cloud / Microsoft Azure
-    *   **URL:** https://docs.aws.amazon.com/whitepapers/latest/securing-data-with-aws-cryptography-and-encryption-in-the-cloud.html
-    *   **Description:** While not a single URL, AWS’s whitepaper “Securing Data with AWS Cryptography” is a prominent official resource explaining how to apply encryption at rest and in transit in cloud environments. Similar resources exist for GCP (https://cloud.google.com/architecture/security-overview) and Azure.
-
-*   **Title:** NIST Post-Quantum Cryptography Standardization
-    *   **Type:** Research/Standardization
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/projects/post-quantum-cryptography
-    *   **Description:** Details the ongoing efforts to standardize post-quantum cryptographic algorithms, including the selected algorithms (e.g., CRYSTALS-Kyber, CRYSTALS-Dilithium) and migration guidance.
+    *   **URL:** https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf
+    *   **Description:** The official standard for digital signature algorithms, including RSA, DSA, and ECDSA, specifying the mathematical parameters and security requirements for their use.
+*   **Title:** AWS Key Management Service (KMS) Cryptographic Algorithms Documentation
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html
+    *   **Description:** Official vendor documentation detailing the specific symmetric and asymmetric cryptographic algorithms supported by AWS KMS, along with their intended use cases and security properties.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

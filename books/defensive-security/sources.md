@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T00:56:29Z
+Gathered at: 2026-12-29T01:28:45Z
 Source: FreeLLMAPI (http://127.0.0.1:3002/v1)
 
 ## Sources
 
-- **Title:** NIST Cybersecurity Framework (CSF)
-  **Type:** Framework/Standard
-  **Author/Org:** National Institute of Standards and Technology (NIST)
-  **URL:** https://www.nist.gov/cyberframework
-  **Description:** A voluntary set of standards and guidelines that helps organizations manage and reduce cyber risk, covering functions like Identify, Protect, Detect, Respond, and Recover.
+*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+    *   **Type:** Framework/Guidance
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://www.nist.gov/programs-projects/cybersecurity-framework
+    *   **Description:** A voluntary framework that provides a high-level, principle-based template to help organizations of any size manage their cybersecurity risk. CSF 2.0 expands on the core functions of Govern, Identify, Protect, Detect, Respond, and Recover.
 
-- **Title:** OWASP Top 10
-  **Type:** Standard/List
-  **Author/Org:** Open Web Application Security Project (OWASP)
-  **URL:** https://owasp.org/www-project-top-ten/
-  **Description:** A regularly updated list of the most critical web application security risks, serving as a foundation for secure software development and assessment.
+*   **Title:** OWASP Top 10
+    *   **Type:** Standard/List
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-top-ten/
+    *   **Description:** The "consensual industry baseline of the most critical web application security risks." It is a widely recognized starting point for developers and security teams to understand and mitigate critical vulnerabilities in web applications.
 
-- **Title:** CIS Controls
-  **Type:** Framework/Standard
-  **Author/Org:** Center for Internet Security (CIS)
-  **URL:** https://www.cisecurity.org/controls
-  **Description:** A prioritized set of cyber defense measures that organizations can implement to protect against the most common threats; currently in Version 8.
+*   **Title:** CIS Controls (v8)
+    *   **Type:** Framework/Best Practices
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/controls
+    *   **Description:** A prioritized set of specific cyberdefense actions. CIS Controls v8 provides a hierarchical structure (Implementation Groups) that helps organizations establish a baseline of protections against targeted threats.
 
-- **Title:** MITRE ATT&CK®
-  **Type:** Knowledge Base
-  **Author/Org:** MITRE Corporation
-  **URL:** https://attack.mitre.org/
-  **Description:** An openly available knowledge base of adversarial tactics and techniques observed in the wild, used to improve organizational defensive capabilities and threat modeling.
+*   **Title:** MITRE ATT&CK®
+    *   **Type:** Knowledge Base/Taxonomy
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A globally accessible knowledge base of adversarial tactics and techniques based on real-world observations. It is used by defenders to improve their operational security, threat intelligence, and detection engineering.
 
-- **Title:** SANS Top 25 Internet-Security Risks
-  **Type:** List/Report
-  **Author/Org:** SANS Institute
-  **URL:** https://www.sans.org/white-papers/
-  **Description:** A comprehensive report identifying the most critical security vulnerabilities and risks facing web applications, derived from SANS Institute’s extensive threat data.
+*   **Title:** NIST Special Publication 800-53 (Security and Privacy Controls)
+    *   **Type:** Standard/Reference
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/r5
+    *   **Description:** The standard for security and privacy controls for federal systems. It is also the most widely referenced control catalog for defining security baselines in corporate and government environments worldwide.
 
-- **Title:** NIST SP 800-53 Rev. 5
-  **Type:** Standard/Guide
-  **Author/Org:** National Institute of Standards and Technology (NIST)
-  **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-  **Description:** A catalog of security and privacy controls for federal information systems, widely used as a baseline for organizational security programs.
+*   **Title:** SANS Top 20 Cybersecurity Threats
+    *   **Type:** List/Threat Intelligence
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/top-20-security-threats/
+    *   **Description:** An annual, free resource that provides a list of the top 20 threats and vulnerabilities affecting businesses. It includes brief descriptions and links to SANS articles and training resources for deeper dives.
 
-- **Title:** OWASP Testing Guide
-  **Type:** Documentation/Guide
-  **Author/Org:** Open Web Application Security Project (OWASP)
-  **URL:** https://owasp.org/www-project-web-security-testing-guide/
-  **Description:** Detailed procedures for testing software security in a structured manner, covering areas like authentication, session management, and data validation.
+*   **Title:** OWASP ASVS (Application Security Verification Standard)
+    *   **Type:** Standard
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://owasp.org/www-project-secure-verification-standard/
+    *   **Description:** A high-level standard that can be used to verify the security properties of software applications and mobile apps. It provides a comprehensive set of requirements for secure design and development.
 
-- **Title:** CIS Benchmark for Microsoft Windows 10
-  **Type:** Benchmark/Guide
-  **Author/Org:** Center for Internet Security (CIS)
-  **URL:** https://www.cisecurity.org/benchmarks/microsoft/windows
-  **Description:** Configuration settings for hardening Microsoft Windows operating systems to reduce their attack surface and improve security posture.
+*   **Title:** Microsoft Security Response Center (MSRC)
+    *   **Type:** Vendor Documentation/Advisories
+    *   **Author/Org:** Microsoft
+    *   **URL:** https://www.microsoft.com/en-us/security/
+    *   **Description:** The official source for Microsoft security advisories, bug bounty program information, and guidance for responding to vulnerabilities in Microsoft products. Includes the Monthly Security Update release notes.
 
-- **Title:** MITRE Engenuity Threat Intelligence
-  **Type:** Threat Intelligence/Analysis
-  **Author/Org:** MITRE Engenuity
-  **URL:** https://www.mitre.org/
-  **Description:** Provides research on advanced threats, including detailed reports on APT groups and their operational techniques, supporting defensive planning.
+*   **Title:** CISA Known Exploited Vulnerabilities (KEV) Catalog
+    *   **Type:** Database/Resource
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    *   **Description:** A list of known vulnerabilities that have been exploited by malicious cyber actors. It provides federal agencies (and the public) with a prioritized list of vulnerabilities to patch, including the CVE ID, vendor, and product.
 
-- **Title:** Microsoft Security Best Practices
-  **Type:** Vendor Documentation
-  **Author/Org:** Microsoft
-  **URL:** https://learn.microsoft.com/en-us/security/
-  **Description:** Official guidance from Microsoft on implementing secure configurations, threat protection, and identity management across Azure and on-premises environments.
+*   **Title:** Cisco Security Advisories
+    *   **Type:** Vendor Documentation/Advisories
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** https://tools.cisco.com/security/center/public_advisories.shtml
+    *   **Description:** Official security advisories from Cisco for their network, security, and collaboration products. This is the primary source for vulnerability disclosure, remediation details, and workarounds for Cisco equipment.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
