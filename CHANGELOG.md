@@ -2,6 +2,18 @@
 
 All notable changes to the Master Guide to Cybersecurity project.
 
+## [1.7.0] - 2026-12-29
+
+### Added
+- Atomic source writes: `gather-books.sh` writes to a temp file and `mv`s it into place via a new `atomic_write` helper in `lib.sh`, so readers never see partial source lists
+- `atomic_write` tests for create/overwrite/no-temp-leftovers (bash logic suite now 22 assertions)
+- Coverage-summary assertion for `compiled/review-log.md` (coverage suite now 64 assertions)
+- `docs/loop-architecture.md` accuracy pass: 3002 API endpoint, 5 retries, bash-canonical compile with Python parity, report/rewrite review behavior, git commit/push flags, health/CI, and actual config files
+
+### Verified
+- Fake-API integration test: successful gather writes 10 sources atomically (no temp leftovers, mode 644); failed gathers keep existing valid sources with no placeholder or temp leftovers
+- `make check` green: 22 bash assertions, 64 coverage assertions, 14 unit tests, 21 smoke assertions, ShellCheck clean
+
 ## [1.6.0] - 2026-12-29
 
 ### Added
