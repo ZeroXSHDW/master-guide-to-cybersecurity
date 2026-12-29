@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — zero-trust
 
 Domain description: Zero Trust Architecture — identity-centric perimeter, microsegmentation, continuous verification
-Gathered at: 2026-12-29T04:02:00Z
+Gathered at: 2026-12-29T04:11:08Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **Title:** NIST Special Publication 800-207: Zero Trust Architecture
-    *   **Type:** Standard/Guide
+*   **NIST SP 800-207: Zero Trust Architecture (ZTA)**
+    *   **Type:** Government Standard/Technical Report
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-207/final
-    *   **Description:** The foundational document defining the principles, properties, and architectural components of a Zero Trust Architecture (ZTA), moving away from the legacy perimeter-based security model.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-207/final](https://csrc.nist.gov/publications/detail/sp/800-207/final)
+    *   **Description:** The foundational US government definition of Zero Trust Architecture, detailing core principles, key considerations for ZTA adoption, and a reference architecture that shifts from implicit trust to explicit verification for every user request.
 
-*   **Title:** OWASP Zero Trust Architecture Project
-    *   **Type:** Open-Source Project/Framework
+*   **OWASP Zero Trust Web Application Development Cheat Sheet**
+    *   **Type:** Cheat Sheet/Best Practice Guide
     *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-zero-trust/
-    *   **Description:** A community-driven project providing a zero-trust architecture framework, maturity model, and tooling recommendations specifically tailored for web applications and APIs.
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Zero_Trust_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Zero_Trust_Cheat_Sheet.html)
+    *   **Description:** Provides a concise, actionable list of security controls specific to web applications, focusing on strict control of network access, least-privilege access controls, and encryption to implement zero trust at the application layer.
 
-*   **Title:** CIS Zero Trust Benchmark
-    *   **Type:** Benchmark/Standard
+*   **CIS Controls 8.0**
+    *   **Type:** Framework/Control Implementation
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/cis-controls/
-    *   **Description:** While CIS has specific Zero Trust initiatives, their "CIS Controls" v8 explicitly incorporates zero-trust principles. This resource provides prioritized, actionable security measures that align with zero-trust goals, focusing on identity, access, and data protection.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** While not exclusively a ZT document, CIS Controls 8.0 heavily integrates zero trust principles through specific controls like "Protect Accounts and Keys," "Control Data Transfer," and "Protect Network Ports and Services," providing a prioritized implementation roadmap for many organizations.
 
-*   **Title:** MITRE ATT&CK: Enterprise
-    *   **Type:** Framework/Knowledge Base
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** Although not a zero-trust document itself, MITRE ATT&CK is essential for zero-trust implementation as it details known adversary tactics and techniques. It helps organizations identify gaps where zero-trust controls can prevent or detect breaches.
+*   **MITRE ATT&CK Matrix (Enterprise)**
+    *   **Type:** Threat Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** Not a ZT standard itself, but a critical resource for mapping zero trust detection and prevention strategies. It catalogs adversary tactics and techniques, helping defenders identify where ZT controls (like micro-segmentation and behavioral analytics) can disrupt known attack paths.
 
-*   **Title:** SANS Zero Trust Architecture Overview
-    *   **Type:** Research Paper/Article
+*   **SANS White Paper: Zero Trust Networks**
+    *   **Type:** Industry White Paper
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/white-papers/resource-zero-trust-architecture/
-    *   **Description:** A practical white paper that breaks down the NIST SP 800-207 standard into real-world implementation strategies, discussing the shift from "trust but verify" to "never trust, always verify."
+    *   **URL:** [https://www.sans.org/white-papers/37547/zero-trust-networks/](https://www.sans.org/white-papers/37547/zero-trust-networks/)
+    *   **Description:** Offers a practical perspective on ZT implementation, breaking down the core pillars (identity, device, and network security) and providing guidance on common pitfalls and the cultural shift required for successful adoption.
 
-*   **Title:** Google BeyondCorp: A New Architecture for an Internet of Everyone
-    *   **Type:** Technical Paper
-    *   **Author/Org:** Google (Vendor/Practitioner)
-    *   **URL:** https://www.google.com/dl/enterprise/pdfs/BeyondCorp_Whitepaper.pdf
-    *   **Description:** The original "zero-trust" concept document from Google, detailing how they removed perimeter boundaries and enforced strict identity-based access controls for their internal workforce and data.
+*   **Google Cloud Zero Trust Architecture Overview**
+    *   **Type:** Vendor Documentation
+    *   **Author/Org:** Google Cloud
+    *   **URL:** [https://cloud.google.com/architecture/zero-trust-applications](https://cloud.google.com/architecture/zero-trust-applications)
+    *   **Description:** A detailed architectural guide from a major cloud provider illustrating how to apply ZT principles specifically within Google Cloud using services like IAP, VPC Service Controls, and BeyondCorp-inspired models.
 
-*   **Title:** Microsoft Zero Trust E-book
-    *   **Type:** Vendor Guide
+*   **Microsoft Enterprise Zero Trust**
+    *   **Type:** Vendor Documentation/Guide
     *   **Author/Org:** Microsoft
-    *   **URL:** https://www.microsoft.com/en-us/security/business-guide-zero-trust
-    *   **Description:** A vendor-specific guide that maps NIST zero-trust principles to Microsoft 365 and Azure technologies, providing a roadmap for implementing zero trust using Microsoft's identity, device, and application control services.
+    *   **URL:** [https://learn.microsoft.com/en-us/security/zero-trust/](https://learn.microsoft.com/en-us/security/zero-trust/)
+    *   **Description:** Microsoft’s official comprehensive guide to ZT, centered on their "Pillars of Zero Trust" (identity, endpoint, and network) and mapped to Microsoft 365 and Azure services, offering implementation checklists and maturity assessments.
 
-*   **Title:** Cisco Zero Trust Design Principles
-    *   **Type:** White Paper
+*   **Cisco Zero Trust Architecture**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Cisco
-    *   **URL:** https://www.cisco.com/c/en/us/solutions/collateral/security/zero-trust/index.html
-    *   **Description:** Official Cisco documentation outlining their "Secure by Design" approach to zero trust, including segmentation, identity-centric security, and micro-segmentation strategies for network infrastructure.
+    *   **URL:** [https://www.cisco.com/site/us/en/solutions/zero-trust.html](https://www.cisco.com/site/us/en/solutions/zero-trust.html)
+    *   **Description:** Cisco’s ZT program documentation focusing on their holistic approach, which includes identity-centric security, segmentation, and automation, often tied to their specific software and hardware portfolio like ISE and SDA.
 
-*   **Title:** Zscaler Zero Trust Network (ZTN) Architecture
-    *   **Type:** Vendor Documentation/Architecture
-    *   **Author/Org:** Zscaler
-    *   **URL:** https://www.zscaler.com/guides/zero-trust
-    *   **Description:** Technical deep-dive into Zscaler's cloud-native zero-trust architecture, focusing on the convergence of identity and workload protection without relying on a traditional VPN.
+*   **Palo Alto Networks Zero Trust Security**
+    *   **Type:** Vendor Documentation/White Paper
+    *   **Author/Org:** Palo Alto Networks
+    *   **URL:** [https://www.paloaltonetworks.com/cybersecurity-resources/zero-trust](https://www.paloaltonetworks.com/cybersecurity-resources/zero-trust)
+    *   **Description:** Details PANW’s implementation of ZT, emphasizing their "principle of least privilege" through their Prisma Cloud, Prisma Access, and Identity solutions, with a strong focus on application security and user behavior.
 
-*   **Title:** IETF Zero Trust Architecture (ZTA) Document
-    *   **Type:** Internet Draft/Standard
-    *   **Author/Org:** Internet Engineering Task Force (IETF)
-    *   **URL:** https://www.ietf.org/archive/id/draft-ietf-trustsec-architecture-00.html
-    *   **Description:** An IETF draft that expands on NIST’s work by defining the reference model and security policies for zero trust in broader network and system contexts, ensuring interoperability and standardization.
+*   **Okta Zero Trust Resource Center**
+    *   **Type:** Vendor Resource Hub
+    *   **Author/Org:** Okta
+    *   **URL:** [https://www.okta.com/zero-trust/](https://www.okta.com/zero-trust/)
+    *   **Description:** An identity-focused ZT resource hub that explains how ZT starts with strong identity verification, offering white papers, webinars, and implementation guides specifically for leveraging identity platforms to enforce ZT policies.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

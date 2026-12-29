@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T04:01:33Z
+Gathered at: 2026-12-29T04:10:47Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-94: Digital Forensics Process Model**
-    *   **Type:** Government Publication
+*   **NIST Computer Forensics Tool Test (CFTT)**
+    *   **Type:** Official Standard/Program
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbcsr-0094.pdf
-    *   **Description:** Defines a common process model for the digital forensics community, establishing a conceptual framework for how forensic evidence should be collected, processed, and analyzed to ensure admissibility and consistency.
+    *   **URL:** https://csrc.nist.gov/projects/computer-forensics-tool-test
+    *   **Description:** A public program by NIST that evaluates the accuracy, reliability, and repeatability of digital forensics tools to ensure they meet rigorous standards for use in legal and investigative contexts.
 
-*   **OWASP Web Application Security Project (OWASP) – WebGoat**
-    *   **Type:** Interactive Training/Tool
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-webgoat/
-    *   **Description:** An intentionally insecure Java web application designed to teach web developers and testers about web application security vulnerabilities, including SQL injection, cross-site scripting, and session management issues relevant to digital forensics investigations.
+*   **OWASP Mobile Security Testing Guide (MSTG)**
+    *   **Type:** Testing Framework/Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** https://github.com/OWASP/owasp-mstg
+    *   **Description:** A comprehensive guide for testing the security of mobile applications, including methodologies for extracting and analyzing data from mobile devices, which is a critical subset of digital forensics.
 
-*   **CIS Controls Version 8 – Control 5: Secure Configuration of Hardware and Software**
-    *   **Type:** Security Framework/Standard
+*   **CIS Controls and Benchmarks (Forensics & Logging)**
+    *   **Type:** Security Controls/Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** Provides a prioritized set of security practices for organizations to manage their cyber security. While focused on prevention, these controls form the baseline against which forensic investigators assess system integrity and configuration drift during incident response.
+    *   **Description:** Provides detailed benchmarks for system logging and monitoring (e.g., Control 8: Audit, Alerting, and Response), which are foundational for collecting the data necessary for digital forensics investigations.
 
-*   **MITRE ATT&CK – Adversarial Tactics, Techniques, and Common Knowledge**
-    *   **Type:** Knowledge Base/Framework
+*   **MITRE ATT&CK Framework (Tactic: Collection/Exfiltration)**
+    *   **Type:** Knowledge Base/Matrix
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A curated knowledge base of adversary tactics and techniques based on real-world observations. Forensic analysts use this matrix to map indicators of compromise (IOCs) to specific threat actor behaviors and understand the lifecycle of an attack.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques. Forensics professionals use it to understand how attackers move and exfiltrate data, aiding in the reconstruction of incidents from log and artifact analysis.
 
-*   **SANS DFIR (Digital Forensics and Incident Response) – Forensic Tools and Techniques**
-    *   **Type:** Educational Resource/Courseware
+*   **SANS Cyber Forensics and Incident Response Blog**
+    *   **Type:** Blog/Educational Resource
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-programs/digital-forensics-and-incident-response/
-    *   **Description:** Offers advanced training and resources for incident responders and forensic examiners, covering memory forensics, malware analysis, and case study methodologies used in real-world corporate investigations.
+    *   **URL:** https://www.sans.org/cyber-security-blog/category/forensics/
+    *   **Description:** Offers deep-dive articles, case studies, and technical breakdowns of recent breaches, providing practical insights into forensic techniques, tool usage, and investigative workflows.
 
-*   **Velociraptor – Open Source Forensics and Remote Response Tool**
-    *   **Type:** Open-Source Software/Tool Documentation
-    *   **Author/Org:** Google (Project Page maintained by community)
-    *   **URL:** https://projectvelociraptor.org/
-    *   **Description:** An open-source framework for building digital forensics tools, capable of collecting file artifacts, process information, and memory dumps from hundreds of endpoints simultaneously, widely used for rapid triage in enterprise environments.
-
-*   **The Volatility Framework – Open Source Memory Forensics**
-    *   **Type:** Open-Source Software/Tool
-    *   **Author/Org:** Volatility Foundation
-    *   **URL:** https://www.volatilityfoundation.org/
-    *   **Description:** The industry-standard open-source framework for memory forensics, allowing investigators to extract processes, network connections, and hidden artifacts from raw memory images to reconstruct the state of a compromised system.
-
-*   **Autopsy Forensic Toolkit – Digital Forensics Platform**
-    *   **Type:** Open-Source Software/Tool
-    *   **Author/Org:** Foundation of Digital Code (formerly THe Project)
-    *   **URL:** https://www.sleuthkit.org/autopsy/
-    *   **Description:** A graphical digital forensics framework that provides a free open-source platform for investigators to handle disk images, perform keyword searches, and recover deleted files, serving as a standard tool in many forensic workflows.
-
-*   **Microsoft – Incident Response Playbooks and Forensic Guidance**
-    *   **Type:** Vendor Documentation/Best Practices
+*   **Microsoft Forensic Readiness (Official Docs)**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/security/incident-response/
-    *   **Description:** Official Microsoft documentation providing step-by-step playbooks for responding to security incidents, including how to collect logs from Windows Event Viewer, Azure Monitor, and Defender for Endpoint to support forensic investigations.
+    *   **URL:** https://learn.microsoft.com/en-us/security/forensic-readiness/
+    *   **Description:** Official Microsoft guidance on enabling and managing features (like Windows Advanced Audit Policy) that capture the necessary data to support security and forensics investigations in Windows environments.
 
-*   **FBI Cyber Division – Cyber Triage and Forensic Collection Guidance**
-    *   **Type:** Government Resource/Guideline
-    *   **Author/Org:** Federal Bureau of Investigation (FBI)
-    *   **URL:** https://www.fbi.gov/services/cyber
-    *   **Description:** Provides guidelines and resources for law enforcement and private sector partners on how to properly collect and preserve digital evidence during an initial incident response to ensure it remains admissible in legal proceedings.
+*   **The Sleuth Kit (TSK) Documentation**
+    *   **Type:** Open-Source Tool Documentation
+    *   **Author/Org:** The Sleuth Kit Project (maintained by various community contributors)
+    *   **URL:** https://the sleuthkit.github.io/TSK_docs/
+    *   **Description:** The technical documentation for the Sleuth Kit, a command-line library for performing basic forensics on disk images, including file system analysis, timeline generation, and metadata extraction.
+
+*   **GRR Rapid Response**
+    *   **Type:** Open-Source Tool
+    *   **Author/Org:** The GRR Project (initially developed by Google)
+    *   **URL:** https://github.com/google/grr
+    *   **Description:** An advanced incident response tool that allows for remote collection of forensic data from endpoints, designed to help analysts perform forensics quickly at scale during active incidents.
+
+*   **Autopsy Forensic Browser**
+    *   **Type:** Open-Source Tool
+    *   **Author/Org:** Autopsy Team (originally from the Carnegie Mellon University SANS Institute)
+    *   **URL:** https://www.sleuthkit.org/autopsy/
+    *   **Description:** A free, graphically-oriented tool that allows users to perform digital forensics investigations, including file system analysis, keyword searching, and timeline building, built on top of The Sleuth Kit.
+
+*   **IETF RFC 3227: A Method for the Enactment of Forensic Evidence in Data Networks**
+    *   **Type:** Technical Standard (RFC)
+    *   **Author/Org:** Internet Engineering Task Force (IETF)
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3227
+    *   **Description:** A foundational document outlining the principles and procedures for collecting and analyzing digital evidence in network environments, ensuring that forensic data is admissible and technically sound.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

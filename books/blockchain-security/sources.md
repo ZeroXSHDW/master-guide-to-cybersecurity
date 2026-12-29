@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T04:00:53Z
+Gathered at: 2026-12-29T04:10:12Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focusing on blockchain security from the requested organizations and official vendor documentation:
+- **Title:** NIST SP 800-207: Security Architecture for Zero Trust  
+  **Type:** Standard/Guide  
+  **Author/Org:** National Institute of Standards and Technology (NIST)  
+  **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf  
+  **Short Description:** While not blockchain-specific, this foundational NIST framework is frequently applied to decentralized systems to secure trust boundaries and manage access in permissioned blockchain architectures.
 
-*   **OWASP Top 10 for Blockchain Applications (2023)**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-top-10-for-blockchain-apps/](https://owasp.org/www-project-top-10-for-blockchain-apps/)
-    *   **Description:** A list of the most critical security vulnerabilities affecting blockchain-based applications, including issues like weak randomness, improper asset handling, and uncontrolled smart contract calls.
+- **Title:** OWASP Top 10 for Blockchain Web Apps (Legacy)  
+  **Type:** Document/Standard  
+  **Author/Org:** Open Web Application Security Project (OWASP)  
+  **URL:** https://owasp.org/www-project-blockchain/  
+  **Short Description:** An early industry-led attempt to define critical security risks specific to blockchain-based applications, though now largely superseded by newer initiatives; useful for historical context on smart contract vulnerabilities.
 
-*   **OWASP Smart Contract Top 10**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/www-project-top-10-for-smart-contracts/](https://owasp.org/www-project-top-10-for-smart-contracts/)
-    *   **Description:** A curated list of security risks specific to smart contract development, such as reentrancy bugs, access control failures, and oracle manipulation, designed for developers and auditors.
+- **Title:** CIS Controls Benchmark: Identity and Access Management  
+  **Type:** Benchmark/Control Set  
+  **Author/Org:** Center for Internet Security (CIS)  
+  **URL:** https://www.cisecurity.org/controls/  
+  **Short Description:** Provides essential access management controls applicable to blockchain node operators, key management systems, and administrator interfaces of hybrid blockchain infrastructures.
 
-*   **NIST Special Publication 800-171: Protecting Controlled Unclassified Information (CUI)**
-    *   **Type:** Government Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/171/r1/final](https://csrc.nist.gov/pubs/sp/800/171/r1/final)
-    *   **Description:** While not blockchain-specific, this standard is critical for blockchain enterprises handling sensitive data or operating in regulated industries, providing guidelines for securing information systems against unauthorized access.
+- **Title:** MITRE ATT&CK® Framework  
+  **Type:** Knowledge Base  
+  **Author/Org:** MITRE  
+  **URL:** https://attack.mitre.org/  
+  **Short Description:** Although not blockchain-exclusive, this adversary tactics and techniques database is increasingly used by security teams to model threats against off-chain components (wallets, RPC nodes, smart contract frontends) and map attack paths in decentralized ecosystems.
 
-*   **NIST Post-Quantum Cryptography Standards (FIPS 203/204/205)**
-    *   **Type:** Cryptographic Standard
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/publications/detail/fips/203/final](https://csrc.nist.gov/publications/detail/fips/203/final)
-    *   **Description:** Official standards for quantum-resistant cryptographic algorithms. Essential for blockchain projects planning long-term security against future quantum computing threats that could break current asymmetric cryptographic schemes.
+- **Title:** SANS Research Note: Blockchain Security  
+  **Type:** Research Paper/Note  
+  **Author/Org:** SANS Institute  
+  **URL:** https://www.sans.org/information-pages/blockchain-security/  
+  **Short Description:** SANS provides educational resources and whitepapers discussing cryptographic principles, consensus mechanism vulnerabilities, and secure key management practices relevant to blockchain deployments.
 
-*   **MITRE ATT&CK Crypto: Crypto Ecosystem TTPs**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/matrices/enterprise/crypto/](https://attack.mitre.org/matrices/enterprise/crypto/)
-    *   **Description:** A knowledge base of tactics and techniques observed in the wild that target cryptocurrency and blockchain ecosystems, including wallet compromise, private key theft, and social engineering attacks against exchanges.
+- **Title:** Ethereum Improvement Proposal (EIP) 637: Ethereum Smart Contract Security Checklist  
+  **Type:** Standard/Guide  
+  **Author/Org:** Ethereum Foundation (via EIPs)  
+  **URL:** https://eips.ethereum.org/EIPS/eip-637  
+  **Short Description:** A community-maintained checklist of common security issues to look for when auditing Ethereum smart contracts, including integer overflow/underflow, access control, and denial of service vectors.
 
-*   **CIS Controls for Blockchain and Digital Asset Management**
-    *   **Type:** Best Practice Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/controls/cis-controls-v8](https://www.cisecurity.org/controls/cis-controls-v8)
-    *   **Description:** The CIS Controls (v8) provide a prioritized set of actions for organizations to establish baseline security. While general, specific mappings exist for securing the infrastructure, identity management, and data integrity required by blockchain nodes and dApps.
+- **Title:** Solidity Documentation: Security Considerations  
+  **Type:** Official Vendor Documentation  
+  **Author/Org:** Ethereum Foundation (Solidity Team)  
+  **URL:** https://docs.soliditylang.org/en/latest/security-considerations.html  
+  **Short Description:** The official documentation for the Solidity language includes dedicated sections on best practices to avoid common security pitfalls such as untrusted external calls, reentrancy, and arithmetic issues.
 
-*   **SANS Blockchain Security White Paper Series**
-    *   **Type:** Technical Paper/White Paper
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Search for "Blockchain")
-    *   **Description:** A collection of deep-dive technical analyses on blockchain vulnerabilities, supply chain attacks, and regulatory challenges, authored by leading SANS security experts. Specific papers address DeFi security and token standards.
+- **Title:** Hyperledger Documentation: Security Model  
+  **Type:** Official Vendor Documentation  
+  **Author/Org:** The Linux Foundation (Hyperledger Project)  
+  **URL:** https://hyperledger.github.io/docs/hlf/  
+  **Short Description:** Official docs for Hyperledger Fabric detail its permissioned security model, including X.509 certificates, channel isolation, and peer-to-peer encryption, providing a blueprint for enterprise-grade blockchain security.
 
-*   **Ethereum Security Documentation**
-    *   **Type:** Official Vendor/Protocol Documentation
-    *   **Author/Org:** Ethereum Foundation / ConsenSys
-    *   **URL:** [https://docs.ethereum.org/en/security](https://docs.ethereum.org/en/security)
-    *   **Description:** Official documentation detailing security considerations for Ethereum, including account security, smart contract best practices, and known vulnerabilities in the EVM. Essential for developers building on the largest smart contract platform.
+- **Title:** Chainalysis Research Blog: Threat Intelligence  
+  **Type:** Vendor Research/Threat Intel  
+  **Author/Org:** Chainalysis  
+  **URL:** https://www.chainalysis.com/research/  
+  **Short Description:** One of the leading blockchain analytics firms, Chainalysis publishes in-depth reports on money laundering, ransomware payments, and protocol exploits, serving as a critical threat intelligence resource.
 
-*   **Binance Smart Chain (BSC) Security Guidelines**
-    *   **Type:** Official Vendor/Protocol Documentation
-    *   **Author/Org:** Binance
-    *   **URL:** [https://docs.binance.org/developers/bsc.html](https://docs.binance.org/developers/bsc.html)
-    *   **Description:** Technical documentation for Binance Chain and Smart Chain, including security features, transaction isolation models, and recommended practices for secure application development on their infrastructure.
-
-*   **Fireblocks Security Whitepaper: Securing Digital Assets**
-    *   **Type:** Vendor Security Documentation
-    *   **Author/Org:** Fireblocks
-    *   **URL:** [https://www.fireblocks.com/resources/whitepapers](https://www.fireblocks.com/resources/whitepapers)
-    *   **Description:** Detailed explanations of how institutional-grade security works, focusing on Multi-Party Computation (MPC), secure element architecture, and transaction signing processes to prevent key compromise in enterprise blockchain environments.
+- **Title:** CertiK Whitepapers and Audit Reports  
+  **Type:** Vendor Security Audits/Reports  
+  **Author/Org:** CertiK  
+  **URL:** https://www.certik.com/blog/  
+  **Short Description:** As a prominent smart contract audit firm, CertiK publishes detailed post-mortems and general whitepapers on common vulnerabilities in DeFi projects, offering real-world case studies on exploit vectors and remediation.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

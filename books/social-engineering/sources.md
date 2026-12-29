@@ -1,63 +1,72 @@
 # Cybersecurity Book Sources — social-engineering
 
 Domain description: Social Engineering — phishing, vishing, awareness training, human-factor security
-Gathered at: 2026-12-29T04:01:24Z
+Gathered at: 2026-12-29T04:10:39Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focusing on social engineering, drawn from NIST, OWASP, MITRE, SANS, and leading vendors.
+Here are 10 publicly available cybersecurity resources focused on social engineering, adhering to your specified organizations and format:
 
-*   **Title:** MITRE ATT&CK - Social Engineering Techniques
-    *   **Type:** Knowledge Base / Tactic
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/tactics/TA0006/#T0006](https://attack.mitre.org/tactics/TA0006/#T0006)
-    *   **Description:** A comprehensive catalog of the techniques used by adversaries to influence or manipulate human targets. It maps specific social engineering tactics (like phishing, pretexting, and baiting) to real-world intrusion examples.
-*   **Title:** NIST SP 800-63B - Digital Identity Guidelines: Authentication and Lifecycle Management
-    *   **Type:** Standard / Guidance
-    *   **Author/Org:** NIST
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B.pdf)
-    *   **Description:** While primarily focused on authentication, this standard provides critical guidance on reducing the risk of account takeover, which is the most common successful outcome of social engineering attacks. It details risk-based approaches to verifying human users.
-*   **Title:** OWASP Social Engineering Vulnerability Assessment
-    *   **Type:** Framework / Testing Methodology
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** [https://owasp.org/www-project-social-engineering/](https://owasp.org/www-project-social-engineering/)
-    *   **Description:** The OWASP Social Engineering Project provides resources and guidelines for assessing the human element of security. It focuses on how to test for vulnerabilities that exploit human behavior rather than just software logic.
-*   **Title:** SANS White Paper: The Human Firewall
-    *   **Type:** White Paper
+*   **NIST SP 800-63R4: Digital Identity Guidelines**
+    *   **Type:** Federal Standard/Guideline
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf)
+    *   **Description:** While primarily focused on authentication and digital identity, this document provides extensive guidance on protecting users against social engineering attacks that compromise credentials and identity verification processes.
+
+*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
+    *   **Type:** Federal Standard/Guideline
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+    *   **Description:** Contains specific control families (such as Ac-4 Information Flow and At-Awareness) that mandate organizations to implement training and awareness programs to mitigate social engineering threats.
+
+*   **OWASP Top 10: A10: Business Logic Vulnerabilities (and Social Engineering Context)**
+    *   **Type:** Industry Standard/Document
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** While OWASP focuses on web app security, their documentation often references how social engineering can be used to bypass standard access controls and exploit business logic vulnerabilities.
+
+*   **OWASP Testing Guide: Chapter on Social Engineering**
+    *   **Type:** Technical Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** This section of the testing guide outlines how penetration testers should approach social engineering tests within the scope of an engagement, including pre-testing requirements and ethical boundaries.
+
+*   **CIS Controls: Control 4.1 – Establish and Maintain an Employee Security Awareness and Education Program**
+    *   **Type:** Framework/Control
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls/cis-controls-version-8](https://www.cisecurity.org/controls/cis-controls-version-8)
+    *   **Description:** The CIS Controls explicitly identify employee awareness and training as the primary defense against social engineering, providing implementation guidance on how to structure these programs.
+
+*   **CIS Controls: Control 12.1 – Manage Physical Access**
+    *   **Type:** Framework/Control
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/controls/cis-controls-version-8](https://www.cisecurity.org/controls/cis-controls-version-8)
+    *   **Description:** Physical social engineering (tailgating, impersonation) is a key threat vector addressed in this control, detailing how to manage physical access points and badge systems to prevent unauthorized entry.
+
+*   **MITRE ATT&CK: T1566 – Phishing**
+    *   **Type:** Threat Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/techniques/T1566/](https://attack.mitre.org/techniques/T1566/)
+    *   **Description:** MITRE ATT&CK catalogues phishing as a primary initial access technique, breaking down sub-techniques like Spearphishing Attachment, Spearphishing Link, and Spearphishing via Service, which are all forms of targeted social engineering.
+
+*   **MITRE ATT&CK: T1078 – Valid Accounts**
+    *   **Type:** Threat Matrix
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/techniques/T1078/](https://attack.mitre.org/techniques/T1078/)
+    *   **Description:** This technique highlights how threat actors use social engineering to obtain valid credentials (user, local, or domain) to maintain access and execute subsequent actions within a network.
+
+*   **SANS Security Engineering Institute: Social Engineering Fundamentals**
+    *   **Type:** Training/Course Materials
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/)
-    *   **Description:** SANS frequently publishes in-depth analysis on the role of employees in security breaches. Their white papers on "The Human Firewall" discuss how to train and empower staff to recognize and resist social engineering attempts.
-*   **Title:** Cisco Talos Phishing Trends Report
-    *   **Type:** Industry Report
-    *   **Author/Org:** Cisco
-    *   **URL:** [https://community.cisco.com/t5/security-blogs/](https://community.cisco.com/t5/security-blogs/)
-    *   **Description:** Cisco provides public data on the most prevalent social engineering techniques observed globally, such as credential harvesting kits, fake invoices, and BEC (Business Email Compromise) campaigns, offering real-time insights into attacker behavior.
-*   **Title:** Microsoft Security Intelligence Report (SIR) - Phishing Section
-    *   **Type:** Threat Intelligence Report
+    *   **URL:** [https://www.sans.edu/info/pages/social-engineering.aspx](https://www.sans.edu/info/pages/social-engineering.aspx)
+    *   **Description:** SANS offers professional courses and whitepapers focused on the psychology and tactics of social engineering, providing deep-dive analysis into attacker techniques and defensive strategies.
+
+*   **Microsoft Security Docs: Preventing Social Engineering Attacks**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://www.microsoft.com/en-us/security/blog/](https://www.microsoft.com/en-us/security/blog/)
-    *   **Description:** Microsoft publishes ongoing analysis of the top threats to their cloud ecosystem. Their reports frequently highlight how threat actors use social engineering (via Outlook and Teams) to bypass traditional perimeter defenses.
-*   **Title:** CISA Phishing Resource Page
-    *   **Type:** Guidance / Educational
-    *   **Author/Org:** CISA (Cybersecurity and Infrastructure Security Agency)
-    *   **URL:** [https://www.cisa.gov/](https://www.cisa.gov/)
-    *   **Description:** The CISA offers plain-language, publicly accessible resources specifically designed to help individuals and small-to-medium businesses recognize and report social engineering attempts like smishing and phone phishing.
-*   **Title:** NIST SP 800-121 - Guide to SSL/TLS Implementation
-    *   **Type:** Standard / Technical Guide
-    *   **Author/Org:** NIST
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-121.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-121.pdf)
-    *   **Description:** While a technical standard, it is crucial for mitigating "SSL Strip" and man-in-the-middle social engineering attacks. It ensures that users cannot be tricked into thinking an insecure connection is safe, a common technique in social engineering.
-*   **Title:** Google Safety Center - Phishing Protection
-    *   **Type:** User Guidance / Product Documentation
-    *   **Author/Org:** Google
-    *   **URL:** [https://safety.google/](https://safety.google/)
-    *   **Description:** Official vendor documentation explaining how Google’s machine learning filters detect social engineering attempts in Gmail. It provides users with the tools to verify suspicious senders and understand why an email was flagged as phishing.
-*   **Title:** SANS SEC505: Incident Response, Prevention, and Recovery
-    *   **Type:** Course Material / Syllabus
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/courses/sec505/](https://www.sans.org/courses/sec505/)
-    *   **Description:** While a course, the public syllabus and "What You Will Learn" sections outline how to investigate and respond to successful social engineering incidents, providing a structured framework for teams to handle breaches caused by human error.
+    *   **URL:** [https://learn.microsoft.com/en-us/security/compass/](https://learn.microsoft.com/en-us/security/compass/) (Search for "Social Engineering" within the Compass framework)
+    *   **Description:** Microsoft’s Security Compass and Azure security documentation provide official guidance on configuring identity protection features (like MFA and phishing-resistant sign-in) to mitigate the impact of successful social engineering attempts.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

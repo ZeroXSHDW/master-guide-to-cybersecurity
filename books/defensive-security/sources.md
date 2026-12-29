@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — defensive-security
 
 Domain description: Defensive Security (Blue Team) — SOC, SIEM, threat hunting, detection engineering
-Gathered at: 2026-12-29T03:59:38Z
+Gathered at: 2026-12-29T04:09:27Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on defensive security, drawn from major standards bodies, threat intelligence groups, and official vendor documentation:
+Here are 10 publicly available cybersecurity resources focused on defensive security, categorized by organization and type:
 
-*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
-    *   **Type:** Framework / Standard
+*   **NIST Cybersecurity Framework (CSF) 2.0**
+    *   **Type:** Framework/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/publications/frameworks
-    *   **Short Description:** The successor to CSF 1.1, this framework provides a flexible, risk-based approach to identifying, protecting, detecting, responding to, and recovering from cyber incidents. It is widely used for building comprehensive defensive postures across critical infrastructure.
+    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+    *   **Description:** A voluntary set of guidelines to help organizations of any size manage their cybersecurity risk. It focuses on core functions like Identify, Protect, Detect, Respond, and Recover, providing a structured approach to defensive strategies.
 
-*   **Title:** OWASP Top 10
-    *   **Type:** List / Reference
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/Top10/
-    *   **Short Description:** A widely recognized document that categorizes the top 10 most critical web application security risks. It serves as a baseline for developers and security engineers to understand common vulnerabilities like broken access control and cryptographic failures, enabling effective defensive coding practices.
+*   **OWASP Top Ten Project**
+    *   **Type:** Web Application Security Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** An initiative to raise awareness of the most critical web application security risks, such as injection, broken authentication, and security misconfiguration. It serves as a baseline for developers and defenders to prioritize patching and mitigation efforts.
 
-*   **Title:** CIS Benchmarks
-    *   **Type:** Configuration Guide / Baseline
+*   **CIS Controls v8**
+    *   **Type:** Implementation Guide
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/resources/cis-benchmarks
-    *   **Short Description:** A collection of prescriptive sets of settings that harden various technologies (operating systems, cloud platforms, applications). CIS Benchmarks provide a repeatable standard to ensure that systems are configured to minimize attack surface, a core tenet of defensive security.
+    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    *   **Description:** The CIS Controls represent the critical defensive actions that should be taken to secure and defend against cyberattack. It provides 18 actionable controls organized into 3 impact levels, offering a step-by-step roadmap for hardening IT environments.
 
-*   **Title:** MITRE ATT&CK
-    *   **Type:** Knowledge Base / Framework
+*   **MITRE ATT&CK® Framework**
+    *   **Type:** Adversary Emulation/Knowledge Base
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Short Description:** A globally accessible knowledge base of adversary tactics and techniques observed in the wild. Defenders use ATT&CK to improve their detection engineering, identify coverage gaps in their monitoring, and understand how threats operate against their specific environment.
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Defenders use it to understand how attackers move through an environment, improve detection engineering, and test defensive gaps.
 
-*   **Title:** SANS Cyber Security Skills Taxonomy
-    *   **Type:** Reference / Career Guide
+*   **SANS Top 20 Security Risk List**
+    *   **Type:** Risk Assessment/Overview
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/cyber-security-skills-taxonomy/
-    *   **Short Description:** While primarily used for talent development, this publicly available taxonomy defines the specific skills and behaviors required for defensive roles (e.g., Security Operations, Incident Response). It helps organizations define and assess the competency needed for effective defensive security teams.
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Search for "Top 20 Risks")
+    *   **Description:** While specific documents may require download, SANS regularly publishes high-level overviews of the most prevalent risks facing enterprises, such as phishing, ransomware, and misconfigured cloud storage, helping defenders prioritize their security roadmaps.
 
-*   **Title:** Microsoft Defender Security Docs
-    *   **Type:** Documentation
+*   **NIST SP 800-53: Security and Privacy Controls**
+    *   **Type:** Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5](https://csrc.nist.gov/pubs/sp/800/53/r5)
+    *   **Description:** A comprehensive catalog of security and privacy controls that form the basis for the security of federal information systems. It is widely adopted in the private sector as a robust baseline for establishing defensive administrative, technical, and physical safeguards.
+
+*   **OWASP Testing Guide**
+    *   **Type:** Technical Guide
+    *   **Author/Org:** Open Web Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-testing-guide/](https://owasp.org/www-project-testing-guide/)
+    *   **Description:** Although often associated with offensive testing, this guide is essential for defenders to understand how vulnerabilities are found and verified. It provides detailed methodologies for assessing security posture and validating that defensive controls are effective against known exploit vectors.
+
+*   **CIS Benchmarks**
+    *   **Type:** Configuration Standard
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** Prescriptive sets of configuration recommendations for operating systems, applications, and infrastructure (e.g., AWS, Azure, Cisco). These benchmarks provide a defensive baseline for "hardening" systems to reduce the attack surface.
+
+*   **Microsoft Security Documentation (Security Center)**
+    *   **Type:** Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/defender-endpoint/
-    *   **Short Description:** Comprehensive official documentation for Microsoft Defender for Endpoint, a cloud-native EDR solution. It details how to configure threat protection, manage incident response, and leverage AI-powered detection to defend against ransomware and other advanced threats.
+    *   **URL:** [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
+    *   **Description:** Official technical guides on using Microsoft’s defensive tools like Microsoft Defender, Sentinel, and Intune. It includes best practices for threat detection, response playbooks, and secure configuration for Microsoft 365 and Windows environments.
 
-*   **Title:** CrowdStrike Falcon Threat Intelligence Report
-    *   **Type:** Report / Research
-    *   **Author/Org:** CrowdStrike
-    *   **URL:** https://www.crowdstrike.com/en-us/resources/reports/
-    *   **Short Description:** CrowdStrike publishes various annual and quarterly threat reports that analyze global adversary behavior. These reports provide insights into emerging defensive strategies, identifying how threat actors are bypassing controls and what defensive measures are most effective.
-
-*   **Title:** Palo Alto Networks Unit 42 Threat Research
-    *   **Type:** Report / Blog
-    *   **Author/Org:** Palo Alto Networks
-    *   **URL:** https://unit42.paloaltonetworks.com/
-    *   **Short Description:** Unit 42 is the threat intelligence and security research arm of Palo Alto Networks. Their public resources offer deep dives into specific campaigns, malware analysis, and TTPs (Tactics, Techniques, and Procedures), helping defenders understand the landscape of current threats.
-
-*   **Title:** CISA Secure by Design (SbD) Documentation
-    *   **Type:** Guidance / Framework
-    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
-    *   **URL:** https://www.cisa.gov/secure-by-design
-    *   **Short Description:** CISA’s Secure by Design program provides guidance on integrating security into the development lifecycle. It offers practical resources and case studies on how to embed defensive security measures into software and hardware from the start, rather than as an afterthought.
-
-*   **Title:** ICS-CERT Advisories and Indicators of Compromise (IOCs)
-    *   **Type:** Advisory / Data
-    *   **Author/Org:** CISA Industrial Control Systems (ICS) Emergency Response Team
-    *   **URL:** https://www.us-cert.gov/ics/
-    *   **Short Description:** ICS-CERT provides critical security information, advisories, and IOCs specifically tailored to industrial control systems. These resources are vital for defensive teams protecting critical infrastructure, helping them monitor for anomalies and patch vulnerabilities in OT environments.
+*   **MITRE Engage (MITRE ATT&CK® for Incident Response)**
+    *   **Type:** Playbook/Response Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://engage.mitre.org/](https://engage.mitre.org/)
+    *   **Description:** A framework that guides organizations in their response to security incidents, specifically in the areas of containment, eradication, and recovery. It complements the ATT&CK framework by focusing on the defensive actions taken after an attack has been detected.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

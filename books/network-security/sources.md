@@ -1,72 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T03:58:06Z
+Gathered at: 2026-12-29T04:08:19Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available cybersecurity resources focused on network security, drawn from NIST, OWASP, CIS, MITRE, SANS, and major vendor documentation:
+-   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+    -   **Type:** Framework/Guide
+    -   **Author/Org:** National Institute of Standards and Technology (NIST)
+    -   **URL:** [https://csrc.nist.gov/publications/detail/csrf/101/final](https://csrc.nist.gov/publications/detail/csrf/101/final)
+    -   **Description:** The primary voluntary standard for identifying, protecting, detecting, responding to, and recovering from cybersecurity risk. It provides a risk-based approach to managing information security.
 
-*   **NIST SP 800-53 Revision 5: Security and Privacy Controls for Information Systems and Organizations**
-    *   **Type:** Federal Standard / Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** The core catalog of security controls for U.S. federal systems, including specific network boundary protection, intrusion prevention, and network monitoring controls essential for robust network security architectures.
+-   **Title:** OWASP Top 10:2021
+    -   **Type:** List/Best Practices
+    -   **Author/Org:** Open Web Application Security Project (OWASP)
+    -   **URL:** [https://owasp.org/Top10/](https://owasp.org/Top10/)
+    -   **Description:** A standard awareness document for developers and web application security. It lists the top ten most critical security risks to web applications, directly impacting network-facing services.
 
-*   **OWASP Top 10:2021**
-    *   **Type:** Web Application Security Standard
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** While primarily focused on web applications, it is critical for network security involving web services. It identifies risks like Broken Access Control and Cryptographic Failures that directly impact network-level security for web assets.
+-   **Title:** CIS Controls v8
+    -   **Type:** Control Set
+    -   **Author/Org:** Center for Internet Security (CIS)
+    -   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+    -   **Description:** The "CIS Controls" are an prioritized, unambiguous, and technology-neutral set of actions designed to defend against the most common attacks on networks and systems.
 
-*   **CIS Network Device Benchmark (Cisco IOS)**
-    *   **Type:** Security Configuration Benchmark
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** A step-by-step methodology to harden network infrastructure. This specific benchmark provides secure configuration settings for Cisco routers and switches, reducing the attack surface of the network perimeter.
+-   **Title:** MITRE ATT&CK Framework
+    -   **Type:** Knowledge Base/Tactic
+    -   **Author/Org:** MITRE Corporation
+    -   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    -   **Description:** A globally accessible source of information on the tactics and techniques of observed adversary behavior, which helps in mapping and detecting network intrusions and lateral movement.
 
-*   **MITRE ATT&CK® Enterprise Matrix**
-    *   **Type:** Adversary Tactic and Technique Knowledgebase
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. Network security teams use it to map threat intelligence, test network defenses, and identify gaps in network detection coverage (e.g., Exfiltration over C2, Cloud API Abuse).
+-   **Title:** SANS Reading Room: Network Security Resources
+    -   **Type:** White Papers/Reports
+    -   **Author/Org:** SANS Institute
+    -   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
+    -   **Description:** A vast repository of free, industry-leading white papers, reports, and guides on topics ranging from firewalls and IDS/IPS to cloud security and incident response.
 
-*   **SANS Cybersecurity Awareness: Phishing and Social Engineering**
-    *   **Type:** Training Course / Educational Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-awareness-training/](https://www.sans.org/cyber-security-awareness-training/)
-    *   **Description:** Focuses on the human element of network security. Since many network breaches begin with social engineering (phishing, vishing), this resource provides training to help employees identify and report these threats before they compromise the network.
+-   **Title:** NIST SP 800-41: Guide to Firewall Usage in Internet Protocol (IP) Networks
+    -   **Type:** Standard/Guide
+    -   **Author/Org:** National Institute of Standards and Technology (NIST)
+    -   **URL:** [https://csrc.nist.gov/pubs/sp/800/41/final](https://csrc.nist.gov/pubs/sp/800/41/final)
+    -   **Description:** Provides guidance on the appropriate and effective use of firewalls, including design principles, implementation, and management practices for network boundaries.
 
-*   **IETF RFC 7991: The Security Category of the Security Protocol (IPSec)**
-    *   **Type:** Internet Standard / Protocol Specification
-    *   **Author/Org:** Internet Engineering Task Force (IETF) – Referenced in Vendor Docs (e.g., Cisco, Fortinet)
-    *   **URL:** [https://www.rfc-editor.org/rfc/rfc7991](https://www.rfc-editor.org/rfc/rfc7991)
-    *   **Description:** A foundational document for understanding how Internet Protocol Security (IPSec) is negotiated and implemented. Crucial for engineers configuring secure site-to-site VPNs and understanding security associations in network infrastructure.
+-   **Title:** OWASP Network Security Cheat Sheet
+    -   **Type:** Cheat Sheet
+    -   **Author/Org:** Open Web Application Security Project (OWASP)
+    -   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html)
+    -   **Description:** A condensed, actionable guide on securing network infrastructure, covering segmentation, traffic inspection, and securing remote access, aimed at quick implementation.
 
-*   **NIST SP 800-115: Technical Guide to Industrial Control System (ICS) Security**
-    *   **Type:** Technical Guide
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final)
-    *   **Description:** Provides security guidance specifically for operational technology (OT) and ICS networks. It addresses the unique challenges of securing network segments that control physical infrastructure, emphasizing segmentation and monitoring without disrupting operational processes.
+-   **Title:** CIS Benchmark: Firewall Configuration
+    -   **Type:** Configuration Benchmark
+    -   **Author/Org:** Center for Internet Security (CIS)
+    -   **URL:** [https://www.cisecurity.org/benchmarks/firewall](https://www.cisecurity.org/benchmarks/firewall)
+    -   **Description:** Specific, auditable configuration settings for popular firewall vendors and platforms (like Windows Firewall, iptables, or commercial appliances) to ensure secure default states.
 
-*   **Cisco Secure Firewall Management Center: Configuration Guide**
-    *   **Type:** Vendor Documentation
-    *   **Author/Org:** Cisco Systems
-    *   **URL:** [https://documentation.cisco.com/](https://documentation.cisco.com/) (Search "Secure Firewall Management Center")
-    *   **Description:** Official vendor documentation for configuring and managing Cisco's modern firewall and IPS/IDS solutions. Essential for network administrators to correctly deploy policies, manage threat intelligence feeds, and monitor network traffic for intrusions.
+-   **Title:** Fortinet Security Resource Center
+    -   **Type:** Vendor Documentation/Knowledge Base
+    -   **Author/Org:** Fortinet
+    -   **URL:** [https://www.fortinet.com/resource-center.html](https://www.fortinet.com/resource-center.html)
+    -   **Description:** Official vendor documentation including security research, white papers on emerging threats (like ransomware and zero-days), and technical guides for deploying Fortinet network security products.
 
-*   **SANS SEC501: Ethical Hacking and Offensive Security**
-    *   **Type:** Training Course / Certification Prep
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/cyber-security-courses/sec501-ethical-hacking-offensive-security/](https://www.sans.org/cyber-security-courses/sec501-ethical-hacking-offensive-security/)
-    *   **Description:** Teaches hands-on offensive security techniques, including network scanning, vulnerability assessment, and penetration testing. Understanding these attack vectors helps network defenders strengthen firewalls, segmentation, and monitoring.
-
-*   **OWASP Cloud Security Guide**
-    *   **Type:** Framework / Guide
-    *   **Author/Org:** The Open Web Application Security Project (OWASP)
-    *   **URL:** [https://cloud.owasp.org/guide/cloud-security-guide/](https://cloud.owasp.org/guide/cloud-security-guide/)
-    *   **Description:** As networks extend into the cloud, this guide provides security recommendations for cloud architectures, covering topics like network access control, API security, and data protection in hybrid/multi-cloud environments.
+-   **Title:** Cisco Secure Network Design Guide
+    -   **Type:** Vendor Documentation/Best Practice
+    -   **Author/Org:** Cisco Systems
+    -   **URL:** [https://www.cisco.com/c/dam/en/us/solutions/enterprise/security/security-design-guide.pdf](https://www.cisco.com/c/dam/en/us/solutions/enterprise/security/security-design-guide.pdf)
+    -   **Description:** An official Cisco document outlining architectural patterns for secure network design, including segmentation, identity-aware networking, and integrated security services.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T03:58:14Z
+Gathered at: 2026-12-29T04:08:40Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **OWASP Application Security Verification Standard (ASVS)**
-    *   **Type:** Standard/Guideline
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
+*   **Title:** Application Security Verification Standard (ASVS)
+    *   **Type:** Standard/Framework
+    *   **Author/Org:** OWASP (Open Web Application Security Project)
     *   **URL:** https://owasp.org/www-project-application-security-verification-standard/
-    *   **Description:** A consensus-based standard that defines specific requirements for applications and systems, focusing on the most critical security controls to verify that applications are secure.
+    *   **Description:** A comprehensive baseline of security requirements for web applications and web APIs, used to guide and verify secure coding practices.
 
-*   **NIST SP 800-53 Rev. 5 Security and Privacy Controls**
-    *   **Type:** Federal Standard/Control Catalog
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** A comprehensive catalog of security and privacy controls for information systems and organizations. While broad, it contains specific control families for application security, such as AC-4 (Information Flow Enforcement) and SC-28 (Protection of Information at Rest).
-
-*   **OWASP Top 10 (2021)**
-    *   **Type:** Risk Framework/List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
+*   **Title:** OWASP Top 10
+    *   **Type:** Document/Report
+    *   **Author/Org:** OWASP
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** The widely accepted industry standard list of the most critical web application security risks, including Injection, Broken Authentication, Sensitive Data Exposure, and Broken Access Control, providing guidance on mitigation.
+    *   **Description:** A widely recognized document that summarizes the most critical web application security risks, serving as a focal point for developers and security professionals.
 
-*   **MITRE ATT&CK® Software as a Service (SaaS) Matrix**
-    *   **Type:** Adversarial Tactic and Technique Matrix
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/matrices/enterprise/saas/
-    *   **Description:** A knowledge base and model of real-world adversary tactics and techniques specific to SaaS environments, helping defenders understand how attackers compromise application services and identities.
+*   **Title:** NIST SP 800-53 Revision 5
+    *   **Type:** Security Control Catalog
+    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    *   **Description:** Provides a catalog of security and privacy controls for federal information systems, including specific controls for system and communication protection relevant to application security.
 
-*   **CIS Controls v8: Application and Data Security Controls**
-    *   **Type:** Best Practice Framework
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** An internationally recognized set of actions, specifically CIS Control 13 (Protect Data at Rest) and Control 14 (Protect Data in Transit), which provide actionable steps for securing application data and architectures.
+*   **Title:** CIS Web Application Security Benchmarks
+    *   **Type:** Benchmark
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** https://www.cisecurity.org/benchmarks/web_applications
+    *   **Description:** Configuration settings to secure web application servers (such as IIS, Apache, Nginx, and Tomcat) against common attack vectors.
 
-*   **SANS Institute: Application Security Testing Guide**
-    *   **Type:** Educational Resource/Whitepaper
+*   **Title:** MITRE ATT&CK
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE
+    *   **URL:** https://attack.mitre.org/
+    *   **Description:** A global knowledge base of adversary tactics and techniques based on real-world observations, useful for understanding how attacks on applications and infrastructure unfold.
+
+*   **Title:** SANS Application Security Resources
+    *   **Type:** Training/Certification Materials
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/resources/application-security-testing-guide/
-    *   **Description:** A guide outlining the methodologies for testing application security, covering static analysis, dynamic analysis, and interactive testing to identify vulnerabilities in the application lifecycle.
+    *   **URL:** https://www.sans.org/white-papers/
+    *   **Description:** Offers a range of white papers, reports, and certification courses focusing on secure coding, application security testing, and threat modeling.
 
-*   **NIST SP 800-222: Applying a Risk-Based Process to Assessing Cloud Services and Applications**
-    *   **Type:** Special Publication
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/222/final
-    *   **Description:** Provides a risk-based assessment process for evaluating the security of cloud services and applications, detailing how to determine security controls and mitigations for software as a service (SaaS) models.
+*   **Title:** AWS Well-Architected Framework: Application Security
+    *   **Type:** Documentation/Framework
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html
+    *   **Description:** Official vendor documentation providing guidance on protecting data, systems, and assets by managing risks to meet business objectives in cloud environments.
 
-*   **OWASP Mobile Application Security Verification Standard (MASVS)**
-    *   **Type:** Verification Standard
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://github.com/OWASP/owasp-masvs
-    *   **Description:** A specific standard for verifying the security of mobile applications, covering mobile platforms, application architecture, and mobile-specific threats such as insecure local storage and improper input validation.
+*   **Title:** Azure Security Baseline
+    *   **Type:** Documentation/Configuration
+    *   **Author/Org:** Microsoft Azure
+    *   **URL:** https://learn.microsoft.com/en-us/azure/security/baseline/
+    *   **Description:** Vendor documentation detailing the secure configurations and recommendations for various Azure services to ensure application and infrastructure security.
 
-*   **CIS Microsoft Cloud Security & Application Benchmark**
-    *   **Type:** Benchmark/Configuration Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** While often associated with infrastructure, CIS benchmarks for Microsoft Cloud and application servers provide critical configuration settings that prevent common application security misconfigurations and harden the runtime environment.
+*   **Title:** NIST Secure Coding Standards
+    *   **Type:** Standard/Guideline
+    *   **Author/Org:** NIST
+    *   **URL:** https://csrc.nist.gov/publications/draft/sp/800/214
+    *   **Description:** Guidelines on securing software development through secure coding practices, including the use of standard languages and frameworks.
 
-*   **NIST Cybersecurity Framework (CSF) 2.0: Protect (PR.AC and PR.IP)**
-    *   **Type:** Framework
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cyberframework
-    *   **Description:** The updated framework includes specific actions for identifying and managing assets, which includes software and application components, ensuring secure acquisition, configuration, and management of application data.
+*   **Title:** OWASP Cheat Sheet Series
+    *   **Type:** Reference Guide
+    *   **Author/Org:** OWASP
+    *   **URL:** https://cheatsheetseries.owasp.org/
+    *   **Description:** A collection of concise guidelines on various application security topics, such as authentication, input validation, and cryptographic storage, designed for quick developer reference.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

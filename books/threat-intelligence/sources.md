@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T04:02:07Z
+Gathered at: 2026-12-29T04:11:15Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **MITRE ATT&CK® Framework**
-    *   **Type:** Knowledge Base / Adversary Tactic Database
-    *   **Author/Org:** MITRE
+*   **Threat Hunting Playbook**
+    *   **Type:** Whitepaper / Guide
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/paper-library/threat-hunting-playbook/
+    *   **Description:** A comprehensive resource outlining methodologies, data sources, and workflows for proactively identifying adversary activity within networks, designed to help analysts move from reactive to offensive security.
+
+*   **ATT&CK® Framework**
+    *   **Type:** Knowledge Base
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on observed adversary tactics and techniques based on real-world incidents, structured for threat intelligence and detection engineering.
+    *   **Description:** A globally accepted knowledge base of adversary tactics and techniques based on real-world observations, serving as a foundational taxonomy for threat intelligence and detection engineering.
 
 *   **OWASP Top 10**
-    *   **Type:** Standard / Documentation
+    *   **Type:** Standard / Reference List
     *   **Author/Org:** OWASP Foundation
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A widely recognized standard for identifying the most critical security risks to web applications, serving as a baseline for threat assessment and intelligence sharing in application security.
+    *   **Description:** A critical awareness document for developers and web application security containing the top ten most critical application security risks, widely used for prioritizing web security threat intelligence.
 
-*   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Framework / Standard
+*   **CIS Controls v8**
+    *   **Type:** Best Practice Framework
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** https://www.cisecurity.org/cis-controls
+    *   **Description:** A prioritized set of actions for addressing the most common and impactful cybersecurity risks, providing a clear roadmap for organizations to enhance their threat detection and response capabilities.
+
+*   **NIST SP 800-53 Rev 5: Security and Privacy Controls**
+    *   **Type:** Publication / Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://www.nist.gov/cybersecurity
-    *   **Description:** A voluntary framework for understanding, managing, and reducing cyber risk, including specific profiles and guidance on threat intelligence integration and response.
+    *   **URL:** https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+    *   **Description:** A catalog of security and privacy controls for federal systems, including specific controls for cyber incident management, security assessment, and monitoring that form the basis for threat-driven security operations.
 
-*   **CIS Controls (Consolidated Cybersecurity Controls)**
-    *   **Type:** Control Framework / Documentation
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/
-    *   **Description:** The top 18 most important cybersecurity controls to protect against common threats, often used alongside threat intelligence to prioritize defensive measures.
+*   **CISA Alerts & Advisories**
+    *   **Type:** Live Threat Feeds / Bulletins
+    *   **Author/Org:** U.S. Cybersecurity and Infrastructure Security Agency (CISA)
+    *   **URL:** https://www.cisa.gov/news-events/cybersecurity-advisories
+    *   **Description:** Official U.S. government advisories regarding active threats, vulnerabilities, and malicious infrastructure, providing critical, timely threat intelligence for defenders to patch and monitor.
 
-*   **SANS Top 25**
-    *   **Type:** Security Controls List / Training Resource
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/top25/
-    *   **Description:** A concise list of the 25 most dangerous software flaws that can be exploited for cyber attacks, derived from NVD data, useful for code-level threat intelligence.
-
-*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
-    *   **Type:** Database / List
-    *   **Author/Org:** Cybersecurity and Security and Infrastructure (CISA)
-    *   **URL:** https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-    *   **Description:** A machine-readable catalog of known exploited vulnerabilities, maintained by the U.S. government to help organizations prioritize patching based on actual threat actor activity.
-
-*   **NVD (National Vulnerability Database)**
-    *   **Type:** Vulnerability Data Repository
-    *   **Author/Org:** NIST
-    *   **URL:** https://nvd.nist.gov/
-    *   **Description:** A comprehensive resource for data-characterizing vulnerabilities, providing CVSS scores and CVE details, which is foundational for vulnerability-based threat intelligence.
-
-*   **OWASP Threat Model Canvas**
-    *   **Type:** Methodology / Tool
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** https://owasp.org/www-project-threat-model-canvas/
-    *   **Description:** A template-based tool for threat modeling that helps teams identify and document specific threats and attack vectors, facilitating structured threat intelligence collection.
-
-*   **CIS Benchmark Project**
-    *   **Type:** Security Benchmark / Documentation
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks/
-    *   **Description:** Provides detailed, security-focused configuration benchmarks for operating systems, cloud services, and applications, helping organizations secure their environment against known misconfiguration threats.
-
-*   **Microsoft Security Intelligence Reports**
-    *   **Type:** Vendor Threat Report / Blog
+*   **Microsoft Digital Defense Office (DDO) Reports**
+    *   **Type:** Vendor Threat Report
     *   **Author/Org:** Microsoft Corporation
-    *   **URL:** https://www.microsoft.com/en-us/security/blog/category/defender-expert/
-    *   **Description:** Official vendor documentation and analysis from Microsoft’s Defender team, providing deep insights into active ransomware, APT groups, and global threat trends.
+    *   **URL:** https://www.microsoft.com/en-us/security/blog/category/reports/
+    *   **Description:** In-depth analyses of sophisticated threat actors, malware families, and attack campaigns, leveraging massive global telemetry to provide actionable intelligence on current threats targeting enterprises.
+
+*   **Trellix Threat Intelligence Platform Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Trellix (formerly McAfee Enterprise + FireEye)
+    *   **URL:** https://docs.trellix.com/
+    *   **Description:** Official technical documentation and guides for deploying and utilizing Trellix’s threat intelligence tools, offering insights into how enterprise-grade threat data is ingested, correlated, and operationalized.
+
+*   **SANS Cyber Threat Intelligence Blog**
+    *   **Type:** Blog / Article Series
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/blog/
+    *   **Description:** A frequent publication channel for expert analyses on emerging threats, CTP (Cyber Threat Perception) frameworks, and operational lessons learned from industry experts in the threat intelligence field.
+
+*   **NIST Incident Response Playbook**
+    *   **Type:** Guide / Playbook
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/nsp/nsp-12/nsp-10-012/final
+    *   **Description:** A structured guide for incident response teams, detailing phases of response (preparation, identification, containment, etc.) that integrate threat intelligence to improve decision-making and recovery.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

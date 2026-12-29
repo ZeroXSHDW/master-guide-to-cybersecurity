@@ -1,70 +1,61 @@
 # Cybersecurity Book Sources — cryptography
 
 Domain description: Cryptography — encryption, hashing, PKI, TLS/SSL, digital signatures, key management
-Gathered at: 2026-12-29T03:58:49Z
+Gathered at: 2026-12-29T04:08:55Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-- **Title:** NIST FIPS 198: The Galois/Counter Mode of Operation (GCM)
-    - **Type:** Standard/Specification
-    - **Author/Org:** National Institute of Standards and Technology (NIST)
-    - **URL:** https://csrc.nist.gov/publications/detail/fips/198/final
-    - **Short Description:** Defines the Galois/Counter Mode, a standard for authenticated encryption that is widely used in modern TLS and IPsec implementations, ensuring both confidentiality and integrity.
-
-- **Title:** OWASP Cryptographic Storage Cheat Sheet
-    - **Type:** Cheat Sheet
-    - **Author/Org:** The OWASP Foundation
-    - **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
-    - **Short Description:** Provides practical guidance on securely storing cryptographic material, including secrets, keys, and tokens, with specific recommendations for password storage and key management in application layers.
-
-- **Title:** CIS Controls - Key Management
-    - **Type:** Best Practice Framework
-    - **Author/Org:** Center for Internet Security (CIS)
-    - **URL:** https://www.cisecurity.org/controls/
-    - **Short Description:** Part of the CIS Controls v8, specifically detailing controls related to managing cryptographic keys, certificates, and secrets to ensure they are created, used, and destroyed securely within an organization.
-
-- **Title:** MITRE ATT&CK: T1552.001 - Unsecured Credentials: Private Keys
-    - **Type:** Adversary Technique
-    - **Author/Org:** MITRE
-    - **URL:** https://attack.mitre.org/techniques/T1552/001/
-    - **Short Description:** Documents how threat actors search for unsecured private keys and credentials on endpoints and servers, highlighting the critical need for robust key storage and access control mechanisms.
-
-- **Title:** SANS Cryptography for CISOs
-    - **Type:** Whitepaper/Course Material
-    - **Author/Org:** SANS Institute
-    - **URL:** https://www.sans.org/cybersecurity-courses/cryptography-for-cisos/
-    - **Short Description:** An overview resource aimed at CISOs that covers the basics of encryption, key management, and modern cryptographic threats without deep mathematical jargon, suitable for executive-level understanding.
-
-- **Title:** NIST SP 800-131R2: Transitioning the Use of Cryptographic Standards and Algorithms
-    - **Type:** Special Publication
-    - **Author/Org:** National Institute of Standards and Technology (NIST)
-    - **URL:** https://csrc.nist.gov/pubs/sp/800/131/r2/upd2/final
-    - **Short Description:** Outlines a roadmap and recommendations for transitioning from weak or legacy cryptographic algorithms (like SHA-1, DES, RC4) to strong, modern standards in response to advancements in technology and threats like quantum computing.
-
-- **Title:** Cloudflare Blog: What is Cryptography?
-    - **Type:** Vendor Documentation/Blog
-    - **Author/Org:** Cloudflare
-    - **URL:** https://blog.cloudflare.com/what-is-cryptography/
-    - **Short Description:** An accessible introduction to cryptographic concepts such as asymmetric encryption, key exchange, and digital signatures, written for a general audience to understand how the internet secures data in transit.
-
-- **Title:** OpenSSL Documentation: Security Guide
-    - **Type:** Official Vendor Documentation
-    - **Author/Org:** The OpenSSL Project
-    - **URL:** https://www.openssl.org/docs/manmaster/man1/openssl-security.html
-    - **Short Description:** Official documentation from the OpenSSL project detailing security considerations, known vulnerabilities, and best practices for using the OpenSSL library to implement cryptography in applications.
-
-- **Title:** AWS Cryptographic Best Practices
-    - **Type:** Official Vendor Documentation
-    - **Author/Org:** Amazon Web Services (AWS)
-    - **URL:** https://docs.aws.amazon.com/security-2018/
-    - **Short Description:** Guides users on how to implement cryptographic controls in the AWS environment, including using AWS KMS (Key Management Service), encrypting data at rest and in transit, and managing keys securely in the cloud.
-
-- **Title:** NIST SP 800-57 Part 1: Recommendation for Key Management
-    - **Type:** Special Publication
-    - **Author/Org:** National Institute of Standards and Technology (NIST)
-    - **URL:** https://csrc.nist.gov/pubs/sp/800/57/part1/r4/upd1/final
-    - **Short Description:** Provides comprehensive recommendations for the generation, management, and destruction of cryptographic keys, including guidelines for key lengths, lifetimes, and protection mechanisms based on security levels.
+*   **NIST Special Publication 800-57 Part 1**
+    *   **Type:** Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/57/r1/upd1/final
+    *   **Description:** Provides guidelines on the use of cryptographic key lengths and algorithms to ensure the security of federal information systems.
+*   **NIST Special Publication 800-131A**
+    *   **Type:** Guidance Document
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/131a/r1/final
+    *   **Description:** Offers guidance for migrating from weak cryptographic algorithms and key lengths to stronger alternatives in federal systems.
+*   **OWASP Crypto Cheat Sheet**
+    *   **Type:** Cheat Sheet
+    *   **Author/Org:** The OWASP Foundation
+    *   **URL:** https://cheatsheetseries.owasp.org/cheatsheets/Crypto_Keys_Cheat_Sheet.html
+    *   **Description:** A concise resource outlining best practices for using cryptographic algorithms, key management, and protocol selection in web applications.
+*   **CIS Encryption Key Management Controls**
+    *   **Type:** Control Baseline
+    *   **Author/Org:** CIS (Center for Internet Security)
+    *   **URL:** https://www.cisecurity.org/controls/11-key-management
+    *   **Description:** Part of the CIS Controls, this section provides specific actions for developing, generating, storing, and destroying cryptographic keys.
+*   **MITRE CRYPTOGRAPHIC TECHNIQUES**
+    *   **Type:** Knowledge Base Article
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** https://attack.mitre.org/mitigations/
+    *   **Description:** While primarily focused on adversary tactics, MITRE’s documentation on mitigations often references cryptographic techniques to protect data in transit and at rest from specific attack vectors.
+*   **SANS Institute: Cryptography Fundamentals**
+    *   **Type:** Training/Research
+    *   **Author/Org:** SANS Institute
+    *   **URL:** https://www.sans.org/cyber-security-resources/
+    *   **Description:** SANS provides numerous white papers, articles, and course materials (some public, some paid) that cover cryptographic fundamentals, implementation errors, and real-world security challenges.
+*   **RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3**
+    *   **Type:** Internet Standard
+    *   **Author/Org:** Internet Engineering Task Force (IETF)
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc8446
+    *   **Description:** The official document defining the TLS 1.3 protocol, detailing its cryptographic primitives, key exchange mechanisms, and security considerations.
+*   **RFC 7525: Guidance for Cryptographic Key Generation**
+    *   **Type:** Informational
+    *   **Author/Org:** Internet Engineering Task Force (IETF)
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc7525
+    *   **Description:** Provides recommendations for generating cryptographic keys, including entropy sources, algorithm selection, and key size considerations for various applications.
+*   **Mozilla SSL Configuration Generator**
+    *   **Type:** Tool/Resource
+    *   **Author/Org:** Mozilla
+    *   **URL:** https://ssl-config.mozilla.org/
+    *   **Description:** An interactive tool that helps system administrators configure their servers with strong cryptographic settings, including recommended TLS versions, cipher suites, and key sizes.
+*   **OpenSSL Documentation**
+    *   **Type:** Technical Documentation
+    *   **Author/Org:** OpenSSL Project
+    *   **URL:** https://www.openssl.org/docs/
+    *   **Description:** Official documentation for the widely-used OpenSSL library, providing reference materials for cryptographic functions, algorithms, and library usage.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
