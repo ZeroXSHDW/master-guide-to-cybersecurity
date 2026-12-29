@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — governance-risk-compliance
 
 Domain description: Governance, Risk & Compliance — NIST, ISO 27001, SOC2, HIPAA, PCI-DSS, CIS
-Gathered at: 2026-12-29T09:06:53Z
+Gathered at: 2026-12-29T09:30:44Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 highly regarded, publicly available resources for Cybersecurity Governance, Risk, and Compliance (GRC), covering the frameworks and organizations you requested.
+Here are 10 publicly available cybersecurity Governance, Risk, and Compliance (GRC) resources from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
 
-*   **1. NIST Cybersecurity Framework (CSF) 2.0**
-    *   **Type:** Framework/Guidance
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+*   **Title:** NIST Cybersecurity Framework (CSF) 2.0
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** The gold standard for managing cybersecurity risk. Version 2.0 provides a comprehensive set of outcomes (Govern, Identify, Protect, Detect, Respond, Recover) to help organizations of all sizes align their security strategy with business needs.
+    *   **Description:** A foundational taxonomy and guidance document designed to help organizations of all sizes understand, assess, prioritize, and communicate cybersecurity risks.
 
-*   **2. CIS Critical Security Controls (CIS Controls)**
-    *   **Type:** Best Practices / Prioritized Controls
+*   **Title:** CIS Controls (Version 8)
+    *   **Type:** Best Practices / Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of safeguards to mitigate the most common and damaging cyberattacks. These are frequently mapped to regulatory requirements for compliance auditing.
+    *   **Description:** A prioritized, highly vetted set of 18 defensive actions (safeguards) that organizations can implement to mitigate the most prevalent cyber attacks.
 
-*   **3. OWASP Risk Rating Methodology**
-    *   **Type:** Risk Assessment Guidance
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-community/OWASP_Risk_Rating_Methodology](https://owasp.org/www-community/OWASP_Risk_Rating_Methodology)
-    *   **Description:** A standardized methodology for estimating the risk of security vulnerabilities in web applications, helping GRC teams quantify risk levels based on impact and likelihood.
+*   **Title:** OWASP Top 10 Application Security Risks
+    *   **Type:** Vulnerability & Risk Taxonomy
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A standard awareness document that represents the most critical security risks to web applications, widely used by GRC teams to benchmark application risk posture.
 
-*   **4. MITRE ATT&CK Framework**
-    *   **Type:** Threat Intelligence / Risk Modeling
-    *   **Author/Org:** The MITRE Corporation
+*   **Title:** MITRE ATT&CK Framework
+    *   **Type:** Knowledge Base / Threat Taxonomy
+    *   **Author/Org:** MITRE Corporation
     *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations. It is essential for mapping GRC controls to actual threat scenarios.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used extensively for threat-informed risk assessment.
 
-*   **5. SANS Reading Room: GRC/Policy**
-    *   **Type:** Whitepapers/Research
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/reading-room/whitepapers/compliance/](https://www.sans.org/reading-room/whitepapers/compliance/)
-    *   **Description:** An extensive library of peer-reviewed whitepapers covering GRC implementation, policy development, and regulatory alignment in enterprise environments.
-
-*   **6. NIST SP 800-53 (Security and Privacy Controls)**
-    *   **Type:** Standards/Controls Catalog
-    *   **Author/Org:** NIST
+*   **Title:** NIST SP 800-53 Rev. 5 (Security and Privacy Controls for Information Systems and Organizations)
+    *   **Type:** Control Catalog
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-    *   **Description:** The foundational catalog of security and privacy controls for information systems. It is the primary reference for many federal and industry compliance programs (e.g., FedRAMP).
+    *   **Description:** A comprehensive catalog of security and privacy controls for federal information systems and organizations, serving as the gold standard for compliance frameworks.
 
-*   **7. Microsoft Service Trust Portal (Compliance Docs)**
-    *   **Type:** Vendor Documentation
+*   **Title:** SANS Security Policy Templates
+    *   **Type:** Policy Templates
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/information-security-policy-templates/](https://www.sans.org/information-security-policy-templates/)
+    *   **Description:** A collection of pre-written, customizable information security policy templates designed to help organizations meet regulatory governance requirements.
+
+*   **Title:** Microsoft Trust Center & Compliance Offerings
+    *   **Type:** Vendor Compliance Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://servicetrust.microsoft.com/](https://servicetrust.microsoft.com/)
-    *   **Description:** Provides deep visibility into how Microsoft cloud services meet international and industry-specific compliance standards (ISO, HIPAA, GDPR, etc.), serving as a model for vendor compliance transparency.
+    *   **URL:** [https://www.microsoft.com/en-us/trustcenter](https://www.microsoft.com/en-us/trustcenter)
+    *   **Description:** A repository of compliance documentation, audit reports, and shared responsibility matrices detailing how Microsoft cloud services meet global GRC standards (e.g., ISO, SOC, HIPAA).
 
-*   **8. OWASP Compliance Standard (ASVS)**
-    *   **Type:** Application Security Standard
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
-    *   **Description:** The Application Security Verification Standard (ASVS) provides a basis for testing web application technical security controls and conducting governance audits for software development.
+*   **Title:** AWS Artifact
+    *   **Type:** Vendor Compliance Portal
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** [https://aws.amazon.com/artifact/](https://aws.amazon.com/artifact/)
+    *   **Description:** A self-service portal providing on-demand access to AWS security and compliance reports (such as SOC reports and PCI certifications) for third-party risk management.
 
-*   **9. CIS Benchmarks**
-    *   **Type:** Configuration Hardening Guides
+*   **Title:** NIST SP 800-30 Rev. 1 (Guide for Conducting Risk Assessments)
+    *   **Type:** Risk Management Methodology
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/30/r1/final](https://csrc.nist.gov/pubs/sp/800/30/r1/final)
+    *   **Description:** Guidance on conducting risk assessments, helping organizations identify, estimate, and prioritize risk to organizational operations and assets.
+
+*   **Title:** CIS Risk Assessment Method (RAM)
+    *   **Type:** Risk Assessment Methodology
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** Step-by-step configuration guides for hardening operating systems, cloud providers, and software. These are vital for technical GRC and demonstrating "due care" in system configuration.
-
-*   **10. NIST Risk Management Framework (RMF) - SP 800-37**
-    *   **Type:** Process Framework
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/37/r2/final](https://csrc.nist.gov/pubs/sp/800/37/r2/final)
-    *   **Description:** A seven-step process that integrates security, privacy, and cyber supply chain risk management into the system development life cycle. It is the definitive guide for lifecycle risk governance.
+    *   **URL:** [https://www.cisecurity.org/cis-ram](https://www.cisecurity.org/cis-ram)
+    *   **Description:** An independent, information security risk assessment method designed to help enterprises evaluate their implementation of the CIS Controls against specific regulatory standards.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

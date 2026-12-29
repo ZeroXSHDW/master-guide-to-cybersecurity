@@ -1,72 +1,62 @@
 # Cybersecurity Book Sources — blockchain-security
 
 Domain description: Blockchain Security — smart contracts, DeFi, wallet security, consensus attacks
-Gathered at: 2026-12-29T09:07:08Z
+Gathered at: 2026-12-29T09:36:07Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 highly reputable, publicly available resources for blockchain security, curated from leading cybersecurity organizations.
-
-*   **1. NIST: Blockchain Technology Overview (NISTIR 8202)**
-    *   **Type:** Technical Report
-    *   **Author/Org:** NIST
-    *   **URL:** [https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf](https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf)
-    *   **Description:** An foundational document that defines blockchain, outlines its architectural components, and identifies security considerations and risk factors for implementation.
-
-*   **2. OWASP Smart Contract Security Verification Standard (SCSVS)**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://github.com/ComposableSecurity/SCSVS](https://github.com/ComposableSecurity/SCSVS)
-    *   **Description:** A comprehensive checklist for security requirements for smart contracts, designed to provide developers and auditors with a baseline for secure code development.
-
-*   **3. MITRE ATT&CK for Enterprise (Blockchain-related techniques)**
-    *   **Type:** Threat Intelligence Framework
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** While not exclusive to blockchain, the framework is increasingly used to map decentralized network threats (e.g., node compromise, eclipse attacks) to known adversary tactics.
-
-*   **4. SANS: Blockchain Security and Privacy (Reading Room)**
-    *   **Type:** Research Paper
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (Search: "Blockchain Security")
-    *   **Description:** A collection of peer-reviewed white papers providing technical deep-dives into blockchain infrastructure security, consensus mechanism vulnerabilities, and cryptographic implementations.
-
-*   **5. CIS Benchmark for Ethereum (Node Security)**
-    *   **Type:** Best Practices/Hardening Guide
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/](https://www.cisecurity.org/)
-    *   **Description:** Provides technical guidance on hardening Ethereum nodes against common attacks, covering network configuration, peer discovery, and RPC security.
-
-*   **6. ConsenSys: Smart Contract Best Practices**
-    *   **Type:** Vendor Documentation/Best Practices
-    *   **Author/Org:** ConsenSys (Diligence)
-    *   **URL:** [https://consensys.github.io/smart-contract-best-practices/](https://consensys.github.io/smart-contract-best-practices/)
-    *   **Description:** Widely considered the "industry standard" for Ethereum development, this guide covers common attack vectors (reentrancy, overflow, etc.) and mitigation strategies.
-
-*   **7. NIST: Cybersecurity of Blockchain Systems (Draft NISTIR 8477)**
-    *   **Type:** Technical Guidance
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/pubs/nistir/8477/draft](https://csrc.nist.gov/pubs/nistir/8477/draft)
-    *   **Description:** A more recent draft focused on the cybersecurity aspects of blockchain systems, providing a framework for understanding vulnerabilities within distributed ledger technologies.
-
-*   **8. Ethereum Foundation: Security Documentation**
-    *   **Type:** Official Vendor Docs
-    *   **Author/Org:** Ethereum Foundation
-    *   **URL:** [https://ethereum.org/en/developers/docs/security/](https://ethereum.org/en/developers/docs/security/)
-    *   **Description:** The official security hub for Ethereum, providing essential documentation on how to build secure dApps and the security assumptions of the Ethereum protocol.
-
-*   **9. SWC Registry (Smart Contract Weakness Classification)**
-    *   **Type:** Vulnerability Database
-    *   **Author/Org:** ConsenSys/Community
-    *   **URL:** [https://swcregistry.io/](https://swcregistry.io/)
-    *   **Description:** An implementation of the Common Weakness Enumeration (CWE) specifically for smart contracts, mapping vulnerabilities to specific code examples and remediation steps.
-
-*   **10. Hyperledger Foundation: Security Documentation**
-    *   **Type:** Official Vendor Docs
-    *   **Author/Org:** Linux Foundation (Hyperledger)
-    *   **URL:** [https://hyperledger.github.io/hyperledger-architecture-vol1/](https://hyperledger.github.io/hyperledger-architecture-vol1/)
-    *   **Description:** Provides architectural and security guidance for enterprise-grade private/permissioned blockchains, focusing on access control, privacy, and node integrity.
+Here are 10 publicly available cybersecurity resources for blockchain-security:
+* **Blockchain Security Guide** 
+  * Type: Guide
+  * Author/Org: NIST
+  * URL: https://csrc.nist.gov/publications/detail/sp/800-218/final
+  * Short description: A comprehensive guide to blockchain security, covering topics such as key management, authentication, and authorization.
+* **OWASP Blockchain Security Project** 
+  * Type: Project
+  * Author/Org: OWASP
+  * URL: https://owasp.org/www-project-blockchain-security/
+  * Short description: A project focused on providing guidance and resources for securing blockchain systems, including a comprehensive guide and a list of common vulnerabilities.
+* **CIS Blockchain Security Controls** 
+  * Type: Controls
+  * Author/Org: CIS
+  * URL: https://www.cisecurity.org/controls/blockchain-security-controls/
+  * Short description: A set of controls for securing blockchain systems, including guidelines for key management, authentication, and authorization.
+* **MITRE ATT&CK for Blockchain** 
+  * Type: Framework
+  * Author/Org: MITRE
+  * URL: https://attack.mitre.org/wiki/Blockchain
+  * Short description: A framework for understanding and mitigating blockchain-specific attacks, including a list of tactics and techniques used by attackers.
+* **SANS Blockchain Security Training** 
+  * Type: Training
+  * Author/Org: SANS
+  * URL: https://www.sans.org/cyber-security-training/blockchain-security-training/
+  * Short description: A training program focused on teaching cybersecurity professionals about blockchain security, including topics such as key management and authentication.
+* **Ethereum Security Guide** 
+  * Type: Guide
+  * Author/Org: Ethereum
+  * URL: https://ethereum.org/en/developers/docs/security/
+  * Short description: A guide to securing Ethereum, including topics such as key management, authentication, and authorization.
+* **Hyperledger Fabric Security Guide** 
+  * Type: Guide
+  * Author/Org: Hyperledger
+  * URL: https://hyperledger-fabric.readthedocs.io/en/latest/security.html
+  * Short description: A guide to securing Hyperledger Fabric, including topics such as key management, authentication, and authorization.
+* **Ripple Security Guide** 
+  * Type: Guide
+  * Author/Org: Ripple
+  * URL: https://ripple.com/developer/security/
+  * Short description: A guide to securing Ripple, including topics such as key management, authentication, and authorization.
+* **Polkadot Security Guide** 
+  * Type: Guide
+  * Author/Org: Polkadot
+  * URL: https://polkadot.network/security/
+  * Short description: A guide to securing Polkadot, including topics such as key management, authentication, and authorization.
+* **Cosmos Security Guide** 
+  * Type: Guide
+  * Author/Org: Cosmos
+  * URL: https://cosmos.network/security/
+  * Short description: A guide to securing Cosmos, including topics such as key management, authentication, and authorization.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — identity-access-management
 
 Domain description: Identity & Access Management — IAM, OAuth/OIDC, SAML, MFA, PAM, zero trust
-Gathered at: 2026-12-29T09:06:46Z
+Gathered at: 2026-12-29T09:30:37Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available, authoritative resources for Identity and Access Management (IAM) categorized by the requested organizations.
+Here are 10 publicly available cybersecurity resources focused on Identity and Access Management (IAM), sourced from trusted organizations like NIST, OWASP, CIS, MITRE, SANS, and major vendors:
 
-*   **1. NIST Special Publication 800-63-3: Digital Identity Guidelines**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
+*   **Title:** NIST Special Publication 800-63 Digital Identity Guidelines
+    *   **Type:** Government Standard / Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
     *   **URL:** [https://pages.nist.gov/800-63-3/](https://pages.nist.gov/800-63-3/)
-    *   **Description:** The gold-standard technical guidance for digital identity, covering identity proofing, authentication, and federation protocols.
+    *   **Description:** The definitive U.S. government standard providing technical requirements for digital authentication, federation, and lifecycle management.
 
-*   **2. OWASP ASVS (Application Security Verification Standard) - V1: Authentication**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** OWASP (Open Web Application Security Project)
-    *   **URL:** [https://owasp.org/www-project-asvs/](https://owasp.org/www-project-asvs/)
-    *   **Description:** A comprehensive list of requirements for verifying the security of identity-related mechanisms within web applications.
+*   **Title:** OWASP Authentication Cheat Sheet
+    *   **Type:** Best Practices Guide
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+    *   **Description:** A concise guide providing developers with secure design implementation strategies for user authentication mechanisms in web applications.
 
-*   **3. CIS Controls v8 (Identity Management Focus)**
-    *   **Type:** Best Practices/Framework
-    *   **Author/Org:** CIS (Center for Internet Security)
-    *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** Provides prescriptive guidance (specifically Control 6: Access Control Management) on how to protect enterprise assets via identity management.
+*   **Title:** CIS Microsoft 365 Foundations Benchmark
+    *   **Type:** Security Configuration Benchmark
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/benchmark/microsoft_365](https://www.cisecurity.org/benchmark/microsoft_365)
+    *   **Description:** Consensus-driven security configuration guidelines specifically focused on securing identity and access controls within the Microsoft 365 ecosystem.
 
-*   **4. MITRE ATT&CK: Identity-Based Techniques**
-    *   **Type:** Threat Intelligence Matrix
-    *   **Author/Org:** MITRE
-    *   **URL:** [https://attack.mitre.org/tactics/TA0008/](https://attack.mitre.org/tactics/TA0008/)
-    *   **Description:** A searchable knowledge base of adversary tactics used to compromise identity providers and exploit access control mechanisms.
+*   **Title:** MITRE ATT&CK: Credential Access & Identity Tactics
+    *   **Type:** Threat Intelligence Framework
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/tactics/TA0006/](https://attack.mitre.org/tactics/TA0006/)
+    *   **Description     *   **Description:** A knowledge base of adversary tactics and techniques (like brute force, credential dumping, and forged credentials) targeting enterprise identity systems.
 
-*   **5. SANS Institute: Security Policy Project (IAM Policies)**
-    *   **Type:** Policy Templates
+*   **Title:** SANS Whitepaper: Implementing Zero Trust Architecture
+    *   **Type:** Research Whitepaper
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/information-security-policy/](https://www.sans.org/information-security-policy/)
-    *   **Description:** A collection of peer-reviewed IAM policy templates that organizations can customize for internal governance and compliance.
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) *(Search: Implementing Zero Trust)*
+    *   **Description:** An expert analysis detailing how to integrate strong IAM principles, micro-segmentation, and continuous verification into a Zero Trust strategy.
 
-*   **6. Microsoft Entra Documentation (Formerly Azure AD)**
-    *   **Type:** Vendor Documentation
+*   **Title:** Microsoft Entra ID Documentation (formerly Azure AD)
+    *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/entra/](https://learn.microsoft.com/en-us/entra/)
-    *   **Description:** Extensive documentation on modern identity architecture, including Zero Trust principles, Conditional Access, and B2B/B2C identity management.
+    *   **URL:** [https://learn.microsoft.com/en-us/entra/id/](https://learn.microsoft.com/en-us/entra/id/)
+    *   **Description:** Comprehensive technical guides and best practices for managing cloud identities, conditional access policies, and hybrid directory integrations.
 
-*   **7. Okta Identity Foundations**
-    *   **Type:** Educational/Best Practices
-    *   **Author/Org:** Okta
-    *   **URL:** [https://www.okta.com/resources/identity-101/](https://www.okta.com/resources/identity-101/)
-    *   **Description:** High-level educational content explaining the core pillars of IAM, such as Single Sign-On (SSO), Multi-Factor Authentication (MFA), and Lifecycle Management.
-
-*   **8. NIST SP 800-207: Zero Trust Architecture**
-    *   **Type:** Standard/Framework
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/207/final](https://csrc.nist.gov/pubs/sp/800/207/final)
-    *   **Description:** The foundational document for modern IAM, explaining how identity is the new perimeter in a Zero Trust environment.
-
-*   **9. OWASP Top 10: Identification and Authentication Failures**
-    *   **Type:** Vulnerability Guidance
-    *   **Author/Org:** OWASP
-    *   **URL:** [https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/](https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/)
-    *   **Description:** A deep dive into the common security risks associated with poor identity implementation and how to mitigate them.
-
-*   **10. AWS Identity and Access Management User Guide**
-    *   **Type:** Vendor Documentation
+*   **Title:** AWS IAM Best Practices
+    *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Amazon Web Services (AWS)
-    *   **URL:** [https://docs.aws.amazon.com/iam/](https://docs.aws.amazon.com/iam/)
-    *   **Description:** Practical, technical documentation on managing identities, roles, and permissions within a cloud-native infrastructure.
+    *   **URL:** [https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+    *   **Description:** Official guidelines for securely managing access to AWS resources, emphasizing the principle of least privilege and multi-factor authentication (MFA).
+
+*   **Title:** Google Cloud IAM Documentation
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Google Cloud
+    *   **URL:** [https://cloud.google.com/iam/docs/overview](https://cloud.google.com/iam/docs/overview)
+    *   **Description:** Documentation detailing how to grant fine-grained access to Google Cloud resources using Identity and Access Management roles and policies.
+
+*   **Title:** NIST SP 800-162: Guide to Attribute-Based Access Control (ABAC)
+    *   **Type:** Government Standard / Framework
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-162/final](https://csrc.nist.gov/publications/detail/sp/800-162/final)
+    *   **Description:** A technical publication defining Attribute-Based Access Control, a logical access control methodology based on user, resource, and environment attributes.
+
+*   **Title:** OWASP Top 10: Identification and Authentication Failures
+    *   **Type:** Vulnerability Taxonomy
+    *   **Author/Org:** Open Worldwide Application Security Project (OWASP)
+    *   **URL:** [https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/](https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/)
+    *   **Description:** An overview of common identity-related application vulnerabilities, real-world impacts, and remediation strategies from the widely adopted OWASP Top 10.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

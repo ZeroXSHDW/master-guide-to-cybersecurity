@@ -1,70 +1,70 @@
 # Cybersecurity Book Sources — network-security
 
 Domain description: Network Security — firewalls, IDS/IPS, VPN, network segmentation, protocol security
-Gathered at: 2026-12-29T08:58:20Z
+Gathered at: 2026-12-29T09:24:17Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST SP 800-41**
-    *   **Type:** Standard/Guide
+*   **NIST SP 800-115**
+    *   **Type:** Publication/Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/41/final
-    *   **Description:** A guide for developing security plans for information systems, providing a framework for assessing and managing information security risks.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/115/final
+    *   **Short Description:** Provides guidelines on the conduct of network security assessments, including the scope, approach, and reporting standards for penetration testing and vulnerability assessments.
 
 *   **OWASP Top 10**
-    *   **Type:** Reference Document
+    *   **Type:** Document/Standard
     *   **Author/Org:** Open Web Application Security Project (OWASP)
     *   **URL:** https://owasp.org/www-project-top-ten/
-    *   **Description:** A standard awareness document for developers and web application security that describes the top ten most critical web application security risks.
+    *   **Short Description:** While primarily focused on web applications, it is a foundational document for understanding application-layer security threats that often intersect with network security, such as broken authentication and injection flaws.
 
 *   **CIS Controls**
-    *   **Type:** Framework
+    *   **Type:** Framework/Control Set
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of important cyber-defense strategies and specific actions that help secure organizations against common threats and vulnerabilities.
+    *   **URL:** https://www.cisecurity.org/controls/
+    *   **Short Description:** A prioritized set of actions to protect the most critical assets. Specifically, "Protect and Configure All Devices" and "Secure Network Services" are key sections relevant to network security architecture.
 
 *   **MITRE ATT&CK**
     *   **Type:** Knowledge Base
     *   **Author/Org:** MITRE Corporation
     *   **URL:** https://attack.mitre.org/
-    *   **Description:** An openly available knowledge base of adversary tactics and techniques based on real-world observations, used to measure an organization's cyber-resilience.
-
-*   **SANS Top 25 Open Source Security Controls**
-    *   **Type:** Document/Framework
-    *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/analyst/2014-open-source-security-controls-top-25/
-    *   **Description:** A curated list of critical security controls derived from various standards, designed to help organizations implement baseline security measures.
+    *   **Short Description:** A crowd-sourced knowledge base of adversary tactics and techniques observed in the wild. It helps security teams understand how attackers move through networks and exploit vulnerabilities.
 
 *   **NIST SP 800-53**
-    *   **Type:** Catalog/Guide
+    *   **Type:** Publication/Standard
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-    *   **Description:** Provides a catalog of security and privacy controls for federal systems that is broadly applicable to any organization seeking to improve the security of their information systems.
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/53/r5/upd2/final
+    *   **Short Description:** A comprehensive catalog of security and privacy controls for federal information systems, including specific controls for boundary protection and network access management.
 
-*   **OWASP Testing Guide**
-    *   **Type:** Handbook
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** A handbook for the testing of web application security, covering various types of tests and specific test case examples for common vulnerabilities.
-
-*   **CIS Benchmarks**
-    *   **Type:** Configuration Guide
+*   **CIS Benchmarks: Network Infrastructure**
+    *   **Type:** Implementation Benchmark
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls/cis-benchmarks/
-    *   **Description:** Industry-leading, best-practice guidelines for the security configuration of various platforms, software, and cloud services to reduce attack surface.
+    *   **URL:** https://www.cisecurity.org/benchmarks/network/
+    *   **Short Description:** Vendor-specific and protocol-specific configuration baselines for routers, switches, and firewalls to help ensure devices are configured securely by default.
 
-*   **MITRE D3FEND**
-    *   **Type:** Matrix/Project
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://d3fend.mitre.org/
-    *   **Description:** A comprehensive list of defensive actions that can be taken to counter adversary activities, intended to be used in conjunction with the ATT&CK framework.
+*   **SANS Top 20 Threats**
+    *   **Type:** Report/Research
+    *   **Author/Org:** SANS Research
+    *   **URL:** https://www.sans.org/top20-threats/
+    *   **Short Description:** An annual overview of the top 20 cyber threats, providing insight into current attack vectors that impact network infrastructure, such as DDoS, ransomware, and phishing.
 
-*   **IETF RFC 3552**
-    *   **Type:** Standard/Document
-    *   **Author/Org:** Internet Engineering Task Force (IETF) - *Note: While not one of the five requested orgs, it is a critical official vendor/standards body document often used in network security.*
-    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3552
-    *   **Description:** Security Considerations for Internet Engineering (IET) work, providing a checklist and guidance for security analysts and authors to consider security implications in protocol design.
+*   **NIST SP 800-204**
+    *   **Type:** Guide/White Paper
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** https://csrc.nist.gov/pubs/sp/800/204/final
+    *   **Short Description:** Provides a conceptual framework and guidelines for securing software, including considerations for secure network interfaces and dependencies.
+
+*   **IETF RFC 3948: Guidelines for Network Design and Deployment**
+    *   **Type:** Technical Standard
+    *   **Author/Org:** Internet Engineering Task Force (IETF)
+    *   **URL:** https://datatracker.ietf.org/doc/html/rfc3948
+    *   **Short Description:** Although slightly older, this document provides foundational principles for secure network design and deployment, emphasizing defense-in-depth and redundancy.
+
+*   **Cloudflare Blog: Network Security**
+    *   **Type:** Vendor Documentation/Blog
+    *   **Author/Org:** Cloudflare
+    *   **URL:** https://blog.cloudflare.com/category/security/
+    *   **Short Description:** Offers practical insights, case studies, and technical deep dives on mitigating network-level attacks, DDoS protection, and TLS/encryption best practices from a leading CDN/security vendor.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — application-security
 
 Domain description: Application Security — OWASP Top 10, secure coding, SAST/DAST, web/app vulns
-Gathered at: 2026-12-29T08:59:25Z
+Gathered at: 2026-12-29T09:25:21Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-- **Title:** NIST Special Publication 800-53
-  **Type:** Guideline
-  **Author/Org:** National Institute of Standards and Technology (NIST)
-  **URL:** [NIST SP 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-  **Short Description:** Provides a catalog of security and privacy controls for federal information systems and organizations.
+Here are 10 publicly available application security resources from trusted organizations such as NIST, OWASP, CIS, MITRE, SANS, and major vendors:
 
-- **Title:** OWASP Top Ten
-  **Type:** List
-  **Author/Org:** Open Web Application Security Project (OWASP)
-  **URL:** [OWASP Top Ten](https://owasp.org/www-project-top-ten/)
-  **Short Description:** A list of the ten most critical web application security risks.
+*   **OWASP Top 10**
+    *   **Type:** Standard / Framework
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A standard awareness document representing the most critical security risks to web applications, widely used by developers and security professionals.
 
-- **Title:** OWASP Application Security Verification Standard (ASVS)
-  **Type:** Standard
-  **Author/Org:** Open Web Application Security Project (OWASP)
-  **URL:** [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
-  **Short Description:** A standard for application security verification.
+*   **OWASP Application Security Verification Standard (ASVS)**
+    *   **Type:** Standard / Requirements
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-application-security-verification-standard/](https://owasp.org/www-project-application-security-verification-standard/)
+    *   **Description:** A comprehensive framework of security requirements and controls used to define secure development requirements and perform application security verification.
 
-- **Title:** CIS Controls
-  **Type:** Guideline
-  **Author/Org:** Center for Internet Security (CIS)
-  **URL:** [CIS Controls](https://www.cisecurity.org/controls/cis-controls-list/)
-  **Short Description:** A set of best practices for cybersecurity.
+*   **NIST SP 800-218: Secure Software Development Framework (SSDF)**
+    *   **Type:** Framework / Guidelines
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/pubs/sp/800/218/final](https://csrc.nist.gov/pubs/sp/800/218/final)
+    *   **Description:** A core set of high-level secure software development practices derived from established standards to mitigate vulnerabilities in software.
 
-- **Title:** MITRE ATT&CK
-  **Type:** Framework
-  **Author/Org:** MITRE Corporation
-  **URL:** [MITRE ATT&CK](https://attack.mitre.org/)
-  **Short Description:** A knowledge base of adversary tactics and techniques based on real-world observations.
+*   **CWE - Common Weakness Enumeration**
+    *   **Type:** Taxonomy / Database
+    *   **Author/Org:** MITRE Corporation
+    *   **URL:** [https://cwe.mitre.org/](https://cwe.mitre.org/)
+    *   **Description:** A formal dictionary of common software and hardware weakness types that can lead to security vulnerabilities, serving as a baseline for weakness identification and mitigation.
 
-- **Title:** SANS Top 25 Software Errors
-  **Type:** List
-  **Author/Org:** SANS Institute
-  **URL:** [SANS Top 25](https://www.sans.org/top25-software-errors/)
-  **Short Description:** A list of the most dangerous software errors.
+*   **CIS Benchmarks (Application Software)**
+    *   **Type:** Hardening Guides / Configuration Standards
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** Globally recognized configuration baselines for securing software, web servers, and application runtimes against common cyber threats.
 
-- **Title:** Microsoft Security Development Lifecycle (SDL)
-  **Type:** Guideline
-  **Author/Org:** Microsoft
-  **URL:** [Microsoft SDL](https://www.microsoft.com/en-us/msrc/sdl)
-  **Short Description:** A security engineering process for developing more secure software.
+*   **SANS Secure Coding Guidelines**
+    *   **Type:** Guidelines / Best Practices
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/securing-software/](https://www.sans.org/securing-software/)
+    *   **Description:** Language-specific guidance and checklists designed to help developers write secure code and prevent common vulnerability classes (e.g., in Java, .NET, C/C++).
 
-- **Title:** Google's Application Security
-  **Type:** Guideline
-  **Author/Org:** Google
-  **URL:** [Google Application Security](https://google.github.io/styleguide/security-guide.html)
-  **Short Description:** Guidelines for secure coding practices.
+*   **OWASP Cheat Sheet Series**
+    *   **Type:** Best Practices / Reference Guides
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://cheatsheetseries.owasp.org/](https://cheatsheetseries.owasp.org/)
+    *   **Description:** A collection of concise, high-value guides providing practical advice on specific application security topics, such as authentication, input validation, and session management.
 
-- **Title:** AWS Security Best Practices
-  **Type:** Guideline
-  **Author/Org:** Amazon Web Services (AWS)
-  **URL:** [AWS Security Best Practices](https://aws.amazon.com/security/)
-  **Short Description:** Best practices for securing applications on AWS.
+*   **Microsoft Secure Development Lifecycle (SDL)**
+    *   **Type:** Methodology / Process Guide
+    *   **Author/Org:** Microsoft
+    *   **URL:** [https://www.microsoft.com/en-us/securityengineering/sdl](https://www.microsoft.com/en-us/securityengineering/sdl)
+    *   **Description:** Microsoft’s official framework introducing security and privacy practices throughout all phases of the software development lifecycle.
 
-- **Title:** IBM Secure Engineering Framework
-  **Type:** Framework
-  **Author/Org:** IBM
-  **URL:** [IBM Secure Engineering Framework](https://www.ibm.com/security/secure-engineering/)
-  **Short Description:** A framework for building secure software.
+*   **Google Application Security Guide**
+    *   **Type:** Documentation / Best Practices
+    *   **Author/Org:** Google
+    *   **URL:** [https://cloud.google.com/security/application](https://cloud.google.com/security/application)
+    *   **Description:** Official vendor documentation outlining Google's approach and recommended tools for building securely, protecting APIs, and securing cloud-native applications.
+
+*   **OWASP Zed Attack Proxy (ZAP) Documentation**
+    *   **Type:** Tool Documentation / Guide
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://www.zaproxy.org/docs/](https://www.zaproxy.org/docs/)
+    *   **Description:** Official documentation and user guides for OWASP ZAP, one of the world's most popular free, open-source web application scanners used for finding vulnerabilities during testing.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

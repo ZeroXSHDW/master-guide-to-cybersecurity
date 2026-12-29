@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — threat-intelligence
 
 Domain description: Threat Intelligence — IOCs, TTPs, threat feeds, STIX/TAXII, adversary tracking
-Gathered at: 2026-12-29T09:12:43Z
+Gathered at: 2026-12-29T09:42:32Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 highly regarded, publicly available cybersecurity resources for threat intelligence and risk mitigation:
+Here are 10 publicly available cybersecurity resources focused on threat intelligence, categorized by the requested trusted organizations:
 
-*   **MITRE ATT&CK**
+*   **1. MITRE ATT&CK®**
     *   **Type:** Knowledge Base / Framework
-    *   **Author/Org:** MITRE Corporation
+    *   **Author/Org:** The MITRE Corporation
     *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations.
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, widely used as a foundation for threat intelligence and security posture evaluation.
 
-*   **NIST National Vulnerability Database (NVD)**
-    *   **Type:** Vulnerability Database
-    *   **Author/Org:** NIST (U.S. Dept. of Commerce)
-    *   **URL:** [https://nvd.nist.gov/](https://nvd.nist.gov/)
-    *   **Description:** The U.S. government repository of standards-based vulnerability management data, synchronizing with the CVE list.
+*   **2. NIST SP 800-150: Guide to Cyber Threat Information Sharing**
+    *   **Type:** Standards and Guidelines / Publication
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-150/final](https://csrc.nist.gov/publications/detail/sp/800-150/final)
+    *   **Description:** Guidelines designed to help organizations establish and participate in cyber threat information sharing communities to improve their collective defense.
 
-*   **OWASP Top 10**
-    *   **Type:** Guide / Standard
+*   **3. OWASP Threat Dragon**
+    *   **Type:** Open-Source Tool / Threat Modeling
     *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
-    *   **Description:** A regularly updated report outlining the most critical security risks to web applications.
+    *   **URL:** [https://owasp.org/www-project-threat-dragon/](https://owasp.org/www-project-threat-dragon/)
+    *   **Description:** A free, open-source threat modeling tool used to create threat model diagrams and record potential threats as part of proactive intelligence and secure design.
 
-*   **CIS Critical Security Controls**
-    *   **Type:** Best Practices / Benchmarks
+*   **4. CIS Controls and Cyber Threat Intelligence**
+    *   **Type:** Best Practices / Framework
     *   **Author/Org:** Center for Internet Security (CIS)
     *   **URL:** [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
-    *   **Description:** A prioritized set of actions that form a defense-in-depth set of strategies to mitigate the most common cyber attacks.
+    *   **Description:** Prioritized safeguards (specifically Control 17: Incident Response and Threat Intelligence) that help organizations leverage threat data to defend against attacks.
 
-*   **SANS Internet Storm Center (ISC)**
-    *   **Type:** Threat Monitoring / Blog
+*   **5. SANS Institute Reading Room: Threat Intelligence**
+    *   **Type:** Whitepapers / Research Papers
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://isc.sans.edu/](https://isc.sans.edu/)
-    *   **Description:** A community-driven site providing daily threat intelligence, handler dairies, and global "storm" alerts for emerging threats.
+    *   **URL:** [https://www.sans.org/reading-room/](https://www.sans.org/reading-room/)
+    *   **Description:** An extensive repository of peer-reviewed whitepapers covering practical implementations of cyber threat intelligence, threat hunting, and analysis methodologies.
 
-*   **CISA Known Exploited Vulnerabilities (KEV) Catalog**
-    *   **Type:** Vulnerability Catalog
-    *   **Author/Org:** Cybersecurity & Infrastructure Security Agency (CISA)
+*   **6. Microsoft Security Threat Intelligence Blog**
+    *   **Type:** Vendor Research Blog
+    *   **Author/Org:** Microsoft Corporation
+    *   **URL:** [https://www.microsoft.com/en-us/security/blog/](https://www.microsoft.com/en-us/security/blog/)
+    *   **Description:** Official vendor documentation and deep-dive analysis into advanced persistent threats (APTs), malware campaigns, and global threat actor behaviors observed via Microsoft's telemetry.
+
+*   **7. Cisco Talos Intelligence Group**
+    *   **Type:** Threat Intelligence Portal / Research
+    *   **Author/Org:** Cisco Systems
+    *   **URL:** [https://talosintelligence.com/](https://talosintelligence.com/)
+    *   **Description:** One of the largest commercial threat intelligence teams providing comprehensive research, real-time threat data, and vulnerability disclosures.
+
+*   **8. Mandiant Threat Intelligence Research**
+    *   **Type:** Vendor Research / Reports
+    *   **Author/Org:** Google Cloud (Mandiant)
+    *   **URL:** [https://www.mandiant.com/resources/intelligence-reports](https://www.mandiant.com/resources/intelligence-reports)
+    *   **Description:** Authoritative reports and frontline intelligence on emerging threat actors, geopolitical cyber espionage, and major ransomware operations.
+
+*   **9. AlienVault Open Threat Exchange (OTX)**
+    *   **Type:** Collaborative Threat Intelligence Platform
+    *   **Author/Org:** AT&T Cybersecurity
+    *   **URL:** [https://otx.alienvault.com/](https://otx.alienvault.com/)
+    *   **Description:** An open threat intelligence community that enables security researchers and organizations to share, validate, and collaborate on real-time indicators of compromise (IoCs).
+
+*   **10. CISA Known Exploited Vulnerabilities (KEV) Catalog**
+    *   **Type:** Vulnerability Threat Feed
+    *   **Author/Org:** Cybersecurity and Infrastructure Security Agency (CISA)
     *   **URL:** [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
-    *   **Description:** A list of CVEs that have been actively exploited in the wild, used to prioritize patching efforts.
-
-*   **Microsoft Security Response Center (MSRC)**
-    *   **Type:** Vendor Security Portal
-    *   **Author/Org:** Microsoft
-    *   **URL:** [https://msrc.microsoft.com/](https://msrc.microsoft.com/)
-    *   **Description:** The central hub for Microsoft security updates, vulnerability advisories, and technical guidance for the Windows ecosystem.
-
-*   **Cisco Talos Intelligence Group**
-    *   **Type:** Threat Intelligence Blog/Database
-    *   **Author/Org:** Cisco
-    *   **URL:** [https://blog.talosintelligence.com/](https://blog.talosintelligence.com/)
-    *   **Description:** One of the world's largest commercial threat intelligence teams providing research on malware, botnets, and vulnerabilities.
-
-*   **NIST Cybersecurity Framework (CSF)**
-    *   **Type:** Strategic Framework
-    *   **Author/Org:** NIST
-    *   **URL:** [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
-    *   **Description:** A set of guidelines to help organizations manage and reduce cybersecurity risk through Identify, Protect, Detect, Respond, and Recover functions.
-
-*   **CrowdStrike Global Threat Report**
-    *   **Type:** Annual Intelligence Report
-    *   **Author/Org:** CrowdStrike
-    *   **URL:** [https://www.crowdstrike.com/global-threat-report/](https://www.crowdstrike.com/global-threat-report/)
-    *   **Description:** Comprehensive annual analysis of adversary trends, eCrime movements, and state-sponsored threat actor activity.
+    *   **Description:** An authoritative, regularly updated catalog of specific vulnerabilities that have been exploited in the wild, serving as a critical prioritization tool for vulnerability threat intelligence.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

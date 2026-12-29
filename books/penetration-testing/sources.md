@@ -1,70 +1,72 @@
 # Cybersecurity Book Sources — penetration-testing
 
 Domain description: Penetration Testing — methodology, reconnaissance, exploitation, post-exploitation
-Gathered at: 2026-12-29T09:03:56Z
+Gathered at: 2026-12-29T09:28:14Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-*   **NIST Special Publication 800-115: Technical Guide to Information Security Testing and Assessment**
-    *   **Type:** Official Government Publication
+Here are 10 publicly available cybersecurity resources focused on penetration testing, sourced from NIST, OWASP, CIS, MITRE, SANS, and official vendor documentation:
+
+*   **OWASP Top Ten**
+    *   **Type:** Standard / Framework
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+    *   **Description:** A standard awareness document that represents the most critical security risks to web applications, serving as a foundational checklist for penetration testers.
+
+*   **MITRE ATT&CK Framework**
+    *   **Type:** Knowledge Base / Threat Taxonomy
+    *   **Author/Org:** The MITRE Corporation
+    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
+    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations, used extensively to plan penetration tests and emulate threat actors.
+
+*   **NIST SP 800-115 (Technical Guide to Information Security Testing and Assessment)**
+    *   **Type:** Government Publication / Methodology Guide
     *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf
-    *   **Description:** A comprehensive guide that outlines principles, methods, and procedures for assessing the security of information systems. It is the foundational document for many penetration testing methodologies, providing a structured approach to scope, planning, and execution.
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-115/final](https://csrc.nist.gov/publications/detail/sp/800-115/final)
+    *   **Description:** A foundational framework providing guidelines for planning, conducting, and reporting technical information security tests, including vulnerability assessments and penetration testing.
 
-*   **OWASP Testing Guide v4.2**
-    *   **Type:** Methodology/Guide
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/
-    *   **Description:** An extensive resource specifically focused on web application security. It provides detailed testing procedures for various categories such as broken access control, cryptographic failures, and injection vulnerabilities, making it the de facto standard for web app penetration testing.
-
-*   **MITRE ATT&CK Framework: Enterprise Matrix**
-    *   **Type:** Knowledge Base/Framework
-    *   **Author/Org:** MITRE Corporation
-    *   **URL:** https://attack.mitre.org/
-    *   **Description:** A globally accessible source of information on the tactics and techniques of observed adversaries. Penetration testers use it to map their actions to real-world attacker behavior, ensuring their tests are realistic and comprehensive in emulating sophisticated threat actors.
-
-*   **CIS Benchmarks: Windows 10/11 & Linux Baselines**
+*   **CIS Benchmarks**
     *   **Type:** Configuration Guidelines
     *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/benchmarks
-    *   **Description:** While primarily for defenders, these benchmarks are essential for pentesters to identify misconfigurations. They provide the "hardened" state against which testers compare a target system to find security gaps in operating system settings.
+    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
+    *   **Description:** Consensus-driven, best-practice security configuration guides for hardening operating systems, software, and cloud infrastructure that testers reference during configuration audits.
 
-*   **SANS Penetration Testing Industry Council (PTIC) White Papers**
-    *   **Type:** Industry Standards/White Papers
+*   **OWASP Web Security Testing Guide (WSTG)**
+    *   **Type:** Testing Methodology / Manual
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
+    *   **Description:** A comprehensive cybersecurity testing framework that provides web application developers and security professionals with a standardized methodology for manual penetration testing.
+
+*   **SANS Penetration Testing Cheat Sheets**
+    *   **Type:** Reference Guides / Cheat Sheets
     *   **Author/Org:** SANS Institute
-    *   **URL:** https://www.sans.org/penetration-testing/
-    *   **Description:** Offers insights into industry trends, tool reviews, and best practices for conducting engagement. Resources here often bridge the gap between technical execution and professional reporting and scoping.
+    *   **URL:** [https://www.sans.org/white-papers/](https://www.sans.org/white-papers/) (and specific SANS cheat sheet portals)
+    *   **Description:** Quick-reference guides covering critical penetration testing commands, scripting languages (PowerShell, Python), network pivoting, and post-exploitation techniques.
 
-*   **Microsoft Windows Security Compliance Analyzer**
-    *   **Type:** Tool/Documentation
+*   **Microsoft Security Compliance Toolkit (SCT)**
+    *   **Type:** Official Vendor Documentation / Tools
     *   **Author/Org:** Microsoft
-    *   **URL:** https://learn.microsoft.com/en-us/windows/security/operating-system-security/security-compliance-analyzer
-    *   **Description:** Official vendor documentation and tools that allow testers to assess Windows hardening status. It is useful for validating configuration issues and understanding specific Microsoft security features like AppLocker or Credential Guard during a test.
+    *   **URL:** [https://www.microsoft.com/en-us/download/details.aspx?id=55319](https://www.microsoft.com/en-us/download/details.aspx?id=55319)
+    *   **Description:** Official Microsoft resource providing recommended security baseline settings, Group Policy Objects (GPOs), and tools to test and evaluate Windows environment configurations.
 
-*   **OWASP Web Security Testing Guide: Tools**
-    *   **Type:** Reference List
-    *   **Author/Org:** Open Web Application Security Project (OWASP)
-    *   **URL:** https://owasp.org/www-project-web-security-testing-guide/latest/4-testing-web-applications/02-information-gathering/4.3-testing-for-host-based-attacks
-    *   **Description:** Within the main guide, this section lists various publicly available tools (like Burp Suite, Nmap, Nikto) and how to use them specifically for penetration testing tasks, providing a curated list of industry-standard utilities.
+*   **OWASP API Security Top 10**
+    *   **Type:** Standard / Framework
+    *   **Author/Org:** OWASP Foundation
+    *   **URL:** [https://owasp.org/www-project-api-security/](https://owasp.org/www-project-api-security/)
+    *   **Description:** A specialized ranking and remediation guide focusing on the top ten security vulnerabilities unique to Application Programming Interfaces (APIs).
 
-*   **NIST SP 800-66: Implementing the Federal Information Processing Standards Publication 140**
-    *   **Type:** Technical Guidance
-    *   **Author/Org:** National Institute of Standards and Technology (NIST)
-    *   **URL:** https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-66r3.pdf
-    *   **Description:** Focuses on cryptographic module validation. For pentesters, this is critical when assessing encryption implementations and ensuring that the target system uses validated, secure cryptographic algorithms rather than weak or home-grown solutions.
+*   **AWS Security Documentation & Well-Architected Framework**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Amazon Web Services (AWS)
+    *   **URL:** [https://aws.amazon.com/architecture/well-architected/](https://aws.amazon.com/architecture/well-architected/)
+    *   **Description:** Official guidelines and documentation outlining cloud security best practices, IAM policies, and AWS's explicit rules of engagement for conducting authorized penetration testing in cloud environments.
 
-*   **CIS Controls (Version 8)**
-    *   **Type:** Framework/Control Set
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** https://www.cisecurity.org/controls
-    *   **Description:** A prioritized set of specific cybersecurity actions. Pentesters use the controls as a checklist to ensure they are testing the highest-impact areas first, aligning their technical findings with risk-based prioritization for the client.
-
-*   **Kali Linux Documentation: Penetration Testing Tools**
-    *   **Type:** Documentation/Guide
-    *   **Author/Org:** Offensive Security / Kali Linux
-    *   **URL:** https://www.kali.org/docs/
-    *   **Description:** The official documentation for the most widely used penetration testing operating system. It includes detailed guides on installing and using a vast array of pre-installed tools, serving as a practical manual for setting up and executing tests using open-source software.
+*   **Exploit-DB (Exploit Database)**
+    *   **Type:** Vulnerability & Exploit Archive
+    *   **Author/Org:** Offensive Security
+    *   **URL:** [https://www.exploit-db.com/](https://www.exploit-db.com/)
+    *   **Description:** An archive of exploits, shellcode, and security papers maintained by Offensive Security, serving as a vital reference library for vulnerability verification during penetration testing.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._

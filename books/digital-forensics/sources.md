@@ -1,72 +1,72 @@
 # Cybersecurity Book Sources — digital-forensics
 
 Domain description: Digital Forensics — disk/memory/network forensics, chain of custody, evidence analysis
-Gathered at: 2026-12-29T09:07:36Z
+Gathered at: 2026-12-29T09:40:39Z
 Source: FreeLLMAPI (http://127.0.0.1:3003/v1)
 
 ## Sources
 
-Here are 10 publicly available, high-quality cybersecurity resources for digital forensics, focusing on industry-standard organizations and vendor documentation.
+Here are 10 publicly available cybersecurity resources focused on digital forensics, featuring trusted standards bodies, non-profits, and vendor documentation:
 
-*   **NIST Computer Forensic Tool Testing (CFTT) Program**
-    *   **Type:** Standards & Documentation
-    *   **Author/Org:** NIST (National Institute of Standards and Technology)
-    *   **URL:** [https://www.civit.nist.gov/](https://www.civit.nist.gov/)
-    *   **Description:** Provides methodology and test results for digital forensic tools, helping practitioners ensure their software produces reliable, verifiable evidence.
+*   **1. NIST SP 800-86: Guide to Integrating Forensic Techniques into Incident Response**
+    *   **Type:** Framework / Standard
+    *   **Author/Org:** National Institute of Standards and Technology (NIST)
+    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-86/final](https://csrc.nist.gov/publications/detail/sp/800-86/final)
+    *   **Description:** A foundational guidelines document that assists organizations in handling computer security incidents by applying forensic techniques to gather and analyze digital evidence.
 
-*   **MITRE ATT&CK Framework**
-    *   **Type:** Knowledge Base
+*   **2. MITRE ATT&CK for Enterprise (Data Sources & Collection)**
+    *   **Type:** Threat Taxonomy / Knowledge Base
     *   **Author/Org:** MITRE Corporation
-    *   **URL:** [https://attack.mitre.org/](https://attack.mitre.org/)
-    *   **Description:** A globally accessible knowledge base of adversary tactics and techniques based on real-world observations; critical for forensic investigators to understand how attackers moved through a system.
+    *   **URL:** [https://attack.mitre.org/datasources/](https://attack.mitre.org/datasources/)
+    *   **Description:** A curated knowledge base mapping adversary behaviors to specific digital evidence and data sources, helping forensic investigators know where to look for artifacts.
 
-*   **SANS Digital Forensics and Incident Response (DFIR) Blog**
-    *   **Type:** Educational Blog/Articles
+*   **3. SANS Digital Forensics and Incident Response (DFIR) Poster Collection**
+    *   **Type:** Reference Cheat Sheets
     *   **Author/Org:** SANS Institute
-    *   **URL:** [https://www.sans.org/blog/digital-forensics/](https://www.sans.org/blog/digital-forensics/)
-    *   **Description:** Expert-led articles covering the latest forensic techniques, tool updates, and case study breakdowns for investigators.
+    *   **URL:** [https://www.sans.org/posters/?focus-area=digital-forensics](https://www.sans.org/posters/?focus-area=digital-forensics)
+    *   **Description:** A widely utilized collection of free, downloadable reference posters covering artifact analysis, memory forensics, event logs, and mobile device forensics.
 
-*   **OWASP Mobile Security Testing Guide (MSTG)**
-    *   **Type:** Methodology/Standard
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://mas.owasp.org/](https://mas.owasp.org/)
-    *   **Description:** The industry standard for mobile app security testing and forensics, providing deep insights into mobile application behavior and data storage.
-
-*   **CIS Benchmarks**
-    *   **Type:** Security Configurations
-    *   **Author/Org:** Center for Internet Security (CIS)
-    *   **URL:** [https://www.cisecurity.org/cis-benchmarks](https://www.cisecurity.org/cis-benchmarks)
-    *   **Description:** While used for hardening, these are essential for forensics as they provide the "known-good" baseline for operating system configurations and audit logging settings.
-
-*   **Microsoft Learn: Windows Incident Response Documentation**
+*   **4. Microsoft Documentation: Windows Forensics**
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Microsoft
-    *   **URL:** [https://learn.microsoft.com/en-us/windows/security/](https://learn.microsoft.com/en-us/windows/security/)
-    *   **Description:** The primary source for understanding Windows internals, event logs, registry structures, and artifacts—the core of most enterprise digital forensics.
+    *   **URL:** [https://learn.microsoft.com/en-us/windows/security/threat-protection/](https://learn.microsoft.com/en-us/windows/security/threat-protection/)
+    *   **Description:** Official technical documentation detailing Windows internals, logging mechanisms (ETW, Event Logs), and artifact locations essential for Windows-based incident response and forensics.
 
-*   **NIST SP 800-86: Guide to Integrating Forensic Techniques into Incident Response**
-    *   **Type:** Best Practices/Guide
-    *   **Author/Org:** NIST
-    *   **URL:** [https://csrc.nist.gov/publications/detail/sp/800-86/final](https://csrc.nist.gov/publications/detail/sp/800-86/final)
-    *   **Description:** A foundational document that outlines the lifecycle of a forensic investigation, from collection and examination to analysis and reporting.
+*   **5. SANS Investigative Forensic Analyst (FOR508) Blog & SANS DFIR NetWars**
+    *   **Type:** Technical Blog / Resource Hub
+    *   **Author/Org:** SANS Institute
+    *   **URL:** [https://www.sans.org/blog/category/dfir/](https://www.sans.org/blog/category/dfir/)
+    *   **Description:** A continuous stream of expert-led write-ups, tool guides, and deep dives into advanced digital forensics and threat hunting methodologies.
 
-*   **Apple Platform Security Guide**
+*   **6. Apple Platform Security Guide**
     *   **Type:** Official Vendor Documentation
     *   **Author/Org:** Apple
     *   **URL:** [https://support.apple.com/guide/security/welcome/web](https://support.apple.com/guide/security/welcome/web)
-    *   **Description:** Provides technical details on how macOS and iOS handle encryption, file systems (APFS), and data protection, which is vital for forensic analysis of Apple devices.
+    *   **Description:** Official documentation detailing the hardware, software, and services security architecture of macOS and iOS, crucial for understanding Apple-specific file systems and encryption during forensic exams.
 
-*   **SANS Investigative Forensic Toolkit (SIFT) Workstation**
-    *   **Type:** Tool/Distribution
-    *   **Author/Org:** SANS Institute
-    *   **URL:** [https://sift.sans.org/](https://sift.sans.org/)
-    *   **Description:** A VMware-based suite of open-source forensic tools that serves as an industry standard for performing advanced incident response and forensic analysis.
+*   **7. Volatility Foundation Documentation**
+    *   **Type:** Tool Documentation / Wiki
+    *   **Author/Org:** The Volatility Foundation
+    *   **URL:** [https://volatility3.readthedocs.io/](https://volatility3.readthedocs.io/)
+    *   **Description:** Comprehensive guides and documentation for the Volatility framework, the industry standard for extracting digital artifacts from volatile memory (RAM) dumps.
 
-*   **OWASP Logging Cheat Sheet**
-    *   **Type:** Best Practices
-    *   **Author/Org:** OWASP Foundation
-    *   **URL:** [https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
-    *   **Description:** Defines what data should be logged for forensic purposes, helping investigators identify what information is available (or missing) during a post-incident analysis.
+*   **8. OSDFIR (Open Source Digital Forensics and Incident Response) Interfaces**
+    *   **Type:** Community Standards & Framework
+    *   **Author/Org:** Open Source DFIR Community
+    *   **URL:** [https://osdfir.readthedocs.io/](https://osdfir.readthedocs.io/)
+    *   **Description:** A community-driven initiative providing specifications, standard formats (like Plaso/LOG2TLN), and methodologies for open-source forensic tool interoperability.
+
+*   **9. Center for Internet Security (CIS) Incident Response and Forensics**
+    *   **Type:** Best Practices Guide
+    *   **Author/Org:** Center for Internet Security (CIS)
+    *   **URL:** [https://www.cisecurity.org/insights/white-papers/cis-controls-v8-incident-response-management](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-incident-response-management)
+    *   **Description:** Practical guidance aligned with the CIS Controls, detailing how to establish proper forensic readiness, evidence collection procedures, and log management policies.
+
+*   **10. Android Security Bulletins and Forensics Documentation**
+    *   **Type:** Official Vendor Documentation
+    *   **Author/Org:** Google / Android Open Source Project (AOSP)
+    *   **URL:** [https://source.android.com/security](https://source.android.com/security)
+    *   **Description:** Technical specifications regarding Android OS architecture, sandboxing, encryption, and secure boot processes necessary for mobile device triage and physical acquisition analysis.
 
 ---
 _Auto-generated by gather-books.sh via FreeLLMAPI. Only publicly accessible resources are listed._
